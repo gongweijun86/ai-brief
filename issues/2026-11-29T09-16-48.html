@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 11月29日 17:16">
+<title>AI技术雷达 · 11月29日 17:16 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Antigravity 用 /grill-me 对齐编码需求</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Gemini CLI 因 CI_ 环境变量无法交互</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Claude Code 员工提出防认知投降四原则</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;RAG 检索失准的三个切块与混合检索要点</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Antigravity 用 /grill-me 对齐编码需求</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Tao100086 · 2026-11-29 13:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今天体验了一下 Antigravity 内置的 /grill-me。 它的理念源自 @mattpocockuk 首创的 grill-me 系列——用“拷问式”对话做需求对齐，通过一轮轮追问把需求盲区和边界条件逼出来。<br><br>不过实测下来，它和 Matt 的 grill-with-docs 定位还是不太一样：<br><br>- Antigravity 内置 /grill-me（适合快速单线程任务）： 走原生 UI 问答卡片，目标是写代码前快速对齐方案。定位类似 /plan mode 的前置环节，点选确认完直接进 /plan 执行。没有文档留存，也不会影响之后的任务，优点是轻量简洁。<br><br>- Matt 的 grill-with-docs（适合项目级全局梳理）： 如果想在项目开始前，从头到尾捋清需求清单、决策方案和任务边界，还是这个更合适。遇到重大技术选型或不可逆的 Trade-off，它会当场生成标准 ADR 落盘到 Git，沉淀下来的架构上下文也会持续作用于后续任务。<br><br>总之还是看任务需求吧，我更喜欢Matt的skill，尽管有时候拷问的我要吐了，但是这个过程也是一个补足验证的过程，很是受益。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Gemini CLI 因 CI_ 环境变量无法交互</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaoanlab · 2026-11-29 15:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">本地终端敲 gemini，交互界面死活不出来？问题可能不在安装，而在环境变量里藏着一个 CI_ 开头的变量。<br><br>症状很具体：终端里运行 gemini，没有提示符、没法输入，也没有任何报错，看着像卡住了。<br><br>1. 先查一下：运行 env | grep ^CI_，看有没有 CI 或 CI_ 开头的变量。<br>2. 临时去掉再启动：env -u CI_TOKEN gemini，把 CI_TOKEN 换成你查到的变量名。<br>3. 有多个就逐个 unset 再试；长期用的话，把不需要的变量从 shell 配置里删掉。<br><br>注意：这是底层 is-in-ci 的检测，本地交互用时临时去掉；CI 环境里跑命令就别动它。<br><br>#GeminiCLI #AI编程</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Code 员工提出防认知投降四原则</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @rchen1386 · 2026-11-29 03:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">真给我看清醒了！连 Anthropic Claude Code 核心员工都专门写长文，给重度用 Agent 的人泼冷水了？？？<br><br>模型越聪明、输出越丝滑，你越容易不知不觉掉进“认知投降”的坑，表面代码整齐、测试全绿，等真要改系统那天，才发现全团队没人懂它怎么跑的。。。<br><br>4 条防退化心法，直接抄作业：<br><br>1、分清“任务外包”和“认知投降”：错成本低的事闭眼交给 AI；核心架构和发版，连关键逻辑都解释不清，就是开始欠“认知债”了。<br><br>2、提问前先写个“笨假设”：AI 方案太有说服力，看完就很难跳出来。重要任务先自己猜答案，或让不同模型唱反调，保住独立判断。<br><br>3、别迷信“测试全绿”：AI 写测试太便宜了，先看实际跑的命令和日志，再看 AI 总结，多问一句“它证明了啥、漏查了啥”。<br><br>4、查 AI 偷偷做的决定，每周裸写一次：600 行 PR 别光扫 Diff，让 Claude 列出它中途做的假设甚至出题考你——能管住 AI 的能力，恰恰会因为过度依赖 AI 而退化。<br><br>当 Agent 产出快到你来不及消化，你早就不是在 Review，而是在“祈祷”了😅<br><br>活可以外包，唯独“担责”外包不出去。越用 AI 越顺手的人，越得停下来读一遍🥹</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Addy Osmani <span style="font-size:12px;color:#999999;font-weight:400;">@addyosmani</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2116367635365695488" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2116367635365695488</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2116367635365695488" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2116367635365695488</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent 落地需优先工作流与工具设计</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Suercha007 · 2026-11-28 23:07</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">做agent很实用的30条经验，可以让你的agent更容易落地！<br><br>1. 老生常谈，能用工作流，决不上Agent。 <br>2. 工具设计的好坏，直接决定Agent上限。 <br>3. 给模型的工具，尽量少而精、描述要清晰。 <br>4. 工具报错要写人话，方便模型自我纠错。<br>5. 单智能体能搞定的，绝不上多智能体。<br>6. 稳定性永远比“看起来很智能”值钱。<br>7. 先写原生循环，别急着套重型框架。<br>8. 务必设置最大步数，防止死循环烧钱。<br>9. 必须记录全链路日志，调试不能靠盲猜。<br>10. 高风险操作，必须引入人工确认机制。<br>11. 别把原始网页或大JSON直接塞进上下文。<br>12. 评测集要前置，别凭感觉改提示词。<br>13. 能套壳绝不自研。<br>14. 长任务必须状态外置，防止上下文膨胀。<br>15. 给Agent加护栏，比给它自由度更重要。<br>16. 合并细碎接口，设计面向意图的工具。<br>17. 明确任务终止条件，防止模型无限废话。<br>18. 简单路由用小模型，复杂推理再上大模型。<br>19. 结构化输出，比自然语言更利于程序解析。<br>20. 记忆贵精不贵多，要做好按需检索。<br>21. 把复杂任务拆小，降低单步推理难度。<br>22. 提示词里给具体范例，比讲大道理管用。<br>23. 做好权限隔离，绝不给Agent越权接口。<br>24. 限制单次Token预算，守住成本底线。<br>25. 外部调用必须设超时与重试机制。<br>26. 宁可让Agent承认不会，也别让它瞎编。<br>27. 用真实失败案例，持续扩充回归测试集。<br>28. 规划和执行分离，长链路更容易控场。<br>29. 流式输出思考过程，能大幅缓解等待焦虑。<br>30. Agent本质是软件工程加模型能力。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>RAG 检索失准的三个切块与混合检索要点</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XiaotiaoWang · 2026-11-28 17:52</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">很多团队搭完向量知识库后一测效果很失望：明明文档里写得清清楚楚，提问时排在前三的却是几段擦边废话。<br><br>别急着换大模型，90% 的检索失准出在这 3 个工程细节上：<br><br>1、切块（Chunk）硬按字符数一刀切：把标题和正文切散了，导致子段落丢失主语；至少按 Markdown 标题层级切分，并在每块头部自动拼接“文档标题 &gt; 章节名”<br>2、纯向量检索不配关键词召回：向量对专有名词、错误码、接口名极不敏感，必须上“向量 + BM25 关键词”混合检索再做 Rerank 重排<br>3、没做元数据过滤：把不同版本、不同项目、已废弃的历史文档混在同一个池子里裸搜，先按状态和主题标签过滤，准确率立刻飙升<br><br>检索质量决定了 RAG 的天花板，喂错段落时，再强的生成模型也只能一本正经胡说。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>赛博小雅开源数字人直播系统</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fhwofjow51260 · 2026-11-28 20:22</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">GitHub 上一个拿下 1.6K Stars 的开源项目「赛博小雅」，把 AI 数字人直播系统直接开源了。<br><br>观众发一条弹幕，数字人就能实时回答，甚至根据指令戴墨镜、换装、拿商品！<br><br>支持抖音、B站、YouTube、视频号弹幕互动，还能克隆音色、自动点歌、显示歌词字幕、自动录播。<br><br>内置可视化舞台，人物形象、声音、动作都能自己定制。<br><br>支持 Windows，Apple Silicon Mac 也有适配分支。<br><br>想做 AI 虚拟主播、数字人直播的，值得研究！<br><br><a href="https://github.com/cyber-xiaoya/cyber-xiaoya-live" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/cyber-xiaoya/cyber-xiaoya-live</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/fb775a4cf2bf72666379.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
