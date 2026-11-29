@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 11月29日 20:06">
+<title>AI技术雷达 · 11月29日 20:06 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;循环Transformer原理与门控机制解析</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;自动化流水线需装三道熔断刹车</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;NVIDIA auto-ontology自动构建本体供Agent调用</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Claude Agent Skills五类实用技能包</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>开源Agent工具五类参考清单</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @meow2149 · 2026-11-29 17:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">准备开发自己的 Agent 工具，先梳理了一份开源参考清单，方便后续研究架构和拆解源码（闭源项目未收录）。<br><br>按核心定位分成五类：<br><br>一、Coding Agent Harness（底层执行框架）<br>Codex CLI、OpenCode、Pi、Oh My Pi、DeepSeek Harness、Gemini CLI、Qwen Code、Kimi Code、Grok Build、Mistral Vibe、Goose、Cline、Kilo Code、OpenHands SDK、Aider<br><br>二、Coding Agent Workspace（编排与多任务工作台）<br>T3 Code、Orca、Herdr、Paseo、Paradev、cmux、OpenChamber、Happy、Agent Orchestrator、OpenHands Agent Canvas<br><br>三、Personal Agent Runtime（个人 Agent 运行时）<br>OpenClaw、Hermes Agent、nanobot、NanoClaw、ZeroClaw、PicoClaw、QwenPaw、Agent Zero、OpenFang、IronClaw、OpenHuman<br><br>四、Personal Agent Workspace（个人 Agent 工作台）<br>OpenBot、OpenMausBot、Pi Bot、AionUi、OpenWork<br><br>五、LLM Gateway（模型网关与代理）<br>Magpie、CLIProxyAPI、LiteLLM、New API、One API</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f6501f90d5dbca95826d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>循环Transformer原理与门控机制解析</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-11-29 00:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近 Thinking Machines 的 Inkling 2 Mini 和 <a href="http://Z.ai" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://Z.ai</a> 的 GLM-5.4 都在用一种听起来像 Bug 的结构：把神经网络中间几层，原封不动反复算好几遍。<br><br>本期视频用“书架大小 vs 打草稿遍数”的比喻，带你跟着科普作者 David Louapre 的四组微型实验，看懂循环 Transformer 背后的原理：<br>不加参数为何能变深？<br>多循环能多背知识吗？<br>考试时临时加轮管用吗？<br>每一轮里模型究竟在算什么？<br>循环太多为何会崩、门控又如何让它学会“算完就停”？<br><br>一句话结论：参数决定书架多大，循环决定草稿打几遍。<br><br>资料来源：<br>- David Louapre《Looped Transformers: thinking twice with the same weights》（2026，<a href="http://hf.co/spaces/dlouapre/looped-transformers" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://hf.co/spaces/dlouapre/looped-transformers</a>）<br>- Thinking Machines《Inkling 2 Mini &amp; TML-d24-varloop-research》（2026）<br>- <a href="http://Z.ai《GLM-5.4》（2026" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://Z.ai《GLM-5.4》（2026</a>）</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b525e278311618ada59c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d31d4a84083fe96d32e8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Leandro von Werra <span style="font-size:12px;color:#999999;font-weight:400;">@lvwerra</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">什么是循环Transformer？<br><br>越来越多的模型正在使用循环，这可能是自MoE以来最大的变化！<br><br>最新使用它的模型是Inkling 2 Mini和GLM-5.4，传闻Astra也在其中。<br><br>这是一篇了解它的绝佳博客：<br><br><a href="https://huggingface.co/spaces/dlouapre/looped-transformers" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/spaces/dlouapre/looped-transformers</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">What is a looped transformers?<br><br>More and more models are using a loops and it's probably the biggest change since MoEs! <br><br>The latest models to use is are Inkling 2 Mini and GLM-5.4 and rumours are also Astra.<br><br>This is an amazing blog to learn about it:<br><br><a href="https://huggingface.co/spaces/dlouapre/looped-transformers" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/spaces/dlouapre/looped-transformers</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/25455d9a530f986152c8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>自动化流水线需装三道熔断刹车</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XiaotiaoWang · 2026-11-29 19:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">自动化跑得越顺，越容易让人产生一种错觉：以后彻底不用管了。可一旦上游改版、模型异常或限流触发，没有熔断机制的自动化会在一小时内把小故障放大成大事故。<br><br>任何持续运行的自动化流水线，上线前必装 3 个刹车片：<br><br>1、一键全局暂停开关：改一个配置文件或开关就能立刻停掉所有外部动作，不用临时改代码重新部署<br>2、连续失败自动熔断：同一类动作连续失败 3 次立刻停跑并报警，防止死循环把配额刷光或把账号刷封<br>3、清晰可读的现场交接包：出异常停下时，自动把最后一次输入、报错原因和当前状态写清楚，让人 1 分钟就能接手拍板<br><br>最高级的自动化不是永远不出错，而是出错的那一刻能体面刹住车。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>FFmpeg Forge用WinForms封装FFmpeg</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @geekbb · 2026-11-29 19:41</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">用 C# 5 加 WinForms 给 FFmpeg 套了层便携壳子，将 FFmpeg 的全部功能集成在一个窗口中。<br><br><a href="https://github.com/Aaronstanley78/FFmpeg-Forge-Desktop" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Aaronstanley78/FFmpeg-Forge-Desktop</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7a451d74dda89e11e913.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DeepSeek Harness子Agent设计取舍</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @antiAIvo · 2026-11-29 19:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">读 DeepSeek Harness源码，很多时候我不是在啃它的代码怎么写<br>而是在琢磨它背后的 Agent 设计思考<br>我的最终目的是能设计一个自己用的小Agent<br><br>比如看它的 Subagent（子 Agent） 模块时，我就在想两个最本质的问题：<br><br>1. 什么样的任务，才值得“开一个子 Agent”？<br>比如翻 30 个文件、跑测试报错试错十轮等<br>如果全塞在主对话里会把上下文撑爆、把模型注意力稀释<br><br>2. 决定要开之后，怎么判断是给一张白纸，还是继承当前会话？<br>边界清晰、两句话能交代完，就给白纸冷启动<br>强依赖前面几十轮对齐的细节，就fork<br><br>其实学 Agent 设计，我觉得关键还是把场景想透<br>  怎么练这种直觉？<br>每次日常给 AI 发提示词时，先停下来猜一下：如果是你会怎么拆这个任务？<br>大模型负责判断“调哪个工具”<br>而你的 Agent要决定“把什么上下文和选项喂给模型”<br>这两者怎么配合其实很微妙<br>平时每用一次 AI 就顺手推演一遍，就是最好的学习</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>NVIDIA auto-ontology自动构建本体供Agent调用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @omarsar0 · 2026-11-29 07:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">来自NVIDIA的炸裂开源工具。<br><br>值得一看。<br><br>它是一个开源库，可自动构建本体，并通过MCP、CLI和API将其暴露给任何agent harness。<br><br>Agent非常喜欢结构化和格式化的内容。<br><br>这就是为什么我在我的agent中大量使用知识图谱。这是帮助你的agent检索解决复杂任务所需上下文的最被低估的方式之一。<br><br>我用它处理论文、推文、想法、代码库、项目、研究笔记、消息、联系人等等。这确实是我让agent获得正确上下文以准确可靠地完成任务的最重要方式。<br><br>现在就开始构建你的知识工厂吧。只有当你在此基础上构建自动化流程和工作流时，你才能真正开始看到收益和复利效应。<br><br><a href="https://github.com/NVIDIA/auto-ontology" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/NVIDIA/auto-ontology</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Banger open tool from NVIDIA.<br><br>It's worth a look.<br><br>It's an open library that automatically builds ontologies and exposes them to any agent harness through MCP, CLI, and API.<br><br>Agents love structured and formatted content.<br><br>This is why I use knowledge graphs a ton with my agents. It's one of the most underrated ways to help your agent retrieve the context it needs to solve a complex task.<br><br>I do this with papers, tweets, ideas, codebases, projects, research notes, messages, contacts, etc. It's really the most important way I get my agents the right context to do the job accurately and reliably.<br><br>Start building your knowledge factory now. You only really start to see the benefits and compounding effects once you build automatons and workflows on top of it.<br><br><a href="https://github.com/NVIDIA/auto-ontology" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/NVIDIA/auto-ontology</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/821850fee15f2bc75ec4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Agent Skills五类实用技能包</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitTrend0x · 2026-11-29 19:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">AI Agent 技能包又燃爆了 🔥<br><br>fahniazz 的家用电脑动画工作室、uxpilot-ai 的先设计后开发技能、eust-w 的开源机器人技能、Emirborovac 的「给 Claude 一部手机」、Jurio0304 的顶会 Rebuttal 军师……全网玩家把 Agent Skills 玩成了下一代「短视频工厂 + UI 设计师 + 机器人工程师 + 手机代操手 + 审稿反击顾问」:<br><br>1️⃣ fahniazz/claude-shorts-skills（<a href="https://github.com/fahniazz/claude-shorts-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/fahniazz/claude-shorts-skills</a>）<br><br>4 个 Claude Code 技能，把你的电脑变成竖屏短视频工作室：55~70 秒的 3D 卡通故事短片（脚本、配音、分镜、运镜、音效、审片 Agent 到最终渲染一条龙）、逐字同步的绿幕字幕、Minecraft 短视频脚本和代码驱动的 Minecraft 故事片；每一帧都是 three.js + Remotion 在家用电脑渲染，不用 AI 视频生成器、不用素材库，作者的几个频道已经在用它批量出片。<br>“一台电脑，就是一家动画公司”！<br><br>2️⃣ uxpilot-ai/frontend-design-skill（<a href="https://github.com/uxpilot-ai/frontend-design-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/uxpilot-ai/frontend-design-skill</a>）<br><br>免费的前端设计技能，Claude Code、Codex、Cursor 通用：先读你的项目，产品、受众、路由、配色、字体、文案全摸清，再交给 UX Pilot 在画布上设计出真实页面让你挑、改、评论；选定后 Agent 用你现有的组件和设计变量写进代码，还会对照设计稿自检，低对比度、文字溢出这类问题顺手修掉，每次消耗额度前都先问你。<br>“先出图再写码，Agent 终于有审美了”！<br><br>3️⃣ eust-w/open-robotics-plugin（<a href="https://github.com/eust-w/open-robotics-plugin" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/eust-w/open-robotics-plugin</a>）<br><br>一条命令教会任何编程 Agent 做机器人：MuJoCo 仿真、感知、运动规划、仿真到真机检查、机器人上电调试全覆盖；把 Google DeepMind 为 Antigravity 发布的机器人技能，适配到 Claude Code、Codex、Gemini CLI、Cursor、Windsurf、Cline、Copilot 等 10 个目标，真机安全规则随每次安装一起带上，卸载干净不留痕；社区项目，非 Google 官方。<br>“写代码的 Agent，开始学开机器人了”！<br><br>4️⃣ Emirborovac/phone-connector-for-claude（<a href="https://github.com/Emirborovac/phone-connector-for-claude" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Emirborovac/phone-connector-for-claude</a>）<br><br>给 Claude 一部自己的安卓手机：一句「帮我设置 Claude 手机」，就在电脑上建好带 Play 商店的安卓模拟器和桌面图标，你登录一次 App，之后让 Claude 帮你回消息、清收件箱、在 App 里准备好帖子；也能用数据线或 Wi-Fi 接你自己的真手机；发信、发帖前都要你点「发送」确认，而且它会记下每个 App 的界面笔记，越用越快。<br>“没有 API 的 App，Agent 也能替你点”！<br><br>5️⃣ Jurio0304/Rebuttal-Skills（<a href="https://github.com/Jurio0304/Rebuttal-Skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Jurio0304/Rebuttal-Skills</a>）<br><br>顶会作者亲手做的 Rebuttal 技能，Codex 和 Claude Code 都能用：喂给它论文、审稿意见和赛道规则，从读审稿、选补充实验、逐个回复审稿人，到和模拟审稿人彩排，分 8 个阶段陪你打完讨论期；作者把自己在 ICML、NeurIPS、ICLR 的 rebuttal 经验和 330 篇讨论期涨分的 ICLR 投稿都揉了进去，他自己三次总分分别涨了 4、4、3 分。<br>“审稿人打低分？让 AI 军师陪你逐条翻盘”！</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>用agents md与SOP技能替代第三方控制面</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @madawei2699 · 2026-11-29 19:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">的确是不需要这种第三方的控制面代理的，用 github repo 的 agents md + sop skills 就能随意让不同 agent 达到相同的效果，哪怕你做的和开发无关，但是只要有工作流，那就可以创建一个 github repo，根据工作流设置 sop skills + agents md + github issues 就能达到在任何 agent 都能无缝去 handoff</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">stormzhang <span style="font-size:12px;color:#999999;font-weight:400;">@stormzhangV</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">我是不理解，为什么一堆人用第三方自建 harness 的 Agent 呢？官方不支持封号是一方面，主要的干活质量肯定不如官方 Agent。<br><br>简单任务你感受不到，复杂长时任务你就感受到区别了。<br><br>官方 cli agent 一定是最优选。</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>日本小模型常被中国厂商借鉴</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @bocchi1chan · 2026-11-29 15:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">日本虽然在大模型方面无法和美国中国相比，但有一家公司做的小模型相当不错，甚至经常被中国的厂商抄袭。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f57b3b4eff0577371668.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d57728217a5d5207666b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>homescreen-mcp经USB重排iPhone主屏</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jimmysongio · 2026-11-29 19:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我让一个agent重新整理了我的iPhone主屏幕。<br><br>它通过USB使用homescreen-mcp读取了107个应用和我的屏幕使用时间，起草了一个布局，然后等待。我给了两个偏好设置并输入了“apply”。<br><br>在我确认之前没有写入任何内容。没有越狱。<br><br><a href="https://bit.ly/4tqlgBt" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4tqlgBt</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">I let an agent reorganize my iPhone Home Screen.<br><br>It read 107 apps and my Screen Time over USB with homescreen-mcp, drafted a layout, and waited. I gave two preferences and typed &quot;apply&quot;.<br><br>Nothing was written until I confirmed. No jailbreak.<br><br><a href="https://bit.ly/4tqlgBt" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4tqlgBt</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Rewind for X上架Chrome商店并支持图中搜字</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yetone · 2026-11-29 19:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Rewind for X 上架 Chrome 应用店了，不用再开开发者模式，点一下就能装：<br><a href="https://chromewebstore.google.com/detail/rewind-for-x/ejigodeghgpnkcicikcfmhiedgdecdal" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://chromewebstore.google.com/detail/rewind-for-x/ejigodeghgpnkcicikcfmhiedgdecdal</a><br><br>这版还加了：<br>· 搜图中文字：截图、梗图里的字也能搜到，在本机识别<br>· 按图片、视频、引用、转帖筛选<br>· 手机布局</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">yetone <span style="font-size:12px;color:#999999;font-weight:400;">@yetone</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">X 首页一刷新，刚看到一半的好帖子就没了？<br><br>做了个小插件 Rewind for X：默默记下你在首页刷过的每条推文，随时打开侧栏回看、搜索。数据只存在你自己电脑上，不上传任何东西。<br><br>开源 👉 <a href="https://github.com/yetone/rewind-for-x" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/yetone/rewind-for-x</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9bbdc9e2baaa5a2a0c65.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>v-EMU直调QEMU/KVM与libvirt</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @QingQ77 · 2026-11-29 18:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">v-EMU 直接调用底层的 QEMU/KVM 与 libvirt，不依赖额外 hypervisor 或 Web 控制面。<br><br><a href="https://github.com/withcoresystem/v-EMU" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/withcoresystem/v-EMU</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/64704ebac2086a0c5925.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Nasdaq Range Forecaster预测日内高低区间</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_zheergen · 2026-11-29 18:55</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">牛啊！TradingView 居然有指标能在美股开盘前，提前预测当天最高价和最低价的潜在区间！<br><br>近 10 年、2513 个交易日的样本外测试，高低点预测区间覆盖率均达到约 80%！<br><br>Nasdaq Range Forecaster，一套基于 Pine Script v5 的日内价格区间预测工具。<br><br>它不是通过传统技术指标猜涨跌，而是利用历史波动率、统计模型和概率分布，计算当天价格可能到达的范围。<br><br>核心亮点：<br><br>1️⃣ 日内高低点预测：根据历史波动率和价格振幅，计算当天最高价、最低价的潜在区间。<br><br>2️⃣ 概率区间：绘制 P10、P50、P90 分位数，展示不同概率下的价格位置。<br><br>3️⃣ 自适应波动模型：根据近期预测误差动态调整区间宽度，适应不同市场环境。<br><br>4️⃣ 滚动验证：采用 Walk-Forward 测试，每月重新拟合模型，避免使用未来行情数据。<br><br>5️⃣ 多市场支持：覆盖纳斯达克综合指数、NQ 纳指期货和 ES 标普期货。<br><br>6️⃣ 实时校准面板：直接在图表上统计预测区间覆盖率，方便验证模型表现。<br><br>比较难得的是，作者公开了超过 24 年的纳斯达克历史数据、数学模型和完整验证代码。<br><br>在纳斯达克综合指数的历史测试中，相比直接使用前一天的价格振幅，最高价和最低价的平均预测误差分别降低约 31% 和 28%。<br><br>而且自带独立网页分析面板，不需要 TradingView 订阅，也不需要 API Key。<br><br>做 TradingView、美股指数期货、日内交易或统计量化研究的，这套源码值得收藏！<br><br>GitHub：<br><a href="https://github.com/william05c/NQ-EQ-indicator" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/william05c/NQ-EQ-indicator</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b2cc52c69a90c3b863f4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">爱吃折耳根的Ace <span style="font-size:12px;color:#999999;font-weight:400;">@_zheergen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">卧槽！TradingView 上居然有人用高斯混合模型分析市场状态，连经典 RSI 的固定超买超卖阈值都重新设计了！<br><br>从机器学习聚类、VIX 恐慌情绪，到波动率调整后的股票相对强度，全部提供 Pine Script 源码！<br><br>TV-Indicators，一套主要基于 Pine Script v6 的量化技术分析指标库，由 ChartsLector 开发。<br><br>核心亮点：<br><br>1️⃣ 机器学习聚类：利用高斯混合模型和 EM 算法，结合动量、波动率、相对成交量识别市场状态。<br><br>2️⃣ 自适应 RSI：根据历史统计分布动态调整超买超卖区域，不再局限于固定的 70/30 阈值。<br><br>3️⃣ 市场风险监控：结合 VIX、McClellan 市场宽度和市场趋势，生成 0–100 分风险评分。<br><br>4️⃣ 股票相对强度：通过 ATR 和 RMS 标准化计算，比较个股与 SPY 的相对表现。<br><br>5️⃣ 趋势阶段识别：结合均线排列、波动压缩和 ATR，分析盘整、突破、趋势扩张与派发阶段。<br><br>6️⃣ 成交量密集区：利用低周期成交量数据，绘制高周期成交量分布和异常放量区域。<br><br>我觉得最值得研究的是它对传统指标的数学改造，比如同样是 RSI 达到 70，在不同市场环境下，其统计意义并不完全相同。<br><br>作者还提供 ATR Matrix、COT 持仓分析、NYSE TICK 和日内仓位计算等指标源码。<br><br>做 TradingView、Pine Script、股票量化或者统计模型研究的，这套源码值得收藏！<br><br>GitHub：<br><a href="https://github.com/ChartsLector/TV-Indicators" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/ChartsLector/TV-Indicators</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/323049836568a24f492c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DGP打通ViT与LLM全层视觉路由</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-11-29 18:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">不同的语言模型层可能需要同一张图像中不同级别的视觉细节。<br><br>西北工业大学研究人员及合作者在arXiv预印本中介绍了动态门控路径（Dynamic Gated Pathways，简称DGP）。<br><br>1. DGP将每个视觉编码器层连接到每个语言模型层。每个语言层使用其当前语义状态来门控视觉特征的组合。交叉注意力和路由权重选择信息，信息通过门控残差路径进入语言表示。这使得后续解码层能够直接访问视觉层次结构。<br><br>2. 基于LLaVA-1.5构建，报告的7B对比将SQA-I提高了4.2分，MM-Vet提高了3.3分。路由分析表明，各层选择不同的视觉粒度。<br><br>3. 这些增益针对的是这些基础架构和评估设置。路由可视化描述了信息如何被选择，补充了单独的答案质量基准测量。<br><br>Where to Connect? Boosting MLLMs via Dynamic Gated Pathways across ALL ViT and LLM Layers<br><br>论文：<a href="https://arxiv.org/abs/2611.06844v1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.06844v1</a>  <br>代码：<a href="https://github.com/YingyingYan1/DGP" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/YingyingYan1/DGP</a>  <br>我们的报道：<a href="https://www.jiqizhixin.com/articles/2026-11-10-8?source=rss" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-11-10-8?source=rss</a><br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Different language-model layers may need different levels of visual detail from the same image.<br><br>Northwestern Polytechnical University researchers and collaborators introduce Dynamic Gated Pathways, or DGP, in an arXiv preprint.<br><br>1. DGP connects every vision-encoder layer to every language-model layer. Each language layer uses its current semantic state to gate a combination of visual features. Cross-attention and routing weights select the information, which enters the language representation through a gated residual path. This gives successive decoding layers direct access to the visual hierarchy.<br><br>2. Built on LLaVA-1.5, the reported 7B comparison improves SQA-I by 4.2 points and MM-Vet by 3.3 points. Routing analyses show that layers select different visual granularities.<br><br>3. The gains concern these base architectures and evaluation settings. The routing visualizations describe how information is selected, complementing the separate benchmark measurements of answer quality.<br><br>Where to Connect? Boosting MLLMs via Dynamic Gated Pathways across ALL ViT and LLM Layers<br><br>Paper: <a href="https://arxiv.org/abs/2611.06844v1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.06844v1</a>  <br>Code: <a href="https://github.com/YingyingYan1/DGP" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/YingyingYan1/DGP</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-11-10-8?source=rss" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-11-10-8?source=rss</a><br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/264ffb9a354b73e9c461.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">15</span><span style="color:#b5bbc2;font-weight:400;">｜</span>English词库960本词书可导入Anki</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @knowledgefxg · 2026-11-29 18:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">一个很全面的英语词库项目<br>覆盖 K-12 教材、大学和考研、雅思、托福、GRE/GMAT/SAT、商务英语、IT 英语和新概念英语等等，到现在为止共有 960 多本词书可供导入，可以转成csv格式导入到Anki这类间隔重复类的背单词软件进行学习。<br><a href="https://github.com/lilinji/English" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/lilinji/English</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b00a6ac7351693e22bb7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
