@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 11月29日 20:10">
+<title>AI技术雷达 · 11月29日 20:10 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Chord 用 Routes 按需启动 Agent Worker</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;AI 时代 Code Review 聚焦三件事</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Gemini 重写 Ascend OCR 推理引擎提速 7.6 倍</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;MopMonk 安全模型漏洞通过率达 24.2%</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Chord 用 Routes 按需启动 Agent Worker</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fttt007 · 2026-11-29 14:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今天继续深入学习 Pi 生态中 Chord 的 Routes（路由机制），最大的收获是理解了分布式对象访问与 Worker 生命周期管理之间的关系。<br><br>一、Routes：不仅是寻找连接<br><br>Chord 的 Routes 包含几个核心机制：<br><br>authorize：判断请求者是否有访问权限。<br>resolve：根据目标地址获取或建立 Link。<br>admit：动态管理访问准入状态。<br>并发合并：避免同一地址被重复解析。<br>re-resolve：支持连接失败或断开后的重新解析。<br><br>其中，resolve 最有意思的地方在于，它不仅可以连接已经运行的 Host，还允许应用层按需启动 Worker。<br><br>当客户端访问一个远程对象，而目标 Worker 尚未启动时，应用层可以通过 Node.js 的 fork() 创建子进程，传递初始化数据，并将 IPC 通道封装为 Chord Link。<br><br>调用者不需要关心这些底层细节。<br><br>二、Workers：从按需启动到空闲回收<br><br>启动 Worker 只是生命周期的开始，如何释放不再使用的 Worker 同样重要。<br><br>Chord 的可选 Workers 组件提供了空闲回收机制，通过对象引用、运行中的 Job、延迟销毁的对象以及应用层忙碌计数，综合判断 Worker 是否空闲。<br><br>当 Worker 持续空闲达到设定时间，就可以自动停止进程，释放计算资源。<br><br>再次访问时，又可以通过 Routes 重新启动。<br><br>三、这对多 Agent 系统有什么意义？<br><br>假设一个系统拥有 100 个 Agent 会话，但只有 3 个会话正在工作，那么就没有必要让全部 100 个 Worker 始终运行。<br><br>专业 Agent 的定义可以长期存在，会话数据可以持久化，而承载 Agent 的 Worker 进程则可以按需启动、空闲回收、再次唤醒。<br><br>这里体现了非常清晰的职责分离：<br><br>Routes：负责访问授权与连接解析。<br>Links：负责通信。<br>Relays：负责消息中转。<br>Workers：负责 Worker 的生命周期管理。<br>Chord Runtime：负责对象及其引用的生命周期管理。<br>Durable：负责持久化任务的执行与恢复。<br><br>Routes 不负责决定哪个专业 Agent 执行任务，那是业务层的职责。<br><br>越来越能够理解 Chord 的设计价值：它不是简单地让多个 Agent 协同工作，而是为构建长期运行的分布式 Agent 应用提供底层运行时基础设施。<br><br>Agent 可以长期存在，但承载它的进程不必长期运行。<br><br>这对于构建可扩展、低资源占用、具备故障恢复能力的 Agent 系统具有重要意义。<br><br>学习源码：<br><a href="https://github.com/earendil-works/pi/blob/main/packages/chord/docs/design.md" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/earendil-works/pi/blob/main/packages/chord/docs/design.md</a><br>#Pi #Chord #AIAgent #MultiAgent #DistributedSystems</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>开源书《动手学大模型》12章代码可跑</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hgg1668 · 2026-11-29 17:39</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这本翻完我才信了：大模型的书，居然真能从第一页一路跑到底。书名《动手学大模型》，英文叫 Hands-On Large Language Models，全书开源。<br><br>篇幅 12 章，打最基础的语言模型起手，一路推到提示词工程、语义搜索、微调，压轴还甩出个多模态来。<br><br>每章的代码直接扔进 Colab 就能跑，环境一概不用自己配，一边看一边敲一边验，手不会停。<br><br>1⃣ 12章循序渐进，零基础也能跟得上<br>2⃣ 代码全可运行，不用自己搭环境<br>3⃣ Colab 在线跑，打开浏览器就能动手<br>4⃣ 提示词工程和微调都有实操案例<br>5️⃣ 多模态应用也覆盖了，不局限纯文本<br>6️⃣ 官网和GitHub同步更新，不存在过时问题<br><br>传送门：<br><a href="https://github.com/HandsOnLLM/Hands-On-Large-Language-Models" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/HandsOnLLM/Hands-On-Large-Language-Models</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/13686d6cb8b094777170.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 时代 Code Review 聚焦三件事</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XiaotiaoWang · 2026-11-29 17:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">团队全员用上 Coding Agent 后，最直观的变化是 PR 体积暴涨、产出速度翻倍，但老一套逐行挑变量名和缩进的 Code Review 很快就会把评审人拖垮。<br><br>AI 时代的 Code Review，把注意力收拢到这 3 件事上：<br><br>1、格式、类型、基础规范全交给 CI 自动卡死，人类评审绝不把时间浪费在机器能查的琐事上<br>2、强制要求 PR 说明写清“为什么这样改、怎么验证的、影响了哪些边界”，解释不清的直接打回，防止把没看懂的 AI 代码硬塞进主干<br>3、重点审架构方向、数据一致性、安全权限和核心测试覆盖，守住系统长期可维护性<br><br>当代码写起来越来越快，评审的真正价值就是防止技术债以十倍速堆满仓库。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>独立开发者 Alma 进入 Agent 横评前三</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GaoXiaoxiao2022 · 2026-11-28 22:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">花几百万养一支研发团队的时代要翻篇了，一个中国独立开发者刚把大厂按在地上摩擦。<br><br>腾讯还在内测管10个代码库的AI平台Wally；那边开发者yetone单枪匹马搓出的Alma，直接杀进全球Agent横评前三，成本比Claude Code便宜16%，手机还能远程指挥。<br><br>一人一电脑干出全球前三，以后大厂几十人的项目组还值钱吗？</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>用 Markdown 仓库搭建 AI 长期上下文底座</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XiaotiaoWang · 2026-11-29 18:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">用 AI 辅助工作久了，大家都会遇到同一个痛点：每次开新对话都要重新交代背景、项目规范和个人偏好，聊完的高价值结论关掉窗口就沉底找不到了。<br><br>用普通 Markdown 仓库搭一套长期好用的个人上下文底座，分清 3 层就够：<br><br>1、高频入口层（越精简越好）：只放常驻原则、当前重点和路由索引，让任何新会话 10 秒内摸清全局<br>2、长期知识与方法层：沉淀经过验证的 SOP、技术选型结论、项目档案，每类信息只保留唯一权威文件<br>3、按日期记录的事件层：记录每天发生的关键决策、踩坑和进度，方便按时间回溯，但不强行污染常驻规则<br><br>把上下文从“散落在聊天记录里”变成“结构化可维护的资产”，AI 才会越用越像懂你的长期搭档。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Gemini 重写 Ascend OCR 推理引擎提速 7.6 倍</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @9hills · 2026-11-29 09:54</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Gemini 4 完成的 Ascend OvisOCR3 推理引擎来啦。相比于 vllm-ascend 0.32.0，单并发提速 7.61x，8并发提速 4.56x。<br><br>完全由 Gemini 从零重新编写，Engine 用 c++，算子用 Ascend C，API 层用 Rust。<br><br>Gemini - Google 认证，模型开发也不降智，值得依赖！ </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c832c0aabdb20b9b9e17.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MopMonk 安全模型漏洞通过率达 24.2%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @cnyzgkc · 2026-11-29 18:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">曾经那帮搞安全的高薪程序员，恐怕真要坐不住了。<br><br>大部分程序员的思维还是停留在 AI 最多就写点业务代码，CRUD、改改Bug； 而那些玩 Chrome V8、Linux 内核、玩渗透的，才是高端玩家，那可是拿着行业顶薪的天之骄子，怎么会被AI替代？<br><br>但打脸就是这么快，刚刚正式公开的国产安全模型安全领域长程记忆扫地僧——MopMonk-DS-1.0-Preview，真的是把行业天花板掀掉了： <br>它基于DeepSeek V4.1 Flash 深度训练，在 ExploitGym 869 个真实漏洞目标上拿到 24.2% 通过率（比原版基座 15.3% 相对暴涨 58%），大幅甩开同批国产参照模型，甚至直逼海外头部。<br><br>更离谱的是，今年 6 月他们还靠自研的mopmonk harness框架在 CyberGym 冲进全球前七；这次直接用动态漏洞靶场、241B 混合语料和结构化专家经验，把规划、试错、安全领域长程记忆全训进了模型权重里。<br><br>当然了，如果按照 24.2% 还远谈不上替代专家，官方也明确闭源受控开放、严控访问边界，核心价值还是“以攻促防”。但这个行业的拐点已经很明显了。<br><br>中间关于这项技术的41 页报告和概念视频都已公开，感兴趣可以去翻翻：@MopMonkAI<br><br>报告直达：<a href="https://github.com/MopMonkAI/MopMonk-DS-1.0-Preview" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MopMonkAI/MopMonk-DS-1.0-Preview</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/17f49f127e375ef130dc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
