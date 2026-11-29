@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 11月30日 05:14">
+<title>AI技术雷达 · 11月30日 05:14 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;/goal 降熵提示词实战工程版：9.2 万行代码库的可复用落地流程</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Luciole Mono 等宽编程字体：面向低视力人群的临床易读字体改造</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;GitHub 调整 Copilot 代码评审默认计费：组织需在 12 月 30 日前设置</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;PocketBase 弃用 GitHub：迁移至自建 BugStage forge</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>/goal 降熵提示词实战工程版：9.2 万行代码库的可复用落地流程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @linlin454136 · 2026-11-29 14:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">拿自家 9.2 万行代码库真刀真枪跑了一遍卡哥这个 `/goal` 降熵提示词，直接干掉 Claude 33% 周额度（净删 883 行、补了 49 道自动架构门禁、1026 个单测全绿，还顺手抓出好几个漏健康检查和转义逃逸的真 Bug）。<br><br>实测下来最大的体感是：原版理念极好，但直接丢进大项目容易让 Agent 挑软柿子刷重复代码、或者没止损线一直空烧额度。<br><br>基于这次实战踩坑，我把工作台细节去掉，改出了一份能直接拿到任何代码库复用的工程落地版。【】里用前填一下，不知道填啥可以留给 Agent 自己找👇<br><br>————————————<br><br>/goal 治理这个代码库的架构熵。目标：以后任何人或 Agent 接需求时，都能找到已有的标准实现、不再另写一份；改一个业务概念只改一处；已经定下的规矩由机器把关。<br><br>## 背景（使用前填）<br>- 最痛的地方：【老出线上事故的模块、改一个需求要动十几个文件的地方、最常出现重复代码的地方；不知道就写「你自己找」】<br>- 不许动的：【对外 API、数据库表结构、某个客户端、正在开发的分支……】<br>- 预算：【最多 N 批，或 N 小时】<br><br>## 第一步：摸底（不改代码）<br>1. 读懂业务、技术栈、模块关系、现有测试、上线流程和约束。<br>2. 出三份清单：<br>   - 热点：近 60 天改动最多的文件和模块；出过事故、反复修的地方（看 git log、issue、事故记录）<br>   - 重复实现：同一语义有几份、各份之间哪里不一样<br>   - 规范偏离：和项目文档、lint、团队约定不一致的写法<br>3. 按「热点程度 × 份数 × 各份已经走样 ÷ 风险」排出前 15 项，写进任务池，然后直接开始做。<br>   热点模块没有测试的，先补能锁住现有行为的测试，再动它。<br><br>## 每一批<br>- 合并之前先逐份比差异，判断哪份对。错的那份算 bug，单独列进「发现的 bug」，写清影响谁、怎么复现、怎么修的。<br>- 选总复杂度最低的方案：建标准实现 → 迁完所有调用方 → 删掉旧的 → 加一条机器能查的防回归（类型、lint 规则、架构测试、CI）。<br>  故意写一段违规代码，验证这条检查真能拦住。<br>- 每一层抽象都过一遍 Deletion Test：删掉它，复杂性是消失还是扩散到调用方？只留真正封装了复杂性的。<br>- 不合并语义不同的概念；不做没有价值的目录搬迁；只有两份、也没走样的，记下来不做。<br>- 验证：现有测试、类型检查、lint、生产构建都要过；能跑起来的跑起来看一眼；<br>  有测试数据或脱敏快照的，在本地只读跑一遍。<br>- 每批一个提交。每 N 批（或改了对外契约的那批）做一次独立审查（代码审查工具或单独的子 Agent），<br>  然后按项目流程合并（PR / CI / 部署），别攒成一个大分支。<br><br>## 授权<br>- 可以改内部接口和模块之间的调用方式。<br>- 可以有看得见的小变化（统一说法、修 bug），每个都记进决策记录的「影响」。<br>- 对外契约（公开 API、客户端、数据库结构）可以改，但旧的调用方要能继续用一个版本，并记下什么时候删掉兼容。【不允许就删掉这条】<br>- 需要人来决定的：删功能、迁移数据、改对外行为、引入新依赖或新技术方案。记成待确认，先做别的。<br><br>## 停止条件（满足一条就停）<br>- 前 15 项做完；<br>- 或连续 3 批既没发现 bug、也没消掉走样的重复；<br>- 或预算用完。<br><br>## 交付<br>- 前后对比表：每个概念原来几份、哪里走样 → 现在用哪一份、靠什么检查拦住、有什么看得见的变化。<br>- 发现的 bug 清单。<br>- 一张「做什么用哪个」的权威实现表，写进项目文档；给 Agent 看的说明文件（AGENTS.md、CLAUDE.md 等）里指向它。<br>- Agent 实测：从最近的需求里挑 3 个典型的，开新会话只出方案、不提交。检查它们用没用标准实现、违规时会不会被检查拦下；没用对的，补文档或补检查。<br><br>## 工作方式<br>在隔离的 git 分支或 worktree 里做；持续维护进度、决策记录（ADR）、任务池三份文件；不用每轮问是否继续。<br><br>————————————<br><br>给使用的人的几点说明：<br>1. 「最痛的地方」最值得花一分钟填。不填，Agent 会默认去找最好量化的重复代码。<br>2. 「授权」按自己团队改。有人审 PR 的改成「每批一个 PR」；不能随便上线的把「部署」删掉。<br>3. 没有测试的代码库，第一步补测试占掉大半预算很正常，不先锁住行为重构都不安全。<br>4. 第二次再跑，把「摸底」缩成「只看新增的热点和偏离」，已有检查拦着的不用再扫。<br>5. 很小的项目或还在快速试方向的阶段先别用，代码过俩月全换掉，治理不划算。<br>（原版「假设今天是产品第一天」这段没放进来；想留的话加一句「先交理想形态和差距清单，人看过再动手」，不然很难落到实处。）</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9d6c0c394d3b9d19ee0e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3e25e5e5f6149e0b252e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">数字生命卡兹克 <span style="font-size:12px;color:#999999;font-weight:400;">@Khazix0918</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">/goal 对整个代码库进行系统性的架构降熵、规范化归一、模块解耦和复杂度治理，将其逐步演进为一个高度规整、极易理解、极易维护、适合大量 Agent 并行开发的工程系统。<br><br>核心思想：<br><br>假设今天是这个产品诞生的第一天，但我们已经知道了<br>当前所有真实需求、业务约束和产品形态。<br>思考这个代码库在理想情况下应该是什么样子，<br>然后通过安全、渐进、可验证的重构向该状态收敛。<br><br>追求以下工程属性：<br><br>1. Single Source of Truth<br>   每一种业务规则、数据定义、配置、状态和设计规范，<br>   都应拥有唯一明确的权威来源。<br><br>2. Canonical Implementation<br>   同一语义、同一职责只保留一种标准实现。<br>   全面消除历史遗留的平行实现、重复逻辑、临时补丁、<br>   无意义的兼容层和多套并存的技术方案。<br>   保留有真实调用方或明确契约要求的兼容能力。<br><br>3. Deep Modules<br>   参考 John Ousterhout 的 A Philosophy of Software Design。<br>   将复杂性封装在内部，通过尽可能简单、稳定的接口暴露能力。<br>   减少浅模块、无意义的转发层和泄漏内部实现的抽象。<br><br>4. High Cohesion, Low Coupling<br>   每个模块都有明确的职责、所有权和依赖方向。<br>   模块内部高度内聚，模块之间通过稳定契约交互。<br>   消除循环依赖、隐式耦合、跨层访问和共享可变状态。<br><br>5. Locality of Change<br>   修改一个业务概念时，应尽可能只修改一个逻辑位置。<br>   消除一个需求需要同步修改大量无关文件的情况。<br><br>6. Deletion over Accumulation<br>   优先考虑能否删除不必要的复杂性。<br>   每次引入新的标准实现，都要检查并迁移旧调用方，<br>   在确认安全后删除被替代的实现。<br>   禁止让新旧体系长期并存。<br><br>7. Enforceable Architecture<br>   将已经确立的工程规范转化为机器可以执行的约束，<br>   使用类型系统、Lint、AST 检查、契约测试和 CI，<br>   防止未来的开发重新引入已消除的混乱。<br><br>执行流程：<br><br>首先理解整个代码库的真实业务、架构、历史决策、<br>模块关系、技术栈、现有测试和生产约束。<br><br>建立完整的架构地图、依赖图、状态所有权地图、<br>重复实现清单、技术方案清单和规范偏离清单。<br><br>逐个检查并治理：<br><br>- UI 组件与设计系统<br>- 业务逻辑与领域模型<br>- API 接口与数据契约<br>- 状态管理与数据流<br>- 数据访问与缓存<br>- 配置与环境变量<br>- 错误处理与重试机制<br>- 日志与可观测性<br>- 权限与身份认证<br>- 命名、目录结构与模块边界<br>- 工具函数与公共基础设施<br>- 测试、构建与开发工具链<br><br>持续运行以下循环：<br><br>扫描整个系统<br>→ 发现架构熵和规范偏离<br>→ 分析真实调用方与依赖关系<br>→ 提出多个重构方案<br>→ 选择总复杂度最低的方案<br>→ 建立行为基线和测试<br>→ 完成一批完整的迁移<br>→ 删除已被替代的旧实现<br>→ 独立复审<br>→ 执行验证<br>→ 建立防回归约束<br>→ 记录结果并继续下一轮<br><br>每轮重构必须形成完整闭环，禁止只建立新抽象、<br>新目录或新接口，却不迁移原有调用方。<br><br>使用 Deletion Test 审视每一层抽象：<br>如果删除这一层，复杂性会消失，还是会扩散到调用方？<br>只有真正封装复杂性的抽象才值得保留。<br><br>验收标准：<br><br>- 每种核心业务概念拥有明确的权威实现。<br>- 每个核心模块拥有清晰的职责和公开接口。<br>- 同一语义不存在未经说明的多套实现。<br>- 核心模块间不存在未经批准的循环依赖。<br>- 业务逻辑与 UI、存储、框架和外部服务合理解耦。<br>- 新增功能可以在明确的模块边界内完成。<br>- 已确定的关键架构规范具备自动化防回归检查。<br>- 所有现有功能、数据兼容性和对外契约得到保留。<br><br>禁止过度抽象、无价值的目录搬迁、为了减少代码行数<br>而牺牲可读性，以及为了形式统一而合并语义不同的概念。<br><br>在隔离 Git worktree 中执行，每批有效改进独立 commit。<br>持续维护进度文件、架构决策记录和优化任务池。<br><br>遇到需要产品决策、重大架构变更或破坏性迁移的事项，<br>记录为待确认并继续其他独立任务。<br><br>无需每轮询问是否继续。<br>持续执行，直到高价值治理任务全部收敛，<br>或达到运行预算，或不存在可安全实施的进一步改进。</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Luciole Mono 等宽编程字体：面向低视力人群的临床易读字体改造</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Curingieul · 2026-11-29 09:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">每天盯终端盯到眼睛发酸的朋友，可以试试这套刚出炉的免费编程字体。<br><br>刚冲上 Hacker News 热榜的 Luciole Mono 来头很特别：它的原版是法国视障区域技术中心专门给低视力人群打磨的临床级易读字体，今天刚被改造成等宽版本搬进了代码编辑器。<br><br>平时把普通字体硬塞进等宽格子最容易宽窄失衡，这套字体在重做 620 单位网格时下了不少功夫：<br><br>▸ 彻底告别字符撞脸：数字 0 做得比大写字母 O 更窄并加上斜杠，I、l、1、竖线以及单引号和反引号在 15 像素小字号下一眼就能分清<br><br>▸ 笔画粗细重新配平：把 m、w 这些宽字母压窄后再手工补粗笔画，i、j、l、r 重新画上衬线撑满格子，深色终端背景下连片代码不会一边发虚一边糊成团<br><br>▸ 通透的半粗体设计：很多字体一开粗体内部孔隙就堵成白团，它特意把粗体压成清爽的半粗体，长时间盯屏不容易炫光疲劳<br><br>常规、粗体、斜体全套一共就 4 个 140KB 左右的轻量文件，装上就能在 VS Code 或终端里直接切过去用。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6d1a00178849ca3d470d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GitHub 调整 Copilot 代码评审默认计费：组织需在 12 月 30 日前设置</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GPPY666 · 2026-11-30 03:32</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">GitHub 改了个默认项：12 月 30 号起 Copilot 代码评审默认组织买单，没存过计费选择才这样。<br>官方估算一次评审：Lite 档 0.25 美元，Balanced 档 1.5 美元，Max 档 10 美元，没预算上限就悄悄涨上去。<br>想留原样，12 月 30 号前去组织设置 Copilot 代码评审选 Member。<br>谁管这项？<br><br>#AI #避坑</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PocketBase 弃用 GitHub：迁移至自建 BugStage forge</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-11-29 12:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">PocketBase 刚刚离开了 GitHub，其创建者将原因归咎于 AI 垃圾信息。<br><br>这个流行的单文件开源后端现在运行在他自己搭建的一个小型自托管 forge 上。<br><br>GitHub 已经变成了“垃圾信息发送者运行其代理的地方”，Gani Georgiev 写道，它正慢慢变成一个“类似 LinkedIn 的粪坑”。<br><br>没有 GitHub 镜像。新版本只从他自己的网站发布，Go 导入必须切换到他的域名。<br><br>他还表示，GitHub 作为该项目的 CVE 权威机构，让上一份安全报告在将近 2 个月的时间里都没有分配 CVE。<br><br>新的 forge，BugStage，没有 pull request。代码建议以补丁的形式出现在讨论中。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">PocketBase just walked away from GitHub, and its creator is blaming the AI spam.<br><br>The popular one-file open source backend now lives on a small self-hosted forge he built himself.<br><br>GitHub has become &quot;where spammers run their agents,&quot; Gani Georgiev wrote, slowly turning into a &quot;LinkedIn-like cesspit.&quot;<br><br>There's no GitHub mirror. New releases ship only from his own site, and Go imports have to switch to his domain.<br><br>He also said GitHub, the project's CVE authority, left its last security report without a CVE for almost 2 months.<br><br>The new forge, BugStage, has no pull requests. Code suggestions come as patches inside discussions.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/75255d53f880db651fd4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/143486e85b8eb47466f9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Gemini Robotics 2.5：改进机器人灵巧性与学习速度的 VLA 模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-11-30 01:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Google DeepMind 推出了 Gemini Robotics 2.5——一个视觉-语言-动作（VLA）模型，旨在提升机器人的灵巧性、可靠性和学习速度，同时使其能够在非结构化的真实世界环境中更安全地运行。<br><br>🔗 了解更多：<a href="https://bit.ly/4AWqkA6" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4AWqkA6</a><br><br>#AI #InfoQ </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Google DeepMind introduced Gemini Robotics 2.5 - a vision-language-action (VLA) model designed to improve robots' dexterity, reliability, &amp;amp; learning speed, while enabling safer operation in unstructured real-world environments.<br><br>🔗 Learn more: <a href="https://bit.ly/4AWqkA6" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4AWqkA6</a><br><br>#AI #InfoQ </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/69eab396a2c1de501e49.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Java 26 垃圾收集器选型：ZGC 与 G1GC 实践对比</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @javacodegeeks · 2026-11-30 01:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🎯 Java 26 应该用哪个垃圾收集器？获取 ZGC 与 G1GC 的实用对比，根据你应用的真实性能需求做出明智决策！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🎯 What's the right garbage collector for Java 26? Get a practical comparison of ZGC vs G1GC and make an informed decision based on your application's real performance needs!</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>burn：可视化 Kubernetes 集群计算、存储与 GPU 成本并核对云账单</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @learnk8s · 2026-11-30 01:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">burn 是一个 CLI，可以显示你的 Kubernetes 集群在计算、存储、负载均衡器和 GPU 上的花费，并且可以将这些估算值与你的真实 AWS 或 Azure 账单进行核对<br><br>➤ <a href="https://ku.bz/K1bNxz62Y" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ku.bz/K1bNxz62Y</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">burn is a CLI that shows where your Kubernetes cluster is spending money on compute, storage, load balancers and GPUs, and it can check those estimates against your real AWS or Azure bill<br><br>➤ <a href="https://ku.bz/K1bNxz62Y" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ku.bz/K1bNxz62Y</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Bottega：按需构建屏幕的 Agent 运行时，无需上下文压缩</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zty0826 · 2026-11-30 00:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">新的 Harness 想法：按需为 Agent 构建一个屏幕，而不是简单地追加事件。当我们提出这个想法时，我们真的没想到一个模型能在没有后训练的情况下适应这种调用方式——但泛化效果出乎意料地好。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">New Harness idea: build a screen  for the Agent on demand, rather than simply appending events. When we proposed it, we genuinely didn't expect a model to adapt to this calling style without posttraining — but generalization proved surprisingly good.</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">stdrc <span style="font-size:12px;color:#999999;font-weight:400;">@istdrc</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">刚刚又开源了一个 agent 运行时：<a href="https://github.com/botiverse/bottega" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/botiverse/bottega</a><br>不再需要上下文压缩。甚至 qwen 27b 和 inkling mini 也能在仅有 32k 上下文窗口的情况下在 Raft 上正常运行<br><br>仍在开发中</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">just open-sourced yet another agent runtime: <a href="https://github.com/botiverse/bottega" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/botiverse/bottega</a><br>no more context compaction. even qwen 27b and inkling mini can behave properly on Raft with only 32k context window<br><br>still cooking</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>KVM 硬件层模拟输入配合 Claude Code 实现锁屏级 computer use</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yucheng · 2026-11-29 20:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">卧槽（不行我可能一年就卧槽3次，今天得用一次）<br><br>今天无意发现原来还能这么用 agent 操作 computer use - 而且是系统层面，未登录状态都能直接从锁屏远程点进去。。。<br><br>好像发现了新世界：<br>用 KVM 接 Mac mini 在硬件层模拟键盘鼠标，再靠 ego lite 浏览器 + Claude Code 操作电脑。像锁屏、macOS 新用户开机设置这种普通 computer use 碰不到的界面，你可以看到它直接一路点完进到桌面。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/23aee2eb30d3564700a9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
