@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月1日 05:20">
+<title>AI技术雷达 · 12月1日 05:20 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Kafka Rust 客户端用三 Agent 流水线追平上游</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Anthropic 推迟旗舰预训练六周强化安全</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Axiom 完成广义 Ramanujan-Petersson 猜想 Lean 验证</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;oMLX 0.8.4 提升 Inkling 2 Mini 解码速度</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Transformers 新增默认依赖 kernels 库</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Inkling-2-Mini Pi 适配版发布含训练数据</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kafka Rust 客户端用三 Agent 流水线追平上游</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @mylifcc · 2026-11-30 17:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Confluent 两名工程师抽出各自 75% 的时间、花近 3 个月用 AI Coding Agent 把 Apache Kafka 的官方 Java 客户端翻译成 Rust，结果在跑通跑顺几周后，不得不把第一版实现全部扔掉推倒重来。<br><br>Apache Kafka 官方只维护 Java 客户端（每个大版本有 100+ 活跃贡献者、通常包含 20+ 项 KIP 提案），而 Confluent Cloud 上非 Java 客户端的连接数几乎与 Java 持平。此前非 Java 语言全靠 librdkafka（C/C++），但其线程与内存模型和 Java 原版差异巨大。Confluent 首席工程师兼 Kafka Committer Andrew Schofield 团队从 Claude Opus 4․6 开始试验，两周跑通无加密 Producer、四周加上 TLS 与鉴权、六周跑起基础 Consumer。但第一版很快撞上两堵墙：<br><br>一是测试全绿背后的性能暗雷：AI 生成的 Rust 代码顺利通过了同样由 AI 翻译过来的 Kafka 测试套件，直到做压测时工程师才抓出来，Agent 在底层网络事件循环（networking loop）的每一次迭代里都塞了一个 sleep 操作。<br>二是Java 惯用法污染与跨运行时信号冲突：直接对着源码翻译会把 Java 线程模型生搬硬套过来。团队不得不联合 Rust 专家前后来回改了 6 版候选接口设计，才让这个共享 Rust 核心在处理超时机制时，不会干扰 Python 等宿主语言运行时的信号处理（signal handling）。<br><br>推倒重来后，他们确立了 Project Manager + Actor + Critic 的三 Agent 架构：人类工程师只审批里程碑和架构映射（如怎么把 Java 线程映射到 Tokio task），Actor 和 Critic 直接通过 Git 提交与 Review 交互，平均 5 轮迭代收敛一个模块，并在翻译指令中强制写明预期系统行为而非仅靠测试兜底。<br><br>这套流水线真正跑通后的威力体现在版本追赶上：当 Apache Kafka 4․4․0 发布时，团队不再从头翻译，而是把上游跨度好几个月的 191 个 Commit 喂给流水线，用不到 2 个工作日就全部合入了新的 Rust 客户端（目前已 GA，配套的新版 Python 客户端也已进入 Preview）。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2119e60d63051083da21.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 推迟旗舰预训练六周强化安全</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-01 03:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">为了伤敌 1000 不惜自损 800：Anthropic 主动把下一代旗舰模型的预训练硬生生推迟了至少 6 周（从 11 月延到明年 1 月），把上百名来自预训练、强化学习和推理团队的核心研发骨干和主管无限期调岗去做安全！<br><br>Dario 的核心观点很明确：AI 正在全面超越人类，一刀切喊停不现实，但再蒙眼狂奔一定会翻车。<br><br>1. 自己先行示范：除了推迟新模型训练、调走百名主力，他们还干了四件事：<br>一是试行 “14 天冷静期”，新模型训出来头两周，严禁用来研发下一代更强的 AI；<br>二是用自家最强模型扫描内部系统，一口气揪出并修复了 1.8 万多个安全漏洞，还用 Claude 加速重写内部软件以替换第三方依赖；<br>三是建了防窃密的高隔离算力集群保护模型权重；<br>四是因为安全拦截器还不够完美，宁可推迟商业新模型的发布。<br><br>2. 呼吁政府监管：Dario 认为绝对不能相信科技巨头的“自觉”，就像航空和制药业一样，哪怕 9 家守规矩，只要 1 家不守规矩全社会都得买单。他设计了一套前沿 AI 立法框架，包含五项环环相扣的核心原则：<br><br>一是全周期风险评估，覆盖商业发布及内部训练与部署，强制披露重大事故；<br><br>二是强制审计与叫停权，由政府或授权机构对生化、网安、失控风险及模型权重防盗进行红队测试，有权按程序叫停高危训练与发布；<br><br>三是“银行式”派驻监管，向大模型公司派驻拥有员工级权限的独立嵌入式评估员，打破信任黑箱；<br><br>四是防范“完全递归自我改进”（RSI）的冷却期，设立 60—90 天的强制等待期作为核反应堆式的“控制棒”，严禁新模型立即投入下一代能力研发，确保人类始终在环；<br><br>五是能力与安全挂钩的控速机制，模型一旦触及特定能力阈值，若安全与安保未同步达标，将被直接禁止训练或部署。<br><br>3. 既要安全又要打赢竞争： 针对外界对监管的常见顾虑：<br><br>第一，这套严管只针对最顶尖的寡头，绝不折腾中小创业公司，且合规不免除出事后的法律赔偿；<br><br>第二，针对中美 AI 竞争，他主张“用外部封锁换内部缓冲”，对外通过严格限制芯片与半导体设备出口（呼吁国会通过相关法案）、封堵数据中心远程访问、严防模型权重被盗与蒸馏攻击来拉大民主国家的领先身位，再将赢得的“战略缓冲垫”部分转化为国内从容、安全研发的时间窗口。<br><br></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9d67a126e5b7cf8c37c2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Dario Amodei <span style="font-size:12px;color:#999999;font-weight:400;">@DarioAmodei</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">在《我们必须放慢前沿的步伐》一文中，我提出我们需要足够放慢AI进展的速度，让安全能够跟上。我现在写了第二部分，阐述了AI立法的五项原则，其中包括对递归自我改进设定速度限制，以确保人类始终留在AI发展的环路之中。<br><br>我还描述了Anthropic自身已采取的一些措施，希望它们对其他人有用。例如，我们已将下一个模型的预训练延迟了至少六周，以提升其安全性和对齐性。<br><br><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://darioamodei.com/post/we-must-pace-the-frontier-part-2</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.<br><br>I also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.<br><br><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://darioamodei.com/post/we-must-pace-the-frontier-part-2</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Axiom 完成广义 Ramanujan-Petersson 猜想 Lean 验证</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @omarsar0 · 2026-12-01 02:19</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Axiom刚刚宣布了广义Ramanujan-Petersson猜想的Lean验证证明，涵盖所有权重k ≥ 2、所有层级和所有特征。<br><br>@axiommathai的形式化进展很快，因为其AI系统Axiom Prover建立在它已经形式化的Stacks Project和Weil猜想库之上，而Lean的内核检查了每一步。<br><br>看到这个真是太酷了。我也喜欢定理陈述放在它自己的小文件中。任何人都可以运行Lean的比较器并对照它检查证明。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Axiom just announced a Lean-verified proof of the generalized Ramanujan-Petersson Conjecture, covering every weight k ≥ 2, every level, and every character.<br><br>@axiommathai’s formalization went quickly because its AI system, Axiom Prover, built on the Stacks Project and Weil conjecture libraries it had already formalized, while Lean's kernel checked every step.<br><br>Really cool to see. I also like that the theorem statement is in its own small file. Anyone can run Lean's comparator and check the proof against it.</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Axiom <span style="font-size:12px;color:#999999;font-weight:400;">@axiommathai</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">昨天，我们宣布了全实域和CM域上扩展黎曼猜想的证明。<br><br>今天我们发布了广义Ramanujan-Petersson猜想的Lean验证证明——一条新路径。<br><br>由Ramanujan在1916年预测，这是数论中的一个里程碑式成果。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Yesterday, we announced the proof of Extended Riemann Hypothesis for totally real and CM fields. <br><br>Today we publish a Lean verified proof of the generalized Ramanujan-Petersson Conjecture - a new route.<br><br>Predicted by Ramanujan in 1916, this is a landmark result in number theory. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/39ab1a7e5aa5976edc36.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google 用 AI 发现可商用化学反应</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @TechCrunch · 2026-12-01 01:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Google和<a href="https://spr.ly/6019By4a75利用AI发现了一个具有商业相关性的化学反应" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://spr.ly/6019By4a75利用AI发现了一个具有商业相关性的化学反应</a>，展示了自动化实验室从药物发现到材料科学颠覆一切的潜力。<br><a href="https://spr.ly/6011By4a79" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://spr.ly/6011By4a79</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Google and <a href="https://spr.ly/6019By4a75" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://spr.ly/6019By4a75</a> used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.<br><a href="https://spr.ly/6011By4a79" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://spr.ly/6011By4a79</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>oMLX 0.8.4 提升 Inkling 2 Mini 解码速度</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jundotkim · 2026-11-26 22:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">oMLX 0.8.4发布了！<br>Inkling 2 Mini变得快多了，并获得了LoopCD解码，DeepSeek V4.1在同时处理多个请求时解码更快。<br><a href="https://github.com/jundot/omlx/releases/tag/v0.8.4" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/jundot/omlx/releases/tag/v0.8.4</a><br><br>更快的@thinkymachines Inkling 2 Mini（oQ4e，Lightning MTP开启，M5 Ultra）<br>- 预填充：16K时3,668 -&gt; 5,664 tok/s（+54%），128K时最高提升+124%<br>- 解码（贪心）：4K时129.0 -&gt; 208.6 tok/s（+62%），128K时57.4 -&gt; 126.5 tok/s（+121%）<br>- 解码（采样）：113.1 -&gt; 160.2 tok/s（+42%），128K时56.2 -&gt; 112.1 tok/s（+100%）<br>- Lightning MTP现在也支持并发请求。8个请求解码总计225.3 -&gt; 380.2 tok/s（+69%），2个请求提升+161%。<br><br>Inkling 2 Mini的LoopCD<br>- 来自@onloglogn及合著者的《Decoding Looped Transformers Better for (Almost) Free》的一种新解码选项。它在选择每个token时比较最后一次循环传递与第一次循环传递，无需训练，无需额外模型。<br>- ARC-Challenge：69.62% -&gt; 71.93%，HumanEval：164题中152 -&gt; 155<br>- 在模型设置 &gt; 实验性功能中开启。默认关闭，代价是9-13%的解码速度。<br><br>更快的DeepSeek V4.1（oQ2.5h，Lightning MTP开启，M5 Ultra）<br>- 4个请求解码总计113.5 -&gt; 140.3 tok/s（+24%），2个和8个请求分别提升+10%和+12%。<br>- 在张量并行集群上，64K预填充期间的一个短请求首个token在7.4秒内获得，而非59.3秒。<br><br>0.8.4中的其他内容<br>- Inkling 2的专家可以留在SSD上。在24 GB的Mac上内存从17.0 -&gt; 10.2 GB，一个之前内存不足的14.8K提示现在可以运行了。<br>- Hy4 Flash在缓存17K提示下开启Lightning MTP解码43.5 -&gt; 56.0 tok/s（+29%）。<br>- Splash现在服务Inkling 2 Mini，支持图像输入。<br><br>自0.8.3以来合并了70个PR。感谢本次发布中的43位贡献者，并热烈欢迎19位首次贡献者！<br><br>我一直说oMLX应该让昨天才买MacBook的朋友今天就能享受本地AI。看着开源社区的工作让它每天都更接近这一目标，我真的很开心！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">oMLX 0.8.4 is out!<br>Inkling 2 Mini got much faster and gets LoopCD decoding, and DeepSeek V4.1 decodes faster with several requests at once. <br><a href="https://github.com/jundot/omlx/releases/tag/v0.8.4" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/jundot/omlx/releases/tag/v0.8.4</a><br><br>Faster @thinkymachines Inkling 2 Mini (oQ4e, Lightning MTP on, M5 Ultra)<br>- Prefill: 3,668 -&gt; 5,664 tok/s at 16K (+54%), and up to +124% at 128K<br>- Decode (Greedy): 129.0 -&gt; 208.6 tok/s at 4K (+62%), and 57.4 -&gt; 126.5 tok/s at 128K (+121%)<br>- Decode (Sampling): 113.1 -&gt; 160.2 tok/s (+42%), and 56.2 -&gt; 112.1 tok/s at 128K (+100%)<br>- Lightning MTP now runs for concurrent requests too. 8 requests decode 225.3 -&gt; 380.2 tok/s in total (+69%), and 2 requests get +161%.<br><br>LoopCD for Inkling 2 Mini<br>- A new decoding option from &quot;Decoding Looped Transformers Better for (Almost) Free&quot; by @onloglogn and co-authors. It compares the last loop pass with the first one when picking each token, with no training and no extra model.<br>- ARC-Challenge: 69.62% -&gt; 71.93%, HumanEval: 152 -&gt; 155 of 164<br>- Turn it on in Model Settings &gt; Experimental Features. It's off by default and costs 9-13% decode speed.<br><br>Faster DeepSeek V4.1 (oQ2.5h, Lightning MTP on, M5 Ultra)<br>- 4 requests decode 113.5 -&gt; 140.3 tok/s in total (+24%), and 2 and 8 requests get +10% and +12%.<br>- On tensor-parallel clusters, a short request during a 64K prefill gets its first token in 7.4 s instead of 59.3 s.<br><br>Also in 0.8.4<br>- Inkling 2 experts can stay on SSD. On a 24 GB Mac memory goes 17.0 -&gt; 10.2 GB, and a 14.8K prompt that ran out of memory now runs.<br>- Hy4 Flash decodes 43.5 -&gt; 56.0 tok/s with Lightning MTP on a cached 17K prompt (+29%).<br>- Splash now serves Inkling 2 Mini, with image input.<br><br>70 PRs merged since 0.8.3. Thanks to the 43 contributors in this release, and a warm welcome to the 19 first-time contributors!<br><br>I've always said oMLX should let a friend who bought a MacBook only yesterday enjoy local AI today. Watching the open source community's work bring it closer every day makes me really happy!</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/269ea8f5f4cf4dcddcef.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/9b1c8d3765f20e2f059d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Transformers 新增默认依赖 kernels 库</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @art_zucker · 2026-11-30 20:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">今天的大消息：大概是6年来第一次，我们给transformers添加了1个默认依赖：kernels。<br><br>内核库为任何模型、在许多硬件上带来良好的默认性能。它不需要像FA2过去那样疯狂的安装，它只下载你的torch版本所需的硬件相关内容。还有更多内容，邀请你阅读<a href="https://huggingface.co/docs/kernels/en/index" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/docs/kernels/en/index</a>。<br><br>这对transformers非常重要，因为它加强了我们对性能的承诺，也加强了我们对社区构建内核的承诺：你们都是生态系统的参与者，一个疯狂的开发者可以推送一个专门的内核来帮助整个社区。<br><br>内核在transformers中显式注册并将默认激活，我们测试过了，但当然如果你有任何反馈或问题，在github上ping我们，我们会尽快修复！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Big announcement today: for the first time in probably 6 years we are adding 1 default dependency to transformers: kernels. <br><br>The kernel library brings good default performances to any model, on many hardware. It does not require crazy installs like FA2 use to, it only downloads what your hardware needs for your torch version. There’s a lot more to it, inviting you to read <a href="https://huggingface.co/docs/kernels/en/index." target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/docs/kernels/en/index.</a> <br><br>This is super important for transformers as it reinforces our commitment to performances, but also to community built kernels: you are all actors of the ecosystem, and a crazy dev can push a specialized kernel that will help the entire community. <br><br>Kernels are explicitly registered in transformers and will be activated by default, we tested but of course if you have any feedback or issues, ping us on github we’ll fix them asap!</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Inkling-2-Mini Pi 适配版发布含训练数据</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ClementDelangue · 2026-12-01 00:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">今天，我们发布了一个新模型：Inkling-2-Mini-pi-adapted（+ gguf、训练配方、评估轨迹和数据）！🤗<br><br>这是@thinkymachines的Inkling-2-Mini为Pi适配的版本：相同的Terminal-Bench 2.1分数，用时25分钟而非60分钟！在相同的1小时预算下，其分数从56.2%跃升至70.8%（pass@3）。<br><br>在两个模型都能解决的任务上：<br>• Terminal-Bench 2.1：输出token减少38%，工具调用减少22%。<br>• SWE-bench Pro困难子集：输出token减少40%，工具调用减少33%。<br><br>我们用强化学习训练它，奖励成功的解决方案，同时鼓励高效的工具使用和更少的不必要的token。通过针对模型实际工作的环境进行训练，还有太多性能有待释放。<br><br>一个有趣的发现：在更大的时间和上下文预算下，两个版本解决的Terminal-Bench任务数量大致相同。适配后的模型仍然将解决的中位时间从12分钟缩短到8分钟。当你有真实的截止日期和计算预算时，效率很重要！<br><br>此次发布包括UltraTerminals，这是我们新的2,597个RL环境数据集，供其他人在此基础上构建。<br><br>使用TRL AsyncGRPO + OpenEnv在B300 GPU上训练。非常感谢@yb2698和所有贡献者！<br><br>这就是我喜欢开放模型的地方：你可以将它们适配到你的工具和工作流程，改进它们，并与所有人分享这些改进。🤗<br><br>模型：<a href="https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted</a><br>训练数据：<a href="https://huggingface.co/datasets/harness-hub/UltraTerminals" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/datasets/harness-hub/UltraTerminals</a><br>方法：<a href="https://huggingface.co/blog/harness-adapters-at-scale" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/blog/harness-adapters-at-scale</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Today, we’re releasing a new model: Inkling-2-Mini-pi-adapted (+ gguf, training recipe, eval traces &amp; data)! 🤗<br><br>It’s @thinkymachines’ Inkling-2-Mini adapted for Pi: the same Terminal-Bench 2.1 score in 25 minutes instead of 60! With the same 1-hour budget, its score jumps from 56.2% to 70.8% (pass@3).<br><br>On tasks both models solve:<br>• Terminal-Bench 2.1: 38% fewer output tokens and 22% fewer tool calls.<br>• SWE-bench Pro hard subset: 40% fewer output tokens and 33% fewer tool calls.<br><br>We trained it with reinforcement learning, rewarding successful solutions while encouraging efficient tool use and fewer unnecessary tokens. There’s so much performance left to unlock by training models for the environments they actually work in.<br><br>An interesting finding: with a much larger time and context budget, both versions solve about as many Terminal-Bench tasks. The adapted model still cuts median time to solve from 12 to 8 minutes. Efficiency matters when you have real deadlines and compute budgets!<br><br>The release includes UltraTerminals, our new dataset of 2,597 RL environments for others to build on.<br><br>Trained with TRL AsyncGRPO + OpenEnv on B300 GPUs. Huge thanks to @yb2698 and everyone who contributed!<br><br>This is what I love about open models: you can adapt them to your tools and workflows, improve them, and share those improvements with everyone. 🤗<br><br>Model: <a href="https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted</a><br>Training data: <a href="https://huggingface.co/datasets/harness-hub/UltraTerminals" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/datasets/harness-hub/UltraTerminals</a><br>Methodology: <a href="https://huggingface.co/blog/harness-adapters-at-scale" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/blog/harness-adapters-at-scale</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b94b9d8fff8af1620c28.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
