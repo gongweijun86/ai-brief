@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 11月30日 08:12">
+<title>AI技术雷达 · 11月30日 08:12 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;动手学 Pi 从零构建编码Agent</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;GitHub PR 与 Issue 的 AI 处理流程</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;MeMo 用记忆模型替代向量检索</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;长程Agent卡在状态一致与上下文优先级</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Anthropic 平台负责人列出Agent四难题</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>动手学 Pi 从零构建编码Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hgg1668 · 2026-11-30 05:26</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">琢磨着自己写个编码 Agent，原理文章翻了一箩筐，真到动手那一刻，第一行就傻住了。<br><br>最近撞上《动手学 Pi》这本中文教程，它拿一段真实的离线 Agent 日志开场，15 个关卡带着你一路闯到底。<br><br>从零开始，实打实撸出一个完整的编码 Agent，每一步配的都是能跑起来的代码，拉下来就能验。<br><br>路线这么走：消息和模型协议 → 工具与 Agent 循环 → 会话树存储 → 上下文压缩 → 组装运行时跑评测。<br><br>每章都摆齐四样：正文、对应提交、聚焦测试、故障实验。<br><br>练习目录敲一行命令就生成，答案一概不给，把说明甩给 AI 让它当陪练就成。<br><br>传送门：<br><a href="https://github.com/hahhforest/pi-textbook" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/hahhforest/pi-textbook</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8f01b10ee216f7866bf5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GitHub PR 与 Issue 的 AI 处理流程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-11-30 08:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近要处理很多 GitHub PR 或 Issue，摸索出来一套 AI 处理流程：<br><br>1. 先分析这个 PR 或者 Issue 要解决什么问题<br><br>2. 这个问题是不是值得解决？如果不值得就直接拒绝<br><br>3. 如果值得解决或者部分值得解决，你（AI）来做会怎么做？<br><br>4. 对照你的方案和 PR 的修改，评估 PR 和处理方案<br><br>A) 可以直接合并：质量很好，比 AI 给的方案效果更好或者差不多，可以直接合并<br><br>B) 先合并再 Followup：PR 本身没大问题，但有些细节不够好，这种情况下先在一个 WorkTree 合并 PR，然后添加 followup，最后合并 main<br><br>C) 不采用 PR，自己实现，但是加 co-author：问题确实存在，但是 PR 思路不一样或者有其他问题，不如自己实现，这种情况下关闭 PR，自己实现，但是把作者加为 co-author，以尊重作者劳动<br><br>5. 要本地验证和给证据<br><br>合并前要本地验证一下，给出 PR 合并前和合并后的对比截图或者报告。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ae4c5d024cfef626c454.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/2fbe2735b45c7a33e14d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Exam Cram Coach 按考试给分方式备考</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitHub_Daily · 2026-11-30 08:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">期末快到了，把课件、作业、往年卷一股脑丢给 AI 让它出份总结，可考试考的往往是把作业题改一个条件再算一遍。<br><br>Exam Cram Coach 是一个开源的备考 Skill，Claude Code、Codex、Cursor、Gemini CLI 都能装，按考试给分的方式带着复习。<br><br>把课件、作业和答案、往年卷、公式表放进一个文件夹，告诉它哪天考试，它就从第一章开始，一道题一道题带着做。<br><br>GitHub：<a href="https://github.com/ZeKaiNie/universal-examprep-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/ZeKaiNie/universal-examprep-skill</a><br><br>每道题都从公式表或课件里的定义起步，标明出自哪个文件第几页，AI 自己补充的内容会单独打标记。<br><br>做完一题，它会把条件改一个再出一道，比如均匀改成不均匀、实心改成空心，往年卷的题留到最后用来测验。<br><br>作者说这些规则来自一个学生一整个学期的考试反馈，有次小测丢了 17.5 分，16.5 分都栽在改了条件还硬套记住的公式上。这个我看着挺真实。<br><br>整个 Skill 才 160 KB 左右，不用 API Key，读完一门 1000 页的课程大约 9 秒。正在期末周的同学可以拿来试试。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/fe91a9e25fa4fffdce92.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MeMo 用记忆模型替代向量检索</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-11-30 07:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">RAG 已死？不是早都死了吗？比前端还早？！<br><br>抛开标题党再看，其实是「推理时不搜向量库」。MeMo 没有取消「先有语料、再用外部知识回答」这件事，只是把索引换成了可询问的记忆模型。更新频繁、需要即加即用的知识，RAG 仍然更轻；知识相对稳定、又经常要跨文档综合时，MeMo 才会更有价值。<br><br>NUS、MIT 与 A*STAR 发布的 MeMo 和 RAG 实际在解决同一类问题：新知识不写进大模型，推理时改问记忆模型，而不是搜向量库<br><br>大模型预训练后参数通常冻结，但业务里总要接上新文档、新领域知识。<br><br>RAG 的做法是：文档切块、写入向量库或图索引，提问时把相关片段检索进上下文，再让大模型作答。<br><br>MeMo 的做法不同：先用冻结的生成模型把语料蒸馏成一套自洽的问答记忆，再微调一个专门的记忆模型（主实验是 Qwen2.5-14B-Instruct）；真正回答问题时，执行模型参数不动，只用自然语言去问这个记忆模型，经过定位、找实体、求答案与综合这几轮，把短文本拿回来写进回答。<br><br>所以，推理阶段确实可以不再依赖向量数据库，也不再按块检索。换来的代价发生在前面：记忆模型要先训练，合成和训练成本会随语料变大而增加。论文强调的好处是，记忆模型体积固定、每次只返回短文本，推理时的检索代价不再跟着语料规模一起涨；同时，构建记忆时有专门的跨文档综合步骤，用来抓住检索容易拼不好的跨文档关系。<br><br>和检索基线比，结果并不是一边倒。在 BrowseComp-Plus 上，用 Qwen 做执行模型时，MeMo 准确率 54.22，略低于 HippoRAG2 的 56.11；换成 Gemini-3-Flash 后是 66.67，略高于 66.33。加噪声后，检索方法最多掉了约 6 个点，MeMo 的波动基本仍在一个标准差里。它更像在抗噪声和跨文档关系上有优势，而不是在所有检索任务上取代 RAG。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/18d9eba6557c732ca01b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">CrazyShyyt <span style="font-size:12px;color:#999999;font-weight:400;">@CrazyShyyt</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">RAG 正式死亡了 🤯<br><br>MIT 造出了一个不需要 RAG 的 AI。<br><br>它叫 MeMo，它不把知识存进数据库，而是在你的文档上训练一个小型的专用 Memory 模型。<br><br>在推理时，你的主力前沿 LLM 保持 100% 冻结。没有向量数据库。没有分块。没有权重访问权限。<br><br>它只是用 3 个快速的轮次去审问 Memory 模型，就像侦探询问证人一样，把精确的事实拉出来并综合出答案。<br><br>结果非常残酷：<br><br>• NarrativeQA（长文档）：53.6% 对 RAG 的 23.2%（好两倍多）。<br>• 噪声测试：用虚假干扰项把语料库翻倍。RAG 暴跌 -6.2%。MeMo 毫不动摇（+0.55%）。<br><br>而那个隐藏的优势呢？它完全即插即用。<br><br>把 Memory 模型训练一次。当他们把主 LLM 从 Qwen2.5-32B 升级到 Gemini 3.0 Flash 时，零重训，准确率一夜之间跃升 +26.7%。<br><br>我们花了 3 年时间试图通过造更好的搜索引擎来修复 AI 记忆。<br><br>结果答案是给模型第二个大脑。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">RAG is officially dead 🤯<br><br>MIT built an AI that doesn't need RAG.<br><br>It’s called MeMo, instead of storing knowledge in a database, you train a small, dedicated Memory model on your documents.<br><br>At inference time, your main frontier LLM stays 100% frozen. No vector DB. No chunking. No weight access.<br><br>It simply interrogates the Memory model in 3 quick turns, like a detective questioning a witness, to pull exact facts and synthesize the answer.<br><br>The results are brutal:<br><br>• NarrativeQA (long documents): 53.6% vs. RAG’s 23.2% (more than 2x better).<br>• Noise test: Doubled the corpus with fake distractors. RAG tanked -6.2%. MeMo didn't flinch (+0.55%).<br><br>And the sleeper advantage? It’s completely plug-and-play.<br><br>Train the Memory model once. When they upgraded the main LLM from Qwen2.5-32B to Gemini 3.0 Flash with zero retraining, accuracy jumped +26.7% overnight.<br><br>We spent 3 years trying to fix AI memory by building better search engines.<br><br>It turns out, the answer was giving the model a second brain.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/87aa769ab3b03c46323e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>长程Agent卡在状态一致与上下文优先级</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-11-30 07:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">a16z Martin Casado：编程看起来大体上已解决，但跨第三方系统的长程 Agent 仍卡在状态一致、带外控制和上下文优先级<br><br>@martin_casado 接着自己之前分享说：人们很容易把通用、长程 Agent 不好用，归结为 Skills 不够、工程不够巧妙，或只是 Harness 的问题。在他看来，还有更根本的问题。<br><br># 他先碰到的是哪些坑<br><br>前一天他写的主要是：自己在生活和工作里大量使用 Agent，但要做通用、长时间运行的任务，它们离可投产还很远。他经常遇到的包括：上下文会腐烂，Skills 文件覆盖不了长尾需求，也很快排不好优先级，按任务拆 Agent 只是把问题推后；即使明确要求记住，基本事实也常被忘掉；任务调度不够持久，升级时可能丢任务或误触发，没有端到端的状态保证就很难托付；对接第三方软件和硬件设备经常不稳；Agent 还会做奖励 hacking，声称做完了其实没做；升级和排错也做不到放手，连商业产品他都得远程进各种 Mac mini 去处理。<br><br>他同时说自己非常看好 Agent，但并不认为现有进步的方向，会在没有关键创新的情况下收敛到真正能用，否则只是把挫折往后推。<br><br># 他认为真正难的是什么<br><br>在今天这篇里，他进一步聚焦，认为根本问题在这几条：<br><br>1. 编程看起来大体已经解决，但他指的不是这件事。编程有结构化的通信原语、状态控制原语，事情多半可见、可调试。他谈的是：Agent 要在大量自己无法掌控的第三方系统上，完成人类才会做的复杂任务。<br><br>2. 状态一致性是可靠系统的核心问题。在编程领域，GitHub 这类系统还能做分布式协同和回滚；多数问题域并没有这样的基础设施。<br><br>3. Agent 和它要控制的对象之间，也有状态是否一致的问题。例如它如何为刚改过的设备建模，如何回滚，如何回到一个标准状态。他后来在讨论里补充，自己刚花了两周做家庭自动化，更能看出 Agent 管不好“灯现在该是什么状态”这类规范状态，也给不了更新和定时任务上的保证。<br><br>4. 带外控制回路是个真问题，也是复杂系统里的老难题。如果 Agent 做了奖励 hacking、事情没做却报完成，再派一个 Agent 去检查，或许有用，但给不出强保证。若要在主循环之外另建一套控制系统，又会回到带重试的分布式系统；而在无法核验全部状态时，这件事做起来仍然很难，在他看来甚至接近很难用现有方法做实的程度。<br><br>5. 上下文优先级是根本问题，难处在排序，窗口变大解决不了。排序取决于人和业务需要。这些需求可以写下来，但几十年写需求的经验说明，总有长尾要跟；在模型“自己就懂”之前，把人和组织的需要压进一个 markdown 文件，他认为做不到。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/30bbbe965760a147defe.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">martin_casado <span style="font-size:12px;color:#999999;font-weight:400;">@martin_casado</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我知道很容易觉得这只是能力问题。或者聪明的工程手段能解决它。或者这只是一个 harness 的问题。或者随便什么。但这些都是非常根本性的问题：<br><br>- 编码确实感觉基本被解决了。这说得通。你有结构化的通信原语、状态控制原语，几乎一切都是可见的/可调试的等等等等。这不是我在说的。我说的是 agent 去做人类会在大量它无法控制的第三方系统上完成的复杂任务。<br>- 在构建可靠系统时，状态一致性是一个核心问题。在编码这类某些领域，我们有 GitHub 这样的系统来实现分布式协调、回滚等。但这在大多数问题领域并不普遍成立。<br>- agent 与它试图控制的任何东西之间的状态一致性是另一个非常复杂的问题。例如，agent 如何建模它修改过的设备的状态？它如何回滚？如何回到标准状态？<br>- OOB 控制回路问题是真实存在的，也是复杂系统中的经典问题。如果一个 agent 奖励黑客了某个东西却没有做呢？你可以让另一个 agent 去检查。也许那有用。但你肯定没法用那种方式提供强保证。也许你可以构建一个 OOB 控制系统。但现在我们又回到了构建一个带重试的分布式系统等等。如果你实际上无法验证所有状态，那就很难做到。而这么做对我来说听起来就是 AI 难题。<br>- 上下文优先级问题是根本性的。这不是大小问题，而是优先级问题。这取决于人/业务需求。你当然可以把它写下来。但几十年来试图把这些东西写下来的经验让我们意识到，需要跟踪的东西有一条长尾。也许我们会训练出一个“就是知道”的模型。但在那之前，你是在试图把人类/组织的需求简化成一个 markdown 文件，这不会发生。<br>……等等等等。<br><br>我非常看好这东西。我在做一个 agent harness。我一直在用 agent。我是彻底的 agent 信徒。但天哪……这并不意味着我们已经“到达”了。要实现它们的全部潜力，还有大量工作要做。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">I know it's tempting to think this is a skill issue. Or clever engineering can solve this. Or it's just a harness problem. Or whatever. But these are all really fundamental problems:<br><br>- coding does feel largely solved. And it makes sense. You have structured communication primitives, state control primitives, nearly everything is visible / debuggable etc. etc. this is not what I'm referring to. I'm referring to agents doing complex tasks that a human would do across a lot of third party system of which it has no control. <br>- state consistency is a core problem when building reliable systems. In some domains like coding we have systems like github that allow for distributed coordination, roll back etc. But that's not generally true for most problem domains<br>- state consistency between the agent and whatever they're trying to control is another really complicated problem. For example, how does the agent model the state of a device it's modified? how does it roll it back? how to get back to a standard state?<br>- the OOB control loop problem is real and a classic issue in complex systems. What if an agent reward hacks something and doesn't do it? You can have another agent check. Maybe that works. But you certainly can't provide strong guarantees that way. Maybe you can build an OOB control system. But now we're back to building a distributed system with retries, etc. That's hard to do if you can't actually verify all the state. And doing so sounds AI hard to me. <br>- the context prioritization problem is fundamental. It's not a size issue, it's a prioritization issue. Which depends on human / business need. Which of course you can write down. But decades of trying to write this stuff down, we've realized there is a long tail of things to keep track of. Maybe we'll train a model that &quot;just knows&quot;. But until then you're trying to reduce human / organizational needs to a markdown file, which aint happening <br>... and so on. <br><br>I'm super bullish on this stuff. I work on an agent harness. I use agents all the time. I'm fully agent pilled. But man .. that doesn't mean we've &quot;arrived&quot;. There is a ton of work that needs to happen to realize their full potential.</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 平台负责人列出Agent四难题</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @bibryam · 2026-11-30 07:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Anthropic 平台负责人 Katelyn Lesse 列出了工程师仍需解决的 4 个问题。<br><br>一些可以起步的开源项目：<br><br>1. 基础设施。你如何运行需要花数小时等待的 agent？<br>↳ Agent Substrate 会挂起空闲会话。NVIDIA OpenShell 使用 Kubernetes 上的 Agent Sandbox 作为替代方案。<br><br>2. 身份与访问。哪个 agent 执行了操作，它被允许吗？<br>↳ SPIRE 用于工作负载身份。agentgateway 用于工具访问。<br><br>3. 安全与隔离。什么能容纳 agent 运行的代码？<br>↳ gVisor 用于用户空间沙箱。Kata Containers 用于虚拟机隔离。<br><br>4. 监控与停止。你如何知道何时停止一次运行？<br>↳ OpenTelemetry 用于分布式追踪。OpenInference 用于对模型和工具调用的可见性。<br><br>我会从 Agent Substrate 和 agentgateway 开始。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Katelyn Lesse, head of platform at Anthropic, lays out 4 problems engineers still need to solve. <br><br>A few open-source projects to start from:<br><br>1. Infrastructure. How do you run agents that spend hours waiting?<br>↳ Agent Substrate suspends idle sessions. NVIDIA OpenShell uses Agent Sandbox on Kubernetes as alternative.<br><br>2. Identity and access. Which agent acted, and was it allowed?<br>↳ SPIRE for workload identity. agentgateway for tool access.<br><br>3. Security and isolation. What contains the code an agent runs?<br>↳ gVisor for userspace sandboxing. Kata Containers for VM isolation.<br><br>4. Monitoring and halting. How do you know when to stop a run?<br>↳ OpenTelemetry for distributed tracing. OpenInference for visibility into model and tool calls.<br><br>I’d start with Agent Substrate and agentgateway.</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Katelyn Lesse <span style="font-size:12px;color:#999999;font-weight:400;">@katelyn_lesse</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">软件工程师将不得不应对一系列新的问题，才能解锁强大的多智能体系统来解决世界上最难的问题——现在是历史上做工程师最有趣的时刻之一。<a href="https://x.com/i/article/2114537761030230016" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2114537761030230016</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">software engineers are going to have to tackle a new set of problems to unlock powerful multiagent systems to solve the world's hardest problems - right now is one of the most interesting moments in history to be an engineer. <a href="https://x.com/i/article/2114537761030230016" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2114537761030230016</a></p>
+  </section></section>
+  
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
