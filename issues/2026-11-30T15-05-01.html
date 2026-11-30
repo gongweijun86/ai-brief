@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 11月30日 23:05">
+<title>AI技术雷达 · 11月30日 23:05 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Chrome DevTools MCP 实录页面加载定位首屏瓶颈</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Agent Substrate 挂起恢复提升 K8s Agent 密度</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;sentry-autofix 用 Agent 复现并修复 Sentry 问题</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;DoorDash 解耦检索与推理降 LLM 搜索成本 98%</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;PocketRL 单卡 8 小时 RL 训练 7B 模型</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;MemRSI 让记忆管理器自改训练框架</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Chrome DevTools MCP 实录页面加载定位首屏瓶颈</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Shannonmia8 · 2026-11-30 21:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">首页打开慢，直接问 AI 怎么优化，很容易收到「压缩图片、减少请求」这类每个网站都适用的答案。<br><br>Chrome DevTools MCP 可以让编程助手给你的页面实际录一次加载过程。<br><br>再问它「这次首屏慢，时间主要花在哪」，讨论的就是那一次加载里的具体问题了。<br><br>地址：<a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/ChromeDevTools/chrome-devtools-mcp</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent Substrate 挂起恢复提升 K8s Agent 密度</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xqliu · 2026-11-30 21:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">要在 Kubernetes 上同时跑一大堆 agent 的，可以看看开源的 Agent Substrate：闲着的 agent 先挂起，请求来了再唤醒，放进一小批提前热好的 worker pod 里接着跑，机器不用一直陪着空转。<br><br>作者说恢复一个 agent 不到 500 毫秒，每秒能唤醒 500 多次，部署密度是普通容器的 10 倍，目标是安全地跑起几百万个 agent 和工具。<br><br>隔离它也做了：每个 agent 的计算、身份、网络、存储都是分开的，敏感凭据也不放在它够得着的地方。要让 agent 自己跑代码、调工具，我觉得这一层比密度更要紧，密度不够还能加机器，密钥漏了可收不回来。<br><br>只在自己电脑上开一两个 agent 的用不上它。已经在 Kubernetes 上给一堆 agent 配沙箱的，可以从 README 里的 Quickstart 和架构文档看起，先弄清挂起和恢复是怎么做的。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>sentry-autofix 用 Agent 复现并修复 Sentry 问题</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-11-30 12:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic 开源 sentry-autofix：Sentry 新问题由 Agent 复现并修复，仓库、基线和 Fixes 链接由宿主写入 PR，打开后立即收回推送权限<br><br>Sentry 里新出现一个错误，Anthropic 开源项目 claude-quickstarts 里的 sentry-autofix 就会为它开一次 Managed Agents 会话。Agent 通过 Sentry MCP 服务读取堆栈，并在可用时参考 Seer 的根因分析，在挂载的仓库里用失败测试复现，再做最小修复、推上分支。打开 PR 的是宿主：仓库、基线，以及把请求和问题连起来的 Fixes SHOP-1A 这一行，都来自配置和这次投递，不由会话选择。人审查并合并后，Sentry 会在包含这次合并提交的下一次发布里，把问题标为已解决。<br><br>宿主不另做数据库：会话元数据记下对应哪个问题，事件日志记下修到哪一步。Webhook 重试不会再开一次修复；宿主重启后，下一次投递或 npm run fix 也能从原会话接上。<br><a href="https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/sentry-autofix" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/sentry-autofix</a><br><br># 问题如何进入一次会话<br><br>Sentry 内部集成把签名后的 issue 事件打到 /webhooks/sentry。宿主按原始字节校验 HMAC 签名，只接受新建的 issue，并可按项目过滤，随即返回 202。同一问题用短 ID 去重，已经在跑或已经结束的会话不会再开。<br><br>AUTOFIX_MAX_ACTIVE 默认最多同时跑 3 个修复，超出的问题会被记录并跳过，Sentry 也不会再投递。AUTOFIX_MAX_USD 默认 10 美元（按标价计），触顶后会话暂停。也可直接运行 npm run fix -- SHOP-1A，与 webhook 走同一条路径。<br><br># Agent 怎样修复<br><br>Agent 按提示里的七步自己做完，没有人确认每条命令：<br><br>1. 读取问题。 用 get_sentry_resource 拿到异常类型、堆栈、最近事件，以及受影响的事件数和用户数。<br><br>2. 向 Seer 询问一次。 把它的根因当作假说，对照已读到的证据。Seer 是付费附加能力，报错或超时不要重试，在 PR 里说明即可，也不让它写代码或改问题状态。<br><br>3. 先复现再修。 先跑已有测试看基线，再写一个抛出相同异常的失败测试。<br><br>4. 做最小修复。 只改证据要求的部分，优先修正错误假设。<br><br>5. 核对结果。 新测试和整套测试都要通过，有检查器也要跑。<br><br>6. 推上分支。 拉出 autofix/&lt;短 ID&gt; 并推到 origin，不能推到别的分支或强制推送。提交说明和标题要避开 fix、close、resolve 这类会关闭问题的动词。<br><br>7. 调用 open_pull_request 一次。 测试通过且分支已推上后才能调用，打开之后就不能再推。关闭问题的关键字由宿主来写。<br><br>复现不了、原因在仓库之外、属于产品决策，或改动会过宽时，应停下来说明，不要勉强开请求。<br><br># PR 是检查点<br><br>凌晨由 webhook 拉起的会话无人盯守，shell 因而自动放行，而沙箱会读到任何人都能写入的错误文本。示范用四道边界收住注入指令：<br><br>1. 基线必须有生效的规则集。 合并前先走 PR。经典分支保护默认豁免仓库管理员，而所用令牌通常正是管理员的，因此不算数。没有合格规则集，服务启动即退出。<br><br>2. 由宿主打开 PR。 自定义工具使用宿主自己的 GitHub 令牌，仓库、基线和 Fixes 这一行来自配置和 webhook。会关闭其他问题的表述会被拆开；提交说明里带这类引用、或改动了 .github/ 的分支会被拒绝，以免工作流在审查前跑起来。一条修复分支最多 20 个提交。请求打开后，宿主立刻替换会话的仓库令牌，收回推送权限；结束时再检查一次，后来的提交若不再合格，或连续三次读不到，就会关掉这条请求。<br><br>3. 凭据不进沙箱。 GitHub 令牌由 git 代理注入，Sentry 令牌由 MCP 代理注入，会话里的代码能用、读不到。<br><br>4. 出口默认拒绝。 环境只放行 GitHub、软件包仓库和 Sentry 的 MCP 服务，网页搜索和抓取都关掉。Sentry 侧只开放读取和 Seer，智能体不能自己把问题标为已解决或改派。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8867885f6941f579bba4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Eleven v4 Turbo 首包延迟约 150ms</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ElevenLabsDevs · 2026-10-21 01:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Eleven v4 Turbo 已上线。首次语音输出约 150ms，支持 REST + 流式传输 + SDK，只需一个 model_id 即可在 v4 和 v4 Turbo 之间切换。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Eleven v4 Turbo is live. ~150ms to first speech, REST + streaming + SDKs, one model_id to switch between v4 and v4 Turbo.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DoorDash 解耦检索与推理降 LLM 搜索成本 98%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-11-30 23:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">DoorDash 通过将检索与推理解耦，将 LLM 搜索成本降低了 98% <a href="https://bit.ly/49r9ttg" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/49r9ttg</a> 作者 @KumiliLeela</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning <a href="https://bit.ly/49r9ttg" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/49r9ttg</a> by @KumiliLeela</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 将发布后量子加密安全公告</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fxtrader · 2026-11-30 23:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">消息：Anthropic计划就后量子加密技术的安全性发布公告。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 爬虫抓取需处理 JavaScript 渲染内容</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sengineland · 2026-11-29 01:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AI 爬虫并不总是像 Googlebot 那样看待你的网站。<br><br>如果关键内容通过 JavaScript 加载，它可能不可见。<br><br>以下是如何让你的网站更容易被 #AI 爬虫访问、理解和引用 👇 <a href="https://searchengineland.com/guide/optimize-for-ai-crawlers" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://searchengineland.com/guide/optimize-for-ai-crawlers</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">AI crawlers don't always see your site the way Googlebot does.<br><br>If key content loads through JavaScript, it may be invisible.<br><br>Here's how to make your site easier for #AI crawlers to access, understand, and cite 👇 <a href="https://searchengineland.com/guide/optimize-for-ai-crawlers" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://searchengineland.com/guide/optimize-for-ai-crawlers</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PocketRL 单卡 8 小时 RL 训练 7B 模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dair_ai · 2026-11-30 22:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">现在，对 7B 模型进行 RL 后训练可以在一张消费级 GPU 上完成。<br><br>很高兴看到 RL 变得越来越易于使用。<br><br>这项工作提出了 PocketRL，并在单张 RTX 5090 上用 RLVR 在不到 8 小时内以 4.71 美元训练出一个有竞争力的 7B 模型——成本不到同类模型的 9%。<br><br>内存占用通常会阻碍这一点。PocketRL 在 7B 规模下通过两项改动将其降低了 84%。<br><br>首先，每一层的梯度和优化器状态被投影到一个小型基上，该基通过 QR 分解针对该层输入激活进行拟合。与之前使用的随机投影相比，这个基能保留更多的梯度信息。<br><br>其次，权重保持 16 位，每个权重额外用半个字节存储舍入误差，因此小更新不会丢失。推理时使用相同的 16 位权重，这节省了更多内存。<br><br>一个 27B 模型在四张 GPU 上训练，单步成本比类似代码库低 77% 以上，且无需 CPU offloading。<br><br>代码已开源，因此单个研究人员可以在一张卡上以 7B 规模运行 RLVR 消融实验。<br><br><a href="https://arxiv.org/abs/2611.37942" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.37942</a><br><br>Chat with Paper: <a href="https://academy.dair.ai/papers/pocketrl-training-a-7b-language-model-with-reinforcement-learning-on-one-rtx-509-2611.37942" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.dair.ai/papers/pocketrl-training-a-7b-language-model-with-reinforcement-learning-on-one-rtx-509-2611.37942</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">RL post-training a 7B model now fits on one consumer GPU.<br><br>Exciting to see RL becoming more and more accessible.<br><br>This work presents PocketRL and trains a competitive 7B model with RLVR on a single RTX 5090 in under 8 hours for $4.71—less than 9% of the cost of comparable models.<br><br>Memory use normally prevents this. PocketRL cuts it by 84% at 7B with two changes.<br><br>First, each layer's gradient and optimizer state are projected onto a small basis fitted to that layer's input activations by a QR factorization. This basis keeps much more of the gradient than the random projections used before.<br><br>Second, weights stay in 16-bit, with half an extra byte per weight to store the rounding error, so small updates are not lost. The same 16-bit weights are used for inference, which saves more memory.<br><br>A 27B model trains on four GPUs, with a step cost more than 77% below similar codebases, and no CPU offloading.<br><br>The code is open-source, so a single researcher can run RLVR ablations at 7B on one card.<br><br><a href="https://arxiv.org/abs/2611.37942" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.37942</a><br><br>Chat with Paper: <a href="https://academy.dair.ai/papers/pocketrl-training-a-7b-language-model-with-reinforcement-learning-on-one-rtx-509-2611.37942" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.dair.ai/papers/pocketrl-training-a-7b-language-model-with-reinforcement-learning-on-one-rtx-509-2611.37942</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/adce2e04f4d32a2cf102.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MemRSI 让记忆管理器自改训练框架</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @omarsar0 · 2026-11-30 22:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Meta 及同事关于 RSI 的论文非常有趣。<br><br>记忆是 AI 智能体最难解决的开放问题之一。智能体能否改进自己学习管理记忆的方式？<br><br>这项工作提出了 MemRSI，一个让记忆管理器和训练它的 harness 共同改进的框架。<br><br>记忆策略通常在一个预先设计好的 harness 内用 RL 训练。随着策略改进，其失败模式会发生变化，而固定的 harness 仍在为旧的失败模式组织反馈。<br><br>MemRSI 首先用 SFT 和一种状态条件化的 GRPO 变体训练记忆管理器。然后，管理器诊断自己的失败，编辑构建其交互和反馈结构的 harness，并重新训练。只有当下一轮学习提升了记忆效用时，修订才会被保留。<br><br>仅在 Mem-Gallery 上训练的策略在所有七个未见设置中都优于其未训练的管理器，提升最高达 11.3 分。这些增益在 4B、9B 和 27B 管理器上均成立，并且在使用 GPT 和 Claude 作为答案模型时也成立。<br><br>在三个多模态长期记忆基准上，MemRSI 比最强基线平均提升了 8.6 分的 judge 分数。<br><br><a href="https://arxiv.org/abs/2611.36706" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.36706</a><br><br>Chat with Paper: <a href="https://academy.dair.ai/papers/memrsi-learning-self-improving-memory-agents-via-recursive-policy-harness-evolut-2611.36706" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.dair.ai/papers/memrsi-learning-self-improving-memory-agents-via-recursive-policy-harness-evolut-2611.36706</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Super interesting paper from Meta and colleagues on RSI.<br><br>Memory is one of the hardest open problems for AI agents. Can an agent improve how it learns to manage its own memory?<br><br>This work introduces MemRSI, a framework in which a memory manager and the harness that trains it improve together.<br><br>Memory policies are usually trained with RL inside a harness designed in advance. As the policy improves, its failure modes change, and the fixed harness keeps organizing feedback for the old ones.<br><br>MemRSI first trains a memory manager with SFT and a state-conditioned GRPO variant. Then the manager diagnoses its own failures, edits the harness that structures its interaction and feedback, and retrains. A revision is kept only if the next round of learning improves memory utility.<br><br>A policy trained only on Mem-Gallery improves over its untrained manager in all seven unseen settings, by up to 11.3 points. The gains hold for 4B, 9B, and 27B managers, and with GPT and Claude as the answer models.<br><br>MemRSI raises the average judge score by 8.6 points over the strongest baseline on three multimodal long-term memory benchmarks.<br><br><a href="https://arxiv.org/abs/2611.36706" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.36706</a><br><br>Chat with Paper: <a href="https://academy.dair.ai/papers/memrsi-learning-self-improving-memory-agents-via-recursive-policy-harness-evolut-2611.36706" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.dair.ai/papers/memrsi-learning-self-improving-memory-agents-via-recursive-policy-harness-evolut-2611.36706</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ad74100fd5d6619f0a78.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Caelus Space 用卫星图检测微小结构位移</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @TechCrunch · 2026-11-30 22:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Caelus Space 使用 AI 和卫星图像来检测微小的结构变化<br><a href="https://spr.ly/6016By4phG" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://spr.ly/6016By4phG</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Caelus Space uses AI and satellite images to detect tiny structural shifts<br><a href="https://spr.ly/6016By4phG" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://spr.ly/6016By4phG</a></p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
