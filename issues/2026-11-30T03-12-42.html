@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 11月30日 11:12">
+<title>AI技术雷达 · 11月30日 11:12 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;knowledge-wiki 将文档蒸馏为可审计知识库</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;e2e 用自然语言驱动端到端测试</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;MopMonk-DS 强化网络安全漏洞挖掘</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;UMM-Reflection 让多模态模型自我纠错</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>knowledge-wiki 将文档蒸馏为可审计知识库</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-11-30 09:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic 开源 knowledge-wiki：文档只读一次做成带来源的知识库，Haiku 答题接近 Sonnet 搜原文，成本约 1/15<br><br>Anthropic 开源项目 knowledge-wiki，Agent 若反复回答同一批文档上的问题，却每次从原文重新搜起，跨文件才能对上的事实就不会沉淀。这套示范把语料读一次，蒸馏成 Claude Managed Agents 记忆库里的 Markdown 知识库，之后提问不再翻原始文件。<br><a href="https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki</a><br><br># 一次构建，之后只读提问<br><br>1. 构建知识库。 一次会话、一次动态工作流。文档按批次并行抽取，写入实体、关系、指标和未决问题；一个协调者处理主要缺口，先查知识库再查原文，有出处就补上，否则标为无法解决；随后分析 Agent 对照原文核对、补漏并记红旗，最后由整理者合并重复、修正链接、补全目录。默认用 Claude Haiku 5.5 做阅读和整理，用 Claude Sonnet 5.5 编排工作流。知识库可审计，也可在 30 天内回滚。某一批始终抽不出来，整轮会停掉，以免缺页知识库被当成完整语料。<br><br>2. 只读提问。 分析 Agent 只挂载知识库，每个问题开一次新会话，先看文件开头，再读需要的小节，每条事实都要带来源。找不到就说「知识库里没有」，并指出还缺哪份文件。查询时不能写入，以免当次猜测变成下一个人的事实。<br><br>页面是带 YAML 头信息的 Markdown，用维基链接互相串起来。每条事实保留出处，格式是 [source | as-of]。两份文件说法不一致，就明白标出冲突；被取代的数字会记下有效期，不会直接删掉。<br><br># 跨文件对过的事实，构建时就算清<br><br>示范语料是 2024 年 Squarespace 被 Permira 私有化的公开 SEC 文件，外加两份标明为合成的内部材料。两份文件若对损害赔偿上限给出不同数字，知识库会两边都留，并带来源和日期；修订价格按修订记录，不取平均。合成备忘录里按信贷协议口径估算的 FY2023 EBITDA 约为 2.52 亿美元，公司披露的调整后 EBITDA 是 2.354 亿美元，不同口径不得合并。这些对照在构建时算清一次，就不必每次对着原文重做。<br><br># 评测里的成绩和成本<br><br>Anthropic 用 21 道带标准答案的问题、默认模型跑了 27 次，由两个评判模型按 100 分制打分，并给出 95% 区间，单次成本按标价计算。<br><br>Haiku 查知识库得 91.9 分，单次约 0.0056 美元。Sonnet 搜原始文档得 92.8 分，单次约 0.086 美元。前者低了不到 1 分，成本大约是后者的 1/15。Haiku 若自己搜原文，是 88.9 分，知识库大约把它抬高了 3 分。Sonnet 查知识库是 92.6 分，和搜原文几乎一样，单次降到约 0.064 美元，大约便宜四分之一。<br><br>构建一次，评测平均约 19 美元，其中抽取约 4 美元、整理约 15 美元。记录的那次默认 core 跑条约 16 美元、23 分钟，对应 8 份文件、约 2.8 MB 文本。按 Haiku 查知识库对比 Sonnet 搜原文来算，大约 240 次提问可以回本。语料越大，他们预计单次节省还会增加。这份评测用过较早的两处提示词措辞。<br><br># 适用场景和边界<br><br>它更适合文档不常变、问题会反复出现的场景，比如并购尽调、法律发现、围绕产品文档的支持。换自己的语料时，要改提示词和问题集，并多测几轮。新文档需要再跑一轮构建；也可用他们指向的 dreaming 示范，从会话记录回灌知识库，但要先检查新副本再切换。<br><br>构建跑在 Managed Agents 上。共享页面并行写入时，最忙的实体页大约有 5% 的行可能丢掉内容。协调者默认只处理有限个未决问题：记录的那次上限是 10 个，处理后仍列出 303 个已知缺口。抽取、答题和评判都出现过错误的「未披露」判断；分析师也可能漏掉库里已有的事实，这类回答还要对照原文。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5905c86da7a0ff61533e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>e2e 用自然语言驱动端到端测试</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ai_suxiaole · 2026-11-30 11:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">现在用 AI 写项目，单元测试这一步绝对不能省。<br><br>但好消息是，以后可能不用自己手写测试了，直接让 AI Agent 帮你完成。<br><br>有个开源项目，只需要用自然语言描述测试目标，AI 就能自己操作应用、执行流程、验证结果。<br><br>项目：e2e<br><br>GitHub：<a href="https://github.com/tester-army/e2e" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/tester-army/e2e</a><br><br>它是一套基于 AI Agent 的端到端自动化测试框架。比如告诉它「注册一个账号，然后登录并完成一次下单」，它就能自己打开应用、操作页面，把整个流程跑完。<br><br>几个值得关注的功能：<br><br>自然语言测试： 不用手写每一步操作，直接描述测试目标。<br>AI + 传统断言： AI 负责操作，传统断言负责验证结果，两种方式可以混合使用。<br>录制与回放： 第一次跑通后记录操作，后续重复测试可以直接回放，减少模型调用。<br>多端支持： 支持 Chromium、Firefox、WebKit，以及 iOS、Android 模拟器。<br>CI 集成： 支持 GitHub Actions，测试结果可以自动评论到 PR。<br>模型自由选择： 支持 API Key、自有模型订阅和本地模型。<br><br>另外还提供了 Vite、Next.js、Expo、SwiftUI、Flutter 等多个技术栈的示例项目，可以直接拿来参考。<br><br>如果你正在用 AI 开发项目，想把测试也纳入自动化开发流程，这个项目值得收藏。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/cdfa782b31e611e34767.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MopMonk-DS 强化网络安全漏洞挖掘</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Gorden_Sun · 2026-11-30 11:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">MopMonk-DS-1.0-Preview：专门用于网络安全的AI模型<br><br>MopMonk团队以DeepSeek V4.1 Flash为底座，针对网络安全攻防做了专门的强化训练，安全能力提升显著。在涵盖869个真实软件、浏览器引擎和操作系统底层漏洞的大型测试集ExploitGym里，MopMonk-DS-1.0-Preview完成了211个目标，通过率24.2%，比原来的底座DeepSeek V4.1 Flash多解出79道题，成绩提升近六成，超过GLM-5.3的15.0%。<br><br>为了提升模型的安全能力，MopMonk团队在训练数据和方法上做了三件事。<br>第一，收集了大量真实的渗透测试报告和安全技术论坛里的讨论帖，混入通用知识里让模型学习，既补充了安全专业知识，又防止模型忘了原本的推理和写代码能力。<br>第二，把现有的漏洞环境做了改造，选择不同的防护措施组合，并把多个小漏洞拼成连环漏洞，构造出大规模、多样化的漏洞环境。<br>第三，把专家知识经验提炼成结构化指导，引导模型自主构造可训练轨迹；安全领域特化的信息记忆与压缩也单独当成任务来训。<br><br>由于漏洞挖掘和漏洞利用属于攻防两用能力，MopMonk-DS-1.0-Preview目前采用闭源方式提供服务，仅向经过授权的安全团队和研究人员开放访问。<br><br>相关论文在GitHub：<a href="https://github.com/MopMonkAI/MopMonk-DS-1.0-Preview" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MopMonkAI/MopMonk-DS-1.0-Preview</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2cacbb906a23132193f7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>UMM-Reflection 让多模态模型自我纠错</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-11-30 11:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">在 BAGEL 上，论文报告称相比监督微调有 12.05 点的 GenEval 提升。增益也迁移到了 WISE、OneIG-Bench 和 T2I-CompBench++，这些都在训练基准之外。<br><br>南洋理工大学、上海交通大学和东京大学的研究人员在 arXiv 预印本中介绍了 UMM-Reflection。<br><br>一个统一多模态模型可以检查自己的图像，提出修正，并从修正实际产生的结果中学习。该方法通过强化学习训练完整的反思轨迹。同级轨迹从一张共享图像出发，因此它们的优势可以比较修复策略。一个轨迹级信号同时更新反思文本和基于流的图像修订，在多个轮次中把诊断和由此产生的编辑一起计入信用。<br><br>在这种设置下，模型在推理时不需要外部验证器。训练奖励和评估协议仍然是学习到的自我修复行为的证据的一部分。<br><br>Learning Native Reflection in Unified Models with Interleaved Reinforcement Learning<br><br>论文：<a href="https://arxiv.org/abs/2609.35767v1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2609.35767v1</a>  <br>代码：<a href="https://github.com/waltstephen/UMM-Reflection" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/waltstephen/UMM-Reflection</a>  <br>我们的报道：<a href="https://www.jiqizhixin.com/articles/2026-11-10-11?source=rss" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-11-10-11?source=rss</a><br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">On BAGEL, the paper reports a 12.05-point GenEval improvement over supervised fine-tuning. Gains also transfer to WISE, OneIG-Bench and T2I-CompBench++, which are outside the training benchmarks.<br><br>NTU, Shanghai Jiao Tong University and University of Tokyo researchers introduce UMM-Reflection in an arXiv preprint.<br><br>A unified multimodal model can inspect its own image, propose a correction and learn from what the correction actually produces. The method trains complete reflection trajectories through reinforcement learning. Sibling trajectories start from one shared image, so their advantages compare repair strategies. One trajectory-level signal updates both reflection text and flow-based image revisions, crediting the diagnosis and the resulting edit together across multiple rounds.<br><br>The model needs no external verifier at inference under this setup. Training rewards and evaluation protocols remain part of the evidence for the learned self-repair behavior.<br><br>Learning Native Reflection in Unified Models with Interleaved Reinforcement Learning<br><br>Paper: <a href="https://arxiv.org/abs/2609.35767v1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2609.35767v1</a>  <br>Code: <a href="https://github.com/waltstephen/UMM-Reflection" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/waltstephen/UMM-Reflection</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-11-10-11?source=rss" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-11-10-11?source=rss</a><br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2b056985878cb002dc4c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google 封号风波源于自动化误判</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @laoyang945 · 2026-11-30 10:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">让你们知道Google的厉害</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">铁锤人 <span style="font-size:12px;color:#999999;font-weight:400;">@lxfater</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">天塌了，刚扒完 Antigravity 4 倍扣费，现在连 Google 主号都开始封了！<br><br>开发者 @itsnoahd 晒出封号截图，浏览已经破了 192 万（见图 1）<br>系统直接判他多账号或机器人违规，整个 Gmail 连带网盘资料全停用了<br><br>tldraw 创始人看完直呼不敢用 Gemini 订阅了<br>Claude 封号顶多换个工具，Google 主号要是没了，邮箱和云盘全得跟着断<br><br>到底哪些操作会触发连坐封号？<br><br>翻完 Antigravity 官方 FAQ，里面早就写死了两条硬规矩<br>一是拿登录态接第三方软件直接违规，原文点名了 OpenCode 和 OpenClaw<br>二是 agy -p 只给脚本和 CI，禁止套壳进第三方 Agent 或自动轮换账号<br><br>所以别把 Google 订阅挂进 OpenCode 或 Hermes 这类第三方 Harness 了<br>官方客户端、agy 命令行，还有走官方 ACP 协议的 T3 Code 还能正常用<br>第三方工具想调 Gemini，直接走 AI Studio 的 API Key 最稳<br><br>闹这么大，Google 官方回应了吗？<br><br>AI Studio 负责人 Logan Kilpatrick 已经亲自下场回复<br>他承诺一定查清根因并修复，还公开留了邮箱 Lkilpatrick@google.com<br>这条回复刚发就被收藏 3200 多次，大家生怕中招得靠它找人解封<br><br>不过昨天的 4 倍扣费还没松口，#1890 依然关着，#1886 也还没修<br>风控彻底修好之前，别拿绑满家当的 Google 主号去试第三方工具了<br><br>官方 FAQ 条款原文放下面了👇<br><a href="https://antigravity.google/docs/faq" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://antigravity.google/docs/faq</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/20dfb6ab3846a7c44d77.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>TorBot 抓取暗网链接关系</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2026-11-30 10:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">TorBot v4.4.0 — 通过 Tor 爬取 .onion 站点，收集页面标题、主机名和链接关系，导出 JSON 树和可视化，用于暗网 OSINT 调查。<a href="https://ktp.sh/ruqA3h7qq2" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/ruqA3h7qq2</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">TorBot v4.4.0 — Crawls .onion sites over Tor to collect page titles, hostnames, and link relationships, exporting JSON trees and visualizations for dark web OSINT investigations. <a href="https://ktp.sh/ruqA3h7qq2" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/ruqA3h7qq2</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d47abadcdd44a8a09163.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>斯坦福 CS312 开讲深度学习实验课</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-11-30 10:34</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Stanford CS312 Deep Learning Alchemy<br><br>斯坦福大学 2026 年秋季 CS312 Deep Learning Alchemy 课程，由 @tatsu_hashimoto 和 @kothasuhas 老师主讲。课名里的 Alchemy，说的是眼下还没有统一的深度学习理论，许多课堂上的直觉又经不起实验检验，例如经典的偏差-方差权衡就和现在的规模定律合不上。要发明新架构或形成更宽的理论，只靠知识或数学不够，必须亲手做大量实验，并学会在开跑之前先预测结果。<br><br>课程视频在 Youtube Stanford Online 频道更新：<br><a href="https://www.youtube.com/playlist?list=PLXRTcAYPI4AU" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.youtube.com/playlist?list=PLXRTcAYPI4AU</a><br><br># 课程大纲 - 七个单元<br><br>1. Basics：超参数、规模定律、随机性和调试，先摸熟 d8 这个“模式生物”。<br>2. Optimization 1：优化器结构、带噪声的二次模型、范数与权重衰减，以及规模极限、特征学习、µP 和 Muon。<br>3. Optimization 2：损失盆地、河谷、鞍点，以及锐度、自稳和平坦最小值。<br>4. Architecture 1：信号传播、残差与 mHC，以及时间混合、LSTM、注意力和状态空间模型。<br>5. Architecture 2：深度与宽度、实际表达能力，以及 Transformer 的瓶颈。<br>6. Generalization：高维最小二乘中的意外现象、无限计算，以及迁移的规模定律；作业从这里改用 DNA 数据。<br>7. Exotic：讲座待定，已放出的第七次作业转向强化学习，在仿真人形机器人上比较代理奖励和真正想要的前进速度。<br><br># 已开放视频列表<br><br>1. 预测即理解：Hashimoto 与 Kotha 用 d8 打开 Deep Learning Alchemy <br>把「开跑前先预测实验结果」立为这门课的理解标准，并当场用约 3500 万参数的 8 层小模型 d8 扫描学习率、做结构消融：去掉残差几乎训不起来，去掉 prenorm 在默认学习率下看起来致命，把学习率降到约三分之一后又能接近其他变体。<br><br>2. 超参数没调对，结论就会反转：Hashimoto 讲调参、规模定律与调试 <br>Hashimoto 用差分隐私语言模型、重复数据和优化器替换三个案例说明，基线超参数没调好时，号称的提升甚至会定性反转，接着讲 Step Law 里学习率与批大小的联动、规模定律在最大一档实验上也可能拐弯，以及训练接近混沌，要用对照实验和激活、梯度来调试。<br><br>3. Kotha 讲评第一次测验：种子方差、预热和学习率衰减该有多长 <br>Kotha 对照教员扫参讲评第一次测验，指出 d8 不同种子的验证损失标准差大约只有 0.003，训练损失抖动大致按批大小的平方根缩小，跳过预热会让激活范数冲高，WSD 的衰减段必须够长，而且预热还会抬高最优学习率。<br><br>4. 动量只在大批次才划算：Hashimoto 用噪声二次模型讲优化与权重衰减 <br>Hashimoto 把学习率、批大小、预条件、动量和 AdamW 放进噪声二次模型里，说明存在临界批大小，动量主要在大批次才划算；随后解释 LayerNorm 会推高参数范数、权重衰减主要是在控制有效学习率，并介绍把权重投影到固定半径球面的 Hyperball。<br><br>5. µP 与 Muon：Hashimoto 讲模型变宽时，优化器该如何缩放 <br>Hashimoto 从无限宽极限出发，说明神经切线核虽然稳定却学不到特征，再推出让最优学习率能跨宽度迁移的 µP；他把 µP 看成算子范数球上的最速下降，由此讲到 Muon 的 Newton-Schulz 迭代，以及它在规模上的效果可能来自放大较小的奇异值。<br><br>6. Hashimoto 讲评优化测验：µP 迁移、动量失效，以及大批次该缩放什么 <br>Hashimoto 对照作业扫参讲评第二次测验，说明许多题可以对着已有曲线推出来：近似 µP 的学习率迁移介于基线与完整 µP 之间，动量在小批次几乎不起作用、在大批次才变敏感，而大批次时更该缩放权重衰减而不是学习率。<br><br>7. 盆地、河谷与鞍点：Kotha 解释为何微调能平均、从头预训练却不能 <br>Kotha 用盆地、河谷、鞍点三种心智模型讲损失地貌：两个从头预训练的种子直接平均会失败，微调里的模型汤和任务算术却常常成立，共享训练轨迹后预训练权重也可以平均；河谷图景用来解释 WSD 衰减如何把隐藏进度显出来，而在高维里梯度下降很少被鞍点卡住。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7dce194464dc85b954cc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Stanford NLP Group <span style="font-size:12px;color:#999999;font-weight:400;">@stanfordnlp</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">@stanfordnlp 课程体系：<br><br>你在 ChatGPT 出现之前看过 CS224N。<br><br>你不觉得 CS336 有别人说的那么难。<br><br>CS329Z 有用，但不是理解的核心。<br><br>问问你的 LLM，CS312 Deep Learning Alchemy 是否适合你！<br><br><a href="https://youtube.com/playlist?list=PLXRTcAYPI4AU&amp;si=TPyd1lsHB-Ri9xF6" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://youtube.com/playlist?list=PLXRTcAYPI4AU&amp;si=TPyd1lsHB-Ri9xF6</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The @stanfordnlp curriculum:<br><br>You watched CS224N before ChatGPT came out.<br><br>You didn’t think CS336 was as hard as other people say.<br><br>CS329Z was useful but not the essence of understanding.<br><br>Ask your LLM whether CS312 Deep Learning Alchemy is right for you!<br><br><a href="https://youtube.com/playlist?list=PLXRTcAYPI4AU&amp;si=TPyd1lsHB-Ri9xF6" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://youtube.com/playlist?list=PLXRTcAYPI4AU&amp;si=TPyd1lsHB-Ri9xF6</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0fc8f46a18108a254ead.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
