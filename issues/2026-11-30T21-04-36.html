@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月1日 05:04">
+<title>AI技术雷达 · 12月1日 05:04 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;NotebookLM 推出 API 与 MCP 接入</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Knowledge Wiki 用小模型降低知识库应答成本</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Meta 加入 Halo 后训练竞赛</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;Cursor 更名 Grok Build 并重写</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">10</span>&nbsp;&nbsp;ocr-decision-0.8b 前置筛查 OCR 文档</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>NotebookLM 推出 API 与 MCP 接入</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaohu · 2026-11-30 11:33</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">千呼万唤始出来<br><br>Google NotebookLM 正式推出 API 和 MCP<br><br>以前资料得自己一个个手动上传、复制粘贴。<br><br>现在官方终于把接口放出来了，直接把个人知识库变成了自动化流水线和 AI 编程助手的“外挂大脑”！<br><br>要能干什么？<br><br>全自动塞资料：不用再手动点上传了，让你的 Aget把网页链接、YouTube 视频、PDF 文档、音频、图片甚至纯文本，自动批量喂进笔记本里<br><br>支持MCP：支持连接Claude  Code、Cursor、ChatGPT等 ，AI 助手就能直接调用你笔记本里的文档背景来回答问题、写逻辑，彻底打通知识库和开发环境的壁垒<br><br>上手门槛极低：直接在文档里给了一段“配置提示词”。不懂复杂设置也没关系，直接复制发给你的 AI 编程助手，它就能帮你把环境搭好。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/fbda47c1df5ee15f4aef.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Knowledge Wiki 用小模型降低知识库应答成本</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @aigclink · 2026-11-30 19:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic开源的一套知识库构建模式：Knowledge Wiki，花一次钱把文档读透，后面全交给便宜的小模型来答<br><br>这个方式效果与大模型接近，单次回答成本只要1/15<br><br>如果你的Agent经常需要针对变动不频繁的文档回答重复性问题，比如说企业知识库、技术文档问答、客服系统等，与其每次都让大模型重翻一遍原始文件，不如一次性把文档整理成结构化Wiki，把高频推理交给小模型<br><br>Knowledge Wiki思路是先让Agent阅读原始文档，提取关键事实，对不同文档中的信息进行交叉核验，再把这些知识整理成相互关联的Markdown页面<br><br>每条事实都保留原始出处，如果两份文档的说法相互矛盾时就把冲突记录下来，不让AI擅自决定哪个是对的<br><br>之后用户再提问，小模型直接查询已经整理好的Wiki，不需要反复检索和阅读原始文档<br><br>效果，Sonnet查询原始文档 92.8分，Haiku+Knowledge Wiki 91.9分，回答质量差0.9分，但单次回答成本只有Sonnet的1/15<br><br>企业内部知识库、AI客服、产品技术文档、AI家教、多Agent共享知识库等场景的，可以试试<br><br>#KnowledgeWiki #AIwiki #Agent知识库</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2bc34bccf8949fe150b3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Meta 加入 Halo 后训练竞赛</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @whitecircle · 2026-12-01 04:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">激动地宣布，@Meta 将加入有史以来规模最大的后训练竞赛！<br><br>竞赛明天就正式开始：<a href="https://whitecircle.com/halo/competition" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://whitecircle.com/halo/competition</a><br><br>来帮助改进 Halo——我们的开源后训练框架，并推动 Meta 的开放权重模型 Muse Spark 和 Muse Glimmer 突破极限！<br><br>详情：<br>- 15 家领先的 AI 公司<br>- 150 万美元的计算和 API 额度<br>- 20 万美元现金奖励<br>- 可单人参加，或以最多四人的团队参加<br>- 线上举行，全球开放，12 月 1 日至 10 日</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Excited to announce that @Meta is joining the largest post-training competition ever!<br><br>It starts literally tomorrow: <a href="https://whitecircle.com/halo/competition" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://whitecircle.com/halo/competition</a><br><br>Help improve Halo, our open-source post-training framework, and push the limits of Muse Spark and Muse Glimmer, Meta's open-weight models!<br><br>Details:<br>- 15 leading AI companies<br>- $1.5M in compute and API credits<br>- $200k in cash prizes<br>- Join solo or in a team of up to four<br>- Online, worldwide, Dec 1–10</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0b947da0337da4215373.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google AI Studio 内置文档功能</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ammaar · 2026-12-01 04:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">文档现已直接在 Google AI Studio 中上线！<br><br>从第一天起，我们就想成为使用 Gemini 构建应用最便捷的地方。<br><br>简单的计费方式，没有复杂的控制台，一个地方就能试用所有模型，而今天，文档也以同样精致的打磨和工艺直接内置其中。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Docs now live right inside Google AI Studio!<br><br>From day 1 we wanted to be the easiest place to build with Gemini.<br><br>Simple billing with no complicated consoles, one place to try every model, and today Docs built right in with the same polish and craft. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/44d7c66f92ca0e31b6e8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Knuth 算法 D 定理漏洞被修复</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fishjar · 2026-11-30 20:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">全球几乎所有编程语言的大整数除法，底层都跑着高德纳在《计算机程序设计艺术》第 2 卷里写下的 Algorithm D<br><br>——但支撑它正确性的核心定理 Theorem B，证明过程里竟然藏了一个潜伏几十年的逻辑漏洞。<br><br>发现它的不是纯数学家，而是一位正在手写实现该算法的开发者 Kolja。<br><br>他在逐行把公式翻译成边界条件时，顺手复核了 Theorem B 的数学推导，结果抓出了这个被全球计算机系师生读了几十年的盲点。<br><br>要知道，因为太多人拿大模型批量刷拼写和标点错误薅羊毛，高德纳此前已经叫停了著名的“2.56 美元勘误支票”公开投递。但 Kolja 递交这份硬核证明修复后，不仅破例拿到了支票，高德纳更直接把修订后的定理正式以他的名字命名。<br><br>更有意思的是，Kolja 拿当前顶尖的推理大模型做测试，结果 AI 没能找出这段证明里的缺陷。<br><br>这篇文章详细记录了发现过程：<a href="https://kolja.rs/algorithm-d/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://kolja.rs/algorithm-d/</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>并行小团队 Agent 提升长任务表现</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @omarsar0 · 2026-12-01 04:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">如果你想了解如何更好地通过智能体集群进行扩展，我认为这是一篇关于该主题的优秀论文。<br><br>它主张测试时计算在并行智能体下扩展效果更好，在我看来，这一点在很大程度上仍未被充分探索。<br><br>关于是运行许多独立智能体，还是运行一个大型协作智能体团队，也有很多争论。<br><br>这项工作表明，与其扩大一个大型智能体团队，不如将同样的预算拆分成带有验证器的小团队。这个验证器是智能体集群的主力之一。<br><br>这项工作找到了一个不错的选择。将预算拆分成许多小团队，并行运行它们，并保留最佳团队经过验证的结果。<br><br>使用一个 27B 模型和 100 个智能体，十个十人团队在 12 个长时程任务中的 10 个上击败了 100 个独立智能体，包括 GPU 内核、形式化证明和漏洞利用开发。<br><br>在运行过的全部四个任务上，它们也击败了单个 100 人团队。在同等美元成本下，它们在一半任务上击败了一个前沿模型。<br><br>他们表明，一个简单的统计模型可以解释为什么这有效。独立智能体的平均分数较低，而一个大团队只产生一个结果，没有可利用的方差。许多小团队则结合了高平均值和多次抽样。<br><br>论文：<a href="https://arxiv.org/abs/2611.09798" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.09798</a><br><br>与论文对话：<a href="https://academy.dair.ai/papers/test-time-compute-scales-better-with-parallel-agent-teams-2611.09798" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.dair.ai/papers/test-time-compute-scales-better-with-parallel-agent-teams-2611.09798</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">If you are looking to understand how you can better scale with agent swarms, I think this is a great paper on the topic. <br><br>It argues that test-time compute scales better with parallel agents, which, imo, is still largely underexplored.<br><br>There is also a lot of debate about whether to run many independent agents or one large team of collaborating agents.<br><br>This work suggests that instead of scaling up one big agent team, you should split the same budget into small teams with a verifier. This verifier is one of the workhorses of agent swarms. <br><br>This work finds a good option. Split the budget into many small teams, run them in parallel, and keep the best team's verified result.<br><br>With a 27B model and 100 agents, ten teams of ten beat 100 independent agents on 10 of 12 long-horizon tasks, including GPU kernels, formal proofs, and exploit development. <br><br>They also beat a single team of 100 on all four tasks where it was run. At equal dollar cost, they beat a frontier model on half the tasks.<br><br>They show that a simple statistical model explains why this works. Independent agents have a low average score, and one big team produces a single result with no variance to exploit. Many small teams combine a high average with many draws.<br><br>Paper: <a href="https://arxiv.org/abs/2611.09798" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.09798</a><br><br>Chat with Paper: <a href="https://academy.dair.ai/papers/test-time-compute-scales-better-with-parallel-agent-teams-2611.09798" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.dair.ai/papers/test-time-compute-scales-better-with-parallel-agent-teams-2611.09798</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/798203e4ea975268a830.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>CapCut 插件接入 ChatGPT 生成视频</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @gdb · 2026-12-01 04:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">ChatGPT 中的 CapCut 插件，用于创作精彩视频：</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">CapCut plugin in ChatGPT for creating great videos:</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">CapCut <span style="font-size:12px;color:#999999;font-weight:400;">@capcutapp</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">CapCut 插件现已在 ChatGPT 中上线！<br><br>通过 AI 生成视频，在聊天时进行编辑，并访问 CapCut 庞大的模板和创意素材库，这一切都只需通过简单的对话完成。<br><br>无论你是在为你的企业制作产品广告，将复杂主题转化为引人入胜的讲解，还是用模板制作快速视频，CapCut 插件都能帮助你让想法变为现实，从最初的概念到最终剪辑。<br><br>准备好尝试了吗？CapCut 插件现已在美国上线。打开 ChatGPT 桌面应用，在插件目录中找到 CapCut 插件并安装即可开始。安装后，你可以在桌面端、网页端和移动端使用它。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The CapCut plugin is now available in ChatGPT!<br><br>Generate videos with AI, edit as you chat, and access CapCut's massive library of templates and creative assets, all through a simple conversation.<br><br>Whether you're creating a product ad for your business, turning a complex topic into an engaging explainer, or making a quick video with templates, the CapCut plugin helps you bring your ideas to life, from the first concept to the final edit.<br><br>Ready to try it? The CapCut plugin is now available in the U.S. Open the ChatGPT Desktop App, find the CapCut plugin in the plugin directory, and install it to get started. Once installed, you can use it across desktop, web, and mobile.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/846d4b2eeab47d357dd7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Allen AI 开源 Olmicro 小模型套件</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @allen_ai · 2026-12-01 02:44</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Beyond the Model 系列首先登场的是：Olmicro，一套五个完全开放的小型语言模型，附带 1,707 个中间检查点，用于研究 LLM 如何学习。<br><br>这是本周四个开放发布之一。关注该系列：</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">First up in Beyond the Model: Olmicro, a suite of five fully open small language models with 1,707 intermediate checkpoints for studying how LLMs learn.<br><br>It’s one of four open releases this week. Follow the series:</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Cursor 更名 Grok Build 并重写</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-01 03:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Cursor 正式更名为 Grok Build</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Grok Build <span style="font-size:12px;color:#999999;font-weight:400;">@build</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">今天，Cursor 变成了 Grok Build。<br><br>我们还从零重写了它。它快了 3-10 倍，并且占用更少内存。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Today, Cursor becomes Grok Build.<br><br>We also rewrote it from scratch. It’s 3-10x faster and uses less memory. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/fd69ce38dab7ce30aac2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ocr-decision-0.8b 前置筛查 OCR 文档</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @vanstriendaniel · 2026-11-30 23:36</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">介绍 ocr-decision-0.8b：一个采用 Apache-2.0 许可的决策模型，用于文档与 OCR 流水线（约 22 毫秒/页，零生成 token）。<br><br>- OCR 之前：标记空白页、表格、公式、图表、手写内容、方向和文字系统<br>- OCR 之后 / 对 PDF：捕捉乱码文本层、幻觉和重复循环<br><br>在 @huggingface Jobs 上从 OneJev1.6-0.8B 微调而来，在 Neon 的帮助下花费约 20 美元。<br><br><a href="https://huggingface.co/davanstrien/ocr-decision-0.8b" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/davanstrien/ocr-decision-0.8b</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing ocr-decision-0.8b: an Apache-2.0 decision model for document &amp; OCR pipelines (~22 ms/page, zero generated tokens).<br><br>- Before OCR: flag blank pages, tables, equations, figures, handwriting, orientation &amp; script<br>- After OCR / on PDFs: catch garbled text layers, hallucinations &amp; repetition loops<br><br>Fine-tuned from OneJev1.6-0.8B on @huggingface Jobs for ~$20 with help from Neon. <br><br><a href="https://huggingface.co/davanstrien/ocr-decision-0.8b" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/davanstrien/ocr-decision-0.8b</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/219db0877baca5627910.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Dola Seed Audio 1.5 支持多轨音频生成</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ByteDanceSeed_ · 2026-11-30 20:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">介绍 Dola Seed Audio 1.5！为专业制作创建音频，对声音的编排方式和时间安排拥有更精细的控制。<br>🎬 使用文本、音频和视频参考创建完整配乐，可单独使用或以任意组合使用。使用视频参考生成与画面匹配的对话和音效。<br>🎚️ 将音频分离为单独轨道以供后期制作。提取某个角色的声音或特定音效，或请求组合，例如将人声和音效——或音效和音乐——放在同一条轨道中。<br>⏱️ 每次生成最多可生成 6 分钟音频，适用于有声书和播客，并可对对话、音乐、音效和氛围进行时间戳控制。<br>🌍 用 30 多种语言为视频配音。该模型旨在保留说话者的声音和情感表达，同时保持配音音频与原视频对齐。<br>Dola Seed Audio 1.5 现已在 @dreamina_ai、@capcutapp 上线。今天就试试吧！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing Dola Seed Audio 1.5! Create audio for professional production with finer control over how sounds are arranged and timed.<br>🎬 Create a complete soundtrack using text, audio, and video references, individually or in any combination. Use video references to generate dialogue, sound effects that match your visuals.<br>🎚️ Separate audio into individual tracks for post-production. Extract one character’s voice or a particular sound effect, or request combinations such as voices and sound effects—or sound effects and music—in a single track.<br>⏱️ Generate up to 6 minutes of audio per generation for audiobooks and podcasts, with timestamp controls for dialogue, music, sound effects, and ambience.<br>🌍 Dub videos in 30+ languages. The model aims to preserve the speaker’s voice and emotional delivery while keeping the dubbed audio aligned with the original video.<br>Dola Seed Audio 1.5 is now available on @dreamina_ai , @capcutapp . Try it today!</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/260b35a4b8905717abe3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Remory 用残差记忆压缩上下文</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-12-01 03:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">在 SummHay 上，Remory 在仅使用原始输入位置 5.2% 的情况下，接近了全上下文联合得分。其优势来自用学到的记忆来补充摘要。<br><br>来自上海人工智能科学研究院、复旦大学及合作者的研究人员在一篇 arXiv 预印本中介绍了 Remory。一个小型神经网络读取交互历史及其摘要，然后为下一次模型调用生成一个有界的连续记忆 token 序列。<br><br>训练时保持语言模型冻结，并教会记忆网络近似该模型在拥有完整历史时会如何继续。摘要承载主线；额外的 token 提供后续决策可能需要的残差信息。<br><br>使用 Qwen3.8-27B 和 GLM-5.3-Flash 进行的实验报告称，在长时程智能体基准上有所提升，包括在 BrowseComp 和 Terminal-Bench 2.1 上减少重复的工具输出和错误。5.2% 的结果衡量的是 SummHay 上的输入位置；它并未证明端到端运行时间或成本有同等程度的降低。<br><br>Remory：为上下文压缩学习残差记忆<br><br>论文：<a href="https://arxiv.org/abs/2610.11287v1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2610.11287v1</a>  <br>代码：<a href="https://github.com/fudan-generative-vision/Remory" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/fudan-generative-vision/Remory</a>  <br>我们的报道：<a href="https://www.jiqizhixin.com/articles/2026-11-11-6" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-11-11-6</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">On SummHay, Remory approaches the full-context joint score while using just 5.2% of the original input positions. Its advantage comes from supplementing a summary with learned memory.<br><br>Researchers from the Shanghai Academy of AI for Science, Fudan University, and collaborators introduce Remory in an arXiv preprint. A small neural network reads the interaction history alongside its summary, then produces a bounded sequence of continuous memory tokens for the next model call.<br><br>Training keeps the language model frozen and teaches the memory network to approximate how that model would continue with the full history. The summary carries the main thread; the extra tokens supply residual information that later decisions may need.<br><br>Experiments with Qwen3.8-27B and GLM-5.3-Flash report gains on long-horizon agent benchmarks, including fewer repeated tool outputs and errors on BrowseComp and Terminal-Bench 2.1. The 5.2% result measures input positions on SummHay; it does not establish an equivalent reduction in end-to-end runtime or cost.<br><br>Remory: Learning Residual Memory for Context Compaction<br><br>Paper: <a href="https://arxiv.org/abs/2610.11287v1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2610.11287v1</a>  <br>Code: <a href="https://github.com/fudan-generative-vision/Remory" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/fudan-generative-vision/Remory</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-11-11-6" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-11-11-6</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/12a6cbc8e1e1c89acce4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Ahrefs MCP 支持写入与链接交集</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ahrefs · 2026-11-16 17:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🤖 你的 AI 工作流的两项更新：<br><br>→ MCP 现在可以写入：直接在聊天中创建项目、关键词和 Brand Radar 提示<br>→ APIv3 Link Intersect（企业版）：更多 Brand Radar 端点，查找链接到最多 20 个竞争对手但没有链接到你的网站 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🤖 Two updates for your AI workflows: <br><br>→ MCP can now write: create projects, keywords and Brand Radar prompts directly from your chat<br>→ APIv3 Link Intersect (Enterprise): more Brand Radar endpoints, find sites linking to up to 20 competitors but not you </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/424391654edf41f2cef9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Envoy Gateway 基于 Gateway API 配置网关</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @K8sArchitect · 2026-12-01 03:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Envoy Gateway 使用 Kubernetes Gateway API 资源来创建和配置 Envoy Proxy，作为独立网关或 Kubernetes 应用网关<br><br>➜ <a href="https://ku.bz/RPm0qgbtz" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ku.bz/RPm0qgbtz</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Envoy Gateway uses Kubernetes Gateway API resources to create and configure Envoy Proxy as a standalone or Kubernetes application gateway<br><br>➜ <a href="https://ku.bz/RPm0qgbtz" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ku.bz/RPm0qgbtz</a></p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
