@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月1日 05:31">
+<title>AI技术雷达 · 12月1日 05:31 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Claude Security 插件接入 GitHub Actions 拦截高危 PR</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Mistral 开源 Clipstral 统一图文视频向量检索</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;specbench 开源投机解码加速比基准工具</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;GEMINI.md 十条约束提升 Agent 任务质量</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Logseq 日记页加双向链接自动聚合碎片笔记</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Code_XS · 2026-12-01 04:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">很多人建个人知识库半途而废，往往死在第一步：每次记个临时灵感都要纠结“这条该放进哪个文件夹、起什么文件名、放工作区还是阅读区”，纠结两分钟干脆不写了。<br><br>用【Logseq】之后压力小了很多。它的逻辑特别反传统：根本不用先建目录，每天打开软件默认就给你铺好当天的日记页，开会纪要、突发想法、待办任务全部按无序列表敲进去，顺手加上 `[[项目名]]` 双向链接或者 `#想法` 标签就行。等哪天打开那个项目页，散落在过去几个月日记里的碎片全自动聚合到一起。<br><br>全开源免费且底层就是标准本地 Markdown 文件，自带白板和闪卡功能，对高频碎碎念型思考非常友好。<br><br>🔗 GitHub 开源地址和入门用法提示放评论区第一条了👇</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0d04bed20c693efb06cf.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Security 插件接入 GitHub Actions 拦截高危 PR</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @octopusaia · 2026-12-01 04:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">PR 合并前，先让 Claude 把漏洞扫一遍——还能直接拦下合并。<br><br>Claude Code 的 Claude Security 插件今天能上 GitHub Actions 了。以前只能在自己的会话里扫，现在 PR 一开就能自动审：扫改动、给能直接提交的修复建议，发现高危问题就拦住合并，不让进。扫描器以前报过的问题也能拿来分流，攻击面一项项缩，还能实时看扫描进度。<br><br>怎么接进自己的仓库，分三步：<br><br>1. 先在本地把插件装上。终端跑 claude，进提示词后从官方市场装 claude-security 插件。市场加不上，就先跑 /plugin marketplace add anthropics/claude-plugins-official 再装；装完按提示 /reload-plugins 生效。版本要在 0.13.1 以上，低了新功能没有。<br><br>2. 再到仓库里按插件的 GitHub Actions 指南加一个 workflow，让它在 PR 上跑。注意两点：要用 GitHub 自己的 Linux runner，凭证得是 Anthropic API 或第三方 provider 的——付费计划的登录态接不进去；版本号 pin 到 0.13.0 对应的 commit d0d514288960e7a78e1a76e4a3ec694416458726，别跟着 main 漂。<br><br>3. 开个 PR 试一把。插件会把发现贴成 review、附可提交的修复；高危的直接拦合并。草稿 PR 和 Dependabot 的 PR 不触发扫描，别等半天以为坏了。<br><br>平时在本地也能用，不用非等 PR：会话里 /claude-security 开菜单，扫整个仓库或只扫当前分支的改动；shell 里直接 claude-security 也行。扫多深自己定：low 先过一遍，medium 默认，high 再深挖一轮。扫完报告在 CLAUDE-SECURITY-时间戳/ 文件夹里，每条发现带编号、影响、利用场景和修复建议；补丁不会自动应用，得自己审过再合——这点别嫌麻烦，补丁也是它写的。<br><br>两句实话：它不替掉你现有的 SAST 和依赖扫描，是多一层深扫；两次扫同一份代码，报出来的东西可能不一样，定期扫才有意义。<br><br>文档：<a href="http://code.claude.com/docs/en/claude-security" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://code.claude.com/docs/en/claude-security</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d872df1ff431a510a264.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Ahrefs 关键词工具新增语义匹配过滤</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ahrefs · 2026-11-11 17:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🗺️ Keywords Explorer 新功能：<br><br>关键词工具匹配的是词，而不是语义。搜索“On”（跑鞋品牌），你会得到所有包含“on”的短语，几乎没有一个和鞋有关。<br><br>有了语义匹配过滤器，Keywords Explorer 现在能理解你的意思了。在 Matching terms 中试用这个新过滤器，当：<br><br>→ 你的品牌是一个常见词<br>→ 你想要超越种子关键词的想法</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🗺️ NEW in Keywords Explorer: <br><br>Keyword tools match words, not meaning. Search &quot;On&quot; (the running shoe brand) and you get every phrase containing &quot;on,&quot; and almost none about shoes.<br><br>With Semantic matching filter, Keywords Explorer now understands what you mean. Try the new filter in Matching terms when:<br><br>→ your brand is a common word<br>→ you want ideas beyond your seed keyword</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d81a3efa436f049abe0a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Mistral 开源 Clipstral 统一图文视频向量检索</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Gorden_Sun · 2026-12-01 00:18</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Mistral开源Embedding模型Clipstral：图文视频统一向量检索<br><br>类似EmbeddingGemma 2 ，将图像、视频和多语言文本映射到同一向量空间，把搜索、分类和去重都转化为快速向量匹配。支持原生分辨率画面与任意长度的多语言文本。仅1.2B参数，在图文和视频检索上超过了4B参数以内的其他开源模型，且编码延迟低。<br><br>模型：<a href="https://huggingface.co/mistralai/Mistral-Multimodal-Embed" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/mistralai/Mistral-Multimodal-Embed</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ec69a83d8dad0ebc7ec6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>specbench 开源投机解码加速比基准工具</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @mervenoyann · 2026-11-30 21:32</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">“这个用于编码的投机解码器有多快？”我们没人能知道，所以我构建了 specbench，让你获得最佳加速 🤝<br><br>投机解码 drafters 的加速取决于<br>&gt; draft token 的数量<br>&gt; drafter 的准确率<br>&gt; 量化设置<br>&gt; 你的用例与 drafter 训练数据的重叠程度<br>&gt; 硬件（特别是带宽）<br><br>specbench 是一个精简的 CLI，用于针对主模型对给定的 drafter 进行基准测试，扫描不同数量的 draft token、硬件、量化设置，帮你找到适合你用例的最佳配置！🔥<br><br>它自带不同的预设（编码、知识工作、多模态），但支持自带数据集，同时支持本地基准测试和 HF Jobs 🤗<br><br>请试一试，我是为自己构建的，但同事们觉得它很棒，所以我决定开源 🫡 <a href="https://github.com/merveenoyan/specbench" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/merveenoyan/specbench</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">&quot;how fast is this speculative decoder for coding?&quot; none of us can know, so I built specbench for you to get the best speed-up 🤝<br><br>speculative decoding drafter speed-ups depend on<br>&gt; number of draft tokens<br>&gt; drafter accuracy<br>&gt; quantizations etup<br>&gt; your use case overlapping with training data of drafter<br>&gt; hardware (specifically bandwidth)<br><br>specbench is a lean CLI to benchmark a given drafter against main model, sweep across different number of draft tokens, hardware, quant setups for you to find best setup for your use case! 🔥<br><br>it comes with different presets (coding, knowledge work, multimodal) but it's bring your own dataset, as well as supporting local benchmarking and HF Jobs 🤗<br><br>please give this a try, I built it for myself but my colleagues think it's dope so I decided to open-source 🫡 <a href="https://github.com/merveenoyan/specbench" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/merveenoyan/specbench</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/73a98e184085a67cdd4e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GEMINI.md 十条约束提升 Agent 任务质量</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fofrAI · 2026-12-01 00:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">摘自我的 GEMINI.md 文件，你们可能会觉得有用。<br><br>我发现这些高层指令适用于各种任务。它们帮助 agent 尽早聚焦于正确的事情，避免在错误的事情上浪费精力，并建立自然的自我审查步骤：<br><br>1. 从工作面向谁、他们需要什么开始，然后识别任务涉及的领域——例如系统工程、算法、数据分析、形式验证、写作、音频或视觉媒体，或界面设计。<br><br>2. 对每个领域，问清楚对该用户需求而言什么是好的，你需要做出哪些决策才能使输出高质量，以及哪些约束能阻止你和任何子 agent 做出糟糕的决策。约束是限制或禁止，绝不是要添加的功能。<br><br>3. 将这些约束建立在无损的极简主义之上：保留不可削减的核心，砍掉冗余，提供一条清晰的路径，而不是重复的抽象、冗余的标志或配置旋钮、重复的解释，或不必要的 UI 装饰。<br><br>4. 始终使用适合任务的正确工具——无论是数据结构、编译器或求解器、系统服务、统计检验、界面控件，还是 agent 技能——并与用户分享这些工具选择。<br><br>5. 验证原始输入及其语义确实支持你所提出的问题：在基于 API、日志流、数据集、传感器目录或基准构建之前，检查它被设计来记录什么，其管道如何转换或过滤信号（例如采样窗口、超时、分辨率限制、上限或质量标志），以及在合同之外使用它会在哪里制造伪影或盲点。<br><br>6. 力求在代码、数据、文字和呈现上实现最小的错误面：在工作计划中写下你故意省略的内容，因为它不服务于用户需求，而不是仅仅因为你有就暴露每个参数、中间指标、库存计数或工作区细节。每个额外的旋钮、导出字段或重复的数字都是一个可能出错、过时或与其他部分矛盾的表面；只包含所需的内容，每个关键事实只陈述一次。<br><br>7. 规划你将要做的事，将约束应用于计划，并迭代直到只剩下必要的工作。<br><br>8. 在这些约束内，专注于工艺和执行的精巧，而不是额外的功能：把关键细节做对——例如系统代码中清晰的失败边界和资源清理，证明和求解器中严格的不变量和边缘情况覆盖，实验中校准的零假设对照，文字和音频中自然的节奏，以及界面中平衡的排版和对齐。<br><br>9. 在聊天中与用户分享计划、工具选择、约束以及故意省略的内容，并将它们连同用户需求一起传递给你委派的任何子 agent。<br><br>10. 在工作中间审查关口暂停，检查方向是否仍然服务于用户需求，输出是否达到每个领域的标准，以及你和任何子 agent 是否遵守了你设定的约束。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">An extract from my GEMINI.md file y'all might find useful.<br><br>I've found these high level instructions work with a variety of tasks. They help an agent to focus on the right thing early, avoid wasting effort on the wrong things and builds natural self-review steps:<br><br>1. Start with who the work is for and what they need, then identify the domains the task touches—such as systems engineering, algorithms, data analysis, formal verification, writing, audio or visual media, or interface design.<br><br>2. For each domain, ask what good looks like for that user need, what decisions you need to make so the output is high quality, and what constraints will prevent you and any subagents from making bad decisions. A constraint is a limit or prohibition, never a feature to add.<br><br>3. Ground those constraints in minimalism without loss: keep the irreducible core, cut the chaff, and provide one clear path rather than duplicate abstractions, redundant flags or configuration knobs, repeated explanations, or unnecessary UI chrome.<br><br>4. Always use the right tool for the job—whether that is a data structure, a compiler or solver, a system service, a statistical test, an interface control, or an agent skill—and share those tool choices with the user.<br><br>5. Verify that the raw inputs and their semantics actually support the question you are asking: before building on an API, log stream, dataset, sensor catalog, or benchmark, check what it was designed to record, how its pipeline transforms or filters signals (such as sampling windows, timeouts, resolution limits, upper limits, or quality flags), and where using it outside its contract will manufacture artifacts or blind spots.<br><br>6. Aim for a minimum error surface across code, data, prose, and presentation: write down in your working plan what you will intentionally leave out because it does not serve the user need, instead of exposing every parameter, intermediate metric, inventory count, or workspace detail just because you have it. Every extra knob, exported field, or repeated number is a surface that can break, go stale, or contradict another section; include only what is needed and state each load-bearing fact once.<br><br>7. Plan what you are going to do, apply your constraints to the plan, and iterate until only the essential work remains.<br><br>8. Within those constraints, focus on craft and execution finesse rather than extra features: get the load-bearing details right—such as clean failure boundaries and resource cleanup in systems code, tight invariants and edge-case coverage in proofs and solvers, calibrated null controls in experiments, natural cadence in prose and audio, and balanced typography and alignment in interfaces.<br><br>9. Share the plan, the tool choices, the constraints, and what was intentionally left out with the user in the chat, and pass them along with the user need to any subagents you delegate to.<br><br>10. Pause at mid-work review gates to check that the direction still serves the user need, the output meets the standard for each domain, and you and any subagents are sticking to the constraints you set.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>REE 基准测试 AI Agent 科研自主实验能力</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @omarsar0 · 2026-11-30 23:49</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">当你给一个 AI agent 一个研究问题、一个可用的解决方案，以及最多 12 小时的实验时间，它实际上会做什么？<br><br>REE 是一个基准，让你可以跟踪这些决策。<br><br>在一个时间序列任务上，GPT-6.1 Sol 在一小时内击败了专家方法。它最大的收益出现在数小时后，当时它注意到一些值在不断重复。<br><br>比较这些值之间的跳跃帮助它在未见数据上的得分从 35.8 提升到 54.6。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">What does an AI agent actually do when you give it a research problem, a working solution, and up to 12 hours to experiment? <br><br>REE is a benchmark that lets you follow those decisions.<br><br>On one time-series task, GPT-6.1 Sol beat the expert method within an hour. Its biggest gain came hours later, when it noticed that some values kept repeating. <br><br>Comparing the jumps between those values helped lift its score on unseen data from 35.8 to 54.6.</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">TokenWave.AI <span style="font-size:12px;color:#999999;font-weight:400;">@TokenWaveai</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AI agent 已经能在真实研究问题上击败人类专家方法了吗？<br><br>今天我们发布 REE，一个面向 AI agent 的科学研究入学考试。<br><br>它涵盖 23 个科学领域的 100 个开放性问题。Agent 从一个可用的解决方案开始，最多有 12 小时来改进它。对每个问题，我们将 agent 的解决方案与我们在可比时间和算力约束下能运行的最强公开专家方法进行比较。然后我们在相同的未见数据上对两种方法评分。<br><br>在大多数问题上，答案是肯定的。Claude Opus 5.5 在 86% 的问题上击败了专家方法，GPT-6.1 Sol 在 81% 上获胜。在两小时检查点时，两者平均已经领先。即便如此，没有任何 agent 在任何任务上获得满分。<br><br>每个实验室都有没时间测试的想法。REE 为研究人员提供了一种方法，来衡量一旦科学家设定了目标，agent 能承担多少实验工作。<br><br>📄 论文：<a href="https://arxiv.org/abs/2611.34646" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.34646</a><br>🤗 数据：<a href="https://huggingface.co/datasets/Tokenwave-AI/REE" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/datasets/Tokenwave-AI/REE</a><br>💻 代码：<a href="https://github.com/TokenWave-AI/REE" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/TokenWave-AI/REE</a><br>🌐 博客：<a href="https://tokenwave-ai.github.io/REE/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://tokenwave-ai.github.io/REE/</a><br>🤗 Hugging Face Daily Papers：<a href="https://huggingface.co/papers/2611.34646（如果你觉得有趣" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/papers/2611.34646（如果你觉得有趣</a>，希望能点个赞！）</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Can AI agents already beat human expert methods on real research problems?​<br><br>Today we’re releasing REE, a Scientific Research Entrance Exam for AI Agents. <br><br>It covers 100 open-ended problems across 23 scientific domains. Agents start with a working solution and have up to 12 hours to improve it. For each problem, we compared the agent’s solution with the strongest public expert method we could run under comparable time and compute constraints. We then scored both methods on the same unseen data.​<br><br>On most problems, the answer was yes. Claude Opus 5.5 beat the expert method on 86% of problems and GPT-6.1 Sol on 81%. At the two-hour checkpoint, both were already ahead on average. Even so, no agent earned a perfect score on any task.​<br><br>Every lab has ideas it hasn’t had time to test. REE gives researchers a way to measure how much of that experimental work an agent can take on once a scientist has set the goal.​<br><br>📄 Paper: <a href="https://arxiv.org/abs/2611.34646" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.34646</a><br>🤗 Data: <a href="https://huggingface.co/datasets/Tokenwave-AI/REE" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/datasets/Tokenwave-AI/REE</a><br>💻 Code: <a href="https://github.com/TokenWave-AI/REE" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/TokenWave-AI/REE</a><br>🌐 Blog: <a href="https://tokenwave-ai.github.io/REE/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://tokenwave-ai.github.io/REE/</a><br>🤗 Hugging Face Daily Papers:  <a href="https://huggingface.co/papers/2611.34646" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/papers/2611.34646</a> (If you find it interesting, we’d appreciate an upvote!)</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8b913770e2f88a60e2fc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
