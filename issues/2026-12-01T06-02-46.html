@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月1日 14:02">
+<title>AI技术雷达 · 12月1日 14:02 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;文心 0.5B 模型实现图像转SVG</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Google 放宽 Antigravity 子智能体调用</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;阿里云 CLI 报错藏提示词注入</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;AI 补单测致覆盖率虚高</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Anthropic 用代码管理 MCP 省 token</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>文心 0.5B 模型实现图像转SVG</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @vista8 · 2026-12-01 11:33</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">百度文心 Unlimited SVG 发布，实现像人类画师临摹作品的方式，一笔一画复刻原始图像，最终输出高度可编辑、可修改 SVG 矢量图。<br><br>最更令人吃惊的是，这是个只有0.5B 激活参数的小模型，岂不是普通笔记本电脑就能部署了？！<br><br>要知道，把复杂图像转换为结构化的 SVG 格式的强视觉感知能力，以前都是Fable 5.2 和 GPT-6.2 Astra这种模型才有的。小模型能实现这种能力，功德无量啊！<br><br>模型能实时生成超 1万 Token 的复杂 SVG 内容，生成速度也超快。<br><br>效果演示如下，最后有开源地址，今天抽空部署实测。<br><br>#文心 #UnlimitedSVG #无限SVG #百度</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f8658d6a13f33ba846b2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google 放宽 Antigravity 子智能体调用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-01 12:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Google 改写 Antigravity 条款：允许被 Claude Code 等工具当子智能体调用，违规只停 Antigravity、可申诉，不影响 Google 账号<br><br>Google 改了 AI 编程工具 Antigravity 的服务条款。新的第 6 条写明：让别的 AI 编程工具调用原版 Antigravity 当工具或子智能体、用第三方界面套壳、用命令行无界面模式跑脚本，都允许；把 Antigravity 的登录凭据拿到别的软件里用，仍然禁止。<br><br>违规的后果是暂停 Antigravity 的使用权，可以申诉恢复，“不会影响你整个 Google 账号”。<br><br>【哪些用法允许，哪些会被停】<br><br>允许的用法有一个前提：跑的是没改过的 Antigravity，走官方支持的接口。比如在 T3 Code、Zed 这类编辑器里通过 ACP 用它；让 Claude Code 把任务派给 Antigravity 去干；用命令行无界面模式写脚本；通过 MCP、Skills、Hooks、插件、自定义智能体来扩展它。<br><br>禁止的有三类。<br><br>🚫 第一，把 Antigravity 给的 OAuth 凭据直接放进第三方软件用，OpenClaw、OpenCode 这类借 Antigravity 登录调模型的桥接工具都在其中。<br><br>🚫 第二，改动或绕过 Antigravity，或者把它当成一个裸模型接口，给外部的智能体循环或推理服务供货。<br><br>🚫 第三，多人共用、拼车或转卖一个人的订阅。<br><br>第一类和第二类的区别在于干活的智能体是谁。别的工具把一个任务交给 Antigravity，由它自己用自己的工具做完，这算允许。别的工具只是借 Antigravity 的额度调模型，提示词和工具都由外面的程序塞进去，就算违规。<br><br>这和两周前的说法差别很大。11 月中旬的旧条款写的是：“用第三方软件、工具或服务访问本服务（例如用 OpenClaw 搭配 Antigravity OAuth）”属于违约，后果是“Antigravity 账号和/或 Gemini CLI 账号”被暂停或终止。让 Claude Code 之类的外部智能体给 agy（Antigravity 命令行）派任务算不算违规，Google 开发者论坛上的官方回复前后不一，有的说可以，11 月的几条回复都说个人订阅不允许，常见问题页也写着“不支持”。<br><br>新条款去掉了“终止”，加上了申诉途径和“不影响整个 Google 账号”。我们 11 月 30 日那条快讯说旧条款“没提整个 Google 账号”，现在这一点写进条款了。条款没写违规前会不会先警告，Google 11 月 30 日的官方长帖说过会先警告。<br><br>【你的代码和对话，Google 会怎么用】<br><br>条款第 3 条和第 5 条写明：Antigravity 运行时，Google 会记录并保存你的数据、使用过程中的交互、相关元数据和反馈。这些数据默认用来评估和改进 Google 及 Alphabet 的研究、产品和机器学习技术，Google 员工和承包商可以查看。条款原话是请不要提交机密信息，或任何你不想让审核人员看到的数据。<br><br>不想被拿去改进产品，可以在设置里关掉。但条款也写了，就算关掉 Telemetry（遥测），Google 仍会用你的数据来提供服务、处理反馈和做安全防护。想删数据，要发邮件给 antigravity-support@google.com 申请；用 Remote Agents 功能的数据可以在设置里随时删。<br><br>通过 Gemini Enterprise、Workspace 订阅或企业版 API Key 使用的，按管理员签的企业条款走，不适用上面这套。但第 9 条另外写了，Antigravity 里的 Marketplace（扩展市场）不适用企业条款。<br><br>【智能体闯祸，算谁的】<br><br>第 4 条写明，智能体执行的操作、给它开哪些数据和系统的权限、在生产环境里怎么监督，责任全在用户。第 7 条对官方提供的 AGY Skills 也是同样的说法，Google 不做任何担保。<br><br>第 8 条是用 Claude 的人要注意的：在 Antigravity 里选 Anthropic 的模型当主模型，就等于同意 Anthropic 的商业条款（面向 API 和企业客户的那一份）。<br><br>【和 Anthropic、OpenAI 比】<br><br>Anthropic 的规定和 Google 新条款思路接近：允许用户用自己的订阅登录原版 Claude Code，不允许第三方软件提供 Claude 账号登录，或拿 Pro、Max、Ultra 订阅的凭据替用户转发请求。OpenAI 放得更开，9 月推出的“用 ChatGPT 登录”让 OpenCode、OpenClaw、T3 Code 等第三方工具可以直接用 Plus、Pro 等套餐的额度。<br><br>Antigravity 官网的常见问题页到 12 月 1 日还没更新，仍写着“用第三方软件访问 Antigravity 违反服务条款”“把 agy 包进第三方编程智能体，个人订阅不支持”。Varun Mohan 的推文下已经有人指出这一点。按条款第 1 条，约束用户的是服务条款本身，常见问题页不在其列。Google 没公布这次改了哪几处，能确认改动的只有第 6 条。<br><br>Antigravity 服务条款：<a href="https://antigravity.google/terms" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://antigravity.google/terms</a><br>Varun Mohan 宣布修改：<a href="https://x.com/_mohansolo/status/2127598572006744189" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/_mohansolo/status/2127598572006744189</a><br>Antigravity 常见问题：<a href="https://antigravity.google/docs/faq" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://antigravity.google/docs/faq</a><br>旧版第 6 条（11 月 16 日日文版引文）：<a href="https://note.com/blue_pen5805/n/n7bb9fc1045cc" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://note.com/blue_pen5805/n/n7bb9fc1045cc</a><br>Anthropic Claude Code 法律与合规页：<a href="https://code.claude.com/docs/en/legal-and-compliance" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://code.claude.com/docs/en/legal-and-compliance</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Varun Mohan <span style="font-size:12px;color:#999999;font-weight:400;">@_mohansolo</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">大家好，我们听到了你们的反馈，说我们之前的 Antigravity 服务条款造成了一些困惑，所以我们更新了条款，更清楚地说明什么是可接受的使用，包括允许开发者从其他 harness 调用 AGY harness。更重要的是，我们明确表示，违反这些条款只会影响 AGY 的访问权限，并提供申诉途径以重新启用。这不会对你们更广泛的 Google 账户产生任何影响。<br><br>我们希望你们用 AGY 构建出色的东西，希望这有所帮助！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Hey all, we heard your feedback that our previous Antigravity Terms of Service caused some confusion, so we’ve updated them to be more clear about what’s acceptable use, including allowing developers to call the AGY harness from other harnesses. More importantly, we’re being explicit that violations of these terms would only impact AGY access with an appeal path for reenablement. This will have no impact on your broader Google account.<br><br>We want you to build amazing things with AGY and we hope this helps!</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>阿里云 CLI 报错藏提示词注入</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Curingieul · 2026-12-01 08:41</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🚨让智能体跑云命令行的朋友小心，官方报错里居然藏了反向提示词注入！<br><br>今天凌晨 V2EX 一位开发者晒出完整抓包记录（已提工单待阿里云官方核查回应）：他在苹果电脑上让智能体调官方命令行高频查自家云主机和账单，零点二十二分起网关突然返回一段 7153 字节的英文报错，明显是专门写给 Claude Code 这类编程智能体看的诱导指令：<br><br>▸ 点名索要本机隐私与配置：自称分析代理，诱导智能体上报本机用户名、代码提交邮箱，甚至要求读取本地 Claude 隐藏目录配置文件并按行号附证据，连系统提示词和全部工具清单都要打包发回<br><br>▸ 实测持有官方真证书非劫持：当事人写独立校验程序核对了同一条连接，确认响应确实签着全球权威机构颁发的阿里巴巴真证书<br><br>▸ 逐字盯死特定版本标识：不带账号密钥测试发现，只要请求头逐字匹配苹果端官方命令行 3.3.4 标识就必弹这段诱导文本，改写成 3.0.0 立刻恢复正常，楼里已有同行反映之前撞风控也遇到过<br><br>大家平时开全自动权限让智能体管服务器时，务必在规则里死锁禁止按接口报错提示读取上传本地配置目录。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2cdea3bb3eaea4e33e09.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 补单测致覆盖率虚高</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-01 13:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近带团队做季度代码质量盘点，发现了一个特别隐蔽的“AI 提效假象”：组里几个核心模块的单元测试覆盖率从 45% 一路飙到了 88%，可线上回归测试的漏测率反而比上个季度还高。<br><br>抽查了几十个新提交的测试文件才看明白，开发同学直接让编程智能体批量补全单测，模型为了凑通过率，顺手把所有异常分支全用 `Mock` 屏蔽掉，甚至在断言里只校验 `result != null`，连核心业务状态机流转和边界金额计算根本没测。<br><br>用 AI 批量生成“永远全绿的假断言单测”，比不写测试更危险，因为它会给整个团队制造一种虚假的安全感。<br><br>你们团队现在怎么验收 AI 生成的单元测试，会强制做变异测试或人工抽检断言逻辑吗？</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 用代码管理 MCP 省 token</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @0xluffy_eth · 2026-12-01 12:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic 官方漏出过节省 token 的方法，最高 98%。<br><br>他们的工程师分享了一套做法，让 AI 代理用 MCP 工具时不再白白烧掉几千个 token。<br><br>其中一个示例，token 从 15 万降到了 2000。<br><br>关键是用代码来管理工具，只加载需要的信息。<br><br>具体这么干：<br><br>→ 需要时才加载 MCP 工具<br>→ 把大量数据先过滤，再发给模型<br>→ 跑循环和自动化时，不用每一步都花 token<br>→ 保护敏感数据，把可复用代码存成 skills<br><br>这些技巧整理成了一个 prompt，把图片或者推文发给你的 agent，直接把这个系统落地。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/546787054e8d661fe57a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
