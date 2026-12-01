@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月1日 23:31">
+<title>AI技术雷达 · 12月1日 23:31 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;NVIDIA 让模型自主管理 Agent 上下文</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Anthropic 公开 Claude Code 代码审查流程</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;NVIDIA 对海外 GPU 部署远程锁芯</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;开源 Agent 项目按底层定位分三类</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>NVIDIA 让模型自主管理 Agent 上下文</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @AYi_AInotes · 2026-12-01 14:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">NVIDIA 刚刚发了一篇做 Agent 的人都该认真读的论文：<br>它挑战的是今天几乎所有 Agent 框架的一条默认规则——<br>上下文该记什么、该忘什么，不该由框架替模型决定，而应该交给模型自己！<br>论文叫《Letting Models Manage Their Own Context》，<br>开篇就指出了长任务 Agent 里一个又笨又贵的设计：<br>今天的 harness 基本都是「窗口快满了，就把历史一股脑总结一遍」，<br>什么时候压缩、压缩什么，全由一条写死的规则决定，模型自己说了不算。<br>跑过长任务 Agent 的人都懂：<br>工具调用、输出、对话越堆越多，模型越来越抓不住重点（context rot），<br>一到阈值就被强制总结，真正重要的细节往往就在这一步丢了。<br>NVIDIA 团队这次做的事很简单，但方向很关键——把「记忆管理权」还给模型：<br>1️⃣ 给模型一个上下文 API：<br>在 NVIDIA 开源的 Agent harness NOOA 里，模型可以自己挑一段历史写成摘要，再把原文按标签归档，<br>什么时候压缩、压缩什么，都由它自己决定；<br>2️⃣ 公平对比：<br>在文档研究和机器学习工程两类任务上，从 8K 到 512K 的上下文预算，逐档对比「框架管」和「模型自己管」；<br>3️⃣ 结果：<br>• 32K 预算下，GPT 6.1 在 OfficeQA Pro v2 上从 21% 提到 56%，接近 3 倍；<br>• Kimi 准确率提高的同时，输入 token 最多少用 41%；<br>• 最妙的是：推理引擎复用编辑后没变那部分的 KV cache，每次请求的 prefill 算力最多省 15%，准确率没有可测的变化。<br>这篇论文最值得想一想的地方在于：<br>我们总以为 Agent 的瓶颈是「记不住」，<br>真正的能力，可能是「知道该忘什么」。<br>人是这样，<br>团队是这样，<br>现在 AI 也是这样。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2bf2e465b2ad49c5b568.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d8a3ccfd0f0c6c6ca922.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">AYi <span style="font-size:12px;color:#999999;font-weight:400;">@AYi_AInotes</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">刷到两次差点划走，认真读完发现这篇绝对是Agent时代必读的长文。<br>一开始以为又是硅谷工程师在吹牛逼，越看越服气，<br>写代码出身的人聊起人性弱点，竟然句句扎在肉上，还是赶紧收藏了。</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 公开 Claude Code 代码审查流程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @qloog · 2026-12-01 13:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Claude Code 90% 的代码是 Claude 自己写的，人根本看不过来。<br>结果他们合并的 PR 翻了一倍多，需要回滚的比例反而降了 40% 以上。<br><br>Anthropic 公开了整套 Code Review 流程，核心不是&quot;有没有人读过代码&quot;，而是&quot;这次改动可能出什么错，该用哪道检查拦住它&quot;。<br><br>我整理了 8 个最值得抄的做法：<br><br>1/ 先验证再提交：不让 AI 说&quot;做完了&quot;，要它跑测试、跑构建、对比设计截图，拿出结果。Boris 说光这一步就能让质量提升 2 到 3 倍<br>2/ 新上下文复查：提 PR 前开一个全新上下文的子 Agent 审 diff，避开&quot;自己审自己&quot;<br>3/ 两份文件管规范：CLAUDE.md 写项目约定，REVIEW.md 写&quot;这块代码最怕什么&quot;，同类问题反复出现就改到源头<br>4/ 多 Agent 投票：多个 Agent 并行找 bug，再投票过滤误报，纯风格问题直接丢掉<br>5/ 按风险分级：改文档和改自动更新器不是一个级别，风险看改动本身而不是看谁写的，计费、CI 这类敏感路径必须有人审批<br>6/ 限制审查轮数：他们见过 Agent 作者和 Agent 审查员一夜来回 50 多轮，现在超过 3 轮就让作者重新考虑方案<br>7/ 可回滚比不出错更重要：合并队列、功能开关、灰度发布，大多数错误几分钟内就能撤回<br>8/ 不靠读 diff 学代码：想了解哪块代码，就让 Claude 现场生成一份讲解，永远是最新的<br><br>人没有被替代，只是从&quot;逐行读代码&quot;变成了只管三件事：该不该做、高风险代码、最终负责。<br><br>用 Claude Code、Grok Builld(Cursor) 写代码的独立开发者，这篇值得收藏，照着搭一套自己的审查流程。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Addy Osmani <span style="font-size:12px;color:#999999;font-weight:400;">@addyosmani</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2114435487905808384" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2114435487905808384</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2114435487905808384" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2114435487905808384</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>NVIDIA 对海外 GPU 部署远程锁芯</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @capn_pirate · 2026-12-01 22:26</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">临上国会山听证会，黄仁勋先交出一份“合规投名状”：<br>1. 远程锁芯： 美国以外云厂商强制部署 Fleet Intelligence，实时查验每张 GPU 身份与物理位置，直通美商务部审计。<br>2. 权力收编： 新设首席合规官、首席安全官及全球情报副总裁。原定只向董事会汇报的合规官，现改为直报黄仁勋与董事会。<br>3. 物理查岗： 发货后还要上门核查显卡去向。<br>算力正式进入“强监管时代”，每张卡都有了电子脚镣。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>开源 Agent 项目按底层定位分三类</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XiaotiaoWang · 2026-12-01 21:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近开源 Agent 项目一周冒出十几个，很多人越看越乱，其实按底层定位直接拆成三类就清清楚楚：<br><br>1、底层执行框架（Harness）：Codex CLI、OpenCode、Pi、Gemini CLI，核心拼的是沙盒隔离、改码精度、上下文压缩和长跑稳定性。<br><br>2、多 Agent 编排层：T3 Code、Orca，本身不替模型写代码，专门管多 Worktree 隔离、跨机器任务委派和上下文交接。<br><br>3、常驻个人助理（Personal Agent）：OpenClaw、Hermes、OpenBot，拼的是长期记忆、定时自治任务和接管真实日常工具。<br><br>选型前先分清你要的是发动机、调度台还是管家，能省掉九成瞎折腾。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>飞书知识库加工单的 Agent 交付闭环</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @cnzhihao · 2026-12-01 20:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">给你稍微透露一下我现在的交付方式，如图所示：<br><br>1. 做一套标准的知识库放在飞书知识库里；<br>2. 把解决过程的工单记录到多维表格里；<br>3. Agent 同事调这两个数据源去回答或解决问题；<br>4. 一个月一次，将多维表格工单记录让 Agent 整理好反哺到飞书知识库，并清空倍合并的历史工单。<br><br>有进入机制，有退出机制，有比对机制，有经验转换机制。<br><br>另外，这玩意的技术栈免费。<br><br>这年头已经没有人自己搭 RAG+重排序 框架了。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ae8de6f1110c494e6ae1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Wyong <span style="font-size:12px;color:#999999;font-weight:400;">@intentplex</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">FDE 团队给企业做知识库，大体分两派。<br><br>第一派：文档加 RAG。国内落地的主流是这一派。<br>- 用 Dify、RAGFlow 这类平台，把企业文档和表格灌进去，分块，做混合检索加重排，再按元数据过滤。<br>- 一份 RAGFlow 交付教程把验收标准写成「50 个标准问题，引用准确率 ≥ 85%」，但它自己说明了这是假设场景，不是真实项目。<br>- 他们反复踩的坑有三个：<br>  - 过时文档和互相冲突的政策混在库里，模型照样「自信地答错」，即所谓垃圾进、垃圾出；<br>  - 专有名词、精确关键词和数字类内容召回差；<br>  - 检索拿到的是最相似的文档，不是最权威的文档。<br>- 过期治理普遍只到文档粒度：最后更新时间超过阈值（比如 6 个月）、引用的来源失效、或者和更新的条目冲突，就判定过期，靠定期扫描元数据来发现。<br><br>第二派：本体，也就是语义层。这是 Palantir 式 FDE 的做法。<br>- Palantir 的 Ontology 把企业建模成对象、属性、链接，再加上「动作」。<br>- 关键点在于它是把现有数据源映射成对象，不是把数据另抄一份：一个数据集对应一个对象类型，一行对应一个对象，一列对应一个属性。<br>- 「动作」规定了谁能以什么方式修改对象。<br>- 国内的 FDE 文章也在往这个方向说：FDE 的价值是把企业的隐性经验整理成 AI 能复用的知识结构，并且要先搞清楚业务规则、审批流程和数据边界。<br>- 一篇 2026 年的 arXiv 对比研究发现，结构化本体和 RAG 在多数指标上的回答准确率差不多。本体的优势在于强制层级、审批链这类治理能力，而不是答得更准。<br><br>共识是两者结合。 权威的结构化事实走语义层，政策、说明这类非结构化文本走 RAG。</section>
+  
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
