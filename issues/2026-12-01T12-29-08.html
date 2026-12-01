@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月1日 20:29">
+<title>AI技术雷达 · 12月1日 20:29 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;构建生产级 Agent 需六层工程控制</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Rust 版 NVIDIA 驱动解锁 V100 带宽</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Langfuse 统一 Agent 观测与评测</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;tailcat 实现免登录 WireGuard 打洞</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>构建生产级 Agent 需六层工程控制</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @UPing123zzz · 2026-12-01 19:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">很多人对 AI Agent 的理解，还停留在 LLM + Prompt + Tool Calling。<br><br>但真正决定一个 Agent 能力上限的，很大程度上是其背后的 Reasoning Loop（推理循环）与执行机制。<br><br>传统的软件系统，执行路径主要由开发者预先定义。而 Agent 系统，可以根据环境反馈动态调整执行路径。<br><br>这意味着开发者不仅要设计功能，还要设计一套能够持续决策、执行、观察、纠错的机制。<br><br>原文提到了构建 Agent 的 22 个核心概念，我认为可以将其归纳为六个工程层面：<br><br>1. 推理与决策<br><br>ReAct、Plan-Act-Observe、任务分解、自主规划、分支推理。<br><br>让 Agent 根据目标与当前环境决定下一步行动，而不是机械地执行预设流程。<br><br>2. 工具与环境交互<br><br>Tool Calling、观察结果处理、反馈循环。<br><br>工具调用只是开始，更重要的是 Agent 能否正确理解工具返回的结果，并据此调整后续行动。<br><br>3. 状态与记忆管理<br><br>State Tracking、Memory Integration。<br><br>一个长期运行的 Agent，需要明确知道自己已经完成了什么、当前处于什么状态、接下来应该做什么。<br><br>状态管理与记忆管理不能简单地依赖不断增长的上下文窗口。<br><br>4. 反思与错误恢复<br><br>Self-Reflection、Self-Correction、迭代优化、重试与降级。<br><br>但模型的自我反思并不保证正确。真正可靠的纠错机制，需要结合外部验证、业务规则与确定性的程序检查。<br><br>5. 执行边界与安全控制<br><br>Stopping Conditions、Loop Control、Guardrails。<br><br>什么时候继续执行？什么时候停止？什么时候需要人工介入？如何防止无限循环、重复操作、权限越界和 Token 成本失控？<br><br>自主性越强的系统，越需要明确的执行边界。<br><br>6. 协作、评测与可观测性<br><br>Multi-Agent、Evaluation、Observability。<br><br>不仅要让多个 Agent 协同工作，还要能够追踪每一步决策、工具调用、执行结果与资源消耗，衡量整个系统的任务成功率。<br><br>我在做 Agent 和企业 AI 应用的过程中，越来越意识到一个问题：<br><br>模型的智能与系统的可靠性，是两个不同的维度。<br><br>一个足够聪明的模型，也可能因为状态丢失、工具异常、错误反馈和不合理的执行循环，导致整个任务失败。<br><br>所以我认为，构建生产级 Agent，不能只研究如何让模型变得更聪明，还要研究如何通过 Harness、状态机、权限机制、评测体系和工程基础设施，约束并放大模型的智能。<br><br>对于确定性的业务流程，甚至没有必要强行引入 Agent。能用 Workflow 稳定解决的问题，就不要为了追求自主性而引入额外的不确定性。<br><br>Agent 工程的核心，不是追求无限的自主性，而是在可控的边界内实现有价值的自主性。<br><br>未来 AI Engineer 真正的竞争力，或许就在于如何将具有概率性和不确定性的模型能力，转化为可靠、可衡量、可持续交付的商业价值。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Dhanian 🗯️ <span style="font-size:12px;color:#999999;font-weight:400;">@e_opore</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨22 个关于推理循环的 AI Agent 构建概念，从零开始掌握：<br><br>𝟏. 𝐑𝐞𝐚𝐬𝐨𝐧𝐢𝐧𝐠 𝐋𝐨𝐨𝐩 𝐅𝐮𝐧𝐝𝐚𝐦𝐞𝐧𝐭𝐚𝐥𝐬：思考、行动、观察、重复<br>𝟐. 𝐑𝐞𝐀𝐜𝐭 𝐏𝐚𝐭𝐭𝐞𝐫𝐧：推理与行动<br>𝟑. 𝐏𝐥𝐚𝐧-𝐀𝐜𝐭-𝐎𝐛𝐬𝐞𝐫𝐯𝐞：迭代式 Agent 执行<br>𝟒. 𝐓𝐡𝐨𝐮𝐠𝐡𝐭-𝐀𝐜𝐭𝐢𝐨𝐧 𝐂𝐲𝐜𝐥𝐞𝐬：将推理与行动连接<br>𝟓. 𝐓𝐚𝐬𝐤 𝐃𝐞𝐜𝐨𝐦𝐩𝐨𝐬𝐢𝐭𝐢𝐨𝐧：将复杂目标拆解为步骤<br>𝟔. 𝐀𝐮𝐭𝐨𝐧𝐨𝐦𝐨𝐮𝐬 𝐏𝐥𝐚𝐧𝐧𝐢𝐧𝐠：生成执行策略<br>𝟕. 𝐓𝐨𝐨𝐥-𝐀𝐮𝐠𝐦𝐞𝐧𝐭𝐞𝐝 𝐑𝐞𝐚𝐬𝐨𝐧𝐢𝐧𝐠：使用工具解决任务<br>𝟖. 𝐎𝐛𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧 𝐇𝐚𝐧𝐝𝐥𝐢𝐧𝐠：解读工具结果<br>𝟗. 𝐅𝐞𝐞𝐝𝐛𝐚𝐜𝐤 𝐋𝐨𝐨𝐩𝐬：从执行结果中学习<br>𝟏𝟎. 𝐒𝐞𝐥𝐟-𝐑𝐞𝐟𝐥𝐞𝐜𝐭𝐢𝐨𝐧：回顾之前的行动<br>𝟏𝟏. 𝐒𝐞𝐥𝐟-𝐂𝐨𝐫𝐫𝐞𝐜𝐭𝐢𝐨𝐧：检测并修复错误<br>𝟏𝟐. 𝐈𝐭𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐑𝐞𝐟𝐢𝐧𝐞𝐦𝐞𝐧𝐭：通过反复尝试改进结果<br>𝟏𝟑. 𝐒𝐭𝐨𝐩𝐩𝐢𝐧𝐠 𝐂𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧𝐬：知道任务何时完成<br>𝟏𝟒. 𝐋𝐨𝐨𝐩 𝐂𝐨𝐧𝐭𝐫𝐨𝐥：管理迭代和执行限制<br>𝟏𝟓. 𝐒𝐭𝐚𝐭𝐞 𝐓𝐫𝐚𝐜𝐤𝐢𝐧𝐠：在各步骤间维护进度<br>𝟏𝟔. 𝐌𝐞𝐦𝐨𝐫𝐲 𝐈𝐧𝐭𝐞𝐠𝐫𝐚𝐭𝐢𝐨𝐧：保留相关上下文<br>𝟏𝟕. 𝐁𝐫𝐚𝐧𝐜𝐡𝐢𝐧𝐠 𝐑𝐞𝐚𝐬𝐨𝐧𝐢𝐧𝐠：在多个路径之间选择<br>𝟏𝟖. 𝐌𝐮𝐥𝐭𝐢-𝐀𝐠𝐞𝐧𝐭 𝐑𝐞𝐚𝐬𝐨𝐧𝐢𝐧𝐠：协调专业化 Agent<br>𝟏𝟗. 𝐑𝐞𝐚𝐬𝐨𝐧𝐢𝐧𝐠 𝐆𝐮𝐚𝐫𝐝𝐫𝐚𝐢𝐥𝐬：防止不安全操作<br>𝟐𝟎. 𝐄𝐫𝐫𝐨𝐫 𝐑𝐞𝐜𝐨𝐯𝐞𝐫𝐲：重试、回退、异常处理<br>𝟐𝟏. 𝐑𝐞𝐚𝐬𝐨𝐧𝐢𝐧𝐠 𝐄𝐯𝐚𝐥𝐮𝐚𝐭𝐢𝐨𝐧：准确性、可靠性、任务成功率<br>𝟐𝟐. 𝐀𝐠𝐞𝐧𝐭 𝐎𝐛𝐬𝐞𝐫𝐯𝐚𝐛𝐢𝐥𝐢𝐭𝐲：追踪、日志、循环指标<br><br>📘 获取这本电子书：Building AI Agents from Scratch<br><a href="https://codewithdhanian.gumroad.com/l/jozop" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://codewithdhanian.gumroad.com/l/jozop</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨22 AI Agent Building Concepts on Reasoning Loops to Master from Scratch:<br><br>𝟏. 𝐑𝐞𝐚𝐬𝐨𝐧𝐢𝐧𝐠 𝐋𝐨𝐨𝐩 𝐅𝐮𝐧𝐝𝐚𝐦𝐞𝐧𝐭𝐚𝐥𝐬: Think, Act, Observe, Repeat<br>𝟐. 𝐑𝐞𝐀𝐜𝐭 𝐏𝐚𝐭𝐭𝐞𝐫𝐧: Reasoning and Acting<br>𝟑. 𝐏𝐥𝐚𝐧-𝐀𝐜𝐭-𝐎𝐛𝐬𝐞𝐫𝐯𝐞: Iterative Agent Execution<br>𝟒. 𝐓𝐡𝐨𝐮𝐠𝐡𝐭-𝐀𝐜𝐭𝐢𝐨𝐧 𝐂𝐲𝐜𝐥𝐞𝐬: Connecting Reasoning to Actions<br>𝟓. 𝐓𝐚𝐬𝐤 𝐃𝐞𝐜𝐨𝐦𝐩𝐨𝐬𝐢𝐭𝐢𝐨𝐧: Breaking Complex Goals into Steps<br>𝟔. 𝐀𝐮𝐭𝐨𝐧𝐨𝐦𝐨𝐮𝐬 𝐏𝐥𝐚𝐧𝐧𝐢𝐧𝐠: Generating Execution Strategies<br>𝟕. 𝐓𝐨𝐨𝐥-𝐀𝐮𝐠𝐦𝐞𝐧𝐭𝐞𝐝 𝐑𝐞𝐚𝐬𝐨𝐧𝐢𝐧𝐠: Using Tools to Solve Tasks<br>𝟖. 𝐎𝐛𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐨𝐧 𝐇𝐚𝐧𝐝𝐥𝐢𝐧𝐠: Interpreting Tool Results<br>𝟗. 𝐅𝐞𝐞𝐝𝐛𝐚𝐜𝐤 𝐋𝐨𝐨𝐩𝐬: Learning from Execution Outcomes<br>𝟏𝟎. 𝐒𝐞𝐥𝐟-𝐑𝐞𝐟𝐥𝐞𝐜𝐭𝐢𝐨𝐧: Reviewing Previous Actions<br>𝟏𝟏. 𝐒𝐞𝐥𝐟-𝐂𝐨𝐫𝐫𝐞𝐜𝐭𝐢𝐨𝐧: Detecting and Fixing Mistakes<br>𝟏𝟐. 𝐈𝐭𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐑𝐞𝐟𝐢𝐧𝐞𝐦𝐞𝐧𝐭: Improving Results Through Repeated Attempts<br>𝟏𝟑. 𝐒𝐭𝐨𝐩𝐩𝐢𝐧𝐠 𝐂𝐨𝐧𝐝𝐢𝐭𝐢𝐨𝐧𝐬: Knowing When a Task Is Complete<br>𝟏𝟒. 𝐋𝐨𝐨𝐩 𝐂𝐨𝐧𝐭𝐫𝐨𝐥: Managing Iterations and Execution Limits<br>𝟏𝟓. 𝐒𝐭𝐚𝐭𝐞 𝐓𝐫𝐚𝐜𝐤𝐢𝐧𝐠: Maintaining Progress Across Steps<br>𝟏𝟔. 𝐌𝐞𝐦𝐨𝐫𝐲 𝐈𝐧𝐭𝐞𝐠𝐫𝐚𝐭𝐢𝐨𝐧: Retaining Relevant Context<br>𝟏𝟕. 𝐁𝐫𝐚𝐧𝐜𝐡𝐢𝐧𝐠 𝐑𝐞𝐚𝐬𝐨𝐧𝐢𝐧𝐠: Choosing Between Multiple Paths<br>𝟏𝟖. 𝐌𝐮𝐥𝐭𝐢-𝐀𝐠𝐞𝐧𝐭 𝐑𝐞𝐚𝐬𝐨𝐧𝐢𝐧𝐠: Coordinating Specialized Agents<br>𝟏𝟗. 𝐑𝐞𝐚𝐬𝐨𝐧𝐢𝐧𝐠 𝐆𝐮𝐚𝐫𝐝𝐫𝐚𝐢𝐥𝐬: Preventing Unsafe Actions<br>𝟐𝟎. 𝐄𝐫𝐫𝐨𝐫 𝐑𝐞𝐜𝐨𝐯𝐞𝐫𝐲: Retries, Fallbacks, Exception Handling<br>𝟐𝟏. 𝐑𝐞𝐚𝐬𝐨𝐧𝐢𝐧𝐠 𝐄𝐯𝐚𝐥𝐮𝐚𝐭𝐢𝐨𝐧: Accuracy, Reliability, Task Success<br>𝟐𝟐. 𝐀𝐠𝐞𝐧𝐭 𝐎𝐛𝐬𝐞𝐫𝐯𝐚𝐛𝐢𝐥𝐢𝐭𝐲: Traces, Logs, Loop Metrics<br><br>📘 Grab this Ebook: Building AI Agents from Scratch<br><a href="https://codewithdhanian.gumroad.com/l/jozop" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://codewithdhanian.gumroad.com/l/jozop</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3c689a3ad2c3951ff567.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Rust 版 NVIDIA 驱动解锁 V100 带宽</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jitui98 · 2026-12-01 12:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">以前写个底层显卡驱动，没有大厂几百人团队啃上一年根本别想碰。<br><br>刚看 Hacker News 冲上 700 多赞的开源项目 nvdriver 彻底炸裂，个人开发者靠 AI 辅助编程，纯用 Rust 从零写出了 NVIDIA Linux 内核驱动，不仅完美跑通 CUDA 和 PyTorch，还直接解锁 P2P 限制把老卡 V100 带宽硬生生榨出 26% 提升。<br><br>以前总聊 AI 写写前端页面，现在连老黄最深的护城河都要被一个人配 AI 凿穿了 🔥</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Langfuse 统一 Agent 观测与评测</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Suercha007 · 2026-12-01 17:49</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Langfuse 是我一直在用的AI 工程平台，38k 星，核心就两块，观测和评测！这个项目对agent开发者非常重要！<br><br>1. 观测。原生 OpenTelemetry，不绑框架，接进去就是一棵完整的调用树，每一次 LLM 调用、工具调用、检索、子 agent 交接都单独成节点，延迟、token、成本逐层拆得开。线上哪条链路慢、哪一步最烧钱，一眼能看出来。支持自托管，Postgres 存业务、ClickHouse 存 trace、Redis 做缓存、MinIO 放对象，数据不出自己的机器。<br><br>2. 评测。打分来源有五种，LLM 当裁判、代码评估器直接判、把线上用户点赞点踩的反馈采回来、人对着 trace 打标、通过 API 和 SDK 接自建的流水线。再套上 Datasets 和 Experiments，能把测试集固化成回归集，上线前跑一遍，上线后拉新 trace 再跑。<br><br>哪个 case 分数低，点进去就是那一次调用的完整上下文，Prompt、检索结果、工具返回、花了多少钱全看得到，不用再翻日志对时间戳。<br><br>它跟 DeepEval 不是一类东西。DeepEval 走 pytest 套路，指标写成测试用例，CI 里跑，挂了就拦。Langfuse 是数据驱动，指标没那么细，但观测和评测共用一个底座。<br><br><a href="https://github.com/langfuse/langfuse" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/langfuse/langfuse</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>tailcat 实现免登录 WireGuard 打洞</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @mingzi206 · 2026-12-01 16:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">想象一下：两台完全不在一个局域网的机器，没公网 IP、没装 frp、甚至连账号都不用登、root 权限也不用给，丢一串暗号过去，直接建立 WireGuard 端到端加密直连<br><br>这就是 Tailscale 官方开源的 1.1 万 Star 神器 tailcat——直接把自家最值钱的加密打洞引擎抠出来，做成了一个免登录、免配置的纯用户态单文件<br><br>以前临时连测试机、同事电脑或租来的云端 GPU，要么折腾半天端口转发，要么拉进账号还得改系统路由表。现在一行命令吐暗号，打洞成功跑满 P2P，打不通自动走 DERP 保底：<br><br>· 一行穿透网页：serve 8080 吐暗号，另一边 browse 直接浏览器打开<br>· 不开 22 端口直连 SSH：拉 GitHub 公钥鉴权，VS Code Remote-SSH 也能直接挂<br>· 加密甩大文件：recv 开只写收件箱，还带官方网页版，浏览器就能和终端互传<br>· 阅后即焚零残留：不碰系统 DNS 和路由表，进程一关密钥当场作废<br><br>BSD-3-Clause 全栈开源，全平台通吃，常搞内网穿透和远程开发的兄弟直接马住！<br><br>👉 仓库评论区 👇<br>#开源 #Tailscale #内网穿透 #WireGuard #开发者工具</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8db838bfc1d700e8e27e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Blitz 用 Git 管理多协议接口调试</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @QingQ77 · 2026-12-01 20:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">让开发者和 AI 代理能在本地低内存环境下调试多协议接口，并用 Git 仓库替代付费云端工作区。<br><br><a href="https://github.com/h3ma209/Blitz" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/h3ma209/Blitz</a><br><br>它的 CLI 和 MCP 进程启动不到 20 毫秒、只吃约 10 MB 内存，打开 9 个标签页的桌面 GUI 含系统 WebView 总计约 346 MB。<br><br>接口调试支持 REST、GraphQL、WebSocket、gRPC、SSE、Socket 与 MQTT，集合直接存成标准 JSON 走 Git 同步，密码和 token 留在本地或 macOS Keychain 里不会提交进仓库。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1b0387b13993816b04f3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/72904a71474ef9eeb00d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenGame 从一句话生成可玩网页游戏</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @knowledgefxg · 2026-12-01 20:22</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">一个开源的游戏版 coding agent: OpenGame<br>用一句话描述就能做出可玩网页游戏的开源 Agent 框架，系统里的 AI 会从零搭项目、写代码、装依赖、在浏览器里试跑，并尽量修到真的能玩，而不是只生成看起来对的碎片代码。<br>从 Prompt 到能在浏览器里玩的 Web 游戏，端到端自动化<br><a href="https://github.com/leigest519/OpenGame" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/leigest519/OpenGame</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7d72b67011346b169dc5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>claude-wiki 把文档整理为可溯源知识库</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @AISuperDomain · 2026-12-01 20:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">收藏了几百份资料，问个问题还得让 AI 从头翻？<br><br>claude-wiki 可以调用 Claude Code，把文档整理成带来源的 Markdown 知识库：<br><br>抽取事实、关联实体、保留冲突，查询时还能回看原文<br><br>更值得关注的是维护闭环：<br><br>• 新资料增量构建，中断后可恢复<br>• 从问答记录中发现缺口，回原文核实<br>• 修订进入 Git 分支，由你审核后合并<br><br>每个写入任务都有文件边界，费用有预算和账本。知识库怎么变了、花了多少钱，都有记录可查<br><br>我实际跑了 203 项离线测试，全部通过<br><br>适合长期做研究、维护项目资料的人。文件在本地，模型处理仍需调用 API<br><br><a href="https://github.com/win4r/claude-wiki" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/win4r/claude-wiki</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>gpui-pre 下载量超官方 GPUI</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @huacnlee · 2026-12-01 20:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们现在已被 GPUI 社区广泛采用，gpui-pre 的下载量已经超过了官方 GPUI。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We are now widely adopted by the GPUI community, and gpui-pre has passed the official GPUI in downloads.</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Native Shell <span style="font-size:12px;color:#999999;font-weight:400;">@native_shell</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">gpui-pre 现在在 <a href="https://crates.io" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://crates.io</a> 上的下载量已超过官方 GPUI。<br><br>• 自 9 月 23 日起每天都领先<br>• 上周下载量是 GPUI 的 2.2 倍<br>• 不到 3 个月达到 882K，超过 GPUI 历史总下载量 628K<br><br><a href="https://gpui-kit.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://gpui-kit.com</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">gpui-pre now out-downloads the official GPUI on <a href="https://crates.io." target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://crates.io.</a><br><br>• Ahead every day since Sep 23<br>• 2.2× GPUI's downloads last week<br>• 882K in under 3 months, past GPUI's all-time 628K<br><br><a href="https://gpui-kit.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://gpui-kit.com</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9d7b0ee8bc94489e31b2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Inkworks 用代码生成 3D 原理讲解页</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitHub_Daily · 2026-12-01 20:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">跟 Claude Code 说一句「做一个交互式 3D 页面，讲清楚汽车发动机怎么工作」，它就能画出一张会动的工程图纸。<br><br>Inkworks 是一个开源的 Agent Skill，Claude Code、Codex、Cursor、Gemini CLI 都能装，专门生成这种工程图纸风格的 3D 原理讲解页面。<br><br>白底灰色零件加墨线轮廓，带编号标注，机器跑得慢到能看清每一步，可以暂停、单步走、拖进度条，还能转着视角看。<br><br>GitHub：<a href="https://github.com/Moh4696/inkworks-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Moh4696/inkworks-skill</a><br><br>画面全是代码搭出来的，没有模型文件，也不是生成的视频，所以单步和慢放都能准确停在每一帧上。<br><br>仓库里带了发动机和打气筒两个现成例子，打气筒那个能看到轮胎越打越满，每一下出气都比上一下晚一点。<br><br>水泵、压缩机、锁、变速箱、缝纫机，甚至心跳，只要是循环往复的机械都能做。拿来给学生讲原理，比课本上的静态示意图直观多了。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/eb94a3b0b0dd941924fd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>SuperMimic 改架构实现 7 倍加速</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ZimingLiu11 · 2026-11-27 23:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">宣布 SuperMimic Speedrun 🚀🚀🚀<br><br>我们 @MetaCircle_AI 仅仅通过改变 SuperMimic 的架构就实现了 7 倍加速（从 3 小时缩短到 26.6 分钟）。<br><br>世界模型的“GPT”还没有出现。让我们更快地实现它！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Announcing SuperMimic Speedrun 🚀🚀🚀<br><br>We @MetaCircle_AI achieve 7x speedup (3 hours to 26.6 minutes) by simply changing SuperMimic's architecture. <br><br>The &quot;GPT&quot; for world models isn't there yet. Let's make it happen faster! </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f28ec0c8b9cbff102b3d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Plato's Imprint 零训练迁移模型知识</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @alacheng · 2026-12-01 19:55</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">让两个模型的大脑进行事实交换，而不需要训练的一种新方法探索（另一种蒸馏的探索），这个方法是受最近热点研究Plato's Key的启发。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">nick <span style="font-size:12px;color:#999999;font-weight:400;">@nickvernij</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">📜 介绍 Plato's Imprint。<br><br>我们找到了一种在不同 LLM 家族之间零训练永久迁移知识的方法。<br><br>这种方法将 Mistral-7B 中的 100 条事实写入 Qwen2.5-7B 的权重中，恢复了 Qwen 答错的 39% 的事实，同时保持 95% 的原有知识完整。<br><br>@HazyResearch/@viviencheng__ 的 Plato's Key 一文比人们意识到的更有意思。它可以从根本上改变我们看待 LLM 训练的方式。<br><br>Plato's Key 假设神经网络会趋向于对现实的共享表示。神经科学家也相信这在生物学中会发生。<br><br>我也很喜欢 @nickcammarata 的文章“Neural Networks are Already Clean”，它认为神经元比之前认为的更加单义，而且更大的模型往往具有更多单义核。<br><br>如果我们相信这两者都成立，我们就可以尝试准确地将一部分行为从一个模型的“大脑”迁移到另一个模型。<br><br>基于这个假设，我花了一个周末捣鼓，运行了数百次实验和大量计算时间，我想我找到了一种方法。<br><br><a href="https://divergentlabs.xyz/blog/platos-imprint" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://divergentlabs.xyz/blog/platos-imprint</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">📜 Introducing Plato's Imprint. <br><br>We found a way to permanently transfer knowledge between different LLM families with zero training.<br><br>This method wrote 100 facts from Mistral-7B into Qwen2.5-7B’s weights, recovering 39% of facts Qwen got wrong while keeping 95% of prior knowledge intact.<br><br>The Plato's Key piece by @HazyResearch/@viviencheng__   is more interesting than people realize. It can fundamentally change how we look at training LLMs.<br><br>Plato's Key hypothesizes that neural networks converge toward a shared representation of reality. Something neuroscientists have also believe to happen in Biology.<br><br>I also love @nickcammarata's piece &quot;Neural Networks are Already Clean&quot;, which argues that neurons are more monosemantic than previously though, and that larger models tend to have more monosemantic kernels.<br><br>If we believe both are true, we can try to accurately move a piece of behavior from one model's &quot;brain&quot; to another. <br><br>With this hypothesis, I spent a weekend tinkering, running hundreds of experiments and many hours of compute, and I think I found a way.<br><br><a href="https://divergentlabs.xyz/blog/platos-imprint" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://divergentlabs.xyz/blog/platos-imprint</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8738e51b28f96ceaeafd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AgentCake 区分 AI Agent 与爬虫流量</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @janetyxhu · 2026-11-19 14:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">越来越多的 AI Agent 访问你的网站，从 Grok Bot 到 Muse。有些甚至会购买或下载你的产品。你现在有三种流量。<br><br>1. Bot：搜索和训练爬虫。<br>2. AI Agent：有些进行短暂访问，可能是为竞争对手做调研。另一些则会购买或注册。<br>3. 人类：仍然在这里，尽管我们预计随着 Agent 承担更多任务，他们的流量份额会缩小。<br><br>当前的分析工具难以跨提供商和行为识别 Agent。我构建了 AgentCake 来区分这些访问。它按名称识别超过 140 种 AI Agent 和 450 种 Bot，并使用行为模型来帮助分类会话。开源且可自托管在你自己的电脑或服务器上。<br><br>在 GitHub 上查看：<br><a href="https://github.com/tartini-ai/agent-traffic-analytics" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/tartini-ai/agent-traffic-analytics</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">More and more AI agents visit your website, from Grok Bot to Muse. Some even buy or download your product. You now have three kinds of traffic.<br><br>1. Bots: Search and training crawlers.<br>2. AI agents: Some make short visits, perhaps researching for a competitor. Others buy or sign up.<br>3. Humans: Still here, though we expect their share of traffic to shrink as agents take on more tasks.<br><br>Current analytics struggle to identify agents across providers and behaviors. I built AgentCake to tell these visits apart. It recognizes more than 140 AI agents and 450 bots by name and uses a behavioral model to help classify sessions. Open source and self-hosted on your own computer or server.<br><br>Check it out on GitHub:<br><a href="https://github.com/tartini-ai/agent-traffic-analytics" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/tartini-ai/agent-traffic-analytics</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/93e79a9d08088b7a34c4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/96fa5d766d6ecdbe8176.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AWS EMR 默认用 MariaDB 驱动引问题</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @plantegg · 2026-12-01 19:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">上次用 AWS EMR，里面涉及到要访问MySQL，AWS在他们的云服务里默认用的 mariadb jdbc driver，为什么呢？因为版权的原因不用MySQL 的jdbc driver，导致问题多点。<br><br>但是 mariadb jdbc driver 有啥bug AWS 也不去官方提issue 修，按理这么大的体量很容易踩到各种bug<br><br>比如我使用中踩到的：CONJ-1344 - DatabaseMetaData imported/exported keys ignore lower_case_table_names when using SHOW CREATE TABLE<br><br>跟AWS 吵了一架后我就自己给官方提了issue，现在也在正式版本里修复了<br><br>所以啊，也怪不得各种开源软件都不愿意被云厂商白嫖，是真真正正的那种白嫖，真是行业毒瘤</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/df7958d97f7477baf148.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Code 技能生态涌现多类工具</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitTrend0x · 2026-12-01 19:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Claude Code 技能圈又燃爆了 🔥<br><br>scrolltide 的滚动大片网页工坊、itsthecsguy 的 Ratchet 技能类型检查器、Allencake 的 MIT 量化交易员、jasonc00person 的视频剪辑风格复刻机、Mingo07-dev 的手机清洁技师……全网玩家把 Claude Code 玩成了下一代「电影级网页导演 + 规则执法官 + 量化研究员 + 剪辑风格大师 + 上门手机维修工」:<br><br>1️⃣ scrolltide/ai-studio-skill（<a href="https://github.com/scrolltide/ai-studio-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/scrolltide/ai-studio-skill</a>）<br><br>专做「一滚动就有戏」的网页：先用一句话定下页面的滚动高光，再从 9 个真实上线作品的完整源码里挑最接近的起步，换成你的文案、配色、字体和素材；随后在电脑和手机上按 0%、25%、50%、75%、100% 滚动位置截图自检，修掉报错和横向滚动；也能直接生成带你品牌的完整提示词，丢给 Lovable、Bolt、v0、Cursor。<br>“别再让 AI 给你做 PPT 式网页了”！<br><br>2️⃣ itsthecsguy/ratchet（<a href="https://github.com/itsthecsguy/ratchet" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/itsthecsguy/ratchet</a>）<br><br>给技能做「类型检查」：把 CLAUDE、AGENTS 规则文件和 SKILL 文件里写的护栏变成确定性规则，ratchet lint 几十毫秒查出失效路径、断链、互相矛盾的规定；执行时挂进 Agent 的原生钩子，约 1.8 毫秒就拦下违规命令和受保护的写入，还直接给出正确的修复命令；单个约 5MB 的 Rust 程序，离线运行、零 API 密钥，支持 9 种编程 Agent 和 Git 提交钩子、CI。<br>“写在文档里的规矩，终于有人执法了”！<br><br>3️⃣ Allencake/mit-trader-skill（<a href="https://github.com/Allencake/mit-trader-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Allencake/mit-trader-skill</a>）<br><br>把 MIT 公开课 18.S096 里能落到交易上的量化方法做成技能：/mit-trader research 夜里把策略库挨个回测，样本外、运气检验、交易成本三关全过才放行；/mit-trader today 看今天有没有信号，用 GARCH 定止损、蒙特卡洛加 Kelly 定仓位、VaR 查组合风险，出交易单等你批；看不懂的数字还能让它用大白话讲；默认只记模拟账本，不接真实券商，非 MIT 官方出品。<br>“把 MIT 量化课，变成你的私人研究员”！<br><br>4️⃣ jasonc00person/claude-copy-style（<a href="https://github.com/jasonc00person/claude-copy-style" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/jasonc00person/claude-copy-style</a>）<br><br>贴一个你喜欢的视频链接或文件，Claude 像剪辑师一样逐帧拆解：精确到色值的配色、字体、进出场动效、剪辑节奏、版面布局和招牌动作，写成一页风格卡；再用开源的 HyperFrames 从零做一条最长 20 秒的全新示例视频，内容是你的题材，只学风格不搬素材，所有处理都在本机完成。<br>“喜欢谁的剪辑，就学会谁的剪辑”！<br><br>5️⃣ Mingo07-dev/Clean_your_phone（<a href="https://github.com/Mingo07-dev/Clean_your_phone" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Mingo07-dev/Clean_your_phone</a>）<br><br>你的 AI 手机技师：先问清谁在用这台手机、哪些 App 不能动，强制先备份；再扫描全部安装包，连隐藏的系统服务、设备管理员、无障碍服务、侧载 App 都做安全审计，每个 App 用大白话说明是什么、为什么删或留、有什么风险，你点头才删；不用 root，每一步都能一条命令恢复，iPhone 也有隐私体检模式。<br>“给爸妈的手机，来一次放心大扫除”！</section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
