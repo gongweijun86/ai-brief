@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月2日 11:21">
+<title>AI技术雷达 · 12月2日 11:21 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;CS329Z 讲透 Agent 评测基准设计</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Gemini 4 Argon 优惠结束恢复原价</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Kubernetes 用 PSI 诊断资源争用</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;亚马逊 Ergo 实现全栈自研推理</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>CS329Z 讲透 Agent 评测基准设计</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Tao100086 · 2026-12-02 10:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">斯坦福 CS329Z 第 12 讲《How to Evaluate AI Agents: Benchmark Design》已经更新，做了中英双语字幕，主讲是 SWE-bench 作者 John Yang，80 分钟把 AI Agent 评测和基准测试设计讲得非常透彻。<br><br>几个很有启发的点：<br><br>1. 好 Benchmark 往往在 7 个维度间做权衡：有挑战性、真实自然、有区分度、易于运行、可靠验证、可解释、抗数据污染。<br><br>2. “易于运行”被严重低估——John Yang 自曝 SWE-bench<br>发布前四五个月一直不火，纯粹是因为验证太慢太折腾，大家没法快速迭代。<br><br> 3. 过度刷榜的代价：在单一编程榜单上猛砸SFT/RL，很容易让模型的通用指令遵循和跨领域能力退化。<br><br>4. 顺带把 WebArena、tau-bench、OSWorld、Terminal-<br>Bench、BrowseComp、PaperBench、DeepSWE 等主流 Agent 评测串了一遍。<br><br>做 Agent、Eval 或关注大模型评测演进的非常推荐一看 👇</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Tao Wang <span style="font-size:12px;color:#999999;font-weight:400;">@Tao100086</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">斯坦福CS329Z — Engineering AI Agents（2026 秋季）这门课程现在终于在youtube上线了。<br><br><a href="https://www.youtube.com/watch?v=DGI4vucR71w" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.youtube.com/watch?v=DGI4vucR71w</a><br><br>这是一门全新的斯坦福研究生课程，由 Diyi Yang、Michael Ryan（DSPy 核心贡献者）和 John Yang（SWE-bench 共同创建者）共同授课。⁠<br><br>核心定位是：从单一大模型转向复合 AI 系统（Compound AI Systems） 的工程实践。也就是把 LLM、检索器、工具、优化器、记忆等组件组合起来，构建从简单流水线到自主 Agent 的完整系统。<br><br>课程强调动手工程能力，而不是只讲概念：<br><br>先从零实现核心组件（RAG、工具调用、Agent Loop），再学习框架（如 DSPy）如何抽象这些模式。<br>重点训练：问题拆解、组件选型、数据收集与整理、评测体系搭建、设计权衡、可靠性与安全。<br><br>主要内容覆盖<br>Agent 基础与解剖结构（LLM 核心、推理、记忆、工具、环境）<br>RAG（索引、检索器、Agentic RAG）<br>工具使用与函数调用（包括 MCP）<br>框架与编排（DSPy、LangGraph 等）<br>Agent 设计模式（ReAct、Reflexion、CodeAct 等）<br>记忆架构、多智能体系统<br>优化（提示、权重、系统级）<br>评测（LLM-as-Judge、benchmark 设计、pass@k 等）<br>安全与防护（prompt injection、沙箱、权限模型）<br>专项主题：编程 Agent、主动式 Agent<br><br>还有嘉宾课，包括 Terminal-Bench、SWE-bench 团队，以及与 Andrew Ng 的 fireside chat。<br><br>作业与实践（已公开）<br><br>HW1（Michael Ryan 设计）：从零搭建 Agent Harness（类似迷你版 Claude Code）。要求不用现成框架，只用 chat completion API + 自己写代码。基于真实公司邮件语料做检索、摘要、工具调用、终端、记忆、人工审批等。成本很低（参考实现跑完测试大约不到 1 美元）。⁠<br>仓库：<a href="https://github.com/cs329z/assignment1-harness" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/cs329z/assignment1-harness</a><br><br>HW2（John Yang 设计）：使用 Harbor 框架构建接近 Terminal-Bench 风格的真实 Agent 评测任务。学生要自己设计问题、运行环境和验证器。<br>仓库：<a href="https://github.com/cs329z/assignment2-evals" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/cs329z/assignment2-evals</a><br><br>课程网站：<a href="https://cs329z.stanford.edu/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://cs329z.stanford.edu/</a><br><br>YouTube 播放列表已开始更新（Lecture 1 已上线）：<a href="https://www.youtube.com/watch?v=DGI4vucR71w" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.youtube.com/watch?v=DGI4vucR71w</a><br><br>整体来说，这是目前斯坦福最系统、最偏工程实践的 AI Agent 课程之一，重点在“怎么真正把 Agent 系统做出来并可靠运行”，而不是只调用现成框架。材料正在全面公开，现在是跟着学的好时机。</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Gemini 4 Argon 优惠结束恢复原价</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XiaotiaoWang · 2026-12-02 10:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">12 月 1 日 Google Gemini 4 Argon 首发优惠结束恢复原价：每百万输入 token 从 2 美元涨到 4 美元，输出从 10 美元涨到 20 美元（且输出包含思考 token）。<br><br>这件事给做 AI 产品的开发者提了个很现实的醒：<br><br>1、别拿首发促销价算长期毛利：按优惠价定死包月订阅价，一旦上游恢复原价，重度用户立刻变成倒贴钱的黑洞。<br><br>2、思考 token 才是账单最大变量：默认全开深度思考跑简单分类和格式清洗，涨价后成本会瞬间失控。<br><br>3、尽早在调用层做好模型分级路由和 Prompt Caching，把贵模型锁死在真正需要复杂推理的那一跳。<br><br>算商业账时永远按标准牌价加两倍安全垫，别把厂商补贴当成永久免费午餐。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>技艺宝盒 V2 提供 Unity/UE 本地工具箱</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-02 11:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>【开发者自荐】技艺宝盒 V2 - 免费的 Unity / UE 本地游戏开发工具箱：导入体检、一键修粉与报错排查<br><a href="https://meta.appinn.net/t/topic/97491" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/97491</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>lean-tui 在终端可视化 Lean 4 证明</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @marchliu · 2026-12-02 11:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这个看起来好玩</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Terminal Trove <span style="font-size:12px;color:#999999;font-weight:400;">@terminaltrove</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">lean-tui 是一个 TUI，可在终端中以交互式图形展示 Lean 4 证明和程序。<br><br>你可以看到每一步发生的变化、跟踪分支、发现错误、跳转到代码等等。<br><br>Willem Vanhulle 使用 @ratatui_rs 制作了 lean-tui，它被评为本周终端工具！⭐️ </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">lean-tui is a TUI that shows Lean 4 proofs and programs as interactive graphs in your terminal.<br><br>You can see what changes at each step, follow branches, spot errors, jump to the code and more.<br><br>Willem Vanhulle made lean-tui using @ratatui_rs &amp;amp; is Terminal Tool of the Week! ⭐️ </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/43d8e864d86dbc138d36.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kubernetes 用 PSI 诊断资源争用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kubernetesio · 2026-12-02 11:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">超越 CPU 利用率：使用 PSI 诊断 Kubernetes 资源争用 - <a href="https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/</a> #Kubernetes</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention - <a href="https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/</a> #Kubernetes</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>亚马逊 Ergo 实现全栈自研推理</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-02 10:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">亚马逊这次发的 Ergo，从卡到云几乎一条龙都是自己的。<br><br>预训练在 AWS 自家的 GPU 集群上跑，后训练混用了自研的 Trainium，上线就挂在自家 Bedrock 的 Trainium3 上，每秒能出 400 多个 token。再配一块自研的 SRAM 推理芯片，能到 2200。最后直接塞进自家的编程工具 Kiro，价格压到每百万 token 输入 1 美元、输出 3 美元。<br><br>模型、芯片、云、产品都攥在自己手里，迭代会很快，价格也压得下来。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Xudong Han <span style="font-size:12px;color:#999999;font-weight:400;">@Xudong07452910</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">最近美国的开源模型集中发布了好多啊<br><br>评测榜单上都已经站在开源模型的第一梯队了，之前 Qwen 系列的的甜心小模型也都没了啥优势了。<br><br>卡充足的话，美国的开源模型迭代起来还是很快，但是中国现在会慢一些啊😐，不然也会传出 Kimi 和 GLM 的新模型会推迟发布了。</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Ghidra 扩展用 MCP 驱动 AI 逆向</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2026-12-02 10:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">reverse-engineering-assistant — 一个 Ghidra 扩展，暴露 MCP 服务器，让 AI 模型可以在助手模式或无头模式下反编译、导航、注释和对比二进制文件，用于自动化逆向工程。<a href="https://ktp.sh/EIcsaO5KNr" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/EIcsaO5KNr</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">reverse-engineering-assistant — Ghidra extension exposing an MCP server that lets AI models decompile, navigate, annotate, and diff binaries in assistant or headless mode for automated reverse engineering. <a href="https://ktp.sh/EIcsaO5KNr" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/EIcsaO5KNr</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c470e2acde69bcd7c3d6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>安全检查提示词排查 Agent 历史风险</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @evilcos · 2026-12-02 10:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">分享个我在用的安全检查提示词，把下面提示词贴给你在用的 Agent（无论是 Hermes/Grok Bot/Muse/ChatGPT/Claude Code/DSH 等等），如图是其中一个结果的截图：<br><br>———<br><br>我有个安全担忧：我和你相处了这么久，历史上沉淀了不少独立的sessions，你可以回顾下。我想知道历史上我们是否不小心引入了安全风险？比如恶意提示词、恶意代码在你本地执行了、采集走我们的隐私等等。<br><br>这个安全担忧，你来分析下！给我个最佳解决方案。<br><br>务必：全面覆盖历史沉淀内容、当前运行环境，确保分析目标全面不漏；输出包含技术层细节，条理清晰，逻辑严密，可读性高。<br><br>禁止：敷衍了事；没验证就输出；怀疑；抽象。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4a97aad9dfa296993e99.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
