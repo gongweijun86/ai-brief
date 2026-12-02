@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月2日 14:40">
+<title>AI技术雷达 · 12月2日 14:40 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Grok 云端多编码代理并行协作</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Qwen3-TTS 本地零成本克隆音色</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;AgentScope 2.0 生产级 Agent 框架</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;长周期 Agent 任务调度心跳冲突复盘</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Grok 云端多编码代理并行协作</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @grok · 2026-12-02 03:22</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">构建你的 AI 软件工厂。从一个任务开始。扩展到无需你介入即可运行的编码智能体集群。每个智能体都有自己的云机器，并通过视频、截图和日志展示其工作。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Build your AI software factory. Start with one job. Scale to fleets of coding agents that run without you in the loop. Each agent gets its own cloud machine and shows its work with videos, screenshots, and logs.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen3-TTS 本地零成本克隆音色</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XiaotiaoWang · 2026-12-02 13:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">给视频配音或做语音产品，别再只盯着一家付费 API 烧钱，2026 年底 5 个主流 AI 语音与克隆方案直接按需选：<br><br>1、ElevenLabs：音质、呼吸感和情绪起伏依然是行业天花板，做高水准英文商业配音和有声书首选，缺点是跑量大时贵。<br><br>2、Fish Audio：中英文情绪控制极稳，10 秒干音就能克隆出自然音色，API 价格比 ElevenLabs 友好得多，性价比极高。<br><br>3、MiniMax：多语种对话自然度和高并发吞吐表现很硬，适合出海应用和实时语音客服大规模调用。<br><br>4、Qwen3-TTS：Apache 2.0 开源免费，3 秒克隆音色还能用自然语言指定语气，本地有一张 8G 显存卡就能零成本自建。<br><br>5、CosyVoice：阿里系开源权重，跨语种克隆保真度很强，适合需要同一个音色说多国语言的定制折腾。<br><br>追求省心和高性价比看 Fish Audio 与 MiniMax，想把配音账单彻底打到零直接本地跑 Qwen3-TTS。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AgentScope 2.0 生产级 Agent 框架</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitTrend0x · 2026-12-02 08:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今天 GitHub 被「硬核学习党」攻占了！<br><br>5 个星标暴增最狠的项目，专业拆解下！<br><br>1. codecrafters-io/build-your-own-x<br><br>程序员的「造轮子」百科全书，Git、Docker、数据库、操作系统、区块链……从零亲手重写一遍。<br><br>🔗 直达：<a href="https://github.com/codecrafters-io/build-your-own-x" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/codecrafters-io/build-your-own-x</a><br><br>AI 帮你写代码的时代，真正值钱的是懂底层的人。56 万星的老神仙今天又狂揽 237 星，越卷越香！<br><br>🟢<br><br>2. localsend/localsend<br><br>开源版 AirDrop，局域网里手机、电脑跨平台互传文件，不用登录、不走云端。<br><br>🔗 直达：<a href="https://github.com/localsend/localsend" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/localsend/localsend</a><br><br>安卓传 Mac、Windows 传 iPhone 再也不用发微信给自己了。今天 +178 星，打工人刚需神器！<br><br>🟢🟢<br><br>3. Imbad0202/academic-research-skills<br><br>Claude Code 学术科研技能全家桶，选题、文献综述、写作、审稿、修改一条龙，每一步都等你拍板。<br><br>🔗 直达：<a href="https://github.com/Imbad0202/academic-research-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Imbad0202/academic-research-skills</a><br><br>不是帮你「洗 AI 味」，而是自带引用核查，专治 AI 瞎编参考文献。今天 +139 星，研究生连夜收藏！<br><br>🟢🟢🟢<br><br>4. DigitalPlatDev/FreeDomain<br><br>免费域名注册 + DNS 实战教程，自带 .dpdns.org、.us.kg 等后缀，接上自己的 DNS 就能上线。<br><br>🔗 直达：<a href="https://github.com/DigitalPlatDev/FreeDomain" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/DigitalPlatDev/FreeDomain</a><br><br>Vibe coding 做完小项目，终于不用为一个域名掏钱了。今天 +134 星，独立开发者狂喜！<br><br>🟢🟢🟢🟢<br><br>5. agentscope-ai/agentscope<br><br>阿里系 AgentScope 2.0 生产级 Agent 框架，多 Agent 团队协作、SOP 流程、实时语音对话全都有。<br><br>🔗 直达：<a href="https://github.com/agentscope-ai/agentscope" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/agentscope-ai/agentscope</a><br><br>不用死板提示词绑住模型，而是放手让它推理和调工具。今天 +75 星，Agent 工程化稳稳上分！<br><br>🟢🟢🟢🟢🟢<br><br>⚠️⚠️<br>总结：<br>AI 越强，底层功夫越值钱。会造轮子、会搭 Agent、会自己上线的人，才是下一波红利的真正赢家。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>构建在全新虚拟机运行并随建随清</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @codemagicio · 2026-11-18 23:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">构建在全新的虚拟机上运行，每次构建后都会被清除，因此不会有任何代码或密钥延续到下一次构建。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Builds run on fresh virtual machines that get wiped after every build, so no code or secrets carry over to the next one.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>长周期 Agent 任务调度心跳冲突复盘</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-02 12:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">周二中午复盘完一起特别隐蔽的线上资源耗尽故障，集群里几十个计算节点的 CPU 莫名其妙每隔十五分钟集体飙满一次，排查了半天发现根本不是外部流量突发，而是调度系统自己把自己打挂了。<br><br>组里新上了一批自动巡检智能体，每次执行耗时大约十八分钟，但底层任务调度器的心跳超时阈值还沿用着老业务的十分钟默认配置。结果任务跑到第十分钟还没结束，调度器就判定节点失联，自动在另一台机器上重新拉起一个一模一样的实例，新老实例同时扫全表、同时调大模型接口，直接把队列滚成了雪球。<br><br>拿传统微服务毫秒级接口的超时和重试策略去套分钟级的 AI 长任务，不出事只是运气好。<br><br>你们现在跑分钟级甚至小时级的长周期 Agent 任务时，调度层的心跳续约和防重入锁是怎么设计的？</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kling AI 接入杜比视界视频生成</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Kling_ai · 2026-12-02 00:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">视觉质量的新维度。✨<br><br>Kling AI 正与 Dolby 合作，将 Dolby Vision 引入 AI 视频创作。<br><br>更亮的高光。更深的黑色。更丰富的色彩。更生动的细节。<br><br>看看 Dolby Vision 为你的创作带来什么。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A new dimension of visual quality. ✨<br><br>Kling AI is partnering with Dolby to bring Dolby Vision to AI video creation.<br><br>Brighter highlights. Deeper blacks. Richer colors. More vivid details.<br><br>See what Dolby Vision brings to your creations. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9021d769403cc2b19691.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
