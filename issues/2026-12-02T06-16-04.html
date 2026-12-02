@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月2日 14:16">
+<title>AI技术雷达 · 12月2日 14:16 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;DuckLocal 本地 SQL 分析工作台支持 Agent</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;ReAPO 用 ReAct Agent 简化提示词优化</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Nasdaq Range Forecaster 预测日内价格区间</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DuckLocal 本地 SQL 分析工作台支持 Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @JetSquirrel2048 · 2026-12-01 20:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">DuckLocal 是基于 GPUI 和 DuckDB 构建的本地数据分析工作台。 把 CSV、Parquet 或 JSON 文件拖进窗口，就能在本机写 SQL、查数据、做图表。<br><br>- CLI 和官方 Skill：可以让 Claude Code 或 Codex 通过 CLI 查数据、做仪表盘，再到 DuckLocal 窗口里看结果。<br>- DuckDB 扩展：在侧栏就能安装、加载和更新扩展。<br>- 交互式 Dashboard：一个 .dash 文本文件就能定义整页仪表盘，也能放进 Git。交互式图，可以通过点击筛选；也可以在图上留评论给 Agent 修改。<br><br>免费开源，支持 macOS、Windows 和 Linux。<br><a href="http://ducklocal.app" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://ducklocal.app</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/cd7fbd8a7f11cc1838b1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ReAPO 用 ReAct Agent 简化提示词优化</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-02 12:15</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Prompt 优化这件事，可能被我们做得有点复杂了。<br><br>NeurIPS 2026 的一篇论文，用一个普通的 ReAct Agent，就做出了接近甚至超过复杂 Prompt 进化算法的效果。<br><br>研究团队提出了 ReAPO，让 Agent 查看执行轨迹、分析失败案例、修改 Prompt，再重新评测。每轮保留表现更好的版本，整个过程无需复杂的进化搜索和候选池管理。<br><br>在 6 个公开 Benchmark 上，ReAPO 与 GEPA 表现相当或更好，但评测 Rollout 减少了约 2.5–7.8 倍，API 成本也更低。<br><br>还有个发现值得注意：在公开 Benchmark 上，即使移除详细的执行反馈，强模型仍能有效优化 Prompt；但在一些真实企业任务中，缺少这些反馈会导致明显的性能下降。<br><br>所以 Prompt 优化真正值得投入的地方，可能是高质量的评测、错误归因和反馈机制。 搜索算法可以很简单，前提是 Agent 能够准确理解每次失败，并从中找到可复用的改进方向。<br><br>📎 arXiv: <a href="https://arxiv.org/abs/2611.36061" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.36061</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1d9a4f1d6d3916eae482.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Nasdaq Range Forecaster 预测日内价格区间</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_zheergen · 2026-12-02 13:52</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">卧槽！TradingView 居然有指标能提前预测当天最高价和最低价的潜在区间！<br><br>近 10 年、2513 个交易日的样本外测试，高低点预测区间覆盖率均达到约 80%！<br><br>Nasdaq Range Forecaster，一套基于 Pine Script v5 的日内价格区间预测工具。<br><br>它不是通过均线猜涨跌，而是利用历史波动率和统计模型，计算当天价格可能走多远。<br><br>核心亮点：<br><br>1️⃣ 高低点预测：根据历史波动率和价格振幅，计算当天潜在高低点区间。<br><br>2️⃣ 概率模型：绘制 P10、P50、P90 分位数，展示不同概率下的价格位置。<br><br>3️⃣ 自适应波动：根据近期预测误差动态调整区间宽度。<br><br>4️⃣ 滚动验证：采用 Walk-Forward 测试，每月重新拟合模型，避免未来数据泄漏。<br><br>5️⃣ 多市场支持：覆盖纳斯达克综合指数、NQ 纳指期货和 ES 标普期货。<br><br>6️⃣ 实时校准面板：直接在 K 线上统计历史预测区间覆盖率。<br><br>比较厉害的是，在作者公布的近 10 年历史测试中，相比前一日振幅预测方法：<br><br>• 最高价平均预测误差降低 31%<br>• 最低价平均预测误差降低 28%<br><br>作者还公开了超过 24 年的纳斯达克历史数据、数学模型和验证代码。<br><br>甚至提供独立的网页分析面板，不需要 TradingView 订阅，也不需要 API Key。<br><br>我比较喜欢这种量化思路，不是猜今天涨还是跌，而是研究价格可能走多远，为日内交易和止盈止损提供参考。<br><br>做 TradingView、美股指数期货、日内交易或统计量化研究的，这套源码值得收藏！<br><br>GitHub：<br><a href="https://github.com/william05c/NQ-EQ-indicator" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/william05c/NQ-EQ-indicator</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/21119598e7450d6b2b32.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">爱吃折耳根的Ace <span style="font-size:12px;color:#999999;font-weight:400;">@_zheergen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">有意思！同样是买股票、债券、黄金和比特币，换一种资金分配方式，居然能在提高收益的同时，把最大回撤从 38% 降到 24%！<br><br>这套发表在专业金融期刊上的资产配置研究方法，作者直接把 Python 源码公开了！<br><br>OptimalPortfolios，由量化研究员 Artur Sepp 开发的一套投资组合优化与回测框架。<br><br>核心亮点：<br><br>1️⃣ 组合优化：支持最大夏普比率、最小方差、最大分散化和均值方差优化。<br><br>2️⃣ 风险平价：支持 HRP，根据不同资产的风险贡献分配资金。<br><br>3️⃣ 多因子研究：内置动量、低 Beta、残差动量和 Carry 等 Alpha 信号。<br><br>4️⃣ 动态资产配置：支持战略资产配置（SAA）和战术资产配置（TAA）。<br><br>5️⃣ 滚动回测：考虑仓位漂移、交易成本、调仓频率和换手率限制。<br><br>6️⃣ 风险分析：支持波动率、跟踪误差、因子风险归因和有效前沿可视化。<br><br>比较厉害的是，项目实现了《Journal of Portfolio Management》发表的资产配置研究方法，还公开了对应的论文和复现代码。<br><br>在作者公布的约 20 年历史回测中：<br><br>• 年化收益：6.7% → 8.3%<br>• 最大回撤：38% → 24%<br><br>我比较喜欢这种研究思路，不只是研究买什么资产，还研究每种资产应该买多少，以及如何动态调整仓位。<br><br>作者还公开了相关学术论文和复现代码，可以自己验证这些资产配置模型。<br><br>做股票量化、ETF 资产配置、Crypto 投资组合或量化风控研究的，这套源码值得收藏！<br><br>GitHub：<br><a href="https://github.com/ArturSepp/OptimalPortfolios" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/ArturSepp/OptimalPortfolios</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b26f4ae82a9c3ea57f54.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Antigravity 三级审核拦截率为零</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @9hills · 2026-12-02 13:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">众所周知，agy所有的工具调用都有三级审核：<br>1. 本地审核<br>2. gemini-flash-lite 审核<br>3. geimin-4-hydrogen-sonar 审核<br><br>每一级审核不过就逐级上报，第三级会把会话上下文完整传给模型（没有Cache，同时占 Quota）。<br><br>实际上这套机制毫无卵用，正常使用的情况下，分析发现完整的三级审核最终拦截率为0，但是token实实在在消耗了。<br><br>感觉token消耗快的，可以让agy帮你分析审核命中情况和token消耗。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>中国发布核电三维设计软件龙辰</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @PDChina · 2026-12-02 13:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">据中国核工业集团有限公司消息，周日，中国发布了首款自主研发、自主可控的核电行业三维动力电厂设计软件，标志着在实现核电厂设计核心关键工具国产化方面迈出了重要一步。<br><br>该公司表示，这款名为“和枢龙辰”的新软件可生成覆盖核电厂全生命周期的三维模型和设计数据，使中国在核领域的自主能力从重大装备和控制系统进一步拓展到设计流程本身。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">China on Sunday unveiled its first domestically developed, independently controlled 3D power plant design software for the nuclear power industry, marking a major step toward localizing a critical tool at the heart of nuclear power plant design, according to the China National Nuclear Corporation.   <br><br>The new software, named Heshu Longchen, generates 3D models and design data that cover the entire life cycle of a nuclear power plant, expanding the country's self-reliance in the nuclear sector from major equipment and control systems to the design process itself, the company said.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4dc51bb9d1647670e7d3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ee3c36ec875814c05759.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
