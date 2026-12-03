@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月3日 20:17">
+<title>AI技术雷达 · 12月3日 20:17 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Analog Discovery Skills 让 AI 控制真实测量仪器</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;14 岁开发者用单张 3060 Ti 训练 3.26 亿参数模型</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;132MB 循环适配器提升 DeepSeek 本地推理</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Analog Discovery Skills 让 AI 控制真实测量仪器</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @CommunismHaruh1 · 2026-12-03 20:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">越来越离谱了！现在连实验室里的示波器和逻辑分析仪都能交给AI控制了！<br><br>这次可不是在软件里进行电路仿真，而是通过Python直接控制真实的电子测量硬件。<br><br>刚在GitHub上挖到一个宝藏项目Analog Discovery Skills，目前居然还是0颗Star。<br><br>给AI Agent装上这套Skill，就能通过Digilent的WaveForms SDK辅助完成：<br><br>· 示波器波形采集<br>· 任意波形信号生成<br>· 频谱分析与频率响应测量<br>· 电路阻抗分析<br>· 逻辑分析仪信号采集<br>· UART、SPI、I²C、CAN通信分析<br>· 可编程电源控制<br>· 实验数据保存与绘图<br><br>真正让我感兴趣的是，如果再结合之前分享的PCB设计、单片机开发和电路仿真Skill，理论上就能尝试打通从电路设计、程序编写到实物测试的完整工作流。<br><br>以前AI只能帮你分析电路图，现在它甚至可以通过测量仪器获取真实电路的运行数据。<br><br>当然，涉及实际电压输出和硬件接线的操作，必须经过人工确认。<br><br>感觉电子工程和自动化专业的朋友真的有必要好好研究一下Agent Skill了。<br><br>项目已开源，安装方式很简单<br>👇</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c317f2a8c230a9c92266.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/6d2d8b16eacf8d154b5f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/a27bfbbdbb3ae4330da0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>14 岁开发者用单张 3060 Ti 训练 3.26 亿参数模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xqliu · 2026-12-03 09:15</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">塞尔维亚一个 14 岁的孩子，用一张只有 8G 显存的 RTX 3060 Ti，从零训了一个 3.26 亿参数的语言模型，喂了 64 亿个 token。从拉数据、预训练、指令微调，到最后在终端里聊天的界面，整套流程他全放到了 GitHub 上，在 Hacker News 上被顶到 188 票。手上只有一张游戏卡、又一直想弄明白大模型到底是怎么一步步训出来的，说实话照着这个仓库读，比啃论文直观多了。<br><br>我觉得最值得看的是他记的那份 bug 清单。作者说，在这么紧的硬件上自己从头搭训练流程，PyTorch 里的各种边角情况基本都会撞上一遍。他把这一路遇到的 9 个大 bug 整理进了架构说明文档，估计想自己动手训小模型的人能少走不少弯路吧。<br><br>不想自己训也没关系，作者把微调好的权重放在了 Hugging Face 上，下载下来就能直接在终端里跟它聊。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/560bf81127432506c1d6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>132MB 循环适配器提升 DeepSeek 本地推理</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @realfxw · 2026-12-03 00:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🔥炸裂，本地 Mac 跑满血级 DeepSeek 的门槛被彻底击穿了<br><br>开发者 Jason Titus 刚刚开源了一个神仙方案：借鉴 Inkling 的循环深度思路，只用 132 MB 的循环适配器，就把 552B 参数的 DeepSeek-V4.1-Flash 变得又快又聪明。<br><br>不用微调基座权重、不用重新下载几十 G 模型、不用烧钱租算力集群！<br><br>它的核心玩法非常巧妙，直接把模型中间的 8 层网络多循环推理一遍，而且每次循环都会动态匹配最合适的 MoE 专家。<br><br>实测数据直接起飞：LiveCodeBench 编程成绩暴涨 9.1%，其中地狱级难题的准确率更是狂飙 23.1%，甚至直接反超了无循环的云端全精度版本。<br><br>很多人以为多跑一遍循环会拖慢速度，结果刚好相反。<br><br>虽然单 token 计算开销增加了 24%，但模型废话大幅减少，think 思考长度直接砍掉 27%（从 17.0k 降到 12.4k），算下来每道题的总回答速度反而快了 9%！<br><br>更绝的是，它直接救活了本地极限量化模型！<br><br>以前在 MacBook Pro 上把 DeepSeek 压到 1.75-bit，遇到长数学证明就会在 32k 上限里无限死循环，4 道题只能做出 1 道。<br><br>挂上这个 132 MB 适配器后，4 道题直接 100% 全部通关，消耗的 token 甚至比云端全精度版还要少。<br><br>最狠的是训练成本，552B 原生参数 100% 冻结不动，靠缓存第 20 层状态加 4-bit MLX 流式训练，单张 96GB 显卡跑 300 步就搞定了，总花费不到 50 美元。<br><br>现在只要你有一台 64GB 内存（48GB 也能冲）的 Apple Silicon Mac，复用本地现有权重，0 GB 额外下载，一行命令就能直接开跑，同时还开源了支持 CUDA 和 DGX Spark 的 vLLM 插件。<br><br>Mac 一键脚本与评测：<a href="https://github.com/jasontitus/dsv41-loop-eval" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/jasontitus/dsv41-loop-eval</a><br>MLX 训练器源码：<a href="https://github.com/jasontitus/mlx-stq-trainer" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/jasontitus/mlx-stq-trainer</a><br>技术原理拆解：<a href="https://blog.tiltastech.com/projects/looped-deepseek-v41-recurrent-depth/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.tiltastech.com/projects/looped-deepseek-v41-recurrent-depth/</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/82327b88032f19c8b1ab.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agentic AI 全生命周期工程实践清单</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @UPing123zzz · 2026-12-03 10:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">很多人认为，AI Agent 开发就是 LLM + Tools + Memory，再套一个 LangChain 或 LangGraph 框架。<br><br>但真正的 Agent 工程，远比这些复杂。<br><br>这张 Agentic AI Cheatsheet 值得收藏，因为它覆盖了从需求定义、架构设计、开发测试，到部署、监控、优化和规模化的完整生命周期。<br><br>我认为，可以将这套知识体系归纳为五个核心层次。<br><br>01｜目标与业务设计<br><br>在开发 Agent 之前，首先要明确业务目标、应用场景、执行边界和验收标准。<br><br>不是所有业务都需要 Agent。<br><br>如果一个任务可以通过确定性的代码或 Workflow 稳定完成，就没有必要引入额外的模型推理和自主决策。<br><br>技术选型应该服务于业务需求，而不是服务于技术热点。<br><br>02｜Agent 核心架构<br><br>一个相对完整的 Agent 系统，通常包含：<br><br>• LLM：理解、推理与决策。<br>• Tools / MCP：连接外部数据与执行能力。<br>• Memory：管理上下文与历史经验。<br>• Skills：封装可复用的专业知识与执行方法。<br>• Planning：任务分解与路径规划。<br>• State：管理任务进度与执行状态。<br>• Feedback Loop：根据执行结果动态调整策略。<br><br>这些组件共同构成感知、推理、规划、执行、反馈的闭环。<br><br>03｜开发与可靠性工程<br><br>真正的难点不是让 Agent 成功执行一次，而是如何处理各种不成功的情况。<br><br>工具调用失败怎么办？模型输出不符合 Schema 怎么办？任务执行到一半如何恢复？重复执行是否会产生业务副作用？<br><br>这些问题涉及异常处理、幂等性、状态持久化、超时控制、权限管理和人工审批机制。<br><br>一个能够自主执行任务，却无法控制错误和风险的 Agent，并不适合直接接入企业核心业务。<br><br>04｜部署与评测体系<br><br>Agent 上线只是开始。<br><br>你需要持续追踪任务成功率、工具调用准确率、幻觉率、响应延迟、单任务成本、用户满意度和异常率。<br><br>尤其是评测体系。<br><br>如果没有统一的测试数据集、评价标准和回归测试机制，你甚至无法判断更换模型、修改 Prompt 或调整工具之后，系统究竟变好了还是变差了。<br><br>没有评测的优化，本质上是在凭感觉做实验。<br><br>05｜持续优化与规模化<br><br>随着业务复杂度和用户规模增加，还需要考虑模型路由、上下文压缩、缓存、并发控制、资源调度、多 Agent 协作以及安全治理。<br><br>但规模化不意味着无限增加 Agent 的数量。<br><br>很多时候，减少不必要的模型调用、缩短执行链路、明确组件职责，比引入更复杂的多 Agent 架构更有价值。<br><br>这也是我在做企业 AI 应用和学习 FDE 的过程中，越来越深刻的一个认知：<br><br>Agent Engineering 本质上是一门融合了大模型、软件工程、系统设计、业务理解与交付管理的综合性工程学科。<br><br>模型只是其中一个组件，框架也只是实现手段。<br><br>真正值得积累的，是如何将不确定性的智能能力，转化为可控制、可评测、可维护、可规模化的业务执行能力。<br><br>Demo 验证可能性，Engineering 建立可靠性，Production 验证商业价值。<br><br>这才是一个 AI Agent 从技术实验走向真实商业应用的完整路径。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Adarsh Chetan <span style="font-size:12px;color:#999999;font-weight:400;">@AdarshChetan</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AI agents 正在改变软件的工作方式。<br><br>这是从 LLMs → Tools → Memory → Reasoning → Autonomous Agents 的完整路线图。<br><br>🧠 1. 什么是 Agentic AI？<br>→ 目标导向、自主、上下文感知、自适应、采取行动的系统。<br><br>🎯 2. 使用场景 → 内容创作、客户支持、数据分析、销售、营销、DevOps、研究、金融及更多。<br><br>🧩 3. 核心组件 → LLM、记忆、工具/行动、规划、推理、自主性、反馈循环、环境与可观测性。<br><br>4. 工具与框架<br>→ LLM 提供商、agent 框架、向量数据库、记忆存储、工具集成、监控与测试工具。<br><br>5. 设计 Agent<br>→ 定义目标 → 角色 → 约束 → 工具 → 工作流 → 记忆 → 触发器 → 提示词。<br><br>6. 构建与测试 → 搭建环境、连接 LLM、添加工具与记忆、测试工作流、调试并验证输出。<br><br>7. 部署 → 选择平台 → 容器化 → 部署 API → 配置认证、数据集成、设置和 webhooks。<br><br>8. 监控 → 跟踪日志、性能、使用量、错误、反馈、健康检查、告警和报告。<br><br>9. 优化 → 调整提示词、改进记忆、优化工具、降低延迟/成本、A/B 测试并持续学习。<br><br>10. 扩展 → 多 agent 系统、agent 集群、分布式记忆、扩展存储、安全、治理与合规。<br><br>最重要的概念：<br>🔄 Agent 循环：感知 → 推理 → 规划 → 行动<br><br>🧠 关键能力：记忆与回忆 • 工具使用 • 推理与规划 • 决策 • 学习与适应 • 协作<br><br>Agent 架构：用户 ↔ Agent ↔ 工具，由记忆 + 环境为 agent 提供支持。<br><br>评估指标：任务成功率 • 准确率 • 响应时间 • 每任务成本 • 用户满意度 • 幻觉率 • 错误率<br><br>💡 常见使用场景：AI 研究助手 • 销售外联 • 代码审查 • 支持工单 • 会议摘要 • 内容再利用 • 数据洞察<br><br>⚠️ 常见错误：<br>目标不清晰 • 提示词不佳 • 工具过多 • 无错误处理 • 忽视测试 • 无监控 •<br><br>过度复杂化<br>✅ 最佳实践：从小处着手 → 定义清晰目标 → 使用合适的工具 → 严格验证 → 持续监控 → 优化 → 保持人类参与。<br><br>🔥 进阶路径：学习基础 → 构建 Agent → 部署与监控 → 优化 → 扩展与自动化<br><br>❤️ 请在 LinkedIn 和 X 上关注 @AdarshChetan 获取更多精彩内容！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">AI agents are changing how software works. <br><br>Here’s the complete roadmap from LLMs → Tools → Memory → Reasoning → Autonomous Agents.<br><br>🧠 1. What is Agentic AI?<br> → Goal-oriented, autonomous, context-aware, adaptive, action-taking systems.<br><br>🎯 2. Use Cases → Content creation, customer support, data analysis, sales, marketing, DevOps, research, finance &amp; more.<br><br>🧩 3. Core Components → LLM, memory, tools/actions, planning, reasoning, autonomy, feedback loops, environment &amp; observability.<br><br>4. Tools &amp; Frameworks<br> → LLM providers, agent frameworks, vector databases, memory stores, tool integrations, monitoring &amp; testing tools.<br><br>5. Design the Agent<br> → Define objective → role → constraints → tools → workflow → memory → triggers → prompts.<br><br>6. Build &amp; Test → Set up environment, connect the LLM, add tools &amp; memory, test workflows, debug and validate outputs.<br><br>7. Deploy → Choose a platform → containerize → deploy APIs → configure authentication, data integration, settings and webhooks.<br><br>8. Monitor → Track logs, performance, usage, errors, feedback, health checks, alerts and reporting.<br><br>9. Optimize → Tune prompts, improve memory, refine tools, reduce latency/cost, A/B test and continuously learn.<br><br>10. Scale → Multi-agent systems, agent swarms, distributed memory, scaling storage, security, governance and compliance.<br><br>The most important concepts:<br>🔄 Agent Loop: Perceive → Reason → Plan → Act<br><br>🧠 Key capabilities: Memory &amp; recall • Tool use • Reasoning &amp; planning • Decision-making • Learning &amp; adapting • Collaboration<br><br>Agent Architecture: User ↔ Agent ↔ Tools with Memory + Environment supporting the agent.<br><br>Evaluation Metrics: Task success rate • Accuracy • Response time • Cost per task • User satisfaction • Hallucination rate • Error rate<br><br>💡 Common use cases: AI research assistant • Sales outreach • Code review • Support tickets • Meeting summaries • Content repurposing • Data insights<br><br>⚠️ Common mistakes:<br> Unclear goals • Poor prompts • Too many tools • No error handling • Ignoring testing • No monitoring • <br><br>Overcomplicating<br>✅ Best practices: Start small → define clear goals → use the right tools → validate rigorously → monitor continuously → optimize → keep humans in the loop.<br><br>🔥 Level-up path: Learn Basics → Build Agents → Deploy &amp; Monitor → Optimize → Scale &amp; Automate<br><br>❤️ Do follow @AdarshChetan on LinkedIn &amp; X for more such amazing stuff!</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e5769fe955f4ccb367d9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Atlas 提供可编程 3D 工作流画布与自定义节点</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Atlas3DAI · 2026-08-22 01:52</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">地形高度场、服装管线、场景构建器、retopo 节点。团队在 Atlas 上内部构建它们。<br><br>工作流画布、自定义节点和 API 让 Atlas 成为你的 TD 所构建的底层。<br><br>今天就试试</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Terrain heightfields, garment pipelines, scene builders, retopo nodes. Teams build them in-house, on Atlas.<br><br>The workflow canvas, custom nodes and the API make Atlas the layer your TDs build on. <br><br>Try it today</p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
