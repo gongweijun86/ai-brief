@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月3日 14:20">
+<title>AI技术雷达 · 12月3日 14:20 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Freehand 用极简 Harness 降低 Agent 成本</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;动态变量前置导致 Prompt 缓存命中率骤降</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;HAPI 工头模式让 Claude Code 调度多 Agent</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Gemini 4 Neon 多模型循环自动修复代码</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Freehand 用极简 Harness 降低 Agent 成本</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @meow2149 · 2026-12-03 01:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">微软研究院昨天开源了 Freehand，一个比 Pi 更极简的 Agent Harness，对 Agent 开发感兴趣的朋友可以研究一下<br><br>它只给模型提供约 200 个英文单词的运行环境描述、一个 Bash 工具，以及每轮的资源消耗反馈。不预设任务执行策略，不提供固定的 read、edit、write 工具，就连上下文管理和命令超时时间也由模型自行决定<br><br>官方测试显示，使用前沿模型时，Freehand 相比各模型的第一方 Harness，平均得分提高了 5.1 个百分点，成本降低了 49%<br><br>目前 Freehand 提供了 CLI、Web 和桌面端，支持 ChatGPT Plus 和 Pro 订阅登录，不过尚未内置沙箱和操作审批机制<br><br>很喜欢官方最后给出的这句结论：<br><br>As models grow stronger, the best harness is the one that decides the least.<br><br>随着模型能力不断增强，最好的 Harness 是替模型做最少决定的那个</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6ab27b52b931721e15d8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/74b01c701571cf92c647.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>动态变量前置导致 Prompt 缓存命中率骤降</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-03 13:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">周四早上复盘一个企业级知识助手项目的架构优化，表面上看团队把系统提示词、工具定义和静态知识库全塞进了大模型的 Prompt Cache（提示词缓存）里，账单理论能省七成。<br><br>结果上线跑了一周，财务对账时发现缓存命中率还不到 15%，推理账单几乎没降。顺着请求报文结构往下一扒才看明白：开发同学习惯性把每次对话的动态时间戳、随机请求流水号以及用户实时状态字段拼在了 System Prompt 的最开头，导致每一次请求的前缀哈希值全变，后面的静态长上下文缓存全部失效重算。<br><br>大模型推理优化里，把动态变量塞进静态前缀前面，等于亲手把昂贵的 KV Cache 缓存机制废了一半。<br><br>你们在生产环境优化长上下文推理成本时，Prompt 报文结构是怎么做动静分离的？</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>HAPI 工头模式让 Claude Code 调度多 Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @weishu1024 · 2026-12-03 10:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近给我的开源项目 HAPI 加上了「工头模式」的 harness，终于把自己从几十上百个并发 session 里解放出来了。<br><br>先说下 HAPI 的核心设计哲学：它是一个远程控制 Agent 的开源应用，首要目标是「直接包装官方的 Codex / Claude Code 等 CLI」，而不是自己调 API 或套一层 ACP。<br><br>原因很简单：官方客户端 + 一方模型在训练阶段就是深度耦合的，官方团队也砸了大量精力迭代原生能力（比如 Codex 的 Computer Use），自己从头造轮子很难比原生更强。<br><br>在此之上，HAPI 补齐了跨机器、跨 session 的协作机制：<br><br>- ping-peer：跨 session 互相发消息<br>- spawn-peer：跨机器直接拉起官方的 Codex / Claude Code CLI 干活<br><br>这次我又往上加了 leader skill（工头模式）：<br><br>任何一个普通的 Claude Code session，只要触发 leader skill，就会进入工头状态——拆解任务、分派工作、汇总汇报，把活派给底下的 Codex / Gemini / Cursor 等其他官方客户端。<br><br>实战跑下来，有 3 条设计非常关键：<br><br>1. 工头 Agent 必须是 Claude Code，目前其他模型/客户端还无法胜任；<br>2. 不能无限套娃，层级最多两层；<br>3. 限制“黑工”之间互相沟通，它们只能单线与各自的 Leader 交流，让 Leader 统一协调，否则很快就会彻底乱套。<br><br>除了彻底释放人的注意力带宽，这套模式还有几个实打实的好处：<br><br>- 解决了 Fable 死贵死贵、Astra 模型又过度内耗的问题<br>- 随时随地远程访问调度<br>- 全程走官方客户端，完全不用担心封号<br><br>开源地址在下面：</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">weishu <span style="font-size:12px;color:#999999;font-weight:400;">@weishu1024</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">我最近在实践一种新的 Agent 交互方式，vibe coding 效率直接成倍提升：「工头模式」。<br><br>以前我同时开 20 个 sessions，跟个保姆一样挨个对问题、盯进度，脑子都要干烧了，真觉得自己才是那个赛博牛马。<br><br>然后我想起了以前在厂里打黑工的时候：每次有新需求，老板就拉个群，扔下两句大方向，然后直接跑去洗脚游泳——他根本不会跟我们这些小喽啰挨个对细节。<br><br>现在我也学精了：<br><br>拉起一个 Agent 工头，我只跟它一个人交代需求，让它跟我汇报<br><br>拆解任务、分配上下文、验收代码，全让工头去调度底下的“黑工”干<br><br>我只管最后看成品，真·甩手掌柜<br><br>现在唯一的瓶颈变成了 bun 运行时的内存占用。<br><br>决定了，准备用 Rust 重写！🦀</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Gemini 4 Neon 多模型循环自动修复代码</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HeLi8866 · 2026-12-03 14:07</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">沃德发！AI 编程已经进化到可以自己写代码、自动修复 Bug 了！？！🤯🤯<br><br>谷歌刚刚开源了它们的循环系统，Gemini 4 Neon 现在能通过多模型协作，组建一支自动化 AI 开发团队。<br><br>4 个模型各司其职⬇️：<br><br>&gt; 任务规划<br>&gt; 编写代码 <br>&gt; 审查和排错<br>&gt; 修复与优化<br><br>写代码 → 测试 → 查错 → 修复 → 再测试。<br><br>通过 Loop 和 Autoresearch Engineering 的思路，让 AI 不断循环迭代，直到满足预设的验收标准。<br><br>根据 Google 公布的测试数据，Gemini 4 Neon 相比 Carbon：<br><br>→ 任务执行速度提高 3 倍 <br>→ 单任务成本降低 32%<br><br>值得关注的是，以前需要整个开发团队反复沟通、测试和修改的工作，现在可以交给多个 AI Agent 协同完成。<br><br>晚上给 AI 分配任务，第二天起来检查交付结果，这种开发方式正在成为现实。<br><br>视频里有完整的搭建流程，搞 AI 编程的兄弟直接抄作业。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a2043cc28a7b854ea7c1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>FDE 交付应减少客户一线配合成本</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hejingzhouai · 2026-12-02 17:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">做 FDE 接单交付，最忌讳拿大厂协作那套习惯去要求传统企业，一进场就给客户团队布置作业。只要你指望客户先把准备工作做好再动手，这个单子基本就黄了一半。<br><br>很多技术团队习惯让客户先把历史数据洗干净、把流程文档写好、把系统接口开出来。但在传统企业里，一线员工平时的本职工作已经排满了，根本腾不出精力做这些额外配合；老板花钱是为了省事，看你进场先让业务团队跟着折腾，项目拖着拖着就没了下文。<br><br>真想把项目推顺，得尽量少让客户动手：缺什么资料，列成两页纸的清单标好轻重缓急；客户说不清想要什么界面，直接做几套可交互版本放同屏让他们点选；外部接口一时连不上，先拿脱敏样本把仿真环境跑通。<br><br>客户一线配合起来越省力，项目越容易落地，后面的续费和扩单才接得住。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>postkeep 统一接入多邮箱至 MCP 应用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @postkeepai · 2026-12-03 10:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">postkeep 通过一个服务将 Gmail、Outlook、iCloud、Yahoo 和 Fastmail 连接到 Claude 及其他 MCP 应用。<br><br>Confirm first 会暂缓每次发送。由你的应用决定是否询问你。<br><br>2 个邮箱免费，无需信用卡。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">postkeep connects Gmail, Outlook, iCloud, Yahoo and Fastmail to Claude and other MCP apps through one service.<br><br>Confirm first holds each send. Your app decides whether to ask you.<br><br>Free for 2 mailboxes, no card.</p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
