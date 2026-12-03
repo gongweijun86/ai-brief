@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月3日 11:24">
+<title>AI技术雷达 · 12月3日 11:24 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Ragas 提供 RAG 与 Agent 评测指标</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;ApeChain 原生收益回滚漏洞遭利用</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;星语输入法将九类能力插件化</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;SemiAnalysis 测算订阅套餐 API 折算价值</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Ragas 提供 RAG 与 Agent 评测指标</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Suercha007 · 2026-12-02 15:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">除了DeepEval, 还有一个逃不脱的评测框架，Ragas，主打的就是做RAG评测，16.5k 🌟，和DeepEval搭配使用，几乎能涵盖常见的评测场景，没有的指标则自定义。<br><br>评测场景包括：RAG、Agent 与工具调用、SQL、多模态、通用自定义、传统 NLP 对比。核心思想只有一句：让 LLM 按命题拆解来打分，回答无依据就判零分。<br><br>一、RAG 评测<br>1. 上下文精确度 Context Precision — 检索到的上下文里，相关片段是否被排在更前面。<br>2. 上下文召回 Context Recall — 参考答案里的每一条，能否在检索上下文中找到依据。<br>3. 上下文实体召回 Context Entities Recall — 期望答案里的实体，有多少真的出现在检索上下文里。<br>4. 噪声敏感度 Noise Sensitivity — 检索结果里混进无关内容时，模型答错的比率，越低越好。<br>5. 回答相关性 Response Relevancy — 回答与原始问题的相关程度。<br>6. 忠实度 Faithfulness — 回答中的每个论断，是否都能从检索上下文中找到支持。<br>7. 多模态忠实度 Multimodal Faithfulness — 图文回答是否忠于检索到的多模态上下文。<br>8. 多模态相关性 Multimodal Relevance — 多模态输入输出与问题的相关程度。<br><br>二、Agent 与工具调用评测<br>1. 话题遵循度 Topic Adherence — 越界的问题有没有拒答，给出精确率、召回率和 F1。<br>2. 工具调用准确度 Tool Call Accuracy — 工具序列和参数与期望轨迹是否完全一致。<br>3. 工具调用 F1 Tool Call F1 — 不要求顺序，允许软匹配地给分。<br>4. Agent 目标准确度 Agent Goal Accuracy — 只看最终状态，判断目标到底有没有达成。<br><br>三、SQL 评测<br>1. 执行级数据比对 Execution based Datacompy Score — 两条 SQL 都真跑，用 datacompy 比对结果集。<br>2. SQL 语义等价 SQL Query Equivalence — 判断两条写法不同的 SQL 语义是否一致。<br><br>四、NVIDIA 指标<br>1. 答案准确度 Answer Accuracy — 与参考答案命中程度，双向判分。<br>2. 上下文相关性 Context Relevance — 检索上下文与问题的相关程度。<br>3. 回答扎根度 Response Groundedness — 回答是否扎根于给定上下文。<br><br>五、自然语言对比<br>1. 事实正确性 Factual Correctness — 拆成论断后比对，给出事实层的精确率、召回率和 F1。<br>2. 语义相似度 Semantic Similarity — 向量层面的语义接近程度。<br>3. 非 LLM 字符串相似度 Non LLM String Similarity — 不调模型的字符串相似度。<br>4. BLEU 分数 BLEU Score — 经典机器翻译指标，n 元组重合。<br>5. CHRF 分数 CHRF Score — 字符级 n 元组 F 值，对中文更友好。<br>6. ROUGE 分数 ROUGE Score — 经典的召回导向摘要指标。<br>7. 字符串存在 String Presence — 指定字符串是否出现在回答里。<br>8. 完全匹配 Exact Match — 与参考答案是否一字不差。<br><br>六、通用自定义<br>1. 方面评判 Aspect Critic — 给它一个维度（比如无害性），它只回答是或否。<br>2. 简单标准打分 Simple Criteria Scoring — 一句话标准，直接打分。<br>3. 评分细则打分 Rubrics based scoring — 给一套评分细则，按细则逐条打分。<br>4. 实例级细则打分 Instance specific rubrics scoring — 每个样本可以带自己的评分细则。<br><br>七、其他<br>1. 摘要质量 Summarization — 评估摘要是否覆盖要点、有无事实错误（事实错误）。<br><br><a href="https://github.com/vibrantlabsai/ragas" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/vibrantlabsai/ragas</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Code 复刻爆款 AI 历史短视频</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @FinanceYF5 · 2026-12-03 09:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">一个没有真人出镜的 AI 历史短视频频道，仅靠 12 条 Shorts 就拿到了 800 万次播放。🤯<br><br>更有意思的是，这些复古手绘风动画据称全部由 Claude Opus 5.5 编程制作，没有使用 AI 图片或视频生成器。<br><br>从角色绘制、场景动画到字幕和最终渲染，都交给 Claude Code 完成。<br><br>原帖还公开了一套完整提示词，连镜头节奏、角色表情和画风都规定得很细。👇</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/626e4c65e8cd834eb765.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/83b588601ea735e4ff46.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Devin 虚拟机新增 GPU 支持游戏开发</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @op7418 · 2026-12-03 11:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">感觉现在这些编程 Agent，想顺手把游戏开发也吃掉啊<br><br>Devin 现在的虚拟机，为了游戏开发专门加配了一张英伟达 T4 的显卡<br><br>这样的话，在云端开发的时候，你的程序就能在虚拟机里跑游戏渲染和一些其他需要 GPU 的任务了</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Cognition <span style="font-size:12px;color:#999999;font-weight:400;">@cognition</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Devin 刚刚获得了 GPU 🎮🕹️<br><br>在 Unity、Unreal Engine、Godot 等任何地方构建、试玩并发布游戏。<br><br>我们还为使用 Devin 构建的独立开发者提供超过 9000 美元的额度！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Devin just got a GPU 🎮🕹️<br><br>Build, playtest, and ship games from anywhere in Unity, Unreal Engine, Godot, and more.<br><br>We’re also offering over $9000 in credits for Indie Devs building with Devin! </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/33cc8dea10a5e6a43e0f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DiscoLoopAI 完成 12 亿美元种子轮</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @JeffDean · 2026-12-02 23:26</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我很高兴地宣布，@DiscoLoopAI 已完成 12 亿美元的种子轮融资，以帮助我们实现加速科学与工程的使命。本轮融资由 @radicalvcfund 和 @khoslaventures 领投，@lightspeedvp、@kleinerperkins、Doerr Capital（@johndoerr）和 @Google 参投，另有 200 多名个人投资者参与，其中许多是我们深感敬佩的科学家、研究人员和建设者，包括 @geoffreyhinton、@ylecun、John Hennessy、@DoudnaJennifer、@drfeifei、@RaquelUrtasun 和 Vint Cerf。<br><br>当 @OriolVinyalsML、@quocleix、@Sanjay_Ghemawat 和我在 8 月创立公司时，只有我们四个人，但此后我们已经聘请了一支由另外 39 人组成的出色团队，其中包括许多公司或重要项目的创始人、经验丰富的研究人员和后起之秀。<br><br>我们正在多个方面取得巨大进展，未来会有更多内容分享。<br><br><a href="https://www.discoveryloop.com/blog/our-seed-round/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.discoveryloop.com/blog/our-seed-round/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">I'm delighted to announce that @DiscoLoopAI has raised our seed round of $1.2B to help us towards our mission of accelerating science and engineering.  The round was led by @radicalvcfund and @khoslaventures, and joined by @lightspeedvp, @kleinerperkins, Doerr Capital (@johndoerr), and @Google, as well as more 200 individual investors, many of them scientists, researchers and builders we deeply admire, including @geoffreyhinton, @ylecun, John Hennessy, @DoudnaJennifer, @drfeifei, @RaquelUrtasun and Vint Cerf.<br><br>When @OriolVinyalsML, @quocleix, @Sanjay_Ghemawat and I formed the company in August, it was just the four of us, but we've since hired an amazing team of 39 more people, including many founders of companies or important projects, experienced researchers and rising stars.   <br><br>We're making great progress on a number of fronts, and will have more to share down the road.<br><br><a href="https://www.discoveryloop.com/blog/our-seed-round/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.discoveryloop.com/blog/our-seed-round/</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ApeChain 原生收益回滚漏洞遭利用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @evilcos · 2026-12-03 11:18</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这应该是根因了：<br><br>问题在 ApeChain 底层节点的原生收益（Native Yield）状态回滚逻辑。通过预编译合约 0x0000000000000000000000000000000000000065 的 configureDelegateYield(address) 将收益委托给攻击者的 CREATE2 地址后，在子调用中部署该地址并执行 SELFDESTRUCT 再主动 revert(&quot;scoped&quot;)，底层 StateDB 未能正确回滚收益/余额状态，导致原账户保留余额的同时在目标地址凭空残留一份等额 APE 副本，破坏了原生代币总供给守恒不变量。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Quit <span style="font-size:12px;color:#999999;font-weight:400;">@0xQuit</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">今天，一名攻击者利用了 ApeChain 原生收益代码中的一个漏洞，操纵了自己的 ApeCoin 余额。作为对攻击的响应，ApeChain 已暂停。团队成功冻结了 1.3 亿枚 ApeCoin，但攻击者将其余部分（1.38 亿枚 ApeCoin）桥接到了以太坊主网。<br><br>ApeChain 的原生收益允许账户将收益委托给另一个地址。攻击者能够将其收益指向一个合约，并在同一笔交易中自毁该合约。<br><br>通常这会导致整笔交易回滚，但在本案例中，一个漏洞导致攻击者余额的一份副本被保留了下来。<br><br>通过每一轮操作，攻击者都能将自己的余额翻倍。从 1 枚 ape 到 2.68 亿枚 ape，共 28 轮，全部在一笔交易内完成。<br><br>攻击者成功将其中的 1.38 亿枚桥接到 ETH，我们成功冻结了 ApeChain 上剩余的约 1.3 亿枚。他们一直在 ETH 主网上稳定出售这些资金。<br><br>这不是代币或桥合约中的漏洞，而是链本身的漏洞。<br><br>我们正在积极与 Caldera 及所有可能的相关方合作，以修补该问题并恢复链的运行。我们还一直在与 SEAL911、交易所和许多其他方合作，尽我们所能减轻损害。<br><br>我们还向攻击者提供了被盗价值 10% 的赏金，以换取归还被盗的 apecoin/被盗出售所得的收益。<br><br>一旦我们掌握更多细节，将发布完整的复盘报告。请依赖官方渠道获取更新。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Today an attacker exploited a bug in ApeChain’s native yield code to manipulate their own ApeCoin balance. ApeChain has been paused in response to the attack. The team was able to freeze 130M ApeCoin, but the attacker was able to bridge out the rest (138M ApeCoin) to Ethereum Mainnet.<br><br>ApeChain’s native yield allows an account to delegate yield to another address. The attacker was able to point their yield at a contract, and self destruct the contract within that same transaction.<br><br>Typically this would revert the entire transaction, but in this case a bug caused it to leave behind a copy of the attacker’s balance.<br><br>With each round, the attacker was able to double their balance. From 1 ape to 268M ape in 28 rounds, all within a single transaction.<br><br>The attacker was able to bridge 138M of that to ETH, we were able to successfully freeze the remaining ~130M on ApeChain. They have been steadily selling the funds on ETH mainnet.<br><br>This was not a bug within the token or the bridge contracts, but the chain itself.<br><br>We are actively working with Caldera and all possible parties to patch the issue and unpause the chain. We’ve also been working with SEAL911, exchanges, and many other parties to mitigate the damage however we can.<br><br>We’ve also offered a bounty of 10% of the stolen value to the attacker in exchange for a return of the stolen apecoin/proceeds from stolen sales.<br><br>A full postmortem will follow once we have more details. Please rely on official channels for updates.</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>星语输入法将九类能力插件化</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yibie · 2026-12-03 11:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Nova 星语输入法 1.0.5.5正式发布！<br><br>从这一版开始，星语把双拼、辅助码、形码、词库、短语、模糊音规则、快捷键、主题与沙盒脚本共 9 块能力全部做成可热插拔的 .novaplugin 插件，并配套开源了面向 AI Agent 的开发 Skill 与插件指南。<br><br>不管你会不会写代码，现在只要把想要的手感告诉 Agent，让它照着 Skill 生成插件，双击导入就能立刻生效；不顺手随时关掉或删掉，完全不影响本体。<br><br>同时，星语输入法配套生态也已上线：<br>· 公开中文整句评测集 nova-eval（5,736 句 · 23 个领域，支持任意输入法打分与 librime 回放）<br>· 离线原则更新脚本 nova-update（本体坚持 0 联网，百行公开透明脚本支持 SHA-256 与签名公证校验，可交由 Agent 或系统定时任务自动检查）<br><br>【安装与开源地址】<br>· 系统要求：macOS 13 及以上，Apple 芯片（安装包已签名并通过 Apple 公证，覆盖安装保留词库与设置）<br>· 下载发布页：<a href="https://github.com/nova-ime/nova-macos/releases" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/nova-ime/nova-macos/releases</a><br>· 插件仓库与 Agent Skill：<a href="https://github.com/nova-ime/nova-plugins" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/nova-ime/nova-plugins</a><br>· 开源整句评测集：<a href="https://github.com/nova-ime/nova-eval" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/nova-ime/nova-eval</a><br>· 公开更新脚本：<a href="https://github.com/nova-ime/nova-update" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/nova-ime/nova-update</a><br>· 交流 QQ 群：1130358110<br><br>致谢 @Tony-H0（#42 五笔整句思路与测试用例）及在 issue 中提供反馈与日志的每一位朋友。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">yibie <span style="font-size:12px;color:#999999;font-weight:400;">@yibie</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">折腾了一段时间的中文输入法，终于可以公开亮相了——<br><br>Nova 星语是一款内置了本地大模型的中文整句输入法，支持 macOS 和 Windows，开源免费。<br><br> 【准】6486 句真实文本测试，首选整句准确率 80.6%。在两款国内知名开源输入法各自公开的测试集上，也拿到最高分（90.2%、93.1%）。<br>【不联网】模型就在你自己的电脑里，打的字不会离开这台电脑。可以用「活动监视器」或「资源监视器」自己查。<br>【所见即上屏】看到什么，空格就上屏什么。<br>【好改】紫色是结合上下文改过的词，备选就列在下面，按数字就换。Tab / Shift+Tab 逐词跳，只改一个字，不用退格重打。<br>【打法】全拼、双拼、自然码等五种打法，支持辅助码。全拼拼错能自动纠正。<br>【其它】表情、日期、符号直接打。Shift 切换中英文。<br>【只做打字】没有广告，没有弹窗，没有捆绑。免费，PL-3.0 开源。<br><br>下载和源码：<a href="https://github.com/nova-ime" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/nova-ime</a><br>有问题欢迎在评论区或 GitHub Issues 反馈。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/dbbcd4134df9d48c8973.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>智能体团队需引入管理科学</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @omarsar0 · 2026-12-03 05:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">强烈推荐阅读。<br><br>你可能想密切关注智能体管理，将其作为智能体团队和集群的一个扩展轴。<br><br>我一直在自己关于集体智能和智能体集群的工作中探索同样的问题。<br><br>从协作和组织的角度来看，事实证明智能体可能具有与人类相同的局限性（例如，有限的注意力）；协调在大规模下可能代价高昂；判断可能充满噪声，并会在每一次交互中累积。<br><br>做得很棒，揭示了我自己一直在探索的一些有趣问题。我还认为，智能体是一种有趣的抽象，可以低成本地测试如何构建和测试新的组织结构，这些结构可能在智能体时代与人类专业知识协作中产生重要影响。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Highly recommended read. <br><br>You might want to pay close attention to agent management as a scaling axis for agent teams and swarms.<br><br>I have been exploring the same in my own work on collective intelligence and agent swarms. <br><br>From a collaboration and organization point of view, it turns out agents might come with the same limitations as humans (e.g., finite attention); coordination can be expensive at scale; and judgments can be noisy and compound on every interaction.  <br><br>Great work shedding light on some interesting questions I have been exploring myself. I also think agents are an interesting abstraction to test out cheaply how to build and test new org structures that could be impactful in the agentic era in collaboration with human expertise.</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Weiyan Shi <span style="font-size:12px;color:#999999;font-weight:400;">@shi_weiyan</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们发现，人类管理科学也能成倍提升 AI 智能体的性能。<br><br>例如：对智能体组织方式进行简单改变，使一个 GPT-6.1 Sol 集群在前沿数学问题上的解决率提高了一倍多。35% → 78%。<br><br>隆重介绍智能体管理科学 🧵 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We found that human management science can multiply the performance of AI agents too.<br><br>Example: simple changes to how agents are organized more than doubled a GPT-6.1 Sol swarm's solve rate on frontier math problems. 35% → 78%.<br><br>Introducing Agent Management Science 🧵 </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bfc35e4f7931bce1ba37.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>SemiAnalysis 测算订阅套餐 API 折算价值</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-03 11:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Claude Ultra 和 Google AI Ultra 月费 200 美元，按 API 价格算能用出 1 万多美元<br><br>研究机构 SemiAnalysis 12 月 3 日发布测算：每月 200 美元的 Claude Ultra 和 Google AI Ultra，如果每周把用量额度全部用完，按 API 标价折算，一个月分别值 11,726 美元和 10,436 美元，是月费的 58.6 倍和 52.2 倍。<br><br>同样 200 美元的 ChatGPT Pro 是 17.7 到 22.4 倍。换成各家最强的旗舰模型，这个倍数会明显下降。<br><br>【先弄懂&quot;折算价值&quot;和&quot;补贴&quot;】<br><br>用 AI 模型有两种付钱方式。一种是订阅：每月交固定的钱，在 ChatGPT、Claude 这类应用或编程工具里用，有用量上限，用完要等每 5 小时或每周重置。另一种是 API：开发者把模型接进自己的程序，按 Token 计费，用多少付多少。Token 是模型处理文字的计量单位，一个英文单词通常算一到两个 Token。<br><br>&quot;按 API 标价折算价值&quot;，就是算一算：订阅额度里能用的 Token，如果改用 API 按公开价格付费，要花多少钱。折算出来的钱比月费高出越多，说明 AI 公司在订阅上让利越多。SemiAnalysis 把这部分差额叫作&quot;补贴&quot;，也就是用户少付、由 AI 公司承担的那部分。<br><br>SemiAnalysis 的测法是：用真实的订阅账号反复发请求，看用量进度条走了多少，反推出每种 Token 占额度的比例，再按&quot;智能体编程&quot;的典型 Token 组合算总价。智能体编程指让 AI 自己读代码、改代码、运行命令，一次任务要来回调用模型很多次。<br><br>【200 美元档：各家能用出多少】<br><br>1. Claude Ultra：用 Opus 5.5 折合 11,726 美元，58.6 倍；用 Fable 5.2 折合 2,460 美元，12.3 倍。<br><br>2. Google AI Ultra（200 美元的&quot;20x&quot;档）：用 Gemini 4 Neon 折合 10,436 美元，52.2 倍；用 Gemini 4 Carbon 折合 3,477 美元，17.4 倍。<br><br>3. ChatGPT Pro 200：用 GPT-6.2 Sol 折合 4,484 美元，22.4 倍；用 GPT-6.2 Astra 折合 3,538 美元，17.7 倍。<br><br>4. Kimi Code Ultra（199 美元）：用 Kimi K3.1 Pro 折合 1,284 美元，6.5 倍。<br><br>【旗舰模型让利少得多】<br><br>各家模型都分档。Claude 的旗舰是 Fable 5.2，API 价格为每百万 Token 输入 8 美元、输出 40 美元；次一档的 Opus 5.5 是 4 美元和 20 美元。OpenAI 的旗舰 GPT-6.2 Astra 也是 8 美元和 40 美元，次一档的 GPT-6.2 Sol 是 2 美元和 10 美元。谷歌这边，SemiAnalysis 把 Gemini 4 Carbon 当作旗舰，和次一档的 Neon 对比。<br><br>SemiAnalysis 说，各家对旗舰模型的补贴都少一些。在 Claude Ultra 里，Fable 5.2 消耗额度的速度是 Opus 5.5 的 3.6 倍，而且 Fable 最多只能用掉每周额度的一半。在 Google AI Ultra 里，Carbon 消耗额度的速度是 Neon 的 4 倍，折算价值只有用 Neon 时的三分之一。<br><br>只比旗舰模型，三家 200 美元套餐都在 12 到 18 倍之间：ChatGPT Pro 200 用 Astra 是 17.7 倍，Google AI Ultra 用 Carbon 是 17.4 倍，Claude Ultra 用 Fable 是 12.3 倍，Claude 最低。Claude 的优势集中在次一档的 Opus 5.5 上。<br><br>【20 美元档：只有 Anthropic 不缩水】<br><br>SemiAnalysis 说，Anthropic 是唯一一家便宜套餐和贵套餐补贴一样多的公司。按 Opus 5.5 算，20 美元的 Claude Pro 是 58.9 倍，100 美元的 Max 是 57.3 倍，200 美元的 Ultra 是 58.6 倍。<br><br>其他公司都是套餐越便宜，补贴越少。Google AI Pro（20 美元）用 Neon 是 26.1 倍，是 200 美元 Ultra 档的一半；ChatGPT Plus（20 美元）用 GPT-6.2 Sol 是 9.3 倍，而 100、200、500 美元的各档 Pro 都在 22 倍左右；Kimi Code 从 19 美元档的 2.4 倍升到 199 美元档的 6.5 倍。<br><br>换成金额，同样每月花 20 美元：Claude Pro 用 Opus 5.5 约值 1,200 美元，Google AI Pro 用 Neon 值 521 美元，ChatGPT Plus 用 GPT-6.2 Sol 值 186 美元。<br><br>【OpenAI 修正计费，Pro 价值降了 25% 到 44%】<br><br>SemiAnalysis 说，GPT-6.2 上线后，ChatGPT 订阅一直少算了它的用量，对用户有利。OpenAI 在 11 月 26 日修正了这个问题，各档 Pro 在 GPT-6.2 上的折算价值随之下降 25% 到 44%。以 Pro 200 为例，一个月的 GPT-6.2 Sol 从 5,980 美元降到 4,484 美元，GPT-6.2 Astra 从 5,998 美元降到 3,538 美元。<br><br>【这些数字的前提】<br><br>以上数字有三个前提：每周额度全部用满、按 API 公开标价计算、按典型智能体编程的 Token 组合。SemiAnalysis 说，这是订阅用户最多能拿到的价值，不是 AI 公司实际提供服务的成本。SemiAnalysis 在 10 月的方法论文章里还写到，它认为用户平均只用掉 20% 的额度更接近实际；各家也可以随时调整额度而不公开说明。完整的数据面板只对 SemiAnalysis 的付费客户开放。<br><br>方法论文章：<a href="https://newsletter.semianalysis.com/p/anthropic-subscriptions-offer-5x" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://newsletter.semianalysis.com/p/anthropic-subscriptions-offer-5x</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0e3ff7f081e26e324605.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ab4fe06975c2e260c909.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ba29354be193d174abcd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/bed196c2a291e628ad18.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/cd69dd1a748fadb3c9e9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3faea7b6cacf8f2d86af.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">SemiAnalysis <span style="font-size:12px;color:#999999;font-weight:400;">@SemiAnalysis_</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">按 API 价格计算，Claude Ultra 和 Google AI Ultra 每月价值超过 10,000 美元。<br><br>两个计划每月费用均为 200 美元。Claude Ultra 的使用限额相当于价值 11,726 美元的 Claude Opus 5.5（价格的 58.6 倍），但仅相当于价值 2,460 美元的 Claude Fable 5.2（12.3 倍）。Google AI Ultra 的限额相当于价值 10,436 美元的 Gemini 4 Neon（52.2 倍）。ChatGPT Pro 200 在 GPT-6.2 Sol 上相当于其价格的 22.4 倍，在 GPT-6.2 Astra 上相当于 17.7 倍。（1/6）🧵</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Claude Ultra and Google AI Ultra are worth more than $10,000 a month at API prices.<br><br>Both plans cost $200 a month. Claude Ultra’s usage limit is worth $11,726 of Claude Opus 5.5 (58.6x the price), but only $2,460 of Claude Fable 5.2 (12.3x). Google AI Ultra’s is worth $10,436 of Gemini 4 Neon (52.2x). ChatGPT Pro 200 is worth 22.4x its price on GPT-6.2 Sol and 17.7x on GPT-6.2 Astra. (1/6)🧵</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7dfc1118466f154dba37.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DarkSword iOS 全链漏洞被售</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @SlowMist_Team · 2026-12-03 10:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 iOS 攻击正在 SaaS 化。<br><br>12 月 2 日，一名暗网论坛用户声称正在出售“DarkSword”，这是一个完整的 iOS WebKit RCE 漏洞利用链及其 C2 框架源代码，售价 💰 5,000 美元（仅托管交易，提供实时演示面板和 2–3 台设备的试点）。<br><br>📦 据称该套件包括漏洞利用链、一个 Python/SQLite C2、一个操作员面板、一个自动化数据收集管道和部署工具。声称的目标是 iOS 18.5–18.6.2。<br><br>⛓️ 该链条运行流程为：落地页 → UAF → Worker RCE → 沙箱逃逸 → SpringBoard 中的 PE 代理 → C2，因此受害者只需打开一个网页：无需点击、无需安装应用、无需越狱。卖家声称在约 150 次尝试中约有 75 次成功 RCE（约 50%），从 75 台设备收集了 1,598 个文件 / 80.1 GB。该设置只需 1 台 VPS、一个 Cloudflare 前置域名和一个 WordPress 落地页。<br><br>✅ 缓解措施：立即将所有 iOS 设备更新到最新稳定版本（至少 iOS ≥ 26.3）。<br><br>👿 DarkSword，一个纯 JavaScript 的全链 iOS 漏洞利用工具包，最早由 Google Threat Intelligence Group 于 2026 年 3 月披露。我们于 3 月 5 日分享了漏洞利用演示截图，并于最近发布了一份深入分析：👇<br><br><a href="https://slowmist.medium.com/threat-intelligence-analysis-of-the-darksword-trojan-backend-and-ios-attack-chain-397ecf499fa8" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://slowmist.medium.com/threat-intelligence-analysis-of-the-darksword-trojan-backend-and-ios-attack-chain-397ecf499fa8</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 iOS attacks are going SaaS.<br><br>On Dec 2, a dark web forum user claimed to be selling &quot;DarkSword&quot;, a full iOS WebKit RCE exploit chain with its C2 framework source code, for 💰 $5,000 (escrow-only, with a live demo panel and a 2–3 device pilot offered).<br><br>📦 The package reportedly includes the exploit chain, a Python/SQLite C2, an operator panel, an automated data collection pipeline, and deployment tools. Claimed targets are iOS 18.5–18.6.2.<br><br>⛓️ The chain runs Landing page → UAF → Worker RCE → sandbox escape → PE agent in SpringBoard → C2, so the victim only needs to open a webpage: no click, no app install, no jailbreak. The seller claims ~75 successful RCEs out of ~150 attempts (≈50%), with 1,598 files / 80.1 GB collected from 75 devices. The setup needs just 1 VPS, a Cloudflare-fronted domain, and a WordPress landing page.<br><br>✅ Mitigation: update all iOS devices to the latest stable release now (iOS ≥ 26.3 at minimum).<br><br>👿 DarkSword, a pure-JavaScript full-chain iOS exploit kit, was first disclosed by Google Threat Intelligence Group in March 2026. We shared exploit demo screenshots on Mar 5 and recently published a deep-dive analysis:👇<br><br><a href="https://slowmist.medium.com/threat-intelligence-analysis-of-the-darksword-trojan-backend-and-ios-attack-chain-397ecf499fa8" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://slowmist.medium.com/threat-intelligence-analysis-of-the-darksword-trojan-backend-and-ios-attack-chain-397ecf499fa8</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/376c859ba752104c9793.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>APNIC 在华部署 RPKI 镜像</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @IPv6dotnet · 2026-12-03 11:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">[X] APNIC 和 NNIX 在中国推出 RPKI 存储库镜像和本地培训环境 <a href="https://ipv6.net/news/apnic-and-nnix-launch-rpki-repository-mirror-and-local-training-environment-in-china/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ipv6.net/news/apnic-and-nnix-launch-rpki-repository-mirror-and-local-training-environment-in-china/</a> #IoT #IPv6 #M2M #InternetOfThings #tech #IoE #news</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">[X] APNIC and NNIX launch RPKI repository mirror and local training environment in China <a href="https://ipv6.net/news/apnic-and-nnix-launch-rpki-repository-mirror-and-local-training-environment-in-china/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ipv6.net/news/apnic-and-nnix-launch-rpki-repository-mirror-and-local-training-environment-in-china/</a> #IoT #IPv6 #M2M #InternetOfThings #tech #IoE #news</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>中国首艘 AI 探鱼无人艇发布</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @PDChinese · 2026-12-03 11:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">【中國首艘全自主巡航AI探魚無人艇正式發布】中國首艘適配極地、遠洋複雜海域的高精自主導航人工智能（AI）探魚無人艇日前正式發布。該裝備把過去“廣撒網式”捕撈轉變為“精準定位、靶向作業”的智能化捕魚模式，標誌著中國遠洋漁業在智能化、低碳化作業領域又邁出關鍵一步。<br><br>AI探魚無人艇長5.7米，續航時間48小時，最大航速25節，可在4級海況下安全航行。該艇集成高精定位、多傳感器融合導航、AI聲吶探魚、邊緣計算與衛星通信系統，可在遠洋極地複雜海況下實現全自主巡航、遠距離精準魚群偵測、智能漁場研判與實時數據回傳。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/466294e228e51446ac07.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>min-skill 可复刻视频运镜重制内容</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Lonely__MH · 2026-12-03 10:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎉真尼玛人才！！ 千万爆款复刻就是简单！<br><br>一个 skill 搞定👇🏻<br><br><a href="https://github.com/limin112/min-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/limin112/min-skill</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e814159d3379ca4d13d1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">实践哥 Li <span style="font-size:12px;color:#999999;font-weight:400;">@MinLiBuilds</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">看到小宇做的一条1300万播放的片子，运镜太神奇了。<br><br>开源一个 skill，拿这段视频，说一句改成古代射箭，一箭射进皇宫，射到皇帝面前，整段就被翻拍出来了。运镜、节奏、每个节拍的时间点都参考原片，内容整个换掉。<br><br>这个 skill 的基本功是复刻，核心是重制，可以在原片的骨架上二创。<br><br>原片会先转成深度白模，只留谁在哪、多大、往哪动。每个节拍都落在原片的同一帧上，相邻两段共用同一张关键帧，接缝处是同一张图。<br><br>同一条大约 30 秒、一镜到底的原片，随便切换中世纪、忍者动漫、穿越画风，或者只换人。<br><br>开源了 <a href="https://github.com/limin112/min-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/limin112/min-skill</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/88f9c83cfe39f8acb68d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PICO Space Pro 发布轻量头显</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaohu · 2026-12-03 10:55</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">PICO Space Pro 发布会现场<br>六分钟带你看完<br><br>重量：264 克，比头戴耳机还轻<br><br>两块 Micro OLED屏，2700多万像素，亮度最高9000尼特<br><br>看片支持杜比视界和IMAX Enhanced<br><br>游戏内容有900多款，电脑、游戏机DP 直连，最高4K 90HZ<br><br>全新Seedance Space 沉浸式视频生成模型： 能生成180 度把你包起来的立体画面，最高双眼 16K<br><br>为了解决 VR 缺内容的问题，他们还推出了个 PICO Story，一句话生成沉浸视频。说「我想要阳光沙滩」，沙滩就围过来了；用摄像头拍下自家客厅，说句话客厅变成魔法房间；还能把自己放进经典电影里和明星同框...<br><br>说说我自己戴的感受：整体不错，轻是真的轻。<br><br>但它是开放式的，不是全包裹，周围的光会透进来。想看电影、打游戏，得装上遮光罩（包装里带一个）。<br><br>论沉浸感，比全包裹的头显差一点，换来的是轻，和随时能看见身边，漏光解决方案当你头部运动时候是可以实时渲染周边的画面</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9c7538695a844b079d54.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
