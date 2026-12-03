@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月4日 05:07">
+<title>AI技术雷达 · 12月4日 05:07 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Freehand 用极简 Harness 降本 49%</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Agent Infra 为何绕开原生 K8s</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Prompt Cache 命中率决定 Agent 成本</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;4 个现代鉴权方案选型对照</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Freehand 用极简 Harness 降本 49%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-03 11:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Agent Harness 迎来自己的「苦涩的教训」了。<br><br>微软研究院等团队尝试给 Harness 做减法：去掉大量预设规则和专用工具，把固定阈值的 Context 压缩交给模型自己管理，结果 Agent 反而更强、更便宜。<br><br>他们开发的 Freehand 设计非常简单：约 200 词的运行说明、一个 Bash 工具、可编辑的对话历史，以及 Token、成本和时间反馈。<br><br>任务怎么执行、命令等待多久、哪些历史信息值得保留，都由模型自己决定，必要时还可以临时编写工具。<br><br>一个很典型的案例：固定 30 秒超时让 mini-swe-agent 反复轮询了 334 次，而 Freehand 让模型自己设置等待时间，一次调用就完成了等待。<br><br>在 5 个 Benchmark、11 组前沿模型与任务设置中，Freehand 全部领先对应的原生 Harness，平均成功率提高 5.1 个百分点，成本降低 49%。<br><br>但更值得关注的是，换成能力较弱的模型，结果反转了。原生 Harness 反而领先 5.1–6.7 个百分点。<br><br>消融实验也发现，减少预设规则和工具限制主要改善任务表现，而让模型自主管理 Context 则进一步降低了成本。<br><br>这让我想到，随着模型能力提升，过去那些帮助模型完成任务的预设规则和执行机制，可能正在逐渐成为限制。<br><br>当然，权限、沙箱和安全边界仍然需要系统严格保障。<br><br>以后设计 Harness，或许需要重新审视那些习以为常的工程设计：哪些规则仍然必要，哪些决策已经可以放心交还给模型？<br><br>📎 arXiv: <a href="https://arxiv.org/abs/2612.02442" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.02442</a><br><br>💻 GitHub: <a href="https://github.com/microsoft/FreeHand" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/microsoft/FreeHand</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8a2962ffc0ad00f4c9d7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent Infra 为何绕开原生 K8s</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Jerry_fsy · 2026-12-03 20:49</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">K8s 统治云原生已经十年了，但最近你会发现一个反常识的趋势：从 OpenAI、Modal 到 E2B，甚至连 K8s 的缔造者 Google（开源 Agent Substrate），都在 Agent Infra 这块全部或者部分绕开原生 K8s，搞起了“自研编排”。仔细研究发现成熟的K8S方案确实不能满足这些大厂对于Agent Infra的需求，因为它的底层假设就和现在的Agent执行情况相冲突。<br>下面我会详细说一下究竟是哪些Agent需求，以及为什么K8S无法满足。<br><br>1.毫秒级的冷启动需求<br>Agent的运行会涉及到大量的工具调用，调用过程中，主Loop还在等待工具调用的结果。同时对于大部分的工具调用，其实际执行时间很短，在毫秒到几秒这个级别。而，传统K8S的一个pod冷启动时间，经过很好的优化，还是需要几秒以上。如果“开机”要几秒，实际有效运行只有几十上百毫秒，那性价比可不高。<br>因此，不希望Agent的启动时间花费太久。<br><br>2.休眠与状态快照<br>Agent运行中，大部分时间是处于空等的状态——等待LLM输出token，等待工具的执行结果，等待人的批准等等。<br>在这个等待的过程中，我们希望占用的资源是尽量少的，而K8S很难，因为pod要么就一直占着资源，要么就直接销毁。销毁的话，再重新启动需要的时间也不少。<br><br>3.Agent执行过程中需要强安全隔离<br>因为LLM输出的指令和代码具有“不可信”，所以在执行侧是希望做好安全隔离的，而K8S的标准容器是共享宿主机的Linux内核，在上面做了基础的隔离，对于Agent运行来说，逃逸风险高。即使上了gVisor等技术，虽然安全性能高了，但叠加原始K8S重重的框架，性能上还是难以满足大厂的需求。因此，自研方案中以MicroVM为最小调度单位来执行，更能平衡好安全和性能。<br><br>4.高频的调度吞吐，以及快速的缩容<br>对于复杂的任务来说，短时间快速启动很多sub-agents是一个正常的事情，但是这种性能要求，对于K8S来说，往往较难实现，很快会发现K8S的etcd会成为瓶颈，因为单个pod的整个生命周期会涉及到多次的etcd的写入和很多Watch广播，于是快速创建的sub-agents会很快打满etcd的吞吐上限，导致调度队列积压。<br><br>5.快速基于某一个状态点进行大量的fork<br>对于强化学习应用来说，基于当前的仓库和运行环境做大量的fork是家常便饭，但是这种情况对于K8S难度也不小，受限于pod和PV/PVC的绑定，很难低成本实现这个需求。<br><br>当然，这些大厂并不是完全放弃K8S，他们在很多后端的场合还是优先使用K8S，只是在性能无法满足，同时有能力的情况下，才选择将K8S的部分任务替换成其他的方案。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Projects 用批注训练写作风格</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-03 15:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic 团队负责 Claude 发布的 Dan Fein，用一条提示词把反复出现的修改意见写成可验证的 Skill，让 Claude 从日常批注里学会品味<br><br>@dfeinition 把这套方法比作鲁本斯画室：助手完成大部分绘制，老师最后只补面孔、双手和收尾，最出色的助手 Van Dyck 后来画得极像老师。他想把 Claude 培养成自己的 Van Dyck，初稿读起来就像自己写的，他再进场做最后画龙点睛。进展用两个指标跟踪：一轮作品要改几轮才签字（rounds to approval），以及每轮要改多少处（nits per round）。<br><br># 先让批注堆起来，并把修改写宽一点<br><br>这一步不必另搭新系统，但需要调整批注方式。他在已有的 Project 里工作：开启主对话，由协调者把任务分给可并行、可随时批注的线程；几个月前的线程也留在同一项目里，让 Claude 看见从初稿到定稿的全部修改意见。他同时刻意把批注写得更宽，点出背后的更大问题，并补一两句原因，让 Claude 把同类问题一并改掉。他称之为 neighbor fixing，例如：<br><br>1.「这个单元格的内边距不对」改成「请把所有单元格的内边距都修一下」<br>2.「这句太冲了」改成「请把全文里偏冲的句子都写得更顺一些」<br><br># 再用一条提示词，跑「Van Dyck 循环」<br><br>宽批注先把当前稿修好；时间一长，在不同作品里反复给出的相近意见，就是你的真实偏好。不必在写批注时专门打标签，把一段提示词贴进已有历史的 Project 即可：Claude 会回看主对话、各条线程和全部反馈，跳过一次性意见，把跨任务重复的批注归纳成原则，用一两句话写出你想要的感觉，标明适用的工作类型并附上依据。若某条其实是固定规则而非品味，就直接写入 Memory，不必做成原则。<br><br>批准后不要跳过盲测：Claude 用旧需求分别生成「带这条原则」和「不带这条原则」的稿子，在不知道哪一版用了原则的前提下对照已认可范例打分。通过后再写入对应类型的 Skill（普遍适用则做成通用 Skill），并在 Memory 里留一行指针；能体现原则生效的已定稿，也可存进该 Skill 当对照样例。他把整套循环称为 Van Dyck loop，设为每周一次的定时任务。他还提醒，原则应当起到引导作用，不宜写成死板步骤，否则容易像模板一样印出千篇一律的稿子。被问到两条批注互相矛盾时，他补充：更新、更具体的那条优先；原则是默认值而非死规则，比如某一支视频上的「切掉结尾」，通常会压过更笼统的「结尾留长一些」。<br><br># 能期待什么，以及 Projects 仍在灰度<br><br>他自称仍处于早期，效果因人而异，但每周都更懂一点自己，还不是 Van Dyck，不过初稿正越来越接近他的手感，Claude 甚至会发现作者本人未必会主动写下来的模式。这套方法依托新版 Claude Projects，官方把它描述为由「文件夹」转向「对话」：由协调者分派并行线程并共享 Memory。该能力仍在测试并分批开放，可在官方页面登记提前体验。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/16b2ab8b37571e1949cd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Dan Fein <span style="font-size:12px;color:#999999;font-weight:400;">@dfeinition</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Claude 开始符合我的品味了。<br><br>我几乎所有工作都在 Claude Projects 里完成，它正在从我已提供给它的数千条笔记中学习。<br><br>以下是我的设置方法，附一条你可以直接粘贴的提示词：<a href="https://x.com/i/article/2127491037992263680" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2127491037992263680</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Claude is starting to match my taste.<br><br>I do almost all of my work in Claude Projects, and it's learning from the thousands of notes I've already given it.<br><br>Here's how I set it up, with one prompt you can paste in: <a href="https://x.com/i/article/2127491037992263680" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2127491037992263680</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Prompt Cache 命中率决定 Agent 成本</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-03 08:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">给经常使用 Claude Code、Codex 和 Coding Agent 的朋友，整理一份「上下文与 Prompt Cache 省钱指南」。<br><br>有个很反直觉的结果：输入 Token 明明减少了 60%，实际成本却涨到了原来的 3.1 倍。<br><br>结合 OpenRouter 和 Requesty 的两篇第三方实测，有几个很值得注意的细节。<br><br>1. 尽量保持 Prompt 前缀稳定。<br><br>OpenRouter 在一段 40 步的模拟 Coding Agent 会话中发现，仅仅在 System Prompt 开头加入动态时间戳，就让缓存命中率从 95% 降到 0%，成本提高了 7.8 倍。<br><br>2. Tool Output 尽早裁剪，历史记录尽量别动。<br><br>在工具结果进入 Context 时就完成裁剪，后续反复修改旧消息容易破坏缓存。<br><br>长任务可以分段压缩历史，但尽量保留已有摘要，避免反复总结摘要导致关键信息丢失。<br><br>3. 注意 Prompt Cache 的有效期。<br><br>Requesty 分析了 30 天的 Coding Agent 流量，发现 5–30 分钟的停顿引发缓存失效和重建，占其观测 Claude 账单的 15.2%。<br><br>Anthropic 官方确认，Claude API 默认缓存有效期为 5 分钟，每次命中都会续期。也支持 1 小时缓存，但写入成本更高，未必总是划算。<br><br>4. Claude Code 的 1M Context 有个容易忽略的设置。<br><br>新版 Claude Code 对支持原生 1M Context 的多数模型，默认 auto 会在约 400K 窗口附近触发压缩，实际通常在 367K 左右。<br><br>如果确实需要保留接近 1M 的上下文，可以手动运行 /autocompact 1m。当然，更早压缩通常能节省长任务的 Token 消耗。<br><br>这两篇文章对做 Long-running Agent 的人很有参考价值。<br><br>Context Engineering 真的需要算经济账。以后看 Agent 的运行成本，除了 Token 数量，还应该关注缓存命中率、压缩后的信息质量，以及最终完成任务的成本。<br><br>以上实验数据来自第三方特定工作负载，实际收益取决于模型、接口和 Agent 的执行方式。<br><br>📎 OpenRouter：<a href="https://openrouter.ai/blog/tutorials/reduce-token-usage-ai-agents/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://openrouter.ai/blog/tutorials/reduce-token-usage-ai-agents/</a><br><br>📎 Requesty：<a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.requesty.ai/blog/claude-5-minute-prompt-cache</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Addy Osmani 谈 Agent 效率倍增层级</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @AYi_AInotes · 2026-12-03 13:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">醍醐灌顶！！还是要多看全球最顶级AI实验室的文章啊！<br><br>讲真，这可能是今年所有带团队用AI的人，最该停下来读完的一篇长文，<br><br>Claude Code 核心工程师 Addy Osmani 聊了一圈大厂和小团队后发现，绝大多数人嘴上吹着自己跑出了10倍效率，其实连2倍的门槛都没跨过去，<br><br>大多数团队以为用AI跑出了10倍效率，其实连2倍的门槛都没跨过去，<br>带过团队的人肯定听过这种汇报，上了AI之后，原本90天的项目能压到30天，<br>听着挺拼吧，其实只是把以前靠人打字的旧排期打了个3折，压根没人敢问一句，这活为什么不能3天干完？<br><br>昨天 Anthropic 的 Claude Code 工程师 Addy Osmani 发了这篇长文，直接把这层遮羞布扯了下来，<br><br>挡住 Agent 的往往就两件事，一是你给它的野心太小，二是它干完之后，公司里没人验收、没人拍板、更没人敢砍，<br><br>以前大伙总觉得，只要换上更强的模型，产能就会自己往上蹿，<br><br>Addy 翻出一百年前美国工厂的老账，把这层幻想戳得稀碎，当年工厂把蒸汽机换成了电动机，结果天花板上的传动轴和皮带一条没拆，全厂生产率几乎原地踏步，<br><br>把新电机硬塞进旧厂房，干出来的照样是旧时代的活，<br>很多团队现在用 Agent 就是这个德行，天天把原本丢给实习生的边角料交给它，跑了半年回头一总结，说这玩意也就只配打打下手，<br>说白了，你一直只敢让它干小事，它可不就只能给你交小事吗？<br>想真正把算力榨出来，得先动手把旧厂房里的老流水线拆了，Addy 给的解法挺狠，<br>先得跨过两道心理低估，一道是你自己的，另一道是模型的，大模型读遍了人类写的文档，早学会了这类需求通常得干三个月，你不推它一把，它给的方案也会跟着保守，直接把更大的目标、安全护栏和验收标准甩给它，别再手把手给它写操作脚本，<br>接着拿 2x、5x、10x、100x 这把尺子照照镜子，<br>2x 只是把老活干得更快，卡点很快从写代码转移到代码评审，5x 是多条线同时并行跑，动的是协作流程，10x 是开始干以前不敢干的事，卡住的是验收把关，到了 100x 则是换个维度提问题，改的是整个公司的决策逻辑，<br><br>Addy 说跟他聊过的绝大多数团队明明卡在 2x，嘴上却觉得自己已经到了 10x，其实 2x 和 5x 顶多算多长了一双快手，跨过 10x 计划表才会变，到了 100x 公司的组织形态才会真变，<br><br>最实用的一招，是把你手头项目的预估工期直接除以 30，看看数字会把谁逼到墙角，<br>比如接一个企业级单点登录，以前排期整整一个季度，现在 Agent 一天就能跑出可用原型，把时间压到 3 天后你才发现，真正拖后腿的是安全审批和跟客户 IT 对接，<br><br>再比如以前三周开四次会，就为了在三个方案里拍板选一个，现在让 Agent 把三个方案全做出来的时间，比开一场评审会还短，那还开啥会，直接做出来看效果，<br><br>还有一句最扎心的大实话，现在用 AI 批量造半成品垃圾的成本，比两年前便宜了整整 1000 倍，Agent 一晚上能吐出 50 个看着像模像样的功能，可到了周五，你敢签字上线、拍胸脯说出了事我扛着的，到底有几个？那个数字，才是你团队真正的交付速度，<br><br>我自己干了这么多年组织发展，看到这儿真有点坐不住了，<br>过去写代码很贵、人手很紧，资源稀缺自动帮管理层砍掉了大半不靠谱的念头，现在做东西几乎零成本，稀缺没了，纪律只能靠人的判断力，还有亲手砍掉多余功能的胆量，<br><br>精益生产里有个词，把做出来却发不出去的货叫做库存，照现在这个玩法，很多团队很快就会发现，自己折腾半天，其实是在经营一座庞大的软件仓库，<br>写代码确实便宜到几乎不要钱了，但签字兜底的责任一分钱都没降，现在最该掀翻的，是那套按人头打字设计的旧排期表，别再拿着电动机的算力，去伺候蒸汽时代的皮带和齿轮了。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/088f0dbd2c21276ad592.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ba70f89fe68d7cb95875.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Addy Osmani <span style="font-size:12px;color:#999999;font-weight:400;">@addyosmani</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2127631642999336960" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2127631642999336960</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2127631642999336960" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2127631642999336960</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>4 个现代鉴权方案选型对照</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XiaotiaoWang · 2026-12-03 12:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">2026 年做新产品还在自己手搓 JWT、邮箱验证和 OAuth 回调，纯属白烧两天时间。4 个主流现代鉴权方案直接查表：<br><br>1、Better Auth：今年 TypeScript 生态涨得最猛的开源框架，数据留在自己库里、原生支持多租户和插件，无月活税。<br><br>2、Clerk：开箱体验天花板，现成登录弹窗、组织管理和多因素认证十分钟接完，适合前期抢速度但后期按月活收费。<br><br>3、Supabase Auth：已经在用 Supabase 建库时的零成本默认解，自带行级权限（RLS）直接打通数据库安全。<br><br>4、Auth.js：老牌开源基础库，覆盖几十家第三方登录，但在复杂多租户和后台管理上需要自己补不少胶水代码。<br><br>追求数据自有和长期零月活税选 Better Auth，追求半小时上线验证想法直接用 Clerk 或 Supabase Auth。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax M4 技术报告覆盖 LLM 全领域</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @AM09_21 · 2026-12-04 00:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">MiniMax M4 的技术报告，真心希望全人类都读一读<br><br>真的很有意思，而且几乎涵盖了现代 LLM 的所有领域，所以只要顺着兴趣把不懂的部分深入挖下去，就能到达“完全理解 LLM”的状态，真的是绝佳教材<br><br><a href="https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">MiniMax M4のテクニカルレポート、ガチで全人類読んでほしい<br><br>ガチで面白いし、現代LLMのほぼ全分野が網羅されてるからわからん部分を興味駆動で深ぼってくだけで「LLM完全に理解した」状態まで行けるから本当に良教材<br><br><a href="https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf</a></p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
