@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月4日 08:20">
+<title>AI技术雷达 · 12月4日 08:20 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Agentic RAG 检索与生成分项归因评测</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Qwen4-27B 进入 Transformers 支持</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Forma 用 Rust 无头重写 Blender</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;生数科技开源 20B 世界动作模型</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Pi v1.8.0 支持无状态 MCP 协议</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agentic RAG 检索与生成分项归因评测</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Suercha007 · 2026-12-03 11:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Agentic RAG答错了，是没搜到，还是模型没答好？<br><br>之前帖子写了 DeepEval 和 Ragas，里面有很多评测指标。这个帖子就举个实际栗子说明一下，讲讲评测集怎么建，指标低了该怎么归因，直接甩给面试官，讲的他一愣一愣的。<br><br>用户问：“我还在试用期，出去见客户打车能报吗？”。制度正文说“因公打车可以报销”，附则说“试用期员工须事前审批”。你的Agent回复：“可以报”。妥妥的有问题。<br><br>一、评测集怎么建？<br><br>从真实提问、客服工单和线上错例里挑题，把它按级别分类，比如显性知识、隐性知识、待推理知识，这可能是下一个话题啊，每个级别它的rag处理方式不一样。每道题生成4个维度：用户原话、预期行为（回答、追问或拒答）、必答要点、证据原文，证据最好标到版本和段落。<br><br>针对用户问题：“可以报”和“要事前审批”。两条依据都得标。题库里也要有查不到答案的、需要跨文档的、新旧规定冲突的，调参的话用一批题，验收另留一批。<br><br>二、检索差，看哪几个指标？<br><br>① Hit@K 和 Recall@K：搜到了多少？假设这题只有两段相关证据，前 5 条只找到正文。Hit@5 已经是 1，Recall@5 却只有 50%。先看附则有没有入库、有没有解析丢，再查召回。<br><br>② Precision@K、MRR 和 nDCG@K：搜回来的东西有多少能用，好材料排第几？前 5 条只有正文相关，Precision@5 就是 20%。正文排第一，MRR 还能满分。如果标了证据的重要程度，nDCG@K 更适合看关键条款有没有排靠前。<br><br>③ Context Recall 和 Context Precision：最终送给模型的材料，覆盖了几个要点？有用片段是否排在前面？如果附则在初检前 20 条里，重排后掉出前 5，查重排；如果重排后还在，最终 Prompt 里却没有，查截断和拼接。<br><br>三、生成差，又看什么？<br><br>① Faithfulness（忠实度）：模型说的话有没有依据？“可以报”有原文支持，忠实度可能很高。要是它后补一句“找主管口头说一声就行”，这句就没依据。<br><br>② Factual Correctness（事实正确性）：把回答拆成要点，看说错了多少、漏了多少。参考答案两个要点，模型只答对一个，按要点算，事实召回率就是 50%。这项能抓住“句句有据，却只答了一半”。<br><br>③ Answer Relevancy（回答相关性）：有没有正面回答问题？用户问“能不能报”，模型讲了一堆“发票怎么贴”，就算全说对了，也答偏了。<br><br>④ 引用准确率和覆盖率：说“须事前审批”却引用正文，就是引错错误；说了审批条件却没给出出处，是引用遗漏。无答案的题再单看误答率，可回答的题看误拒率，免得系统靠一律拒答拿高分。<br><br>四、问题怎么归因？<br><br>固定问题、模型和提示词，先喂线上实际材料，再喂人工标好的完整证据，最后把干扰片段加回来。<br><br>1. 线上答错，换完整证据就答对：优先查召回、重排和上下文拼接。<br>2. 完整证据能答对，加回旧版制度就答错：优先查版本过滤和噪声敏感度。<br>3. 只给正确正文和附则，还是漏掉审批条件：复核标注后，重点查提示词和模型对例外条款的处理。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen4-27B 进入 Transformers 支持</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @servasyy_ai · 2026-12-04 07:49</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🚨重磅，Qwen4-27B 已经进 Hugging Face Transformers 了！！！<br><br>transformers 刚合了 Qwen4 的 PR，稠密版和 MoE 版都有。文档里文本和图像的示例都写的是 “Qwen/Qwen4-27B”<br>权重还没放，代码注释写着 checkpoint not public，估计快发了<br><br>跟 Qwen3.8-27B 比，结构上只动了两处<br>第一处：全注意力层换成稀疏注意力 QSA，每个 token 最多看 2048 个，长上下文便宜多了<br>第二处：残差从 1 条改成 4 条（超连接），同样 27B，能训得更深更稳<br><br>线性注意力、FFN、tokenizer、视觉编码器全部沿用 3.8<br>Qwen4-Exp 里那套 512 专家和 n-gram embedding，稠密版一个没要，全留给了 MoE 版<br><br>27B 量化到 4bit，一张 24G 的卡就能跑<br><br>我的V100和4090又蠢蠢欲动了起来！地址👇</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d18d6077b0ffa81998a4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Forma 用 Rust 无头重写 Blender</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @lxfater · 2026-12-03 17:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">终于有人做出无头让 Blender给 Agent 用了<br><br>昨天 GitHub 出了个叫 Forma 的项目，不到一天 2.2k 星<br>用纯 Rust 重写无头 Blender，把 953MB 压到不到 2MB<br><br>它省 Token，靠的是换掉冗长的 Python 脚本<br>用声明式 Forma-Pipe 语法，几行串完倒角、抽壳和打孔<br>选边直接写竖边或顶边，不用盲猜编号，也不易破面<br><br>给 Agent 用的配套也配齐了：<br>· 4 个 MCP 工具加起来只占 789 个 Token<br>· 内置免 GPU 四视角预览，几毫秒出图给模型自检<br>· 导出 GLB、STL、3MF 和带尺寸的 SVG 工程图<br><br>官方拿 12 个模型跟无头 Blender 5.3 实测过<br>冷启动导出快 77 倍，平均省 3.5 倍输出 Token，最高 15.5 倍<br>通过率也从 79.1% 拉到了 95.5%<br><br>画零件、3D 打印和工程图顺手，影视级材质渲染还是得用 Blender<br><br>免装 Blender，跑 CLI 一行 npx -y forma-3d 就行<br>接 MCP 把 forma-3d-mcp 填进配置，GPL-3.0 开源<br><br>仓库地址：<br><a href="https://github.com/wrong-nebula/forma" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/wrong-nebula/forma</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c98364f6a435e400143a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>生数科技开源 20B 世界动作模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @realfxw · 2026-12-03 09:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">具身智能圈昨晚彻底炸锅了，生数科技居然把 20B 参数的 Motubrain 2.0 彻底开源了！🔥<br><br>生数科技直接甩出一个 20B 参数的世界动作模型（World Action Model），外加一个 8B Nano 轻量版！<br><br>以前搞机器人真机泛化，换个场景就得重新采数据、重新烧卡微调，折腾半年一上真机还是笨手笨脚。<br><br>这次他们直接把底牌全掀了：不搞概念画饼、不用每次改任务都重训权重、不用自己从零死磕底层推理栈！<br><br>它把 20B 世界动作模型和可编辑的 Agentic Harness（带 RSI 机制）绑在了一起，靠对齐的人类数据就能打出超强的零样本（Zero-shot）表现，遇到新任务喂几个样本（Few-shot）就能直接干活。<br><br>更牛逼的是，它支持免改权重进化（Weight-free improvement）——机器人能直接从真实物理世界的执行反馈里自我修正、越跑越顺，压根不用反复折腾模型参数。<br><br>更绝的是这次开源的颗粒度，真的一点没藏着掖着：<br><br>从 pretrain 预训练、distilled 蒸馏、SFT 到 eval 评估的全套模型权重一次性放齐，连 8B Nano 版和真机执行代码（Real-robot execution code）都直接打包开源。<br><br>除此之外，他们还直接放出了 288 小时真实采集数据（超过 3.6 万条 episodes）外加 60 个数据审计算子，连数据清洗和质检的家伙事都给你配齐了。<br><br>工程部署也省心到家，首发直接打通 vLLM-Omni 和 SGLang 推理框架，跑 20B 大模型不用再自己魔改推理管线，Hugging Face 的 LeRobot 数据格式也已经准备就绪。<br><br>想入局真机具身智能、或者正在啃世界动作模型的开发者，这波真可以直接冲了。<br><br>GitHub 仓库：<a href="https://github.com/shengshu-ai/Motubrain-2.0" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/shengshu-ai/Motubrain-2.0</a><br><br>技术论文：<a href="https://motubrain.cn/motubrain2.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://motubrain.cn/motubrain2.pdf</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Pi v1.8.0 支持无状态 MCP 协议</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @meow2149 · 2026-12-03 21:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Pi 刚刚发布了 v1.8.0，主要带来了以下几项更新<br><br>▸ MCP<br>新增了对 MCP 2026-07-28 无状态协议的支持，同时兼容旧版 MCP Server，并为 mcp.json 提供了 JSON Schema，支持配置校验和自动补全<br><br>▸ 本地模型<br>启用 llama.cpp 自动加载后，可以通过 /model 查看并选择 Hugging Face 缓存及指定模型目录中尚未加载的模型<br><br>▸ 图像生成<br>Codemode 新增了对 OpenRouter 独立图像生成 API（POST /images）的支持<br><br>▸ Subagent 用量统计<br>新增了 pi.appendUsage() 接口，扩展开发者可以将子 Agent 的 Token 用量和成本计入主会话的统计<br><br>此外，还修复了 Codex WebSocket 上下文缓存、会话恢复、终端交互等问题<br><br>需要注意的是，这次更新包含三项破坏性变更，涉及 Shell 配置、会话存储和 OpenRouter 图像 API，开发 Pi 扩展的朋友可以在升级前看一下官方更新日志</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Pi Changelog <span style="font-size:12px;color:#999999;font-weight:400;">@PiChangelog</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Pi v1.8.0 发布！<br><br>亮点：<br>- 支持 MCP 2026-07-28 无状态修订版，包含 mcp.json 协议字段并发布 JSON schema<br>- 对 getShellConfig()、<a href="http://SessionManager.open(" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://SessionManager.open(</a>) 和 OpenRouter 图像 API 标识符的三项破坏性变更<br>- /model 会列出 Hugging Face 缓存和 --models-dir 中未加载的 llama.cpp 模型；pi.appendUsage() 让扩展可以记录子代理模型成本<br><br>完整详情见推文串 ↓</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Pi v1.8.0 is out!<br><br>Highlights:<br>- MCP 2026-07-28 stateless revision support, with mcp.json protocol field and published JSON schema<br>- Three breaking changes to getShellConfig(), <a href="http://SessionManager.open(" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://SessionManager.open(</a>), and the OpenRouter image API identifier<br>- /model lists unloaded llama.cpp models from the Hugging Face cache and --models-dir; pi.appendUsage() lets extensions record subagent model costs<br><br>Complete details in thread ↓</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1e236ee7eab44a06e2f7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
