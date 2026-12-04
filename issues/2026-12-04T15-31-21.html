@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月4日 23:31">
+<title>AI技术雷达 · 12月4日 23:31 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Anthropic 博客拆解 12 个基准缺陷</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Rust 重写 Blender 引擎 Forma 开源</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;MiniMax 披露万卡智能体 RL 训练方法</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Rex 为本地终端提供断点恢复与远程操控</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;Kubernetes 1.38 引入网络隔离 Pod</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>magpie 用自然语言生成路由组</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @magpie_router · 2026-12-04 20:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">magpie v0.1.5616：智能创建路由组<br><br>不会配路由组？直接用一句话说你想要什么，比如：<br>「写代码的难活交给最强的模型，简单问题用便宜的，被限流时自动换一个」<br><br>magpie 用你已有的模型起草一个组，先把路由怎么生效演给你看；想改就再说一句，满意按回车就建好了。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ff5f3cabeda70add15a1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 博客拆解 12 个基准缺陷</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @callmejie6 · 2026-12-04 20:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近在研究bench的朋友可以读读这个<br><br>来自Anthropic的Eugene Yan的一篇blog，深度拆解了现在主流的12个benchmark，从bench设计过程中的一些原则到需要注意的细节都有涉猎，并且给出了作者自己对于bench设计的taste。<br><br>最后还拆解了这12个bench的结构和现有的短板，12 个公开 bench 里有 8 个被查出 grader 会误杀正确解，而且为了方便自动验分，很多题越写越死，测成了按规施工，绕开了真实工作里的判断力和多轮协作。<br><a href="https://eugeneyan.com/writing/public-evals" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://eugeneyan.com/writing/public-evals</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Rust 重写 Blender 引擎 Forma 开源</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HeLi8866 · 2026-12-04 21:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">😱卧槽！！有人用 Rust 重写了 Blender 的核心建模引擎，发布仅两天就在 GitHub 上收获了 6.6K 星标！<br><br>项目名叫 Forma，专门为 AI Agent 操控 3D 建模而设计。<br><br>・软件体积缩小约 530 倍 <br>・建模及导出速度提升约 77～89 倍<br>・内存占用降至原来的 1/16～1/36 <br>・Agent 输出 Token 消耗最高降至原来的 1/15.5<br><br>原生程序体积仅约 1.7 MB，WASM 版本甚至不到 1 MB！<br><br>更爽的是，完全开源，自带 SKILL.md，支持 MCP 和 CLI 接入。<br><br>直接把仓库链接丢给 Claude Code、Codex 或 Antigravity，就能让 AI 帮你安装配置。<br><br>正在折腾 AI 3D 建模的兄弟，这个项目必须收藏！<br><br>仓库地址放评论区了👇  </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a5b46e04e6fdd73be5d0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax 披露万卡智能体 RL 训练方法</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @amandaH_333 · 2026-12-04 20:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">将智能体强化学习扩展到2.7T参数、1M上下文和1万个加速器，归结为三件事：训练稳定性、数值正确性和集群效率。<br><br>深入探讨了长尾rollout、逐位训练-推理对齐、多教师OPD和FP4强化学习稳定性。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Scaling agentic RL to 2.7T params, 1M context, and 10k accelerators comes down to three things: training stability, numerical correctness, and cluster efficiency.<br><br>Great deep dive into long-tail rollouts, bitwise train-infer alignment, multi-teacher OPD, and FP4 RL stability.</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">RyanLee <span style="font-size:12px;color:#999999;font-weight:400;">@RyanLeeMiniMax</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们如何在1万个加速器的集群上扩展智能体强化学习？<br><a href="https://huggingface.co/blog/MiniMaxAI/forge-v2" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/blog/MiniMaxAI/forge-v2</a><br><br>技术博客日 (2/6) </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">How do we scale agentic RL on a 10,000-accelerator cluster?<br><a href="https://huggingface.co/blog/MiniMaxAI/forge-v2" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/blog/MiniMaxAI/forge-v2</a><br><br>tech blog day (2/6) </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/fd1ae7719a880fa04029.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/695ef8d5c1638b35928d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/62e99b181f7e3ef157ca.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/fae5a00452dc14177546.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Rex 为本地终端提供断点恢复与远程操控</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Gorden_Sun · 2026-12-04 23:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Rex是本地命令行工具的最终答案了吧？<br><br>核心功能：<br>1、后台守护、断点恢复<br>关闭终端窗口，任务没有关闭，继续在后台运行。<br>终端任务实时写入硬盘，即使关闭电脑，下次打开也能从断点恢复，还能自动发送命令让Claude Code等Agent恢复关闭前的任务。<br><br>2、多设备操控<br>电脑、手机都能查看和操作Rex里运行的任务，类似Codex等Agent的远程控制。<br><br>3、终端的标签页上清晰展示状态，可以快速掌控所有任务的状态<br><br>4、自由可定制，你可以通过脚本控制Rex执行自动化任务。<br><br>比Rex断点恢复更先进的就只有永远在线的云端Agent了。另外Rex整体还是更适合程序员，普通人还是更习惯GUI的操作界面。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Mitchell Hashimoto <span style="font-size:12px;color:#999999;font-weight:400;">@mitchellh</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">认识Rex，现已公开发布。让世界上的任何机器都感觉像本地主机。客户端支持macOS/iOS（Windows/Linux仍在测试中），服务器支持Linux、FreeBSD和Windows。<a href="https://www.superlogical.com/rex" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.superlogical.com/rex</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Meet Rex, now publicly available. Make any machine in the world feel like localhost. Clients on macOS/iOS (Windows/Linux still in testing), servers for Linux, FreeBSD, and Windows. <a href="https://www.superlogical.com/rex" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.superlogical.com/rex</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/aeb8e32c19724d2e556e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Hubble 实现蓝牙直连卫星通信</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sdianahu · 2026-12-04 23:18</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">当Alex Haro和Ben Wild参加YC W22面试时，我的笔记上写的 literally 是“蓝牙界的星链！”这听起来像是我们见过的最疯狂的想法之一，直到他们向我们讲解了其中的物理原理<br><br>其洞见是将标准蓝牙比特率从1 Mbps调整到几百bps，使每比特能量提高1000倍，从而实现长距离传输<br><br>如今他们已有6颗卫星在轨、1亿多个地面网关、50多万台活跃设备，以及一轮2亿美元的C轮融资，估值16亿美元<br><br>完整故事：</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">when Alex Haro and Ben Wild interviewed for YC W22, my note literally said &quot;starlink for bluetooth!&quot; it sounded like one of the wackiest ideas we'd seen, until they walked us through the physics<br><br>the insight was to tweak the standard bluetooth bit rate from 1 Mbps to a few hundred bps for 1,000x more energy per bit thus achieving long range distances<br><br>today they have 6 satellites in orbit, 100M+ terrestrial gateways, 500k+ active devices, and a $200M Series C at $1.6B<br><br>full story:</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Y Combinator <span style="font-size:12px;color:#999999;font-weight:400;">@ycombinator</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">蓝牙生来是为了连接一个房间内的设备。但@hubble_network（YC W22）找到了办法，让一枚25美分的蓝牙芯片与数百公里外的卫星通信，功耗比LTE低约90%，硬件成本约为其十分之一。<br><br>这就是联合创始人Alex Haro和Ben Wild如何将一个许多专家认为不可能的想法变成一家16亿美元公司的故事。<br><br>他们分享了如何用无人机和气象气球验证这项技术、发射首批卫星，并实现了现成蓝牙芯片与在轨卫星之间的史上首次连接。<br><br>如今Hubble正在构建一个可以连接数十亿设备的网络，从航运集装箱和燃料罐到微型野生动物追踪器。在这样的规模下，我们可以从地球上几乎任何地方的任何物体获取实时数据。<br><br>00:00 — 如果蓝牙能到达轨道会怎样？<br>03:28 — 从Life360和Amazon到Hubble<br>05:13 — 蓝牙连接太空的想法<br>06:13 — 技术如何运作<br>08:23 — 证明蓝牙可以到达500公里<br>09:54 — 进入YC<br>12:37 — 从零开始建造卫星<br>14:10 — 发射Hubble的首批卫星<br>15:54 — 来自太空的首次蓝牙连接<br>16:41 — 全球蓝牙网络能解锁什么<br>20:11 — 从1000万美元收入到16亿美元公司<br>20:58 — 连接100亿台设备</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Bluetooth was built to connect devices across a room. But @hubble_network (YC W22) figured out how to make a 25-cent Bluetooth chip talk to satellites hundreds of kilometers away, using about 90% less power than LTE at roughly a tenth of the hardware cost.<br><br>This is the story of how co-founders Alex Haro and Ben Wild turned an idea many experts thought was impossible into a $1.6 billion company.<br><br>They share how they proved the technology with drones and weather balloons, launched their first satellites, and made the first-ever connection between an off-the-shelf Bluetooth chip and a satellite in orbit.<br><br>Now Hubble is building a network that could connect billions of devices, from shipping containers and fuel tanks to tiny wildlife trackers. At that scale, we could get real-time data from almost anything, anywhere on Earth.<br><br>00:00 — What If Bluetooth Could Reach Orbit?<br>03:28 — From Life360 and Amazon to Hubble<br>05:13 — The Idea for Bluetooth to Space<br>06:13 — How the Technology Works<br>08:23 — Proving Bluetooth Could Reach 500 Kilometers<br>09:54 — Getting Into YC<br>12:37 — Building Satellites From Scratch<br>14:10 — Launching Hubble’s First Satellites<br>15:54 — The First Bluetooth Connection From Space<br>16:41 — What a Global Bluetooth Network Could Unlock<br>20:11 — From $10M in Revenue to a $1.6B Company<br>20:58 — Connecting 10 Billion Devices</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/071d7338d92d5ae7fd5c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>长桥用 NSH 跨端复用应用功能</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @huacnlee · 2026-12-04 23:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们本周刚刚发布了移动应用，其中的功能是用NSH构建的。Longbridge Pro也用相同的代码向用户发布了相同的功能——通知和私信。<br><br>我们还有5–8个用NSH构建的模块正在开发或测试中，用以替换我们桌面/移动端和Web端此前用HTML/H5构建的功能。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We just released our mobile app with features built using NSH this week. And Longbridge Pro has also shipped the same features with same code—notifications and direct messages—to users.<br><br>We have another 5–8 modules built with NSH in development or testing, replacing features previously built with HTML/H5 for our Desktop/Mobile and Web.</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Jonathan T. <span style="font-size:12px;color:#999999;font-weight:400;">@johndotowl</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">@huacnlee 我当时在用GPUI Kit，然后意识到如果我想扩展到iPad/移动端，就需要切换到NSH。<br><br>过去3个小时我都在研究NSH 😂<br><br><a href="https://cloudy.page/nsh-vs-gpui-kit/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://cloudy.page/nsh-vs-gpui-kit/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">@huacnlee I was using GPUI Kit, then realise if i wanted to scale into ipad / mobile, i need to switch to NSH. <br><br>Spent the past 3 hours reading up on NSH 😂 <br><br><a href="https://cloudy.page/nsh-vs-gpui-kit/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://cloudy.page/nsh-vs-gpui-kit/</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Omarchy 衍生移动版支持 Pixel 7 Pro</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Carlos_Gong · 2026-12-04 23:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Omarchy 的安卓手机衍生版本，现在已经有几乎完整支持的 reference device 了（Pixel 7 Pro）——它甚至连指纹识别都能支持：<a href="https://omamobile.org/devices/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://omamobile.org/devices/</a><br><br>非常神奇，搞到最后发现 Mobile Linux 第一大发行版也要变成 Omarchy 了。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kubernetes 1.38 引入网络隔离 Pod</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysdig · 2026-12-04 23:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Kubernetes 1.38有69项增强功能，其中18项涉及安全影响。🔐<br><br>亮点：网络隔离的Pod、条件授权，以及非特权可写cgroups。另外，升级前请查看SPDY到WebSockets的变更。<br><br>完整解析：<a href="https://okt.to/CBWDnq" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://okt.to/CBWDnq</a><br><br>#Kubernetes #CloudSecurity</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Kubernetes 1.38 has 69 enhancements, 18 with security implications. 🔐<br><br>Highlights: network-isolated Pods, conditional authorization, and unprivileged writable cgroups. Also check the SPDY-to-WebSockets change before you upgrade.<br><br>Full breakdown: <a href="https://okt.to/CBWDnq" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://okt.to/CBWDnq</a><br><br>#Kubernetes #CloudSecurity</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/604c2534d072a85c2e05.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>扩散语言模型记忆提取高于自回归</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-12-04 23:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">在3,000个邮件补全示例中，一个匹配的1.1B扩散模型在10,000次查询预算下，有16个示例达到50%提取概率阈值，而其自回归对应模型为213个。<br><br>奥尔堡大学的研究人员Xiaoyu Luo、Wenrui Yu、Qiongxiu Li和Johannes Bjerva通过一个广义概率提取框架研究扩散语言模型中的记忆化。<br><br>他们的框架不只要求模型续写前缀，而是允许任意掩码位置和随机恢复路径。更细的生成步骤可以通过让正确恢复的token作为后续预测的上下文，从而暴露更多记忆内容。理论单调性结果依赖于关于正确上下文和固定恢复顺序细化的假设。<br><br>即使不改变模型权重，采样设置也很重要：对于LLaDA-8B，相应的邮件示例数量从一步恢复的9个上升到逐token恢复的179个。这些计数是阈值化的提取结果，而非单次查询的泄漏率。对齐前缀补全设置中较低的泄漏并不能确立扩散模型的普遍隐私安全。<br><br>表征扩散语言模型中的记忆化：广义提取与采样效应<br><br>论文：<a href="https://arxiv.org/abs/2603.02333" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2603.02333</a>  <br>我们的报道：<a href="https://www.jiqizhixin.com/articles/2026-11-16?source=rss" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-11-16?source=rss</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Among 3,000 email-completion examples, a matched 1.1B diffusion model has 16 examples reaching a 50% extraction-probability threshold, versus 213 for its autoregressive counterpart, under a query budget of 10,000.<br><br>Aalborg University researchers Xiaoyu Luo, Wenrui Yu, Qiongxiu Li and Johannes Bjerva study memorization in diffusion language models through a generalized probabilistic extraction framework.<br><br>Instead of only asking a model to continue a prefix, their framework permits arbitrary masked positions and stochastic recovery paths. Finer generation steps can expose more memorized content by making correctly recovered tokens available as context for later predictions. The theoretical monotonicity result depends on assumptions about correct context and refinement of a fixed recovery order.<br><br>Sampling settings matter even without changing model weights: for LLaDA-8B, the corresponding email-example count rises from 9 with one-step recovery to 179 with token-by-token recovery. These counts are thresholded extraction outcomes, not single-query leakage rates. Lower leakage in the aligned prefix-completion setup does not establish universal privacy safety for diffusion models.<br><br>Characterizing Memorization in Diffusion Language Models: Generalized Extraction and Sampling Effects<br><br>Paper: <a href="https://arxiv.org/abs/2603.02333" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2603.02333</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-11-16?source=rss" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-11-16?source=rss</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/859c3e94abb3a8d55cff.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Isaac Sim 新增 Robotiq 夹爪仿真</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @iotguide · 2026-12-04 22:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">在Isaac Sim中模拟你的Robotiq夹爪<br><a href="https://www.roboticsupdate.com/2026/11/simulate-your-robotiq-gripper-in-isaac-sim/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.roboticsupdate.com/2026/11/simulate-your-robotiq-gripper-in-isaac-sim/</a> #RobotGrippers #Robotics</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Simulate your Robotiq gripper in Isaac Sim <br><a href="https://www.roboticsupdate.com/2026/11/simulate-your-robotiq-gripper-in-isaac-sim/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.roboticsupdate.com/2026/11/simulate-your-robotiq-gripper-in-isaac-sim/</a> #RobotGrippers #Robotics</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DriftVPN 1.6.5 更新多端功能</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @DriftVPN · 2026-12-04 22:39</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">1.6.5 版本发布啦，目前Android和win已更新<br>1. TV端增加协议选择功能  <br>2. 链式代理多设备同步、备注与国家/地区展示  <br>3. macOS状态栏托盘升级  <br>4. Android免注册设备认证加固  <br>5. 修复部分已知问题，优化用户体验<br><br>请及时更新 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8a6e8947dcf0e03859c4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>欧洲 GPU 提供 Qwen3.8 专用推理</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sovinfra_eu · 2026-12-04 18:43</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">正在将AI构建到你的软件中？降低你的推理成本。<br><br>在欧洲GPU上使用Qwen3.8-27B进行专用推理。可预测的延迟和有保障的生成速度。<br><br>每1M token的超额费用：<br>$0.012 未缓存输入 · $0.004 缓存输入 · $0.038 输出。<br><br>免费试用10亿token。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Building AI into your software? Cut your inference costs.<br><br>Dedicated inference on European GPUs with Qwen3.8-27B. Predictable latency and guaranteed generation speed.<br><br>Overage per 1M tokens:<br>$0.012 uncached input · $0.004 cached input · $0.038 output.<br><br>Try 1B tokens for free.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Gemini4 Neon 实现无预训练起身控制</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @JiangranLyu · 2026-12-04 22:32</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Gemini4 Neon的全身控制简直疯狂！🤯<br><br>从平躺仰面开始，这个人形机器人翻滚过来并用双臂将自己撑起。<br><br>全程通过关节目标和PD控制实现。没有预训练的起身策略。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Absolutely insane whole-body control by Gemini4 Neon! 🤯<br><br>Starting flat on its back, the humanoid rolls over and pushes itself up with its arms.<br><br>All through joint targets and PD control. No pretrained get-up policy. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0b66f5d8f0f1817a80b7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Jiangran Lyu <span style="font-size:12px;color:#999999;font-weight:400;">@JiangranLyu</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">想象一下编码智能体控制我们世界上的每一台机器。<br><br>挖掘机、手术机器人、水下航行器、航天器等等。<br><br>隆重推出EmbodiVerse——143种具身形态、1,000项任务，一个面向开放物理世界通用智能的基准。🧵<br><br>📄 论文：[<a href="https://arxiv.org/pdf/2612.04362" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/pdf/2612.04362</a>]<br>🌐 项目：[<a href="https://embodiverse.github.io" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://embodiverse.github.io</a>]<br>💻 代码：[<a href="https://github.com/MirroS-Lab/EmbodiVerse" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MirroS-Lab/EmbodiVerse</a>]</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Imagine coding agents controlling every machine in our world.<br><br>Excavators, surgical robots, underwater vehicles, spacecraft, and beyond.<br><br>Introducing EmbodiVerse — 143 embodiments, 1,000 tasks, a benchmark for general intelligence in the open physical world. 🧵<br><br>📄 Paper: [<a href="https://arxiv.org/pdf/2612.04362" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/pdf/2612.04362</a>]<br>🌐 Project: [<a href="https://embodiverse.github.io" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://embodiverse.github.io</a>]<br>💻 Code: [<a href="https://github.com/MirroS-Lab/EmbodiVerse" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MirroS-Lab/EmbodiVerse</a>]</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/94922b3554626e69b76b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">15</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Uber Autoclean 清理百万行陈旧代码</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-04 22:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Uber Autoclean清除100万行陈旧代码和16,000个功能开关 <a href="https://bit.ly/4A900BT" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4A900BT</a> 作者 @KumiliLeela</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags <a href="https://bit.ly/4A900BT" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4A900BT</a> by @KumiliLeela</p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
