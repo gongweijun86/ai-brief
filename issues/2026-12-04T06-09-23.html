@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月4日 14:09">
+<title>AI技术雷达 · 12月4日 14:09 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Agent Harness 四大框架中文图解指南</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Google RSI 论文串读：冻结权重改进 Harness</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;AWS RDS 托管数据库踩坑实战总结</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;AI Coding 的新模式与反模式</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent Harness 四大框架中文图解指南</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiangding01 · 2026-12-03 22:33</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">把 Maarten Grootendorst 爆火的《Agent Harness 图解指南》完整译成了中文。<br><br>从源码视角横向拆解了 Pi、OpenCode、Hermes 和 OpenClaw 四大开源框架在上下文预算、记忆系统和多端架构上的真实差异。整理了 22 张核心架构图，完整译文戳下方 👇 <a href="https://x.com/i/article/2127949340752986112" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2127949340752986112</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google RSI 论文串读：冻结权重改进 Harness</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-04 09:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">推荐 @junfanzhu98 这篇，他把 Google 体系最近 5 篇 RSI 论文串起来读，看下来很清楚，模型权重一直没动，改进都发生在 harness 上，也就是提示词、工具、控制流和记忆这些工作台。<br><br>按发表顺序读，正好能看到这套做法里一个接一个会卡住的地方。<br><br>📚 论文清单<br><br>1. Dream-RSI: Recursive Self-Improvement through Evolving Worlds<br>找更好的探索策略，往往要做大量真实实验。它把已经跑过的搜索历史做成回放环境，底层 agent 不动，只在历史里比较新策略，赢家再真正上场。用 Claude Opus 4.8 优化 harness 时，Terminal-Bench 2.1 从 0.7247 提到 0.8090，超过了同设定下 Claude Code 的 0.75。<br><a href="https://arxiv.org/abs/2609.14858" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2609.14858</a><br>代码 <a href="https://github.com/zhengkid/Dream-RSI" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/zhengkid/Dream-RSI</a><br><br>2. RRSI: Regularized Recursive Self-Improvement of Agent Harnesses<br>Harness 在同一批任务上反复改，分数会涨，换到没见过的任务却可能掉回去。它给提出和挑选修改都加上约束，限制每轮改动数量，并筛掉针对评测集写死的技巧。在 8 个 benchmark 上，进化集最多提高 6.0 分，5 个分布外测试最多提高 4.3 分，token 用量比未正则化的进化少 30%。<br><a href="https://arxiv.org/abs/2609.24972" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2609.24972</a><br>代码 <a href="https://github.com/google-research/rrsi" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/google-research/rrsi</a><br><br>3. Harness²: Recursive Agent Harnessing for an Open World<br>开放场景里的新任务往往没有标准答案，很难判断一次修改到底好不好。它对比不同修法的行为差异，再合成新的 harness，并且把经验留下来，让负责改进的那一层自己也会变好。单步改进里，GLM-5 在 OpenCode 上的 WorkBuddy-Bench 平均分提高了 11.5 分，法律任务 LAB 按评分项计算的通过率提高了 11.8 个百分点。<br><a href="https://arxiv.org/abs/2610.14224" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2610.14224</a><br>代码 <a href="https://github.com/google-research/harness2" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/google-research/harness2</a><br><br>4. Self-Improvement Memory Enables Continual Recursive Self-Improvement<br>换模型或换任务后，旧 harness 可能反而不合身，只把代码传下去，也说不清当初为什么要改。它给优化器记下每次修改的原因、预期和实际结果。在 Workspace 任务里，为 Claude Opus 5.5 进化出的 harness 拿到 Gemini 3.8 Flash 上先掉到 68.41，低于原始 seed 的 73.89；带上这份记忆继续优化后到 84.75，只继承 harness 的方案停在 73.42。<br><a href="https://arxiv.org/abs/2611.18856" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.18856</a><br><br>5. GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance<br>循环跑久了，修一个问题可能悄悄弄坏原来已经会的能力。它把「还没解决」和「刚改坏」分开看，只有收益盖过破坏才让改动留下。在 Drift Gauntlet 的持续任务流里，每个检查点都在涨，没有整段回退，也没有段后遗忘。在 EvoHarnessBench 的托管评测里，每道题的 token 少了 54.5%。<br><a href="https://arxiv.org/abs/2611.23476" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.23476</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Junfan Zhu 朱俊帆 ✈️ NeurIPS <span style="font-size:12px;color:#999999;font-weight:400;">@junfanzhu98</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">@GoogleDeepMind 的新 RSI 前沿：智能体改进自己的 harness——而不是权重。模型保持冻结。系统在进化。Harness 就是新的权重。<a href="https://x.com/i/article/2128299179130912768" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2128299179130912768</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">@GoogleDeepMind’s new RSI frontier: agents improving their own harnesses—not weights. The model stays frozen. The system evolves. The Harness Is the New Weights. <a href="https://x.com/i/article/2128299179130912768" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2128299179130912768</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AWS RDS 托管数据库踩坑实战总结</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @plantegg · 2026-12-04 13:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">一个DBA 在AWS RDS 的踩坑实战经历:  <a href="https://www.youtube.com/watch?v=FYaK3g5uj8g" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.youtube.com/watch?v=FYaK3g5uj8g</a> <br><br>时长：36 分 55 秒（2025-07-04 上传）<br><br>讲者背景：Renato Losio，从 Java 研发起步、自 2011 年起在 AWS 上维护生产 RDS（主要为 MySQL，后续涉及 Aurora）超过 10 年的“非专职 DBA”<br><br>一句话核心结论：托管数据库（Managed Database）只是帮你接管了安装、基础高可用和备份底座，底层没有任何魔法（There is no magic）。不懂底层 EBS、快照机制、参数耦合、版本兼容和冷盘预热，照样会在线上踩出大故障和天价账单。<br><br>以下是针对视频的总结，精确到具体的分、秒：<br><br>对日常管理 MySQL 及做 AWS 成本治理最有直接参考价值：<br><br>  1. 存储与 OPTIMIZE / ALTER TABLE 引发的“永久扩容”陷阱 [08:12]<br><br>  • 坑点：RDS 开启 Storage Autoscaling（空闲空间 &lt; 10% 自动扩容）后，线上如果对大表执行需要重建/拷贝表的 ALTER TABLE<br>  或 OPTIMIZE TABLE，临时空间暴涨会直接触发自动扩容。<br>  • 双重后果：<br>      1. 缩容极难：RDS 存储只能涨、不能原地缩（讲者举例因此白白多出 2TB 空闲空间）；即使现在能用 Blue-Green<br>      Deployment 重建来缩容，对大库来说仍是高成本重操作。<br>      2. IOPS 争抢：在表重建这种重 IO 操作期间触发底层存储扩容，会触发 Storage Optimization（他在 Support Case<br>      里遇到过卡在 90% 近 24 小时的情况 [06:34]），进一步抢占 IOPS。<br>  • 建议：<br>      • 做大表 DDL / OPTIMIZE TABLE 维护前，先关闭 Storage Autoscaling，确认预留空间足够（不仅要算拷贝表的 1<br>      倍空间，如果用从库停复制做 DDL，还要算上积压的 binlog/relay log 空间 [12:44]）。<br>      • 变更路径按风险从高到低：主库直跑 → 用 pt-online-schema-change 控制负载 → 从库停复制改完再切流量 → RDS Blue-<br>      Green Deployment [11:17]。<br><br>  2. 云账单盲区：CPU 被高估了，备份与存储碎片才是隐形大头 [13:21]<br><br>  • 反直觉事实：团队聊天总盯着实例规格（M6G 换 M7G、CPU 利用率），但在讲者展示的一个 3 年生产库账单里，CPU<br>  费用不到总费用的一半，备份费用几乎和 CPU 一样贵（月备份费可达 ~6,000 欧元级别 [15:44]）。<br>  • AWS RDS 备份机制的底层逻辑：<br>      • 官方说“与分配存储空间等额的备份免费”，这只对低写入或只保留 1–2 天 PITR 的库成立；一旦开到 30–35 天<br>      PITR，备份费用会迅速起飞。<br>      • RDS 备份本质是 底层 EBS 块级增量快照。如果 MySQL<br>      表长期不整理、数据碎片分散在各个数据页里，每天看似只改少量业务数据，实际弄脏的 EBS Block<br>      非常多，导致每日增量快照体积暴涨。<br>  • 实战收益：定期对高碎片大表做 OPTIMIZE TABLE 整理物理分布后，备份账单直接降了约 20%（每月省 1,000–2,000 欧元<br>  [15:44]）。<br><br>  3. 迁移 Graviton（Intel → ARM）OOM 翻车与参数组过度调优 [15:55] [18:31]<br><br>  • 坑点：RDS MySQL 从 m5（Intel）切到 m6g（Graviton）表面看在控制台点一下就行、零业务改造，但讲者上线第一天就 OOM<br>  Crash 了。<br>  • 根因：<br>      1. 不同机型/架构的内存行为及 vCPU/内存配比细节有差异（外加当时存在底层构建的 bug）。<br>      2. 他在 Intel 时期为了榨干性能，把参数组（Parameter Group）里的 innodb_buffer_pool_size<br>      等内存参数调得过于激进，导致切到 Graviton 后，还没触发自研的 CloudWatch 自动升配脚本就先 OOM 崩了。<br>  • 建议：<br>      • 尽量少做激进的静态参数组硬调优，保留动态公式表达式（基于实例内存变量如 {DBInstanceClassMemory*...<br>      }），避免未来升降配或换机型时参数失效甚至触发 OOM [18:33]。<br><br>  4. RDS MySQL 迁 Aurora MySQL 的“版本锁死”陷阱 [18:57]<br><br>  • 坑点：官方文档说 RDS MySQL 迁 Aurora 只需建一个 Aurora Read Replica 然后 Promote，10–20<br>  分钟零停机。但讲者第一次就踩坑了。<br>  • 原因：Oracle 每季度发一个 MySQL 小版本，RDS MySQL 通常几周内跟进；但 Aurora<br>  是魔改分支，小版本适配往往滞后几个季度。而创建 Aurora 只读副本要求 Aurora 版本必须 ≥ 源 RDS MySQL 版本。<br>  • 实例：如果生产 RDS MySQL 升到了 8.0.39，而当时 Aurora 3 还没支持到 8.0.39，你就完全无法走官方低停机方案迁移到 Aurora [20:33]。<br>  • 建议：如果未来保留迁往 Aurora 的退路，RDS MySQL 不要无脑追最新小版本，而是对齐到当前 Aurora 已支持的最新小版本。<br><br>  5. IOPS 选型与成本避坑（gp2 / gp3 / io1 / io2） [20:56]<br><br>  • 永远会低估 IOPS：平时看够用，一到 DDL、升配、表优化或流量尖峰就撞墙；且 gp2/gp3 设计上只保证 99% 时间达到标称 IOPS，不能把标称值当硬 SLA [22:00]。<br>  • gp2 vs gp3（同价位）：<br>      • RDS 上 gp3 在 &lt; 400 GB 时默认 3,000 IOPS，&gt;= 400 GB 自动跃升到 12,000 IOPS；而 gp2 是 3 IOPS/GB。<br>      • 算术临界点是 4 TB：4 TB 以下 gp3 默认 IOPS 更高；超过 4 TB gp2 默认基线更高，但 gp2 不能独立调 IOPS/吞吐，而 gp3 可以将容量、IOPS、吞吐解耦单独配置，灵活性完胜。<br>  • io1 vs io2 / io2 Block Express：<br>      • 同价位下，io2 全面优于 io1，只要实例机型支持就直接选 io2（尤其是 io2 Block Express）。<br>      • 但 Provisioned IOPS 很贵：先反思架构（比如是否因为单实例设计不良？拆成多个 RDS 分片白拿多个 12,000 IOPS可能比硬买 PIOPS 划算 [23:36]）。<br>      • 账单暗坑：生产用了 PIOPS 后，从快照拉只读副本、测试/Staging 环境时，默认会继承原存储类型和 PIOPS<br>      配置，不手动改掉会在非生产环境烧掉大量冤枉钱 [24:02]。<br><br>  6. Blue-Green Deployment 的三大隐藏坑 [24:28]<br><br>  1. Performance Insights 历史数据丢失 [24:56]：Blue-Green 切换本质是把 Green 替换成新的生产实例并改名。虽然新库开着<br>  Performance Insights，但旧 Blue 库的历史 PI 数据不会迁移过来（CloudWatch 指标按实例名/体系保留不受同样影响，但 PI<br>  数据全断档）。升级前后的 SQL 性能对比直接抓瞎。<br>  2. 保留备份的合规与成本陷阱 [26:28]：删旧 Blue 实例时若勾选“保留自动备份（Retained Automated<br>  Backups）”，假设原定保留期是 30 天，这 30 天是从删除当天重新起算的，而不是按每份备份原本的到期日滚动清理（29<br>  天前的备份不会明天删，而是要再留 30 天），既有额外费用，也可能违反与客户签的数据留存合规条款。<br>  3. EBS 冷盘（Lazy Loading）导致的切换雪崩 [27:27]：<br>      • 控制台半小时就显示新副本 / Green 实例 Available，但底层 EBS 是从 S3 快照懒加载的冷盘。<br>      • 在高写入生产库下，新副本因为盘冷 IO 慢，复制延迟会持续拉大（讲者案例里追了整整 3 天才追平 [27:55]）。<br>      • 如果不等盘预热完就急着 Blue-Green Switchover，流量切到冷盘瞬间磁盘队列和延迟爆炸，讲者线上因此降级卡顿了 4<br>      个小时，且期间无法修改实例配置，只能干等 [28:56]。<br><br>  7. 极简对比实验（RDS MySQL vs Aurora vs MariaDB &amp; io1 vs io2） [29:21]<br><br>  • 测试条件：400 GB 存储（保证 12,000 IOPS），r7g.large 级别小实例；通过数据库内存储过程/函数（排除客户端网络 RTT），单线程、逐条提交 ACID 事务插入 10 万行（表结构仅 datetime + value）。<br>  • 实验现象（注：自动字幕对个别口语数字存在轻微识别噪音，以下基于字幕上下文核对）：<br>      1. RDS MySQL 8.0.39 vs Aurora：RDS MySQL 跑完约 5 分 49 秒，Aurora 仅需约 2.77 秒（字幕原文 [31:32]）。核心差异全在存储层（Aurora 日志即存储架构 vs RDS 写本地 EBS + 双写/落盘路径）。<br>      2. MySQL vs MariaDB：在同一套 RDS 存储下，两者性能几乎完全一致 [32:08]。<br>      3. io1 vs io2 Block Express（同 RDS MySQL）：同样跑这套写入，从 io1 切到同价位的 io2 Block Express，耗时从约 5分钟降到约 2 分钟（约 2x 提升）[33:17]。<br>  • 讲者自己拆台：不要拿这种合成基准测试去吹“Aurora 比 RDS 快 100 倍”——真实生产有网络<br>  RTT、并发、索引和业务逻辑，根本不会有这种倍率。实验真正的价值只有两点：警惕任何脱离场景的<br>  Benchmark，以及同价位下能从 io1 切到 io2 一定切。<br><br>  8. 善用 AWS Support 工单做“架构同行评审” [06:04]<br><br>  • 讲者专门把 AWS Support Case 当作学习 RDS<br>  内部限制的核心渠道：不仅出故障提单，做高风险/不可逆变更前（比如大存储调整、版本路线图确认、确认社区版特性如 binlog_transaction_compression 或 innodb_redo_log_capacity 在 RDS<br>  是否支持及替代方案），会把自己的方案和疑虑写清楚提单让 AWS 工程师做 Double Check [07:09]。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>开源 personal agent 评测基准 Harbor</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xinwei_97 · 2026-12-04 09:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">完全同意, 评测工程的本质就是看 traces.<br><br>我们刚开源了 personal agent 评测, Harbor-native, 可以直接用 @harborframework 跑. 12/13 在 SF 的 YC personal agent hackathon 有专门的personal agent评测 track, 用我们做的 personal agent 来跑真实任务!<br><br>repo: <a href="https://github.com/traceroot-ai/personal-agent-bench" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/traceroot-ai/personal-agent-bench</a><br>报名: <a href="https://luma.com/dfwf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://luma.com/dfwf</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">James Zhu <span style="font-size:12px;color:#999999;font-weight:400;">@JamesZhu1102</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">用最简单最不绕弯子的话告诉你，如何从你的agent使用轨迹中造出一道terminal-bench级别的benchmark题目。 <a href="https://x.com/i/article/2126349045027463168" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2126349045027463168</a></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI Coding 的新模式与反模式</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @9hills · 2026-12-04 12:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">说几个新时代 ai coding 的模式和反模式：<br><br>1. 线性优于嵌套：比如在 100 个线性 if else 和多层嵌套封装中，选前者模型更好理解。<br>2. 内聚优于拆分：拆小函数小文件，模型理解需要多次工具调用，效果更差。<br>3. 代码优于注释：让代码自解释，不写注释不写文档。只保留少量的 why 注释。<br>4. lint 优于约定：提示词里的约定能放到 lint 的就放进去。<br>5. 暴露优于隐藏：举个例子比如传统函数经常会有参数默认值，这是人类注意力不够需要减轻编码压力，已经不需要。<br>6. 实测优于 Mock：传统单测依赖大量 Mock 接口，更推荐让单测对接真实依赖（比如 db 就部署一个单机的），测试行为而不是实现。 单测数量要尽可能控制。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>IBM 修复 AIX 与 VIOS 高危漏洞</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ll685998568638 · 2026-12-04 13:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">12月3日 IBM 发布安全公告，一口气修复 AIX 与 PowerVM VIOS 的 20 个漏洞，其中两个远程代码执行漏洞评分高达 9.8，攻击者无需任何认证即可利用。<br>CVE-2026-119106 是 NFS 客户端组件里的堆缓冲区溢出，构造恶意数据包就能在服务器上执行任意代码。<br>CVE-2026-121835 出在网络安装管理组件的客户端与主控端，命令注入缺陷让攻击者直接执行任意操作系统命令。<br><br>公告影响 AIX 7.2 与 7.3 以及 VIOS 4.1，官方 11月30日 已发布对应服务包与修复包，补丁安装后需要重启系统生效。<br>IBM 称暂无实际利用报告，但 NFS 与网络安装都是企业数据中心的关键组件，AIX 管理员应尽快安排升级与重启窗口。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>抖音官方 CLI 支持视频发布与评论</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @vista8 · 2026-12-04 12:39</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">抖音竟然推出了官方 Cli，刚安装试了下，不赖！<br><br>安装后让用抖音扫码登录，然后可以做这些：<br><br>1. 上传视频、设封面、加话题、选可见范围，直接投稿<br><br>2. 查作品列表、粉丝数，提取作品文字<br><br>3. 读评论、回评论<br><br>4. 搜视频、图文、用户，还能以图搜图<br><br>5. 查自己的观看、评论、搜索历史和收藏<br><br>最有意思竟然还有个 AI 分身，可设定人设、克隆音色，在私聊、评论区里替你回复。<br><br>输出全是 JSON，完全为 Agent 设计。<br><br>发下面链接给你的 Agent 安装就行：<br><a href="https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://lf-aihub.douyinpic.com/obj/developer/douyin-open-cli/douyin-open-cli-installation-guide.md</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6255a6b5279cd8ec99c7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3258bfebdc062fa3a82c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen4 35B-A3B 开源模型发布</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Lonely__MH · 2026-12-04 10:55</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎉全体起立！最强开源模型  Qwen4 35B-A3B来了！<br><br>@UnslothAI 又出手了，量化版GGUF已发布，18GB 内存就能本地跑！！！<br><br>- Apache 2.0 开源，原生多模态，1M 上下文<br>- DeepSWE 61.8，同尺寸里基本没对手<br><br>显卡吃灰的兄弟们，可以开机了<br><br>传送门👇🏻 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a69384fa68bd8a8f8d72.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Lonely <span style="font-size:12px;color:#999999;font-weight:400;">@Lonely__MH</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">🔥 Qwen4-27B 要来了！Hugging Face 刚刚合并了加载 Qwen4-27B 的代码（权重暂未上传）<br><br>核心线索<br><br>1. CheckPoint 新增 Qwen/Qwen4-27B<br><br>2. 多模态支持：文本、图像、视频<br><br>3. Qwen4 MoE 文档页面也已同步上线<br><br>传送门👇🏻 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/85ba64f31fa4bbac1eca.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
