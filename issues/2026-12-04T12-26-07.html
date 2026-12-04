@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月4日 20:26">
+<title>AI技术雷达 · 12月4日 20:26 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Agent-SafetyBench：主流智能体无一超60分</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Qwen4-35B-A3B开源支持百万上下文</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;用分位数指纹与热力图诊断双波峰RT</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">12</span>&nbsp;&nbsp;五款开源小模型本地部署选型对比</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent-SafetyBench：主流智能体无一超60分</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kun70706 · 2026-12-04 19:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">一份综合了 27 篇论文的研究这周被贴到了网上。<br>十六个主流智能体测下来，Agent-SafetyBench 没一个超过 60 分。<br>提示注入和工具投毒攻击，成功率超过八成。<br>也就是说，十次攻击里有八次能让智能体照着坏指令干活。<br>厂商的演示视频里可从来不提这一项。<br>你上线之前，测过注入攻击吗？</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen4-35B-A3B开源支持百万上下文</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Suercha007 · 2026-12-04 10:22</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">国模过年了！意外之喜，开源小模型扛把子登场！Qwen4-35B-A3B 突然开源！  <br><br>原生100 万 Token上下文，3B激活的35B小模型，同步开放 FP8 量化版本，这下可以在本地轻松愉快的猛蹬了！<br><br>这是被MiniMax刺激到了？等我下模型去了。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1e7717e285cf425144f6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Waffy用Gemini Nano实现本地AI侧栏</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @aravindmanoj · 2026-11-29 16:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我构建了 Waffy，一个运行在 Gemini Nano 上的 Chrome AI 侧边栏，Gemini Nano 是已经内置在你浏览器中的模型。<br><br>它可以自动化任务，并内置了能够跨会话记住上下文的记忆功能。100% 本地运行。<br><br>Waffy 免费且开源。目前我们已有 1.35K+ 安装量。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">I built Waffy, an AI side panel for Chrome that runs on Gemini Nano, the model that's already in your browser.<br><br>It can automate tasks and has built-in memory that remembers context across sessions. 100% locally.<br><br>Waffy is free &amp;amp; open source. And right now we have 1.35K+ installs.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Captae开源本地媒体下载管理工具</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @knowledgefxg · 2026-12-04 20:18</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">实用开源工具推荐：Captae<br><br>很全能的开源本地媒体下载管理工具，支持 macOS、Windows 和 Linux，下载能力比较全面：YouTube、B 站、X、抖音/TikTok、Instagram 这些站点都支持，M3U8 流和直链也能下；可以选清晰度，能处理播放列表和多 P 稿件，还能录直播，支持AI 集成。<br><a href="https://github.com/sol1560/Captae" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/sol1560/Captae</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f944bc5f70c691873789.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>用分位数指纹与热力图诊断双波峰RT</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @plantegg · 2026-12-04 20:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今天帮同事看压测的性能问题，再次出现双波峰的RT 分布情况，瓶颈和AWS RDS一样，同样是云盘刷盘跟不上，导致MySQL binlog 刷盘出现明显的卡顿，最高压力下 1秒钟稳定有 800ms在等待刷盘<br><br>压测整体响应时间也分为两个波峰，第二个波峰就是刷盘等待导致的堆积进而出现第二正态分布<br><br>Gemini 拎着我的耳朵让我好好学习，他教我的心法：<br><br>实战心法：如何从监控和抓包里 1 分钟识破双波峰？<br><br>  把这两个案例总结成一套 4 步诊断SOP，以后看任何组件（MySQL / Redis / Kafka / Java 接口）的 RT 都能直接套用：<br><br>  第 1 步：用“分位数指纹”秒判是不是双峰（不用画图就能先猜八九不离十）<br><br>  同时看 min、p50、p90、p95、p99：<br><br>  • 单峰右偏长尾（如慢 SQL/CPU 争抢）：p50 &lt; p90 &lt; p95 &lt;&lt; p99（平滑递增，尾巴越往后拉得越长）。<br>  • 双峰指纹 A（左峰为主、右峰在 10%~45%）：p50 &lt;&lt; p90 ≈ p95 ≈ p99！<br><br>      • 看案例 B（2.27k）：p50=0.38 &lt;&lt; p90=1.70 ≈ p95=1.81 ≈ p99=2.21 —— p90 到 p99 高度贴近，说明右面不是零星长尾，而是一座扎实的高地（第二波峰）！<br>  • 双峰指纹 B（右峰为主、左峰在 10%~45%）：min &lt;&lt; p50 ≈ p90 ≈ p95！<br><br>      • 看案例 A（AWS RDS）：min=0.265 &lt;&lt; p50=6.68 ≈ p90=7.88 ≈ p95=8.43 —— 极小的 min 配上紧致的高位 p50~p95，说明绝大多数在右峰，但有一批请求走了快得多的左峰捷径！<br><br>  第 2 步：拉直方图（Histogram）或 Grafana Heatmap，看“中间低谷”定性模型<br><br>  把 RT 分桶画出来，盯住两峰之间的低谷：<br><br>  • 低谷是 0（硬断层）→ 锁定「模型一：代码/路由开关（全有或全无）」<br>      • 典型排查方向：<br>          • DB：Changed=0 vs Changed=1、Buffer Pool 命中 vs 物理盘读、只读事务 vs 写提交；<br>          • 缓存：Redis Hit vs Miss 回源；<br>          • 网络/拓扑：同 AZ vs 跨 AZ（比如双机房流量配比、连接池连到不同节点）。<br><br>  • 低谷在低压时很空、高压时被填平（且伴随“齐步返回”）→ 锁定「模型二：周期性/批量阻塞」<br>      • 典型排查方向：<br>          • DB：sync_binlog=N 批量 fsync、Checkpoint 刷脏；<br>          • 中间件/运行时：JVM STW GC、Redis BGSAVE fork / AOF everysec；<br>          • 网络：TCP Delayed ACK 40ms 周期峰（知识库 ~/case/wiki/cases/delay-ack-rt-spike.md 里的典型现象）。<br><br>  第 3 步：做“变量隔离”把双峰拆回两个干净的单峰<br><br>  真正的根因定位标准只有一个：当你按某个维度把数据拆成两组后，原本的双峰消失了，变成两个各自极窄的单峰！<br><br>  • 案例 A 的拆分钥匙：MySQL OK 包里的 Changed 字段 + 是否在显式事务内<br>      • 拆前：UPDATE 跨度 0.265 ~ 15.59 ms（双峰）；<br>      • 拆后：Changed=0 全部落在 0.27 ~ 0.94ms（单峰），Changed=1 全部落在 5.05 ~ 15.59ms（单峰），再拿纯 COMMIT（p50=7.00ms）做终极隔离，一刀排除索引查找。<br><br>  • 案例 B 的拆分钥匙：sync_binlog 开关 + 同盘 file_summary 占空比 + 纯读对照组<br>      • 拆前：dbgateway 在 2.27k→7.01k 时 p50 从 0.38→1.10ms，同时不走 Binlog 的纯读连接纹丝不动（0.16→0.17ms）；<br>      • 验证：把 sync_binlog 改成 0 关闭右峰来源，双峰立刻坍缩回单峰（业务均值直接从 1.08ms → 0.33ms，fix_server 从 0.58ms → 0.14ms）。<br><br>  第 4 步：落到日常监控与压测治理（2 条实用建议）<br><br>  1. 监控面板必加 Heatmap（热力图）或全套分位数：Prometheus Histogram + Grafana Heatmap 是唯一能一眼看到“双峰分离、填谷过程、50% 相变”的视图；只看 avg 或只看 p99都会漏掉关键相变。<br><br>  2. 给所有“周期性串行阻塞”设 30%~40% 的占空比红线：像 binlog fsync（单文件串行 1,000 ms/s 上限），在压测里一旦 W + M 超过 400~500 ms/s，就离 p50<br>  断崖跳变只有一步之遥了——此时不要等 CPU 打满，就要立刻优化刷盘策略或改批量写减少提交次数。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/374eba5eae2efd0750b7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">plantegg <span style="font-size:12px;color:#999999;font-weight:400;">@plantegg</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">AWS RDS MySQL，当然你也可以理解成任何 AWS RDS 数据库都存在如下问题<br><br>写数据的响应时间要么在 0.5ms附近正态分布，要么在 7ms附近正态分布<br><br>按理，这是业务下所有写数据都应该正态分布才对，你知道为什么AWS RDS 会出现两个正态分布的双波峰形态吗？<br><br>从双波峰这个异常现象你能分析出来哪些结论？——最最最体验工程师的基本功了，非常适合作为面试讨论题<br><br>强调下，响应时间的双波峰不是故意构造出来，就是任意业务的AWS RDS 真实采集到的<br><br>我以前好几次性能优化发现瓶颈也是看到了双波峰，比如这次：<a href="https://plantegg.github.io/2023/06/20/%E5%AE%9E%E6%88%98%E7%93%B6%E9%A2%88%E5%AE%9A%E4%BD%8D-%E6%88%91%E7%9A%84MySQL%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8E%8B%E4%B8%8D%E4%B8%8A%E5%8E%BB/#sysbench-%E7%BB%93%E6%9E%9C%E4%B8%8D%E6%98%AF%E6%AD%A3%E6%80%81%E5%88%86%E5%B8%83" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://plantegg.github.io/2023/06/20/%E5%AE%9E%E6%88%98%E7%93%B6%E9%A2%88%E5%AE%9A%E4%BD%8D-%E6%88%91%E7%9A%84MySQL%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8E%8B%E4%B8%8D%E4%B8%8A%E5%8E%BB/#sysbench-%E7%BB%93%E6%9E%9C%E4%B8%8D%E6%98%AF%E6%AD%A3%E6%80%81%E5%88%86%E5%B8%83</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/94b145356c12c3a4b5a9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/65bbbb4b55953f9fee38.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Snap Store再现批量同质应用刷榜</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-04 19:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">又有人在往 Snap 商店里大量灌入几乎一模一样的应用，这次用了八个新的发布者名称。<br><br>101 个新 snap 出现在 Pinecrest Digital、Harborline Apps、Clearwater Systems、Bluecreek Forge、Maplecrest Soft、Oakridge Works、Cedarwood Labs 和 Northwind Software 名下。每一个都是版本 1.0.0。<br><br>上个月来自四个账户的 400 多个应用批次已被从商店下架。<br><br>这些新应用使用相同的模板 UI，它们的 Snap 商店页面都指向同一个 Buy Me a Coffee 账户。<br><br>OMG! Ubuntu 的 Joey Sneddon 最先报道了这两波事件：“一个开发者用如此多雷同软件主导搜索结果，让真正的应用更难被找到。”</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Someone is flooding the Snap Store with near-identical apps again, this time under eight new publisher names.<br><br>101 new snaps have shown up across Pinecrest Digital, Harborline Apps, Clearwater Systems, Bluecreek Forge, Maplecrest Soft, Oakridge Works, Cedarwood Labs and Northwind Software. Every one is version 1.0.0.<br><br>Last month's batch of more than 400 apps from four accounts was pulled from the store.<br><br>The new ones use the same template UI, and their Snap Store pages all point to the same Buy Me a Coffee account.<br><br>Joey Sneddon of OMG! Ubuntu, who first reported both waves: &quot;one developer dominating the search results with so much samey-software makes real apps harder to find.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4a5b79865473387d932e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/1765d2fe5eee1f60f51b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Open Harmonics开源谐波形态量化回测</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_zheergen · 2026-12-04 19:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我去！TradingView 上有人把蝴蝶、蝙蝠、鲨鱼等经典谐波交易形态全部自动化了，还用 502 只美股验证了近 11 年！<br><br>更难得的是，作者不仅公开了策略源码，连亏损记录、过拟合问题和失败的实验结果都没藏着！<br><br>Open Harmonics，一套基于 Pine Script v5 的谐波形态识别与量化回测工具。<br><br>以前研究谐波交易，要手动寻找 XABCD 五点结构、计算斐波那契比例，还得自己判断形态是否成立。<br><br>现在这些计算和交易条件都写进了源码。<br><br>核心亮点：<br><br>1️⃣ 七大谐波形态：支持蝙蝠、蝴蝶、加特利、螃蟹、深海螃蟹、鲨鱼和 Cypher。<br><br>2️⃣ 自动形态识别：通过 ZigZag 和斐波那契比例匹配，绘制 XABCD 价格结构。<br><br>3️⃣ 多因子过滤：结合 Kalman VWAP、Renko、RSI 和 SuperTrend 筛选交易信号。<br><br>4️⃣ 四档止盈：自动计算入场价、止损及 1.5R、2R、3R、4R 目标位。<br><br>5️⃣ 动态风控：达到第一档止盈目标后，将参考止损移动至入场价。<br><br>6️⃣ 量化回测：提供独立策略源码，支持历史验证和交易信号提醒。<br><br>我比较欣赏这个作者的研究态度。<br><br>历史回测表现最好的 88 只股票，在样本外测试中居然没有表现出额外优势，作者也直接公开了这一结果。<br><br>比起那些只展示漂亮收益曲线的指标，这种敢于公开失败结果的项目更值得研究。<br><br>支持股票、期货、外汇和 Crypto 行情分析，不同市场的策略表现需要重新验证。<br><br>做 TradingView、Pine Script、谐波交易或股票量化研究的，这套源码值得收藏！<br><br>GitHub：<br><a href="https://github.com/dr-lobo/open-harmonics-pine" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/dr-lobo/open-harmonics-pine</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4dcbfa106ff6cd92f932.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">爱吃折耳根的Ace <span style="font-size:12px;color:#999999;font-weight:400;">@_zheergen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">卧槽！TradingView 上有人把 VWAP 变成了一套日内交易策略，连价格偏离多少、什么时候可能反转、止盈目标放在哪里，都给出了计算逻辑！<br><br>更有意思的是，同样的价格波动，放量和缩量在这套模型里拥有完全不同的计算权重！<br><br>Anchored Session VWAP，一套基于 Pine Script v5 的日内交易指标与均值回归策略。<br><br>以前使用 VWAP，往往只能判断价格处于平均成交成本的上方还是下方，现在还能结合标准差和成交量研究潜在交易机会。<br><br>核心亮点：<br><br>1️⃣ 锚定 VWAP：每个交易时段开盘自动重置，追踪当日成交量加权平均价格。<br><br>2️⃣ 三层标准差通道：绘制 1σ、2σ、3σ 区域，量化价格偏离程度。<br><br>3️⃣ 放量确认：默认成交量超过历史均量的 1.2 倍，才允许触发信号。<br><br>4️⃣ 信号过滤：默认间隔 10 根 K 线，减少重复交易信号。<br><br>5️⃣ 策略回测：支持回归 VWAP、对侧标准差通道和固定盈亏比三种离场模式。<br><br>6️⃣ 实时状态面板：显示多空状态、成交量强度和价格偏离程度。<br><br>我比较喜欢它的交易逻辑：<br><br>震荡行情研究价格向 VWAP 回归的机会，趋势行情则把 VWAP 作为动态支撑阻力，观察回踩后的趋势延续。<br><br>作者同时公开了指标和回测策略两份源码，可以直接复制到 TradingView 修改测试。<br><br>支持股票、指数期货、外汇和 Crypto 行情研究，不同市场需要调整参数。<br><br>做 TradingView、Pine Script、量价分析或者日内量化交易的，这套源码值得收藏！<br><br>GitHub：<br><a href="https://github.com/sergheydimitroglo-arch/anchored-session-vwap" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/sergheydimitroglo-arch/anchored-session-vwap</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/386fd23d98841abddba5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>HumanLean核验AI数学解答可读性</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @WIRED · 2026-12-04 18:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">研究人员创建了一个名为 HumanLean 的系统，可以对 AI 数学解答进行事实核查，并确保它们易于被人类消化理解。<a href="https://buff.ly/XX3T3p4" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://buff.ly/XX3T3p4</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans. <a href="https://buff.ly/XX3T3p4" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://buff.ly/XX3T3p4</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>agy-telegram-bot用Gemini订阅跑Bot</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fankaishuoai · 2026-12-04 18:36</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">用你的 Gemini 订阅套餐 来跑 Bot。<br><br>我这个 agy-telegram-bot 项目越来越完善了。<br><br>最初，我只是想随时随地在任何设备上用上 Gemini 订阅套餐。<br><br>然后实现了一个完善的AGY ACP的Bot，界面是Telegram。<br><br>也就说交互界面是Telegram聊天，后端接的是你自己的 Gemini 订阅。无须任何复杂的配置，只要你电脑上安装agy cli并且登录即可。<br><br>接下来打算实现长期记忆，Telegram多话题，定时任务和主动触达功能。<br><br>这些都搞完，就是一个 OpenClaw/Hermes 的瘦身版本了。<br><br>但相对 OpenClaw/Hermes 优点是：使用你的Gemini订阅套餐，不管是Pro还是Ultra，都能用，也不需要OAuth，因为我对ACP做了足够的封装。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">范凯说AI <span style="font-size:12px;color:#999999;font-weight:400;">@fankaishuoai</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">Gemini 4 Neon虽然很好用。但有一个很讨厌的毛病，动不动服务端过载503,或直接不响应。<br><br>大概Google也没有想到Neon这么受欢迎，TPU算力不够了。<br><br>所以我开发的 Paseo ACP 插件，还有基于Gemini的Telegram Bot都增加了足够的容错处理，服务器不响应的时候，会超时中断和续接任务。</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Spring AI Agent框架支持Java与Kotlin</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @belyaev_andrey · 2026-12-03 17:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Spring AI agent 框架发布了！试试它，创建为你需求量身定制的自己的 agentic 软件，运行 agent 集群，并利用好用的老牌 @springframework 库。感谢 @SpringAICentral 团队如此富有成果的合作！<br><br><a href="https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Spring AI agent framework is out! Try it and create your own agentic software tailored for your needs, run agent swarms, and utilize good old @springframework libraries. Thanks @SpringAICentral team for such a fruitful collaboration!<br><br><a href="https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/</a></p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">SpringCentral <span style="font-size:12px;color:#999999;font-weight:400;">@springcentral</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">隆重推出 Spring AI Agent 🌱<br><br>面向 Java 和 Kotlin 的类型安全 agentic 基础：<br>🤖 Agent&amp;lt;I, O&amp;gt; 抽象<br>🧩 基于图的组合<br>💾 持久化执行<br>🔗 用于互操作的 A2A<br>🧵 对虚拟线程友好的流式处理<br><br><a href="https://spring.io/blog/2026/12/03/spring-ai-agent-announcement" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://spring.io/blog/2026/12/03/spring-ai-agent-announcement</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing Spring AI Agent 🌱<br><br>Type-safe agentic foundations for Java and Kotlin:<br>🤖 Agent&amp;lt;I, O&amp;gt; abstraction<br>🧩 Graph-based composition<br>💾 Durable execution<br>🔗 A2A for interoperability<br>🧵 Virtual thread-friendly streaming<br><br><a href="https://spring.io/blog/2026/12/03/spring-ai-agent-announcement" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://spring.io/blog/2026/12/03/spring-ai-agent-announcement</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AWS Greenlight为AI智能体策略形式化验证</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-04 18:34</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AWS 推出 Greenlight，用于为 AI agent 起草并形式化验证策略 <a href="https://bit.ly/4AraWfe" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4AraWfe</a> 作者 @dominguezdaniel</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents <a href="https://bit.ly/4AraWfe" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4AraWfe</a> by @dominguezdaniel</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>五款开源小模型本地部署选型对比</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-04 18:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">给想在本地部署小模型、搭建 Agent，或者自己做 SFT、RL 实验的朋友，整理了一份近期开源小模型的选型指南，需要的可以参考。<br><br>这两天 OpenBMB 和 Qwen 分别发布了一款新的小模型，正好拿它们和美国近期的三款热门模型做个对比。<br><br>🇨🇳 MiniCPM5-15B-A2.5B<br>🇨🇳 Qwen4-35B-A3B<br>🇺🇸 Recursive Flint 1.1<br>🇺🇸 Inkling 2 Mini<br>🇺🇸 LFM2.5-24B-A2B<br><br>重点回答四个实际使用中比较关心的问题👇<br><br>🧠 1. 哪个模型最聪明？<br><br>第三方 Artificial Analysis 综合能力指数：<br>· Qwen4（Xhigh）：25<br>· Inkling 2 Mini：20<br>· MiniCPM5：11<br>另外两款暂未查到对应成绩。<br><br>不过这几款 MoE 的架构差异很大。Qwen4 算上额外的 N-gram Embedding，完整参数量约 56B；Inkling 的部分网络层会循环执行三次，实际激活计算量约 5.4B。<br><br>所以激活参数少，也未必意味着推理成本低，还要看每次任务消耗多少 Token。<br><br>💻 2. 哪个更适合做 Coding Agent？<br><br>重点关注 Flint 和 Inkling。<br>· SWE-bench Verified：Flint 76.6%，Inkling 79.2%<br>· Terminal-Bench 2.1：Flint 64.5%，Inkling 71.6%<br>（两家官方报告，评测 Harness 和设置有所不同）<br><br>Flint 还有一个实用优势，在六种 Coding Agent Harness 的实验中，无法执行的工具调用错误率均不超过 0.4%。<br><br>如果需要处理图片、截图或复杂文档，可以优先关注 Qwen4 和 Inkling。<br><br>🖥️ 3. 我的电脑能跑哪个？<br><br>Q4_K_M 量化权重大小：<br>· MiniCPM5：9.1GB<br>· LFM2.5：14.5GB<br>· Inkling：16.6GB<br>· Flint：约 24GB<br>· Qwen4：36GB<br><br>按显存优先尝试：<br>· 12GB：MiniCPM5<br>· 16GB：MiniCPM5、LFM2.5<br>· 24GB（4090）：再加 Inkling、Flint<br>· 32GB（5090）：选择更多，Flint 和 Qwen4 也值得试<br><br>Qwen4 比较特别，llama.cpp 支持把大型 Embedding 表放在 SSD 上按需读取，权重常驻内存约 21.9GB，32GB 内存的 Mac 也有机会跑起来。<br><br>以上只是部署参考，显存还要留给 KV Cache 和运行时缓冲区，部分配置需要缩短 Context 或 CPU/GPU 混合加载。<br><br>推理框架：<br>· 个人本地：llama.cpp、LM Studio<br>· Mac：MLX<br>· 服务端：vLLM、SGLang<br>记得检查新模型的架构兼容性。<br><br>🔬 4. 想自己做微调或 RL，选哪个？<br><br>我比较推荐 MiniCPM5 和 LFM2.5。<br>· MiniCPM5 开放了 Base、Midtrain、SFT、最终模型等不同训练阶段的权重，以及部分训练数据，特别适合研究后训练策略。<br>· LFM2.5 提供了 SFT、DPO、GRPO 等微调教程，适合想快速开展实验的人。<br><br>不过 4-bit 推理能跑起来，不代表同一张显卡就能承担 RL 训练。梯度、优化器状态和 Rollout 都要占显存，个人实验可以先从 LoRA、QLoRA 入手。<br><br>⚖️ 许可证：前四款是 Apache 2.0，LFM2.5 用自定义许可证，对达到一定营收规模的企业商用有限制。<br><br>📌 我的选型倾向<br><br>· 低显存部署：MiniCPM5<br>· 综合能力与多模态：Qwen4<br>· 本地 Coding Agent：Flint / Inkling<br>· 端侧推理效率：LFM2.5<br>· 个人后训练研究：MiniCPM5 / LFM2.5<br><br>目前还缺少覆盖五款模型的统一实测。如果你准备长期用其中一款，我更建议挑十几道自己的真实工作任务，在同一套 Harness 下比较成功率、耗时和显存占用。这样的 Personal Benchmark，对实际选型可能更有价值。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8b77f1304501c7833ae1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>NSH v0.8.1大幅优化Markdown解析性能</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @huacnlee · 2026-12-04 18:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">在 NSH v0.8.1 中，我们带来了一些重大的性能改进：<br><br>- Linux 输入：悬停延迟从 - 13.7 ms 降至 6.7 ms。<br>- RichEditor：解析一个 3.79 MB 的 Markdown 文档从 234.5 s 降至 1.38 s——快了 170 倍。<br>- RichEditor：在一个 26,000 块的文档中输入，每次按键从 14.4 ms 降至 2.8 ms（p50）。<br>- 滚动：在我们的基准测试中，长滚动视图每帧快 29–38%。<br>- Windows：一个 2,000 文本节点的测试在布局后少用了 7.4 MB 内存。<br>- macOS：在文本密集页面上，Core Animation 提交时间从 8.8 ms 降至 5.6 ms。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">In NSH v0.8.1, we brings some serious performance improvements:<br><br>- Linux input: Hover latency dropped from - 13.7 ms to 6.7 ms.<br>- RichEditor: Parsing a 3.79 MB Markdown document dropped from 234.5 s to 1.38 s — 170× faster.<br>- RichEditor: Typing in a 26,000-block document dropped from 14.4 ms to 2.8 ms per key (p50).<br>- Scrolling: Long scroll views are 29–38% faster per frame in our benchmark.<br>- Windows: A 2,000-text-node test used 7.4 MB less memory after layout.<br>- macOS: Core Animation commit time on a text-heavy page dropped from 8.8 ms to 5.6 ms.</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Native Shell <span style="font-size:12px;color:#999999;font-weight:400;">@native_shell</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">NSH v0.8.1 发布了 ⚡<br><br>• Linux 输入延迟几乎减半（p50 ~13ms → ~7ms）<br>• 长 Markdown 文档编辑更快<br>• 在 macOS、Windows、Linux 和 Android 上内存占用更低<br>• 100+ 项跨平台修复<br><br>立即升级 👇<br><a href="https://github.com/longbridge/nsh/releases/tag/v0.8.1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/longbridge/nsh/releases/tag/v0.8.1</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">NSH v0.8.1 is out ⚡<br><br>• Linux input latency nearly halved (p50 ~13ms → ~7ms)<br>• Faster editing on long Markdown docs<br>• Lower memory use on macOS, Windows, Linux &amp;amp; Android<br>• 100+ cross-platform fixes<br><br>Upgrade today 👇<br><a href="https://github.com/longbridge/nsh/releases/tag/v0.8.1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/longbridge/nsh/releases/tag/v0.8.1</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3c7577999089852ec261.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/92477a7d4c8cb611a155.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/e7776151171846df02ed.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
