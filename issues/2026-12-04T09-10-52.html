@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月4日 17:10">
+<title>AI技术雷达 · 12月4日 17:10 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Agent工具重试需指数退避防雪崩</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Google搜索AI Mode上线Gemini 4 Neon</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;poteto主张用代码替代非结构化Agent文本</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;MiniMax公开算力受限下的2.74T模型方案</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;MiniMax M4在昇腾950DT跑出1598 tok/s</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Neon实测两小时提速81倍</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent工具重试需指数退避防雪崩</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-04 12:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">周五上午帮业务团队复盘了一起特别隐蔽的供应链接口雪崩故障，明明上游业务流量平时只有每秒几十笔，昨天下午却突然在三分钟内把下游库存扣减接口打到全线超时。<br><br>顺着调用链日志往下扒才定位到真凶：新上线的采购智能体在调用外部库存锁定工具时，自带了“失败自动重试 3 次”的默认策略，外加外层工作流编排器又包了一层超时重入——一旦下游接口响应稍微慢过两秒，智能体就疯狂并发重发同一批工具请求，直接把局部抖动放大成了十倍雪崩。<br><br>在生产级 Agent 工程里，没有指数退避（Exponential Backoff）和熔断降级的工具重试机制，就是一台自带 DDoS 攻击属性的定时炸弹。<br><br>你们给智能体配置外部工具调用超时与重试策略时，是怎么防这种“重试风暴”的？</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google搜索AI Mode上线Gemini 4 Neon</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @LovesangR · 2026-12-04 16:33</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Google 搜索里也能选 Gemini 4 Neon 了。这次变的是入口，不是又发了一个模型。<br><br>Google 正向全球的 AI Pro 和 Ultra 用户逐步开放。在搜索的 AI Mode 里看模型菜单，找「4 Neon · Deeper analysis」。已经订阅但没看到，先确认登录的是订阅账号，不用为了找它再升一档。<br><br>普通查找用默认模型就行，遇到要比较好几个条件的问题，再切 Neon。<br><br><a href="https://x.com/Google/status/2128672364518887798" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/Google/status/2128672364518887798</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Google <span style="font-size:12px;color:#999999;font-weight:400;">@Google</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Gemini 4 Neon 现已在 Google AI Pro 和 Ultra 订阅用户的搜索中全球上线。<br><br>在 AI Mode 的模型下拉菜单中选择它，即可快速获得针对更难、更细微和更多步骤问题的帮助。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Gemini 4 Neon is now rolling out globally in Search for Google AI Pro and Ultra subscribers. <br><br>Select it from the model dropdown in AI Mode for fast help on your tougher, more nuanced and multi-step questions. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3dc3a5cc39d397e380ba.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>poteto主张用代码替代非结构化Agent文本</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yiqiangchen_ · 2026-12-04 10:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">土豆姐 @poteto 之前在演讲中说过，代码注释给了Agent偷懒的机会，Agent可能会倾向于避开复杂的改动，而通过几行注释描述场景的特殊性，显然这对项目的迭代是有毒的，尤其是当今这种使用Agent进行开发的时代，这种有毒的实现会在项目内被快速复制并传染。<br><br>在最新的推文中，土豆姐将这一观点从“代码注释”进一步延伸到了非结构文本（例如提示词、Markdown 文档、技能文件和规则等等），她觉得大部分的非结构化文本都是累赘，这些存在甚至会影响模型的性能，如果能将其在代码中清晰的表达出来，那就应该去掉额外的文本。<br><br>我非常赞同。<br><br>大家是否记得在学习软件开发的时候，我们都接受过一个原则，代码是给人看的，所以优雅的代码结构和充分的注释是必要的。但这个观念现在看起来已经完全过时了，在Agent时代的开发中，不仅代码（包含注释）我们已经完全不看了，甚至很多时候我们都懒得再去阅读README文档，拿到新的项目源码第一反应就是“hey claude，请你给我介绍一下这个项目”。<br><br>土豆姐还贴心的给大家准备了一份提示词，用于清理项目中的非结构化文本，英文版在原推评论区，中文版我放在当前评论区了。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">lauren <span style="font-size:12px;color:#999999;font-weight:400;">@poteto</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">这里有一个你可以尝试的提示词<br><br>审计此仓库中所有面向智能体的非结构化文本（AGENTS.md、skills、cursor 规则、架构/规范 markdown 文档），并尽可能多地将其替换为可执行代码、类型、lint 和测试。然后用实证证明哪些文本真正值得占用其上下文窗口。<br><br>1. 盘点：列出每个文档、规则和技能文件、其字节大小，并将每项声明分类为：<br>   - 重复代码或类型（删除）<br>   - 可机械强制执行的（转换为 linter、编译器检查、类型化 API 或测试，然后删除散文）<br>   - 不可约减的判断性决定（保留候选，仅在简洁时保留）<br><br>2. 修剪并强制执行：首先将可强制执行的规则移入 CI/lint/测试，删除无用的散文，并将根指令缩减到仅保留自动化检查无法捕获的内容。<br><br>3. 在保留任何剩余指令/技能之前，运行盲法消融评估：<br>   - 从此仓库中选取 1 到 2 个具有客观评分标准和压力测试的代表性真实任务。<br>   - 在运行前预先注册修剪规则（例如：除非较大文本集的中位数比小集至少高 2 分，否则丢弃较大文本集）。<br>   - 在仅在被测文本上不同的干净提交上，对每种条件运行 3 次全新的隔离重复：<br>     - A：完整的当前指令/技能<br>     - B：仅领域指令<br>     - C：仅最小根指令（0 技能/额外文档）<br>   - 审计转录记录以查找泄漏（验证哪些文件实际被打开，而不仅仅是存在于系统提示中）。<br>   - 仅对盲法 diff + 构建产物评分（去除分支名、SHA 和注释），使用单独的评判模型 + 自动化探针测试。<br><br>4. 报告评分卡、哪些文档/技能从未被打开、额外文本在何处有害或有益，并删除所有未通过预注册修剪规则的内容。将任何反复出现的失败模式转化为测试或 lint，而不是新的散文。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">here's a prompt you can try<br><br>Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.<br><br>1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:<br>   - Restates code or types (delete)<br>   - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)<br>   - Irreducible judgment call (candidate to keep, only if concise)<br><br>2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.<br><br>3. Run a blinded ablation eval before keeping any remaining instructions/skills:<br>   - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.<br>   - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).<br>   - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:<br>     - A: full current instructions/skills<br>     - B: domain-only instructions<br>     - C: minimal root instructions only (0 skills/extra docs)<br>   - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).<br>   - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.<br><br>4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax公开算力受限下的2.74T模型方案</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @bei351009016 · 2026-12-04 00:41</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">看着有点心酸啊，国模太不容易了。<br><br>MiniMax刚发了份78页的技术报告，标题就叫“在算力受限下扩展模型智能”，<br><br>里面内容都是怎么最大程度硬抠算力，<br><br>昇腾950DT的显存和带宽只有GB300的一半，FP4算力更是只有0.13倍，<br><br>显存不够，他们硬是把KV缓存直接卸到SSD上，对齐4KB页去省开销，<br><br>算力直接压到硬件功耗墙，连集群报错都专门做Agent自动排查，生怕浪费时间，<br><br>后训练拆到多个集群并行训了28个领域专家，最后再蒸馏合成一个2.74T的模型，<br><br>海外大厂堆卡大力出奇迹，国内只能靠这种螺蛳壳里做道场的工程硬扛着往上爬，<br><br>看完真有点佩服，也有点唏嘘。🥹 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/579840aab1114079fd46.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax M4在昇腾950DT跑出1598 tok/s</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @RioJot · 2026-12-04 12:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">老黄最担心的事还是发生了😅</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">SemiAnalysis <span style="font-size:12px;color:#999999;font-weight:400;">@SemiAnalysis_</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">MiniMax 的 M4 技术报告在其主要图表中为每个 NVIDIA 基线使用了 InferenceX。恭喜 @MiniMax_AI 发布！<br><br>一个 2.74T 模型在华为昇腾 950DT 上每芯片提供 1,589 tok/s，每用户 100 tok/s，令人印象深刻。MiniMax 表示，这与 GB300 上 DeepSeek-V4-Pro、GLM-5.3 和 Kimi K3.1 等较小同类产品相当，并击败了所有 GB200 基线，而该芯片的 HBM 仅为 GB300 的 0.5 倍，FP4 算力为其 0.13 倍。<br><br>在 InferenceX 上，每个数据点都来自真实硬件上的公开 GitHub Actions 运行，配方在仓库中，完整日志对任何人开放。结果覆盖完整的吞吐量-交互性曲线，而非单个精选点，并且每当框架、驱动或模型发生变化时我们都会重新运行，每周增加 1,000+ 个数据点。<br><br>当实验室希望对新芯片进行公平比较时，他们以 InferenceX 为基准：开放数据、可复现配置，任何人都可以验证每个数字。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">MiniMax’s M4 technical report uses InferenceX for every NVIDIA baseline in its headline chart. Congrats @MiniMax_AI on the launch!<br><br>A 2.74T model on Huawei Ascend 950DT serving 1,589 tok/s per chip at 100 tok/s per user is impressive. MiniMax says that matches smaller peers like DeepSeek-V4-Pro, GLM-5.3 and Kimi K3.1 on GB300 and beats every GB200 baseline, on a chip with 0.5× GB300's HBM and 0.13× its FP4 compute.<br><br>On InferenceX, every data point comes from a public GitHub Actions run on the real hardware, with the recipe in the repo and the full logs open to anyone. Results cover the full throughput-vs-interactivity curve, not a single cherry-picked point, and we re-run whenever a framework, driver or model changes, adding 1,000+ data points a week.<br><br>When a lab wants a fair comparison for new silicon, it benchmarks against InferenceX: open data, reproducible configs, and anyone can verify every number.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/df5fdc7271e920f98ed6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>黄仁勋参议院作证承认婚外情</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @wangjupaian · 2026-12-04 11:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">【黄仁勋参议院作证3小时（全程翻译）】<br><br>据这份听证会材料，12月3日，黄仁勋在美国参议院银行委员会宣誓作证。这是他重返英伟达CEO职位后，首次在国会公开作证。他承认与Megaspeed负责人艾丽斯·黄有过婚外情，并为给公司带来的动荡道歉。<br><br>两党参议员轮番追问——Megaspeed是否把英伟达芯片转运到中国？上海数据中心的Blackwell芯片从哪来？黄仁勋事先是否知情，有没有对董事会说谎？川普又在他复职的过程中扮演了什么角色？<br><br>听证会结束前，委员会以口头表决通过动议，传唤商务部长卢特尼克。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ce79629135e44e1cc366.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Neon实测两小时提速81倍</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xuanwo · 2026-12-04 12:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">实战了一把土豆姐说的要有 ambition ，结果发现这是真的🤯。neon 猛猛干了两小时之后性能最高提升了 81 倍！<br><br>这个活还真的 neon 来做，思路开阔，感觉自信，不会像 astra 那样畏头畏尾，这不确信，那不保证。<br><br>用法很简单，你啥的都不用多讲，直接：<br><br>让 xxx 快 100 倍 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ae688101ccc1c0a4aa6c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/aa62b93b82d74f5fceeb.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>05后推友用Git管理Agents.md并配测试</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @huangyun_122 · 2026-12-04 15:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">现在的 05 后要不要这么强...<br><br>刚断断续续和来自 X 的一个推友聊天，看到他在用 AI Agent 布置每个项目时，都会有一整套适配的 Agents[.]md <br><br>比如简单的翻译：<br><br>- 目标: 我要快速知道这段话在中文语境下是什么意思，明面上的意思和暗藏的暗语是什么；<br>- 上下文: 我是05后大学生，传媒专业<br>- 想要的结果结构: 【明义】：说清楚这段话明面意思；【暗语】：说清楚作者背后想表达的意思<br>- 避免: 不要过于啰嗦和外延<br>- 约束: 避免用太难懂的术语<br><br>还有些专业类内容，他还会加几个特殊要求：<br>- 开工前，先挑2个最重要的问题问我，避免方向性错误<br>- 找到提问中的漏洞，找出我的错误之处<br><br>还有个我认为他做的特别好的地方在于，他对 Agent[.]md 做了 Git 管理，每一版都有测试用例。收敛的非常棒<br><br>这么强悍的工程能力，咋不来做 CS 呢？！哎</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI总指挥加九条工作线原生移植暗黑2</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @happyjoejiang · 2026-12-04 14:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">AI 让「做」变得几乎不要钱以后，最贵的只剩两样：知道该做什么，知道不该做什么。<br>三个半月前，我只是想在手机上玩暗黑 2。后来做出了两个「第一个」：<br>· d2r-mobile：第一次让 Switch 游戏的原版程序不经模拟器、原生跑在手机上<br>· S2Arm：第一个通用的原生移植方案。公开 26 天，965 个外部 PR，1408 个玩家帖子，首次回复中位 3.1 分钟<br>我不写代码，也不读代码。干活的是一个 AI 总指挥和九条 AI 工作线。我能做的，靠的是两件老工具：第一性原理，奥卡姆剃刀。<br>AI 有两个天生的倾向。一是沿袭：它带着为人类局限设计的习惯，判断「做不到」时天然偏保守。二是累加：校验、测试、流程、会话，只加不减。第一性原理对付沿袭，奥卡姆剃刀对付累加。<br><br>两段我天天用的提示词，直接拿走：<br>【第一性原理拆解】<br>先不要给方案。按顺序回答：<br>这件事本质上要证明或解决什么？一句话，越具体越好。<br>现在做法里的每一步，来源是本质需要，还是习惯、历史补丁、人类团队的老规矩？<br>来自习惯的步骤原本在防什么？在「动手几乎免费、验证和等待昂贵」的条件下还成立吗？<br>只留本质需要的部分，推出最短路径，说清少了哪些步骤、为什么仍然足够。<br>有没有离真实用户、最终结果、权威参照更近的起点？<br>你判断「做不到」的地方，哪些来自证据，哪些来自推理？推理的部分给一个一小时内能证伪的最小实验。<br>此刻整个项目最多的等待在哪一层？给出读数，提结构性改法，而不是加资源。<br><br>【剃刀审计】<br>列出项目里的每一项：检查、校验、测试、流程、AI 会话、文档、定时任务、发布环节。逐项回答：<br>不做它，事情物理上会做不下去吗？<br>它防住的问题，别的环节防住了吗？<br>有没有更少的做法？<br>它是安全阀，还是枷锁？<br>输出三张清单：直接删、合并、保留。保留的写清它防住了什么。<br><br>全文还讲了：不同阶段该问什么，多个 AI 全自动开发、测试、上线的系统怎么搭（每个部件都附一台电脑就能起步的最小版本），以及人到底该干什么。<br><br>祝大家玩得开心。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">joe jiang <span style="font-size:12px;color:#999999;font-weight:400;">@happyjoejiang</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2128734773053194240" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2128734773053194240</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2128734773053194240" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2128734773053194240</a></p>
+  </section></section>
+  
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
