@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月4日 11:25">
+<title>AI技术雷达 · 12月4日 11:25 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Holon 用 workitem 驱动 Agent 长期任务</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;ESLint 用 AST 遍历优化提速一成</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;AWS RDS 三节点强制跨 AZ 增延迟</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">10</span>&nbsp;&nbsp;百条移动动效库供 AI 编写原生界面</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 编程提速受制于组织流程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XiaotiaoWang · 2026-12-03 20:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今天 Hacker News 上一篇叫《AI adoption is an org design problem》的文章引发了近百条一线管理者共鸣。作者一针见血地指出：很多公司花大价钱给全员买了最贵的 AI 编程和办公席位，半年后复盘发现整体交付速度几乎没变。<br><br>根源极其讽刺——当一个环节用 AI 提速五倍，而上下游的审批会、跨部门排期、测试排队和发布窗口纹丝不动时，提速出来的代码只会在下一个瓶颈前堵成更长的堰塞湖。<br><br>工具只能加速单点动作，组织架构才决定端到端吞吐。不把决策权下放、不拆掉冗余交接层、不把人工审批换成自动化门禁，买再贵的模型也只是把员工的等待时间变长了。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Amp 支持对话中途热切换 orb</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sagtanih · 2026-12-04 02:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">在线程中途热替换 orb！<br><br><a href="https://ampcode.com/news/orb-cleanup" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ampcode.com/news/orb-cleanup</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Hot-swap an orb mid-thread!<br><br><a href="https://ampcode.com/news/orb-cleanup" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ampcode.com/news/orb-cleanup</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8570885dc9d93bac63ce.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Gemini 诊断主键 update 毫秒级耗时</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @plantegg · 2026-12-04 08:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我的Gemini 4 Neon 成精了，一个问题下去足以干掉99.9%的工程师了<br><br>问题：对于一个事务型的数据库来说，客户端单线程压力下，基于主键的单条读、insert、update 合适的响应时间在什么量级？单行记录都很小，你以sysbench 的标准数据为例<br><br>实在没法想象一条主键 update 需要3-5ms <a href="https://t.co/GTH8WyGNdZ" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://t.co/GTH8WyGNdZ</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b89c634923006b269e2e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/591c63a18c666a41fb5f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Holon 用 workitem 驱动 Agent 长期任务</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jolestar · 2026-12-04 09:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">所以我在 @holonrun 中专门设计了 workitem，方便 agent 同时跟进多个长期任务。workitem 的状态也可以协助调度器触发调度，及时驱动 agent 工作，但又避免轮询浪费 token。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">realTaki <span style="font-size:12px;color:#999999;font-weight:400;">@realtaki</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">在没有 personal agent 的时候，大家都会记得自己有哪些事情，按照轻重缓急推进。<br><br>刚有 Codex 和 Claude 的时候，至少事情没完成还会占你一个会话，只有完成了才会归档，所以你知道自己的进展。<br><br>在有 personal agent 之后，很多事情交代出去就在心里放下了，过了好一阵子才发现根本没有被完成。好的产品能够持续、主动跟进，所以你会觉得很舒适。差的产品就会让事情消失，直到你自己主动想起来问它。<br><br>我认为 Dot @ChatGPT 作为 Personal Agent 产品最大的缺陷之一是懒惰。相比之下 ，Muse 的模型不强，也解不了数学题，但它不懒惰。Bot 的 Token 额度很少，只能用来做刀尖上的活，但它会把事情跟到交付为止。</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 密码学研究需负责任披露</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sunyuchentron · 2026-12-03 23:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">市场对 AI 在密码学领域的最新进展反应过度了。<br><br>AI 是一款出色的研究工具，但它并非让水变油的魔法。<br><br>现有密码学工具箱足以确保未来三年内加密基础设施的安全。三年之后，加密行业也将负责任地应对：它将成为最快采用新密码学、完成系统升级的技术社区之一，速度远超绝大多数金融机构和银行。<br><br>与此同时，AI 在密码学领域的研究成果也应以负责任的方式披露：明确说明哪些算法会受影响、影响的时间线与程度，并像对待软件漏洞那样及时发布新版本，让用户能够及时更新升级。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ESLint 用 AST 遍历优化提速一成</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @lencx_ · 2026-12-04 02:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">ESLint 为何没有用 Rust 重写的原因：<br><br>维护者 Nicholas C. Zakas 在讨论 #21626 中解释了为什么他倾向于继续优化 JavaScript 核心，同时在个别模块里试用 Rust。ESLint 一直由志愿者在业余时间维护，投入最多的人每周也大约只有 10 小时。全面重写会挤占日常维护时间，也会提高熟悉 JavaScript 和 TypeScript 的贡献者参与项目的门槛。团队平时还用 ESLint 检查自身代码，从中发现性能问题、错误提示和崩溃。核心迁到 Rust 后，这条日常反馈渠道也会变窄。 <br><a href="https://github.com/eslint/eslint/discussions/21626" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/eslint/eslint/discussions/21626</a><br><br>生态兼容是另一项成本。即使核心换成 Rust，仍得设法运行用户依赖的 JavaScript 自定义规则、插件、解析器和处理器，新核心也需要重新接受实际使用的检验。另起一个项目可以减少兼容包袱，也能尝试新的架构。但 Zakas 已维护 ESLint 13 年，他目前缺少从零启动项目所需的全职投入和资金支持。<br><br>现有核心已经有具体的优化方向。例如，遍历抽象语法树（AST）时，旧实现每经过一个节点就会为进入和退出各创建一个步骤对象和一个参数数组，合计四个对象。RFC #156 提议新增 SourceCode#walk()，用两个并行数组保存遍历信息，从而减少对象分配和垃圾回收开销。Zakas 在自己的大型代码库测试中观察到，ESLint 整体运行时间缩短约 9%–10%。相关变更请求已获认可，具体方案仍在征求意见。 <br><a href="https://github.com/eslint/rfcs/pull/156" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/eslint/rfcs/pull/156</a><br><br>Rust 则先用在可选的解析模块上。RFC #153 提议推出支持 JavaScript、TypeScript 和 JSX 的 @​eslint/jskit，并通过 napi-rs 加载可选的 Rust 模块。原生模块不可用时，TypeScript 实现会生成相同的结果。RFC 报告，Rust 版在其覆盖的操作上速度约为 TypeScript 版的 2.5 倍，这个数字衡量的是解析工具链的局部操作。提案仍在征求意见，依赖 TypeScript 类型信息的规则仍由 typescript-eslint 支持。 <br><a href="https://github.com/eslint/rfcs/pull/153" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/eslint/rfcs/pull/153</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Nicholas C. Zakas <span style="font-size:12px;color:#999999;font-weight:400;">@slicknet</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">为什么不把 ESLint 用 Rust 重写？<br><br>虽然我理解为什么人们一直在问这个问题，但我认为大家并没有真正理解这会涉及到的所有内容。所以我花时间把我的想法写了下来。<br><br><a href="https://github.com/eslint/eslint/discussions/21626" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/eslint/eslint/discussions/21626</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Why not rewrite ESLint in Rust?<br><br>While I understand why people keep asking this, I think folks don't really understand everything that would entail. So I took the time to write up my thoughts.<br><br><a href="https://github.com/eslint/eslint/discussions/21626" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/eslint/eslint/discussions/21626</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Addy Osmani 论 Agent 瓶颈在执行者</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @manongfu · 2026-12-04 10:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">读完 Addy Osmani 这篇《Your Ambition is your Agent's Bottleneck》，说实话，对我而言这跟看《意林》鸡汤没什么区别。<br><br>文中呼吁大家打破惯性，把工期除以30、用20个原型实验代替开会、追求“10 倍经过验证的产出”。<br>道理很性感，但放在现实里：<br><br>1\ 打工人的边界不在想象力，在组织流程：在一个流程厚重的企业里当牛马，卡住你的从来不是“敢不敢想”，而是跨部门审批、合规流程和既定 KPI。旧厂房的承重墙，不是一线工程师想拆就能拆的。<br><br>2\ 试错成本还没低到“无感”：作者身在顶级 AI 实验室，但对绝大多数普通开发者和团队来说，长程 Agent 跑多轮沙箱验证的 Token 账单和搭基础设施的精力，远没便宜到可以随便挥霍。<br><br>3\ 私下搓玩具，图的是开心：下班自己手搓 Side Project 就是为了取悦自己，真没必要连写个玩具都要背上 5x、10x 的宏大叙事。<br><br>不过客观讲，这篇对有技术实力、有野心且没有历史包袱的精悍小团队价值极高——当没有大厂流程束缚、真刀真枪在市场上抢窗口期时，谁能率先把瓶颈从“写代码”转移到“自动化验证与快速证伪”，谁就能用几个人的配置打穿传统团队的防线。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Addy Osmani <span style="font-size:12px;color:#999999;font-weight:400;">@addyosmani</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2127631642999336960" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2127631642999336960</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2127631642999336960" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2127631642999336960</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>EvalOpt 让评估器自我改进评分规则</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-03 17:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">让 Agent 做一页季度汇报 PPT，一份重点清楚，另一份塞满图表。人类更喜欢前者，自动评分器却可能给后者更高分，因为它把「信息更多」当成了「质量更好」。<br><br>这种问题在 Agent 自我改进中其实挺麻烦的，评分标准有偏差，Agent 就可能沿着错误的方向持续优化。<br><br>EvalOpt 尝试让 Evaluator 自己改进评分方式。<br><br>它会找出最值得人工判断的分歧案例，根据人类反馈调整评分规则、Prompt 和工具调用。即使一次修改失败，也会保留诊断结果，继续排查问题。<br><br>其实当 Agent 开始自动改进代码、科研想法甚至整个工作流时候，如何让 Verifier 的判断真正接近人的需求，也会成为自我进化系统的一个关键瓶颈。<br><br>📎 arXiv: <a href="https://arxiv.org/abs/2612.02431" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.02431</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AWS RDS 三节点强制跨 AZ 增延迟</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @plantegg · 2026-12-03 20:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">测完 AWS RDS MySQL（三节点 Multi-AZ DB<br> Cluster），一个强烈感受：它的架构设计带着一种脱离一线运维的“教条式业余”。<br><br>  零压力下，单次纯内存查询（如 SELECT LAST_INSERT_ID()）要近 0.9ms，单条 INSERT 3ms+。不是 MySQL 慢，抓包一看，光业务到主库的跨 AZ RTT 就占了 0.7ms。<br><br>  最让人无语的不是光速，而是两个设计死角：<br><br>  1. 强制 1+1+1，不给用户“2+1”的选择权<br>  明明买了三节点，AWS 却强制分散在 3 个 AZ，死活不允许在业务主 AZ 放 2 节点、灾备 AZ 放 1 节点。<br>  <br>对低并发、只求单请求 RT 最低的业务（吃不到 Group Commit 红利），每一笔写都必须硬扛跨 AZ 半同步的网络税。为了防几年一遇的整 AZ 灭顶之灾（保 RPO=0），逼着你一年 365 天每笔请求都买单。<br><br>  2. 日常维护/HA 切换，就是一颗定时“延迟炸弹”<br>  Multi-AZ DB Cluster 做小版本滚动升级时，必然触发一次跨 AZ Failover。哪怕上线第一天你精心地把应用和<br>  Writer 放在同一个 AZ，AWS 管控面跑完一次小版本升级，主库直接漂去隔壁 AZ，业务瞬间从同 AZ 退化成永久跨 AZ——全链路 RT 凭空多出一截。<br>  <br>总不能让所有业务应用跟着 RDS 的 HA满世界迁徙吧？要么关掉自动升级，每次维护完自己再手动强切回来，白白多吃一次 30 秒级抖动。<br><br>  同样是三节点，国内云厂商（如阿里云 RDS）允许把 2 节点放同 AZ、1 节点放灾备 AZ——日常升级和单机故障全在主 AZ 内消化，业务永不跨 AZ，把“低延迟 vs 整 AZ<br>  RPO=0”的权衡交给用户自己选。<br><br>  AWS 要么单点（Single-AZ），要么强制全跨 AZ，中间档直接空白。用极低频的机房级灾难，绑架高频的日常升级和每一笔请求的RT，这不是高可用，这是架构灾难<br><br>大家注意避坑 #AWS #云计算 #Cloud</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>百条移动动效库供 AI 编写原生界面</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @stringers_cn · 2026-12-04 09:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">一个免费 Skill，让 Claude Code / Codex 写出来的移动端 App 终于不再点起来像块砖。<br><br>平时让 AI 写 App 界面，功能很快就能跑通，但一上手点就露馅——弹窗硬切、抽屉没阻尼、数字干巴巴跳变，全是因为模型只能靠文字瞎猜动画曲线。<br><br>我们做了一套 100 个移动端交互动效库，全部分好类摆在网页上：卡片抽屉、液态玻璃、航班机械翻牌、3D 滚筒余额、AI 液态光球、按钮微反馈……其中 66 个在网页上就能直接手点试手感，还能切 0.5× / 0.25× 慢放抠细节。<br><br>每个动效背后都不是空口提示词，而是真机跑通的 iOS 原生（SwiftUI）和双端（Expo）参考实现——挑中哪条，点一下「复制给 AI」扔进 Claude Code 或 Codex，它直接按里面的弹簧参数和时序落进你现有项目，不会把原功能改乱。<br><br>完全免费，也开源成了 Agent Skill，入口和 GitHub 放首评 ↓</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/cabe8472c7636a7f505d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
