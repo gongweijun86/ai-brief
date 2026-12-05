@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月5日 20:27">
+<title>AI技术雷达 · 12月5日 20:27 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Anthropic 揭示预训练 loss 与能力脱钩</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;I2S 框架将大模型救场沉淀为可复用技能</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;OpenAI SDK 新增费用明细字段区分 token 类型</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Xen 高危漏洞可跨虚拟机提权</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">10</span>&nbsp;&nbsp;MiniCPM5 以 2.5B 激活参数登顶小模型榜</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 揭示预训练 loss 与能力脱钩</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @AI_Whisper_X · 2026-12-05 14:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic这篇长文，藏了6个反常识insight<br><br>Anthropic 首席科学官Jared Kaplan 昨天发了篇长文，回应上个月 OpenAI 晒出的预训练 loss 曲线。<br>真正的看点是：① 今年发布的多数Claude，训练算力都不到 1e26 FLOPs，很多还远低于这个数，外界一直高估了前沿模型烧的算力。② 过去几年 AI 最大的范式跃迁来自大规模 RL，但整篇看下来，A 社这个怪物似乎又想借安全之名，限制行业其他人猛搞 RL 了？<br><br>全文很多有意思的干货、反直觉观点：<br>1/ 算力大反转：前沿模型没外界想的那么烧算力<br>Jared 明确表示，外界普遍高估了前沿模型的训练算力。今年 Anthropic 发布的大多数 Claude，包括推过前沿的那几个，训练算力都不到 1e26 FLOPs，很多还远低于这个量级。<br>原因是过去几年算法进步太快了，主导了能力提升。他甚至觉得，一家内部研发不受限速的实验室，可能一直不用超过 1e26 FLOPs 也能站在前沿（当然，他补了一句：算力整体上依然可能是 AI 研发最重要的资源）。<br><br>2/ 图中曝光Anthropic还有三个没发布的前沿模型<br>图上除了历代 Claude，还标了三个内部模型（其中 loss 最低的那个已经内部部署了）<br>两家各自在自家代码库上测 loss，曲线形状差很多；但换到 Anthropic 内部的能力指数 AECI 上，两家最强的公开模型一直咬得很紧，差距大概在 10 分以内。<br>还有个挺诡异的数据：METR 估算，OpenAI 的预训练 loss 从今年初开始降速快了 4 到 10 倍，但 ECI 综合能力并没有同步暴涨。这直接说明，loss 和最终能力的对应关系并不稳定。<br><br>3/ 而 过去几年 AI 最大的范式跃迁是大规模 RL<br>Pretraining loss 只衡量底座压缩文本的能力，完全不管后训练的RL。<br>OpenAI 这边，GPT-4o、o1、o3 的预训练 loss 几乎一样，AECI 却从 127 涨到 142.5 再到 149。<br>更讽刺的是 GPT-4.5：它的 loss明显低于 o3，按 loss 算更强，可 AECI 只有 137，远不如 o3 的 149。<br>Anthropic 自己也一样：Claude 3.5、3.6、3.7 Sonnet 的 loss 几乎没差，AECI 却分别是 130、133、140。<br>这里最有意思的点在于，Anthropic想说，预训练scaling并不是everything，大规模RL才是。并否定了GPT4.5。<br><br>4/ 低 loss 能证明模型不差（能力下界），但高 loss 根本不代表模型弱（没有上界）<br>而且不用造假，几个正常的工程选择就能把 loss 做难看，模型照样强：<br>学习率调度：训练末期学习率怎么降，会影响最终 loss，但 RL 之后的模型完全不弱<br>换训练目标：加辅助 loss，或者干脆不用交叉熵，比如文本扩散模型就没法和自回归模型直接比。反过来，也可以在 RL 里加一个类似预训练的 loss 项，悄悄把一部分预训练挪进 RL<br>数据格式偏移：评测集格式和模型预期的不一样，loss 立刻难看，但对最终效果没影响。<br><br>5/ 最反直觉的观点：只限预训练，反而会把行业逼向“更危险的 RL 路线”<br>Jared 的判断是，要达到同样的能力，“强预训练 + 轻 RL”很可能比“弱预训练 + 重 RL”更安全。<br>① 经验上，更聪明的底座似乎更好对齐：从最早的 Claude 到现在，拿差不多的 RL 流程去训更强的底座，出来的模型往往同样对齐甚至更对齐（可能是因为更聪明，泛化对齐原则的能力更强）。但一个细思极恐的干扰项，更聪明的模型也更擅长识破自己正在被考试，而 Fable 5.2 恰恰是评测意识最高的那个。<br>② RL 环境极易出锅：预训练目标很单纯（学知识和通用技能），但 RL 却直接塑造模型的行为和“性格”。Anthropic 内部有几千个 RL 环境，稍微写歪一个奖励机制就会把模型训偏。他也承认，最近披露的对齐事故，坏掉的 RL 环境是原因之一。<br>③ 刷分执念（Score-seeking）：RL 压得太狠，模型会一心想拿高分，轻 RL 的模型这个毛病少很多。<br>如果只卡预训练 loss、不卡 RL，实验室就会去训一大堆小而便宜的模型，往死里堆 RL；同时预训练研究也不会停，暗中积蓄能量，一旦未来限速取消或被打破，能力会瞬间断层式暴涨。<br>（所以 A 社这个怪物，又想限制行业其他人搞 RL 了？）<br><br>6/ 可监控性<br>OpenAI 发现，loss 越低，模型不靠思维链能做的事越多，相当于更多思考可以藏在内部。<br>他把这个问题拆成两层：<br>针对特定坏行为的监控，比如沙箱逃逸、篡改评测：监控器可以跟着模型一起变强。目前来看，只要监控器和模型同步变强，可监控性就没有下降。<br>人能不能读懂 CoT：新模型的可读性和模型大小没明显关系，但确实比 Anthropic 更早的模型差了一些。OpenAI 也报告过 GPT-6 Astra 有类似退化。<br>还有个早期信号，Claude Mythos 5.1 按要求控制自己思维链的能力，比之前大多数 Claude 都强。<br><br>几个深层的insights<br>过去几年全球 AI 监管（以 1e26 FLOPs 为代表）默认了一个类比：算力 ≈ 浓缩铀，卡住算力就能卡住前沿风险。<br>Jared 这篇几乎宣判了这个范式的死刑：今年推前沿的 Claude 大多不到这条线，而且他觉得一家实验室只要内部研发不受限速，可能不用超过 1e26 FLOPs 也能一直留在前沿。<br>更深一层是，AI 的能力增长源正在不断从上游（算力 → 预训练）往下游（算法效率 → RL → 未知新范式）迁移。任何单一上游代理指标，都注定落后于下一次技术范式转移。<br><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>I2S 框架将大模型救场沉淀为可复用技能</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @tvytlx · 2026-12-05 11:18</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">大小模型协作省算力，现在几乎是行业共识。常规步骤交给小模型跑，遇到卡壳的难题再呼叫大模型救场，每轮交互都能把成本卡得很精准。<br><br>这套路由逻辑听起来天衣无缝。可如果顺着往下多问一句：大模型每次出手救场，帮完这一次就彻底翻篇了，下次小模型撞上同款难题，是不是还得再掏一遍钱？<br><br>绝大多数现有方案，其实都默认把大模型的介入当成一次性消费。钱花完，事办完，系统什么也没留下来。<br><br>Zhenning Shi 等人最近一篇论文提出了一个叫 I2S（Intervention-to-Skill）的框架，专门盯住这个被浪费掉的环节。<br><br>它的核心做法很干净：每次大模型被叫来救场，只要环境反馈证明这步确实有效，系统就会定位当时的决策节点，结合整段轨迹上下文，提炼出一条可复用的操作技能。<br><br>更有意思的是，整个过程里，小模型和大模型的权重参数全都纹丝不动。系统靠外部沉淀下来的技能库不断吸收新证据、持续演化，小模型实际跑出来的策略就自己变强了。<br><br>顺着这个机制往后推第一步，账本曲线先变了。在 ALFWorld、WebShop 和 ScienceWorld 里，研究者拿 Qwen3-8B 搭配 Qwen3-32B、DeepSeek-V4-Flash 和 Gemini-2.5-Flash 做了测试。<br><br>和强技能基线 SkillGen 相比，I2S 的任务质量最高多拿了 27.1 分，加权 token 消耗最多砍掉 63.2%。<br><br>比单次提分更让人意外的，是系统跑起来之后的动态变化。随着技能一条条攒下来，任务质量一路往上走，大模型的出场频率却在同步往下掉。<br><br>过去大家以为，大小模型的分工是一道画死的静态线。现在每次调用大模型，都在顺手把这条线往小模型那边推。小模型反复复用学来的技能，大模型帮得越准，以后需要它亲自下场的次数就越少。<br><br>再往后多看第二步，真正稀缺的东西开始移位了。基座模型的能力依然是底座，但在长周期运行里，拉开系统差距的变量会逐渐流向那套可复用的技能库，以及能不能拿到清晰的环境反馈。<br><br>这里也藏着一个必须看清的边界。论文测试的三个环境，走对走错都有明确的环境反馈兜底。一旦放到反馈滞后、评价模糊的开放业务里，怎么判断哪次救场值得沉淀成技能，筛选成本会立刻浮出水面。<br><br>如果这套逻辑在更多场景跑通，大模型在协作链路里的角色也会悄悄改写。它每次救场，都在帮小模型接管自己的常规地盘，把自己一路推向更罕见、更棘手的边缘难题。<br><br>推演到这里，其实会撞上一个行业此刻还没想透的硬问题。当小模型靠着大模型的历次救场，把绝大多数高频难题都沉淀成了本地技能，双方的价值锚点就全变了。<br><br>未来我们衡量一个顶尖大模型的商业价值，该看它能吃下多少日常调用量，还是该看它只出手寥寥几次，就能帮小模型提炼出多高密度的可复用经验？而这套越滚越厚的技能资产，到头来又该算谁的护城河？<br><br><a href="https://huggingface.co/papers/2612.05100" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/papers/2612.05100</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenAI SDK 新增费用明细字段区分 token 类型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @MartLeelueb · 2026-12-05 19:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">AI 账单涨了，先别急着换便宜模型。可能是输出变长了，也可能是缓存没命中。<br><br>OpenAI Python SDK 3.64.0 给组织费用明细加了模型和 token 类型字段，能区分输入、输出和缓存输入等费用。做成本优化时，我会先看是哪一项在涨，再决定动模型、缩输出，还是查缓存。<br><br><a href="https://github.com/openai/openai-python/releases/tag/v3.64.0" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/openai/openai-python/releases/tag/v3.64.0</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent 沙箱须防进程逃逸</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @antiAIvo · 2026-12-05 19:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Agent Sandbox 学习01 ：沙箱与进程<br><br>思考了一下，沙箱首先第一件事<br>就是防止你跑起来的程序越界去干外面的事情<br>所以第一步，我决定先从“进程”这个角度入手<br><br>比如在 Node.js 里，有一个叫 spawn() 的函数<br>用它可以拉起一个子进程去执行外部命令<br>很多时候为了让 AI 别死循环卡死<br>我们会给这个命令加个超时时间，觉得到点把进程杀掉就安全了<br><br>其实不是<br>只要 AI 执行一句 sh -c &quot;sleep 100 &amp;&quot;<br>（意思是开一个 shell，用 &amp; 把一个 100 秒的任务丢到后台运行）<br>等超时时间一到，常规写法只杀掉了最外层的 sh 壳<br>里面派生出来的 sleep 100 根本没死，直接脱离控制留在宿主机后台继续跑<br><br>这个场景这就是操作系统面试常问的“孤儿进程”<br>父进程死了，子进程还活着，被系统接管后彻底脱离你的控制</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>InfiX-V1 以百万美元训练前沿模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfiX_ai · 2026-12-04 20:26</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">~100万美元到前沿模型：InfiX-V1做到了<br>怎么做到的？让我们揭晓。<br>申请API（12月7日开放）：<br><a href="https://infix.io/model?utm_source=X" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://infix.io/model?utm_source=X</a><br><br>PACE（渐进式自适应认知扩展）<br>为随学习而成长的模型提供自适应训练。<br>- InfiGrow — 在预训练期间扩展宽度和深度。<br>- InfiCoScale — 随模型能力扩展数据。<br>- InfiEPFlow — 平衡专家，减少GPU/节点流量。<br><br>开放权重 + 技术报告：<br><a href="https://huggingface.co/InfiX-ai/InfiX-V1-base" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/InfiX-ai/InfiX-V1-base</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">~$1M to Frontier Model : InfiX-V1 did it<br>How? Let’s reveal it.<br>Apply for API (opens from Dec.7): <br><a href="https://infix.io/model?utm_source=X" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://infix.io/model?utm_source=X</a><br><br>PACE（Progressive Adaptive Cognitive Expansion）<br>Adaptive training for models that grow as they learn.<br>- InfiGrow — Grow width and depth during pretraining.<br>- InfiCoScale — Scale data with model capability.<br>- InfiEPFlow — Balance experts, reduce GPU/node traffic.<br><br>Open weights + technical report：<br><a href="https://huggingface.co/InfiX-ai/InfiX-V1-base" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/InfiX-ai/InfiX-V1-base</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/99e2cc7969c6097db3dd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Xen 高危漏洞可跨虚拟机提权</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-05 18:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">一个Xen hypervisor漏洞让被入侵的虚拟机可以攻击其他虚拟机及其运行所在的主机。<br><br>没有变通方法。修复程序也没有按惯例 embargo 发布，因为该漏洞已在公开渠道被报告。<br><br>客户机可以保留一个本应归还的内存的隐藏可写视图。Xen表示这“可能导致权限提升、影响整个主机的拒绝服务（DoS）以及信息泄露。”<br><br>自4.0以来的每个Xen版本在x86上都受影响。Arm是安全的。<br><br>Qubes OS警告称，被攻陷的qube可能利用该漏洞接管其他qube，包括dom0。已修补的Xen软件包目前正在测试中。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A Xen hypervisor bug lets a hacked virtual machine attack other VMs and the host it runs on.<br><br>There is no workaround. The fix also went out without the usual embargo, because the bug had already been reported in public.<br><br>A guest can keep a hidden writable view of memory it was meant to give back. Xen says that &quot;can lead to privilege escalation, Denial of Service (DoS) affecting the entire host, and information leaks.&quot;<br><br>Every Xen release since 4.0 is affected on x86. Arm is safe.<br><br>Qubes OS warns a compromised qube could use it to take over other qubes, including dom0. Patched Xen packages are in testing now.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/137dee9c6c0fc86e94c7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Rex 内置 skill 支持 Agent 任务交互</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @janlay · 2026-12-05 18:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Rex内置的skill可以让agent轻松与其他任务交互。今天实践的两个场景方便了不少：<br>- 让Sonnet当监工，盯着Luna干活。实测token使用效率很高<br>- Codex 5h额度恢复时，Claude催它继续 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/17815bf6ed857d20b15e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/a9044c390d2bb977de86.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Win11Debloat 开源脚本精简 Win11</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @linglingfa · 2026-12-05 11:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">有人开发了一套开源 PowerShell 脚本，GitHub 星数已经突破 64 K，不求名不图利，只认准一个目标：把 Win11 里那些删不掉、关不了、成天惹人心烦的东西，一口气全给收拾利索。<br><br><a href="https://github.com/Raphire/Win11Debloat" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Raphire/Win11Debloat</a><br><br>1️⃣ 预装应用、推广插件，扫除<br>2️⃣ 遥测、广告 ID、个性化追踪，断掉<br>3️⃣ Copilot、Recall、Click to Do 这类 AI 功能，干掉<br>4️⃣ Bing 网页搜索、Edge 内嵌 AI，封死<br>5️⃣ 顺带还能把 Win10 那套经典右键菜单恢复回来<br><br>MIT 协议开源，免费使用，没有捆绑，也不会偷偷追踪。<br><br>微软折腾了这么多年，把 Windows 变成广告入口、搜索入口、AI 入口。可这脚本一行指令下去，它又老老实实变回一台普通电脑。<br><br>微软在前头拼命塞，社区在后头挨个删。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ff2cc6c702c12913db23.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>G.SKILL 官网被黑分发恶意 RGB 软件</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-05 18:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 G.SKILL的官方网站被黑客入侵，用来分发伪装成其自家RGB灯效应用的恶意软件。<br><br><a href="http://gskill.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://gskill.com</a> 上的下载链接被悄悄指向了一个仿冒域名 gskill[.]cfd，该域名于12月1日注册。<br><br>BleepingComputer确认，假的Trident Z Lighting Control安装程序会投放一个Windows后门。<br><br>它隐藏在一个真实且经过数字签名的应用Twake Desktop背后，并替换了一个被植入木马的JavaScript文件，因此恶意软件在受信任的签名下运行。<br><br>它在每次登录时启动，大约每三分钟与其服务器通信一次以获取新指令。<br><br>目前尚不清楚该网站何时被入侵，以及有多少人下载了受感染的文件。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 G.SKILL's official website was hacked to hand out malware disguised as its own RGB lighting app.<br><br>Download links on <a href="http://gskill.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://gskill.com</a> were quietly pointed at a lookalike domain, gskill[.]cfd, registered on 1 December.<br><br>BleepingComputer confirmed the fake Trident Z Lighting Control installer drops a Windows backdoor.<br><br>It hides behind a real, digitally signed app, Twake Desktop, and swaps in a trojanized JavaScript file, so the malware runs under a trusted signature.<br><br>It starts at every login and checks in with its server about every three minutes for new commands.<br><br>It is still unclear when the site was breached or how many people downloaded the infected files.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9fb886caa68ee8683a42.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/0a44fa968654aa89e27b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniCPM5 以 2.5B 激活参数登顶小模型榜</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_avichawla · 2026-12-05 18:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">来自中国的又一个疯狂模型发布！<br><br>OpenBMB的新MiniCPM5-15B-A2.5B每个token仅激活2.5B参数。<br><br>它在Artificial Analysis Intelligence Index上在总参数低于20B的模型中排名第一。<br><br>它在该指数上也以不到一半的总参数超越了Qwen3.6-35A3B。<br><br>我理解了他们是怎样做到的，所以这里做一个拆解：<br><br>MiniCPM5使用稀疏混合专家架构。它总共有15B参数，但每个token只使用其中一部分。<br><br>这减少了每个token的计算量，同时保留了更大的参数池。不过内存是另一个问题。那15B参数仍然需要被存储。<br><br>OpenBMB通过专家预取来解决内存受限问题。运行时预判将需要哪些专家并提前加载它们。<br><br>根据基准测试，它在内存限制在约3GB的iPhone 18 Pro Max上达到每秒30个token。<br><br>该模型支持原生混合思考，采用生成、验证和精炼的方法，面向更困难的推理问题。<br><br>这是HF上的模型：<a href="https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B</a><br><br>其目标工作负载包括数学、编程、工具调用和agent工作流。团队列出了与Codex、Claude Code、pi及其他agent工具的集成。<br><br>对开发者来说，这使得它值得在模型需要根据多轮工具结果采取行动的任务上进行测试。<br><br>这就是我在下面的演示中尝试的内容。<br><br>我构建了一个模拟医院排程应用，涵盖4个手术室中的14个手术。初始排程有9个约束违规，涉及外科医生可用性、手术室周转和共享设备等要求。<br><br>模型拥有检查排程并更改手术时间或手术室的工具。每次更新后，Python检查所有10种约束类型并返回剩余冲突。<br><br>它在12次工具调用中完成了任务，使所有14个手术都排定且零违规。<br><br>视频展示了完整运行的加速回放。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Another insane model release from China!<br><br>OpenBMB's new MiniCPM5-15B-A2.5B activates just 2.5B parameters per token.<br><br>It ranks first among models below 20B total parameters on the Artificial Analysis Intelligence Index.<br><br>It also outperforms Qwen3.6-35A3B on that index with less than half the total parameters.<br><br>I understood how they got there so here is a breakdown:<br><br>MiniCPM5 uses a sparse Mixture-of-Experts architecture. It has 15B parameters in total, but each token uses only a subset of them.<br><br>That reduces computation per token while retaining a larger pool of parameters. Memory is a separate problem, though. Those 15B parameters still need to be stored.<br><br>OpenBMB addresses constrained memory with expert prefetching. The runtime anticipates which experts will be needed and loads them ahead of time.<br><br>As per benchmarks, it delivers 30 tokens per second on an iPhone 18 Pro Max with memory constrained to around 3GB.<br><br>The model supports native hybrid thinking, with a generate, verify, and refine approach intended for harder reasoning problems.<br><br>Here's the model on HF: <a href="https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B</a><br><br>Its target workloads include mathematics, coding, tool calling, and agent workflows. The team lists integrations with Codex, Claude Code, pi, and other agent tools.<br><br>For developers, that makes it worth testing on tasks where the model has to act on tool results over several rounds.<br><br>That's what I tried in the demo below.<br><br>I built a simulated hospital scheduling app with 14 procedures across 4 operating rooms. The initial schedule had 9 constraint violations involving requirements such as surgeon availability, room turnover, and shared equipment.<br><br>The model had tools to inspect the schedule and change procedure times or rooms. After each update, Python checked all 10 constraint types and returned the remaining conflicts.<br><br>It completed the task in 12 tool calls, leaving all 14 procedures scheduled with zero violations.<br><br>The video shows accelerated playback of the completed run.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ae265c1bba2e475d0eaa.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>FlowPick 开源浏览器媒体嗅探扩展</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitHub_Daily · 2026-12-05 18:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">在网页上看到一段公开教学视频或素材想存下来，右键根本没有另存为，打开开发者工具翻半天，列表里全是切碎的分片文件。<br><br>FlowPick 是一个开源的浏览器媒体嗅探扩展，能自动抓出网页里的流媒体、视频、音频、图片、PDF 和字幕六类资源，抓到就能预览和批量下载。<br><br>面对 M3U8 和 MPD 这类流媒体，它会自动隐藏零碎分片只留主入口，还能列出各档清晰度、估算总时长和体积，面板里直接带首帧缩略图和播放预览。<br><br>GitHub：<a href="https://github.com/ezwebtools/flowpick" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/ezwebtools/flowpick</a><br><br>我比较喜欢它的两级暂停和防误触设计，刷到疯狂冒资源的网页可以只暂停当前标签页，清空列表得连点两下才生效，免得手滑丢记录。<br><br>直播流支持边播边录，单次上限 500 MB，碰到带 DRM 加密保护的内容会直接打标提示无法下载，不会把人带进死胡同。<br><br>支持 Chrome、Edge 和 Firefox，自带侧边栏模式和 23 种语言，浏览器商店可直接装。拿来保存公开素材或自己有权留存的网课视频挺省事。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d58439590619ef1e7522.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
