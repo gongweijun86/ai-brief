@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月5日 14:12">
+<title>AI技术雷达 · 12月5日 14:12 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;电信SIP漏洞十年未修复 仍可响铃窃听</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;MiniMax与DeepSeek披露极致算力优化细节</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;伯克利实测：原厂Harness成本高5倍无增益</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Galbot RoboPSer实现98%转笔成功率</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>电信SIP漏洞十年未修复 仍可响铃窃听</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @wilming · 2026-12-05 13:41</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">你以为电话没接通，对方就听不到你说话？过去 10 年安全圈反复警告的 11 个电信级漏洞，作者拿真机和欧洲主流运营商一测：2026 年了，居然还有 10 个能直接复现！<br><br>挑几个最让人头皮发麻的发现👇<br><br>1️⃣ 响铃即窃听（新漏洞）利用 SIP“早期媒体”机制，在被叫方根本没按接听键、手机还在响铃时，部分运营商就已经把音频流打通了<br><br>后果：你以为没人接，其实声音已经被对方录下来了；黑客甚至能借此实现“不接通、不计费”的免费通话<br><br>2️⃣ 手机默认日志“裸奔”泄密（新漏洞）多款三星、摩托罗拉手机在默认状态下，直接把 SIP 认证令牌甚至 IPsec 加密密钥写进系统日志<br><br> 最离谱的是，某厂商给密钥加了层自创“混淆”（byte³ mod 407），自以为很安全，结果写个 256 字节查表脚本一秒还原……<br><br>3️⃣ 随便伪造跨国来电某主流运营商直接轻信客户端发来的 SIP 头部，改一行代码就能伪造同网、跨网甚至跨国来电号码，反诈防线形同虚设<br><br>4️⃣ 加密形同虚设，僵尸漏洞死灰复燃有的运营商至今允许明文传输（NULL 加密）<br><br>2024 年影响全球 1.4 亿用户的 ePDG 静态密钥漏洞，追踪两年发现多家运营商“修完又回退了”，至今还在裸奔<br><br>5️⃣ 现代版“蓝盒子”已开源50 年前乔布斯靠造“蓝盒子”黑进电话网（Phreaking）<br><br>作者直接把整套测试流程做成 Docker 容器工具 epdg-peek 开源了（GitHub: robo-w/epdg-tooling）<br><br> 不需要 Root 手机，插个 USB 读卡器 + SIM 卡，就能全自动给运营商核心网做体检<br><br>技术早已迈入 5G/6G，但底层通信安全的草台班子，真的是十年如一日🤣🤣 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5128d462042c4f660b4b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax与DeepSeek披露极致算力优化细节</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @gimcall · 2026-12-05 06:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">看完MiniMax和DeepSeek最近公开的技术资料，才知道国内这帮搞大模型的人有多不容易。<br><br>MiniMax为了省显存，把M4的68层注意力机制全部重新设计了一遍，将KV Cache压缩到原来的四分之一。<br><br>显存还是不够，就把大量缓存搬到SSD上。<br><br>为了不让模型等硬盘读取数据，甚至连SSD的4KB读写粒度都考虑进了模型架构，提前两层预测需要读取的数据。<br><br>DeepSeek为了榨干华为昇腾的性能，从底层算子、低精度计算到多卡通信、动态专家负载均衡，一点一点抠性能。<br><br>最终在真实生产环境中，实现了单路138 Token/s的输出速度。<br><br>突然想起去年黄仁勋公开批评美国对华AI芯片出口管制，直言这项政策是失败的。<br><br>现在再看看国内这些大模型公司的技术路线，多少能理解老黄为什么这么说了。<br><br>别人换一代芯片就能解决的部分问题，咱们硬是从数学、算法到工程架构，重新走了一遍。<br><br>美国限制的是中国能买到什么芯片，却逼着中国工程师学会了怎么把手里的芯片用到极致。<br><br>这帮人是真的不容易，也是真的争气。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>伯克利实测：原厂Harness成本高5倍无增益</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-05 12:08</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Claude Code、Codex、Pi 到底怎么选？原厂 Harness 有优势吗？开 Subagent 真的能提升效果吗？<br><br>UC Berkeley 的 HarnessTax 给出了一些很有参考价值的实验结果。<br><br>1. 模型一定要搭配原厂 Harness 吗？<br><br>在 72 组同模型对比中，有 36 组任务成功率相差不到或等于 5 个百分点，成本却最高相差 5.1 倍。<br><br>比如使用 Claude Fable 5 完成 Terminal-Bench 4.0 任务，Claude Code 的成本是 Pi 的 2.1 倍，成功率却没有统计显著差异。<br><br>仅有 read、write、edit、bash 四个工具的 Pi，在四项 Benchmark 中均进入成本与成功率的帕累托前沿。<br><br>2. 多出来的 Token 花在哪了？<br><br>短任务主要消耗在 System Prompt 和工具定义上，长任务则更多消耗在不断累积的 Context 和模型输出上。<br><br>甚至那些从未被调用的工具，也可能因为定义被反复发送给模型而产生大量成本。<br><br>3. Subagent 开得越多越好吗？<br><br>Codex 启用 Subagent 后，在 Terminal-Bench 2.0 上成本变为原来的 3 倍，成功率却没有显著提升。<br><br>4. 提前压缩 Context 能省钱吗？<br><br>未必。作者在 Claude Code 的长任务实验中，将压缩阈值从 167K 降至 100.8K，成本反而增加了 70%；进一步降低阈值，还会明显损害任务成功率。<br><br>结合前几天微软的 Freehand 论文，我觉得 Harness Engineering 接下来很值得关注的是每增加一个机制，究竟能带来多少可验证的收益。<br><br>工具、Subagent、Context 管理策略，都应该单独评估其收益和成本。<br><br>当然，论文按 API 价格计算成本，且没有评估真实用户交互体验和安全性。<br><br>📎 arXiv: <a href="https://arxiv.org/abs/2612.05657" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.05657</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7f2bfec169e0ef1a7e7b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Galbot RoboPSer实现98%转笔成功率</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GalbotRobotics · 2026-12-05 01:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">你能像这样旋转吗？🤖<br><br>隆重介绍 RoboPSer，这是 Galbot 在动态灵巧手内操作方面的最新突破。<br><br>从直接 sim-to-real 迁移的 0% 成功率，到真实机器人上平均 98% 的成功率：<br><br>- 10 种不同的转笔技巧<br>- 旋转速度接近此前工作的 3 倍<br>- 500 次真机评估试验<br>- 6 项任务 100% 成功率<br>- 超过 20 分钟的连续转笔<br><br>通过结合人类引导的纠正优化、混合仿真，以及结构化的残差真实世界强化学习，RoboPSer 实现了对复杂、富接触操作任务的可靠执行。<br><br>更令人惊叹的是，在部署时，它仅依赖手部本体感知——无需外部物体追踪，无需触觉反馈。<br><br>超越转笔，我们正在拓展通用机器人灵巧性的边界。<br><br>论文：<a href="https://arxiv.org/abs/2611.41908" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.41908</a><br><br>#GALBOT #RoboPSer #Robotics #EmbodiedAI #DexterousManipulation</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Can you spin like this? 🤖<br><br>Introducing RoboPSer, Galbot’s latest breakthrough in dynamic in-hand manipulation.<br><br>From 0% success with direct sim-to-real transfer to 98% average success on real robots:<br><br>- 10 distinct pen-spinning tricks<br>- Nearly 3× the spinning speed of prior work<br>- 500 real-robot evaluation trials<br>- 100% success rate on 6 tasks<br>- Over 20 minutes of continuous pen spinning<br><br>By combining human-guided corrective optimization, hybrid simulation, and structured residual real-world reinforcement learning, RoboPSer achieves reliable execution of complex, contact-rich manipulation tasks.<br><br>Even more remarkably, at deployment, it relies solely on hand proprioception — no external object tracking, no tactile feedback.<br><br>Beyond pen spinning, we are pushing the boundaries of general-purpose robotic dexterity.<br><br>Paper: <a href="https://arxiv.org/abs/2611.41908" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.41908</a><br><br>#GALBOT #RoboPSer #Robotics #EmbodiedAI #DexterousManipulation</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/23f9d283d9d8bcd7e665.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>FrankenPHP 1.14.1修复安全问题并提速Mercure</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dunglas · 2026-12-03 19:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">FrankenPHP 1.14.1 发布！🐘🔒<br><br>它修复了安全问题以及若干 bug，并附带 @MercureRealtime 1.1.7：内置 hub 现在每秒可推送多达 2.5 倍的更新，同时 CPU 占用降低 2.5 倍 🚀<br><br><a href="https://github.com/php/frankenphp/releases/tag/v1.14.1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/php/frankenphp/releases/tag/v1.14.1</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">FrankenPHP 1.14.1 released! 🐘🔒<br><br>It fixes security issues and several bugs, and ships @MercureRealtime 1.1.7: the built-in hub now delivers up to 2.5x more updates per second on 2.5x less CPU 🚀<br><br><a href="https://github.com/php/frankenphp/releases/tag/v1.14.1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/php/frankenphp/releases/tag/v1.14.1</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>trade-indicator把价格行为交易写成11套Pine策略</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_zheergen · 2026-12-05 14:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我去！TradingView 上有人把《交易是一场修行》这本书里的价格行为交易方法，直接写成了 11 套量化策略！<br><br>从顺势回撤、假突破、双顶双底，到趋势衰竭和均值回归，连入场依据、止盈止损和历史回测都做出来了！<br><br>trade-indicator，一套基于 Pine Script v6 的价格行为（Price Action）指标与策略回测工具。<br><br>以前看交易书籍，理论看懂了，却不知道怎么转化成具体的交易规则。现在可以直接研究源码，用历史行情验证书中的方法。<br><br>核心亮点：<br><br>1️⃣ 11 种交易策略：涵盖顺势突破、回撤入场、假突破、区间交易、趋势反转和均值回归。<br><br>2️⃣ 自动支撑阻力：根据波段高低点和价格触碰次数，绘制不同强度的关键价位。<br><br>3️⃣ PA 形态识别：自动检测吞没、锤子线、射击之星、双棒反转和十字星。<br><br>4️⃣ 多周期共振：结合 EMA20/60/144 和高周期趋势，过滤逆势交易信号。<br><br>5️⃣ 动态风险管理：根据 ATR 计算止损，支持 2R、3R 分批止盈和保本止损。<br><br>6️⃣ 策略回测：统计胜率、夏普比率、最大回撤和逐笔交易结果，默认计入手续费和滑点。<br><br>我比较喜欢它的信号追踪功能，鼠标放在买卖箭头上，就能看到这笔交易的触发依据、入场价格和最终盈亏结果。<br><br>作者还把每种策略与原书章节进行了对应，方便一边读书，一边研究代码和回测表现。<br><br>支持股票、期货、外汇和 Crypto 行情研究，提供指标版和策略版两份源码。<br><br>做 TradingView、Pine Script、裸 K 交易或者股票量化研究的，这套源码值得收藏！<br><br>GitHub：<br><a href="https://github.com/Chovy-King/trade-indicator" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Chovy-King/trade-indicator</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1004488df05d4239ec0c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">爱吃折耳根的Ace <span style="font-size:12px;color:#999999;font-weight:400;">@_zheergen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">卧槽！Point72、贝莱德、富达等 6 家顶级金融机构，又把自家的量化底层工具开源到了 GitHub！<br><br>从实时流计算、EB 级存储，到参数寻优、数据对账和策略决策，全部公开了底层源码！<br><br>从金融数据存储、衍生品定价，到纳秒级性能分析和低延迟系统优化，这 6 个项目都值得深入研究。<br><br>1️⃣ 高盛 GS Quant｜量化金融与风险管理<br><a href="https://github.com/goldmansachs/gs-quant" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/goldmansachs/gs-quant</a><br><br>由高盛量化开发团队打造的 Python 工具库，涵盖衍生品定价、交易策略研究、金融数据分析和风险管理。<br><br>2️⃣ 摩根大通 Python Training｜金融编程教程<br><a href="https://github.com/jpmorganchase/python-training" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/jpmorganchase/python-training</a><br><br>面向交易员和业务分析师的 Python 培训资料，包含数值计算、金融数据处理和可视化分析等实战案例。<br><br>3️⃣ Jane Street magic-trace｜高精度性能分析<br><a href="https://github.com/janestreet/magic-trace" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/janestreet/magic-trace</a><br><br>约 40 纳秒级时间分辨率，可追踪程序内部的函数调用，帮助开发者定位低延迟交易系统的性能瓶颈。<br><br>4️⃣ 摩根士丹利 Xpedite｜低延迟系统优化<br><a href="https://github.com/morganstanley/Xpedite" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/morganstanley/Xpedite</a><br><br>专门针对 C++ 实时系统开发的性能分析工具，支持 CPU 周期、缓存未命中和代码执行效率分析。<br><br>5️⃣ Jump Crypto Firedancer｜高性能区块链<br><a href="https://github.com/firedancer-io/firedancer" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/firedancer-io/firedancer</a><br><br>基于 C 语言开发的 Solana 验证器，将低延迟系统的工程经验应用到区块链网络和交易处理。<br><br>6️⃣ Man Group ArcticDB｜金融数据存储<br><a href="https://github.com/man-group/ArcticDB" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/man-group/ArcticDB</a><br><br>面向大规模金融数据的高性能 DataFrame 数据库，支持 Pandas、数据版本管理和历史行情查询。<br><br>面向大规模金融数据的高性能 DataFrame 数据库，支持 Pandas、数据版本管理和历史行情查询。<br><br>我觉得这几个项目最值得看的，是金融机构如何解决实际的工程问题。<br><br>从 ArcticDB 的海量行情存储，到 GS Quant 的量化分析，再到 Jane Street 和摩根士丹利的性能优化，每个环节都有现成源码可以拆解研究。<br><br>但能直接研究这些机构公开的技术架构和底层实现，已经很有价值了。<br><br>做股票量化、金融 AI、高频交易或者 Crypto 基础设施的，这 6 个项目建议直接收藏！</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/006e5ac4faa780a9a334.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>F-Office开源像素级还原Word排版</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @onusoz · 2026-12-05 02:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">呃，我发了关于逆向工程 MS Word 并创建一个像素级完美的开源替代品的帖子<br><br>然后几小时后，一位微软副总裁发现了一个 bug 💀<br><br>显然，pandoc 在写入 DOCX 文件时不会测量并设置表格的列宽。毕竟，它怎么可能做到呢，它又不是 Word 本身……<br><br>而这破坏了布局，因为 f-office 依赖于 Word 计算出的值<br><br>好吧，现在它已修复。又少了一个 bug</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">uhh so I posted about reverse engineering MS Word and creating a pixel-perfect open source alternative<br><br>and hours later a bug was found by a Microsoft VP 💀<br><br>apparently pandoc does not measure and set column widths on tables while writing a DOCX file. after all, how can it, it is not Word itself...<br><br>and that broke layout, because f-office was depending on Word-calculated values<br><br>well now it's fixed. one less bug to go</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Onur Solmaz <span style="font-size:12px;color:#999999;font-weight:400;">@onusoz</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">隆重介绍 *F-Office*，一个面向 AI agent 的 *MICROSOFT WORD* 的即插即用替代品 <a href="https://github.com/osolmaz/f-office" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/osolmaz/f-office</a><br><br>到目前为止，AI agent 无法用开源工具编辑 DOCX 文件而不冒破坏页面布局的风险（人类也一样）<br><br>例如 LibreOffice，经常显示不同的页面，而且当你做出更改时会破坏布局<br><br>想象一下，仅仅为了让 agent 学会不造成布局偏移，就不得不把专有的 MS Office 嵌入到你的 RL 环境的 docker 镜像中 💀<br><br>今天这一切改变了。F-Office 被设计为以与 MS Word 相同的方式渲染页面，精确到像素，同时极其轻量（它只有几兆字节，可以在你的浏览器中运行！）<br><br>在我的数千份文档的测试集中，它已经实现了非常高保真的 DOCX 文件渲染，其中绝大多数都是像素级完美的（在字体相同的情况下）<br><br>F-Office 是通过黑盒实现开发的，我未来几周/几个月的目标是达到 100% 覆盖率，也就是说，复刻与 MS Word 完全相同的渲染行为<br><br>为了补充 F-Office，我构建了 Compatifont，一个用于为 Arial、Times New Roman、Calibri 等专有字体开发开放即插即用替代品的工具包。这些字体基于已有的开放字体构建，其中许多来自令人惊叹的 Steve Matteson，比如用于替代 Arial 的 Arimo<br><br>这些字体在视觉上已经与其对应字体兼容，我只是将它们微调到正确的宽度，以便当你用开放替代品替换字体时，页面布局绝对没有任何差异<br><br>结果就是一个用 Rust 编写的文字处理器，可以连同字体一起嵌入到任何地方，没有任何版权风险。页面保证具有相同的布局，而 99% 的人无法分辨字体差异，因此页面实际上最终是一样的<br><br>试用一下（网页 DOCX 查看器）：<a href="https://f-office.org/docs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://f-office.org/docs</a><br>GitHub 仓库：<a href="https://github.com/osolmaz/f-office" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/osolmaz/f-office</a><br>了解更多（网站上有更多说明）：<a href="https://f-office.org" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://f-office.org</a><br>Compatifont：<a href="https://compatifont.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://compatifont.com</a><br><br>注意：这是一项进行中的工作。我将在未来几周内大力重构引擎和接口。但在实际使用中，它已经远远领先于替代品。在 <a href="https://f-office.org/docs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://f-office.org/docs</a> 上试用一下，并与你安装的 MS Word 进行对比<br><br>另外，我目前只有一个面向人类的查看器（而 agent 可以使用 CLI/MCP server 进行编辑）。一旦我完成完全复刻，我将专注于一个真正的编辑器 UI<br><br>这非常早期，你会遇到问题。欢迎在 GitHub 上发送 bug 报告/PR</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing *F-Office*, a drop-in replacement for *MICROSOFT WORD* for AI agents <a href="https://github.com/osolmaz/f-office" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/osolmaz/f-office</a><br><br>Until now, AI agents could not edit a DOCX file with an open source tool, without risking messing up page layout (as well as humans)<br><br>LibreOffice for example, very often shows the pages differently, and messes up the layout when you change something<br><br>Imagine having to embed proprietary MS Office in your RL environment's docker image, just so that the agent can learn not to cause layout shifts 💀<br><br>That changes today. F-Office is designed to render pages the same as MS Word, down to the pixel, while being extremely lightweight (it is just a few megabytes and can run in your browser!)<br><br>In my test set of thousands of documents, it already achieves very high fidelity rendering of DOCX files, a large majority of them being pixel perfect (given the same fonts)<br><br>F-Office was developed through black-box implementation, and my goal over the next few weeks/months is to reach 100% coverage, that is, replicate the EXACT same rendering behavior as MS Word<br><br>To compliment F-Office, I have built Compatifont, a toolkit to develop open drop-in replacements for proprietary Fonts like Arial, Times New Roman, Calibri. These are built from already open fonts, many of them from the incredible Steve Matteson, like Arimo for Arial<br><br>Those fonts were already visually compatible with their counterparts, I just nudged them to the right widths so that there is absolutely no difference in page layout when you replace a font with its open alternative<br><br>The result is a word processor in Rust that can be embedded anywhere together with fonts, without any copyright risk. Pages are guaranteed to have the same layout, and 99% of people cannot tell fonts apart, so pages end up being practically the same<br><br>Try it out (web DOCX viewer): <a href="https://f-office.org/docs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://f-office.org/docs</a><br>GitHub repo: <a href="https://github.com/osolmaz/f-office" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/osolmaz/f-office</a><br>Learn more (website has more explainers): <a href="https://f-office.org" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://f-office.org</a><br>Compatifont: <a href="https://compatifont.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://compatifont.com</a><br><br>Note: This is a work in progress. I will be fervently refactoring the engine and the interfaces over the next few weeks. But for practical use, it is already miles ahead of alternatives. Try it out on <a href="https://f-office.org/docs," target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://f-office.org/docs,</a> and compare it against your MS Word installation<br><br>Also, I currently only have a viewer for humans (whereas an agent can edit using the CLI/MCP server). I will be focusing on an actual editor UI, once I have full replication<br><br>It is very early and you will run into issues. Feel free to send bug reports/PRs on GitHub</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3e8614bdfe78a7fd3b77.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Cloudflare采用无主共识算法QuePaxa</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-05 13:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Cloudflare 采用 QuePaxa，一种无领导者共识算法 <a href="https://bit.ly/4jj8FfY" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4jj8FfY</a> 作者 Renato Losio</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm <a href="https://bit.ly/4jj8FfY" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4jj8FfY</a> by Renato Losio</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MMM-Bench评测AI现实创业能力</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @newsycombinator · 2026-12-05 13:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Make Me a Million-Bench：一个让 AI 在现实世界中建立公司的基准<br><br>🔗 <a href="https://andonlabs.com/evals/mmm-bench" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://andonlabs.com/evals/mmm-bench</a><br>💬 <a href="https://news.ycombinator.com/item?id=50769052" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=50769052</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Make Me a Million-Bench: a benchmark where AIs build companies in the real world<br><br>🔗 <a href="https://andonlabs.com/evals/mmm-bench" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://andonlabs.com/evals/mmm-bench</a><br>💬 <a href="https://news.ycombinator.com/item?id=50769052" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=50769052</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Ideogram上线Illustrator插件支持图转SVG</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @LgyLight · 2026-12-05 13:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Ideogram 的 Adobe Illustrator 插件今天正式上线了： 我这边没有 Adobe 订阅，所以自己用不了，先把入口转给需要的人。  @ideogram_ai，<a href="https://ideogram.cello.so/zxQ4Q3XPwn7" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ideogram.cello.so/zxQ4Q3XPwn7</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Ideogram <span style="font-size:12px;color:#999999;font-weight:400;">@ideogram_ai</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Ideogram for Adobe Illustrator 上线了。<br><br>将任何图像转换为 SVG，并可控制路径和颜色的复杂度。从提示词生成新图形，然后用一句话编辑它们。<br><br>一切都在 Illustrator 内完成。在 Adobe Exchange 上免费：<a href="https://exchange.adobe.com/apps/cc/206258" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://exchange.adobe.com/apps/cc/206258</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Ideogram for Adobe Illustrator is live.<br><br>Turn any image into an SVG, with control over path and color complexity. Generate new graphics from a prompt, then edit them with a sentence.<br><br>All without leaving Illustrator. Free on Adobe Exchange: <a href="https://exchange.adobe.com/apps/cc/206258" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://exchange.adobe.com/apps/cc/206258</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/69bdc8a44db0803c7665.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Seltrans为Linux提供开源划词翻译</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-05 13:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>〖开发者自荐〗Seltrans：为 Linux 用户打造的开源划词翻译与英语学习助手<br><a href="https://meta.appinn.net/t/topic/97799" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/97799</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>TeamCity严重漏洞公开次日即遭利用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-05 13:33</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 黑客们已经在试图劫持 JetBrains TeamCity 构建服务器，就在一个严重漏洞公开的一天之后。<br><br>该 bug 允许任何能访问自托管 TeamCity 服务器的人伪装成其受信任的构建代理之一。他们不需要账号。<br><br>从那里，他们可以获取传入构建的密钥，并篡改构建结果和产物。<br><br>watchTowr 表示攻击者必须猜测一个代理 ID，但“这不是实质性障碍，因为代理从‘1’开始。”<br><br>所有 TeamCity On-Premises 版本均受影响。修复版本为 2026.1.7、2026.2.3 和 2026.3，TeamCity Cloud 已打补丁。CVE-2026-136858。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 Hackers are already trying to hijack JetBrains TeamCity build servers, one day after a critical flaw went public.<br><br>The bug lets anyone who can reach a self-hosted TeamCity server pretend to be one of its trusted build agents. They don't need an account.<br><br>From there, they can grab secrets passed into builds and tamper with build results and artifacts.<br><br>watchTowr says attackers must guess an agent ID, but &quot;it's not a material barrier, as agents start at &quot;1&quot;.&quot;<br><br>All TeamCity On-Premises versions are affected. The fixes are 2026.1.7, 2026.2.3 and 2026.3, and TeamCity Cloud is already patched. CVE-2026-136858.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5225d0acbd2df70cf634.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/0817061219daf6ea7da6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Hugging Face CEO谈卖身英伟达与开源立场</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @MrPingChecks · 2026-12-05 13:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">天天反对 AI 权力集中，转头却把公司卖给了英伟达。Hugging Face 联合创始人兼 CEO Clem Delangue 刚接受采访聊了这件事，还说了几句实话：<br><br>1. 卖给英伟达，是因为双方利益一致。<br>很多人问他为什么加入巨头。他的逻辑很直接：英伟达靠卖芯片赚钱，最希望客户越多越好，巴不得每家公司都能自己做 AI，这和开源的方向一致。外界担心开源会被大厂收编，他说 Hugging Face 上现在有 300 万个公开模型，60% 是个人上传的，光 DeepSeek 的衍生版本就超过了 10 万个。<br><br>2. Hugging Face 遭到网络攻击时，想用闭源模型的 API 防守，结果被安全护栏拦住了。<br>他管这叫“AI 作秀”：护栏没防住攻击，反而先卡死了防守方。在公开的网络防御评测里，排在前面的其实是开源模型。他认为真正的大风险集中在闭门造车的闭源实验室，开源都在明处干活，想干坏事藏不住。<br><br>3. OpenAI、Anthropic 和 Google 三家，各自控制的算力都能和整个中国相当。<br>Anthropic 六年前从零起步，现在成了 1.1 万亿美元的公司，已经能和美国战争部谈条件。他说，算力高度集中在少数几家巨头手里，但光靠他们不可能补上被替代的就业，也拉不动整个美国经济。<br><br>4. 中国的研究者和创业公司想用美国芯片，但中国政府不想让他们用。<br>采访中还提到一层担心，美国硬卡芯片出口，反而把需求逼向了中国本土芯片，等于帮对手建起了产业。而且美国现在的算力已经是中国的 7 到 10 倍，为了拉大这点差距去折腾高度依赖亚洲的芯片供应链，对国家安全反而更危险。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/884a543083993ddcc9e8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Clear Linux继任者Sandcastle进入生产</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-05 13:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Intel 去年终止了 Clear Linux。它的一位架构师现在正在构建一个旨在没有企业所有者的继任者。<br><br>The Ur Project 由前 Clear Linux 工程师 Auke Kok 领导，是一个用于制作你自己的 Linux 发行版的 Rust 构建系统。其滚动发行版 Sandcastle 现已投入生产。<br><br>每个软件包都旨在可复现，在发布前于真实机器上测试，并附带其源代码和 SBOM。<br><br>它自己的宣传语：使用它、fork 它或支持它，“而不受控制它的企业所有者”左右。<br><br>最近的工作增加了 LTO 和 PGO 速度调优，以及一个 pkg audit 命令，用于检查你的系统是否存在已知漏洞。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Intel killed Clear Linux last year. One of its architects is now building a successor designed to have no corporate owner.<br><br>The Ur Project, led by former Clear Linux engineer Auke Kok, is a Rust build system for making your own Linux distro. Its rolling distro, Sandcastle, is now in production.<br><br>Every package is meant to be reproducible, tested on real machines before release, and shipped with its sources and SBOMs.<br><br>Its own pitch: use it, fork it or support it &quot;without a corporate owner controlling it.&quot;<br><br>Recent work adds LTO and PGO speed tuning, plus a pkg audit command that checks your system for known vulnerabilities.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d3973b01b6b7e76a4105.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/e8387ca22556c8f37880.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">15</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Tailscale启用PQC致ClientHello超MTU断连</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @simbafs · 2026-12-05 01:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">眾所周知最近 NSA 叫大家加快換 PQC 的演算法，然後 tailscale 馬上出了新版客戶端，沒想到他們網頁的握手階段也全面換成 X25519MLKEM768（PQC），導致 Client Hello 封包超大（1600byte）。再加上我的路由器設了 MTU 1500，但是實際上似乎是 14xx，總之最後 Client Helo 就被丟包了，然後就連不上網站</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">16</span><span style="color:#b5bbc2;font-weight:400;">｜</span>omarchy-nap为Omarchy提供后台冻结机制</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @QingQ77 · 2026-12-05 13:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">为 Omarchy 桌面提供类似 macOS App Nap 的后台进程冻结机制，自动休眠不可见应用以节省 CPU。<br><br><a href="https://github.com/itscallssh/omarchy-nap" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/itscallssh/omarchy-nap</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c2d15fb85a5982a25b4c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">17</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Zimbra漏洞跟踪库公开PoC与补丁分析</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2026-12-05 13:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">zimbra-vulnerability-tracker——Rapid7 研究期间发现的 Zimbra Collaboration Suite 漏洞的实时追踪器，包含技术文章、PoC、受影响版本和补丁分析。<a href="https://ktp.sh/brrbSt1Gro" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/brrbSt1Gro</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">zimbra-vulnerability-tracker — Living tracker of Zimbra Collaboration Suite vulnerabilities discovered during Rapid7 research, with technical writeups, PoCs, affected versions, and patch analysis. <a href="https://ktp.sh/brrbSt1Gro" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/brrbSt1Gro</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/01afb80868ddcf0226a7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
