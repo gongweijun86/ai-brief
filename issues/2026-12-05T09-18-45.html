@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月5日 17:18">
+<title>AI技术雷达 · 12月5日 17:18 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Orca 多 Agent 工作流：子话题独立工作树与常驻 Bot</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;OpenSSL 3.5 内置后量子密码算法</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;VoiceStudio 本地部署开源语音克隆与翻配</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">10</span>&nbsp;&nbsp;快手柯南 Agent 将排障根因采纳率提至 80%</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Orca 多 Agent 工作流：子话题独立工作树与常驻 Bot</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @I_am_oil_oil · 2026-12-05 13:07</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近把所有的工作流都从单个 Agent 彻底切到 Orca 啦，主要因为以下 4 点优势：<br><br>1. 子话题 + 独立工作树<br>主话题用 Antigravity 统筹，子话题派给 Codex 并行，左侧栏能看进度、随时插话，默认隔离在独立分支和 worktree，合完 PR 清理归档。<br><br>2. 主 Agent 只协调，不干执行活<br>类似 Super Agent 的分工：主话题不自己动手执行，不会被耗时任务卡住。随时问进度都能立刻回复，临时加一条要求（比如全部跑完后用指定模型再 review 一次），让主话题群发给各子话题就行。<br><br>3. Bots 常驻 AI 员工，接管每天重复的工作<br>一次性功能开发做完就关话题，但高频长期事务更适合做成有独立人设（SOUL）和文件记忆的 Bot，每天凌晨 3 点自动整理当天对话沉淀成记忆，还能配每日定时任务。这里说说我比较有代表性的 3 个：<br><br>1. 运营增长负责人：定时回收产品数据、分析 SEO / GEO，需要开发配合时直接派话题到项目工作区<br>2. 社媒管理员：回收社媒数据、派子任务规划视频切入角度和标题，跑完自动归档<br>3. GitHub 仓库管理员：盯所有开源仓库的 Issue 和 PR，能处理的直接处理，需要我拍板的留消息加桌面通知，除此以外还可以加一些单个项目的负责人<br><br>Bot 之间还能直接 @ 互相协作，比如增长负责人要做宣传，直接 @ 社媒管理员拿数据。<br><br>4. 免费且流畅的手机端 App<br>支持局域网和云端连接，登录账号就能用，响应很快，出门在外也能随时跟电脑上的话题和 Bot 对话、看进度。<br><br>如果之前在其他 Agent 里攒了不少定时任务，也不用手动重配，直接让原本 Agent 调用 Orca CLI 就能批量迁过来，还能先把 SOUL 和 memory 写进去一部分。<br><br>不过 Orca 虽然灵活，但是有一定的上手成本，对于不太了解 git 的用户可能觉得不太符合直觉，而且不同的话题和 Agent 的编排方式有点太多了，我用了一阵子我才知道搞明白，而且这种多 Agent 编排虽然可以减少人管理的心智负担，但是它对于模型的要求会比较高，而且不同 Agent 之间相互传话，肯定会有额外的上下文开销。<br><br>如果你日常使用 AI 的场景比较简单，那其实没太大必要去使用这种复杂的多 Agent 协作工具。<br><br>关于我对于 Orca 的详细使用文字版在这里：<a href="https://book.oiloil.org/articles/orca-from-scratch#article-subsection-5" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://book.oiloil.org/articles/orca-from-scratch#article-subsection-5</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/18cb0e5116e1b58a5c2e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Obsidian 与 Claude Code 搭建自动化运营系统</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @huxlab · 2026-12-05 15:49</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">很多人还在折腾复杂的 Agent 框架，有人用 Claude Code + Obsidian，10 分钟就搭出了一套月入 10 万美元的自动化运营系统。<br><br>拆解下来，整套架构出奇地克制，核心就两层：<br><br>• Obsidian 当长期记忆库：把项目、客户资料、SOP 流程和历史记录全连成网。Claude 一接入，不需要反复喂背景，直接“读懂”全部上下文 <br>• Claude Code 当执行大脑：拿到记忆和权限后，直接跑通营销策划、内容产出、日程排期到结果交付的完整闭环<br><br>系统跑顺之后，人基本退出日常琐事，从“自己下场干活”退到“只定方向和把关”。<br><br>说到底，真正能变现的从来不是某一条神级 Prompt，而是把 记忆 + 执行 拼成一套 24 小时自转的员工系统。<br><br>Obsidian 给它记忆，Claude Code 给它手脚，剩下的交给时间。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7014770b68a41623856c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenSSL 3.5 内置后量子密码算法</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xicilion · 2026-12-05 17:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">OpenSSL v3.5 已经内置 ML-KEM（FIPS 203）、ML-DSA（FIPS 204）、SLH-DSA（FIPS 205）。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/82b3641a8cdfed5073b7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>VoiceStudio 本地部署开源语音克隆与翻配</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ai_suxiaole · 2026-12-05 17:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">开源版 ElevenLabs 来了！本地部署，永久免费使用！！<br><br>还在按月给云端配音交税、顺便把自己的声音数据传给别人服务器？现在直接断网也能在自己电脑跑！<br><br>VoiceStudio（原 OmniVoice Studio）把语音克隆、视频翻配、有声书制作全塞进一个桌面软件，零 API 密钥、下载即用👇<br><br>3 秒语音克隆：上传干净参考音频即可零样本克隆，TTS 语音合成支持高达 646 种语言<br><br>YouTube 一键翻配：贴链接或传视频，自动转录（WhisperX 99 种语言）、翻译、对轴重配并导出 MP4<br><br>有声书 &amp; 多角色配音：直接导入 TXT / EPUB / PDF 自动分章，给不同角色分配不同声线<br><br>从零捏声音：无需参考音频，直接调性别、年龄、口音、音高、语速、情绪和方言<br><br>人声分离 + 说话人识别：内置 Demucs 拆人声和 BGM，配合 Pyannote 精准区分不同说话人<br><br>批量队列 + 原生 MCP：支持丢 50 个视频挂机批处理，还自带本地 API 和 MCP，直接给 AI Agent 调用<br><br>硬件兼容也很良心：支持 Apple Silicon（Metal 加速）、NVIDIA CUDA、AMD ROCm，没有独显也能用 CPU 跑。提供 macOS、Windows、Linux 安装包和 Docker 部署。<br><br>经常做多语言视频配音、有声书，或者想彻底摆脱云端按月订阅的，直接拉下来试试。<br><br>开源地址：<a href="https://github.com/debpalash/VoiceStudio" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/debpalash/VoiceStudio</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e6ec185d209d76660a25.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>币安迁移暴露公钥钱包并设后量子基金</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Sea_Bitcoin · 2026-12-05 17:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">赞，币安也行动起来了，主要有三点<br><br>第一，会将平台冷钱包里的托管资产，转移到未暴露公钥的新地址里。参考我前天总结的原因 (<a href="https://x.com/Sea_Bitcoin/status/2128450477696364700" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/Sea_Bitcoin/status/2128450477696364700</a>)，相当于给钱包搬家 + 同时装上更安全的一把锁 🔒<br><br>币安现在有超过 600,000 枚 BTC 的钱包公钥是暴露的，尽快有序迁移是合理的做法。其他交易所 OKX, Bybit, Bitfinex, Gate, Robinhood 等都有一样的问题，也应该有序、安全迁移。<br><br>第二，为其他需要对抗量子迁移的团队，提供相应的密码工程能力和资源<br><br>第三，设立后量子专项支持计划，首期资金不低于 1,000 万美元。用于支持 / 资助 Bitcoin Core 开发者、提供全行业可用的迁移工具、提供迁移试点等。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">币安Binance华语 <span style="font-size:12px;color:#999999;font-weight:400;">@binancezh</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2129129096710074368" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2129129096710074368</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2129129096710074368" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2129129096710074368</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 与 OpenAI 预训练 loss 曲线对比</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dongxi_nlp · 2026-12-05 04:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">把 Anthropic 和 OpenAI 的预训练 loss 曲线放在一起看，会看到很多行业发展的趋势。<br><br>在 2024–25 年的 RL 时代，两家的基座进展都放缓了。<br><br>OpenAI 的基座从 2023 到 2025 年几乎没动。Anthropic 则经历了Sonnet 3.5、3.6 和 3.7 的平台期。而 3.7 Sonnet 正是 Anthropic 第一个带扩展思考的模型。<br><br>不过 Anthropic 一直在推进基座，从 Claude 3 Opus 到 3.5 Sonnet，再到 Opus 4 和 Opus 4.5，loss 持续下降。这与 Kaplan 预训练为主的观点一致。<br><br>到了 2026 年，两家的预训练似乎都在强势恢复，而且拐点几乎同时出现。OpenAI 的曲线之所以显得格外陡峭，主要是因为它此前的基座停滞得太久了。<br><br>似乎，OpenAI 在 RL 上绕了两年之后回到了预训练。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3e3aac486a6c2f1f7385.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Anthropic <span style="font-size:12px;color:#999999;font-weight:400;">@AnthropicAI</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">OpenAI 的 @merettm 最近分享了他们模型的预训练损失趋势。现在我们的首席科学官 Jared Kaplan 分享了我们的。<br><br>Jared 还讨论了损失作为衡量前沿进展节奏的指标的优缺点：<a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.<br><br>Jared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ae3ac680294efa0582f7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LinkedIn 超四成帖子由 AI 生成</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @milan_milanovic · 2026-12-05 16:44</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">谁会想到这会发生？<br><br>但他们先推出了“用 AI 写帖子”的功能。<br><br>然后，又把这种内容标记为 AI。<br><br>看来这里缺少了一些策略。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Who would say this will come?<br><br>But they introduced Write post with AI feature first.<br><br>Then, mark this content as AI.<br><br>Seems that some strategy is missing here.</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Morning Brew ☕️ <span style="font-size:12px;color:#999999;font-weight:400;">@MorningBrew</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">近 42% 的 LinkedIn 帖子是由 AI 撰写的<br><br>被标记为 AI 的帖子占比——<br><br>• LinkedIn         41.6%<br>• Facebook       24.8%<br>• X                        13.1%<br>• YouTube          5.1%<br>• Reddit              4.4%<br><br>谁能预见到这一天呢<br><br>来源：GPTZero（7 月-10 月）</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Nearly 42% of LinkedIn posts are written by AI<br><br>Share of posts flagged as AI—<br><br>• LinkedIn         41.6%<br>• Facebook       24.8%<br>• X                        13.1%<br>• YouTube          5.1%<br>• Reddit              4.4%<br><br>Who could've seen this coming<br><br>Source: GPTZero (Jul-Oct) </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0035a1d093b86f90d3c8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/5d6843368764ea358003.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google Play Integrity 封锁替代操作系统</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @newsycombinator · 2026-12-05 16:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Google Play Integrity 锁定替代操作系统<br><br>🔗 <a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</a><br>💬 <a href="https://news.ycombinator.com/item?id=50770970" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=50770970</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Google Play Integrity locks out alternative operating systems<br><br>🔗 <a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems</a><br>💬 <a href="https://news.ycombinator.com/item?id=50770970" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=50770970</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Rocq 实现端到端经过验证的编译器</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @txyyss · 2026-12-05 16:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">很高兴我和合作者们的工作也是这趟旅途的一部分：Rocq 是个函数式语言，把它写的程序一路编译到汇编需要一个垃圾收集程序作为运行时的一部分，这个垃圾收集程序的正确性证明是我博士论文工作的重要一块。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Robert Joseph <span style="font-size:12px;color:#999999;font-weight:400;">@Robertljg</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">哇，刚了解到 rocq 现在有了端到端验证的编译器，即通过 CertiRocq 将 rocq 程序编译到 C，再通过 CompCert 一直编译到汇编！<br><br>一个始于 2014 年的项目，其最后缺失的一环由 Claude Code 在不到 3 小时内实现，并由第二个智能体在约 3.5 小时内证明正确！！Lean 何时跟上？:)<br><br><a href="https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">wow just learnt that rocq now has an end-to-end verified compiler i.e rocq programs to C via CertiRocq, and all the way down to assembly via CompCert!<br><br>A project that started in 2014 had its last missing piece implemented by Claude Code in under 3 hours and proved correct by a second agent in ~3.5 hours!! Lean when? :)<br><br><a href="https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/17159bf3c253764e4f9b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>快手柯南 Agent 将排障根因采纳率提至 80%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-05 16:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">快手被老系统拖累了，要去为 AI 解决大量本不该存在的问题</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">小盖 <span style="font-size:12px;color:#999999;font-weight:400;">@xiaogaifun</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">好久没听过这么扎实的 AI Coding 分享了。<br><br>昨晚和快手的哥们聊到半夜。他说，现在很多人把 AI Coding 吹得神乎其神，但他只要跟对方简单聊上几句，就大概知道这人到底有没有深度使用过 AI Coding。<br><br>AI 能大幅提高写代码的效率，这件事已经毋庸置疑了。但只要在有真实用户、对稳定性有要求的生产环境中跑过 AI Coding 这套体系，就会发现，后面还有大量的事要做。<br><br>举个很简单的例子，我哥们是做客户端研发的。假如新版本上线之后，App 在某款 Android 手机上频繁崩溃，这时候该怎么排查问题？<br><br>大量代码都是 AI 写的，一线的工程师对代码的理解已经没有之前那么深了。即便有 AI 的辅助，排查起来也很吃力。<br><br>而线上故障的处置又有很强的时效性要求，你需要在很短的时间内定位问题。<br><br>或者更具体点说，当上游写代码的效率快速提升之后，下游排查和处理故障的能力也得能跟上。<br><br>其实类似的问题，今年 Google、Netflix、Meta 等公司也在提。<br><br>大家都在探索怎么利用 Agent 进行线上异常监测和故障排查，以及如何改造现有的研发和运维基础设施，让 Agent 能够独立完成这些工作。<br><br>感兴趣的朋友可以查下 Netflix 的 AutoRCA，以及今年硅谷频繁讨论的 AI SRE。<br><br>今天这篇文章，我主要想分享一下快手的思路。我感觉他们的实践还挺有代表性的，也是目前我在国内少数看到的把这事讲得这么细的案例。<br><br>具体来说，快手做了一个叫柯南的 Agent，主要 Focus 在大前端领域。<br><br>但真正让我记住的，不只是这个 Agent 本身，而是它背后的一个变化：十多年前，互联网公司建 Infra 主要是为了服务人；现在，关键的 Infra 可能还要面向 Agent 改造一遍。<br><br>举个例子，假如凌晨两点，快手 App 在某些 Android 机型上的崩溃率突然升高，监控系统就会触发报警。<br><br>以前，值班工程师收到报警后，需要赶紧起床，登录各种内部系统，收集故障现场的信息，排查问题。<br><br>现在，柯南可以在报警处置流程中介入，协助拉齐人员、分析异常特征和寻找证据。<br><br>整个排查过程其实和资深工程师的思路非常像。它会先分析故障的分布情况，比如崩溃主要集中在哪些机型、哪些系统版本、哪些 App 版本上，以此缩小排查范围。<br><br>然后再结合崩溃堆栈、现场日志、对应版本的源码，以及近期的代码变更、实验开关等信息，寻找可能引发故障的原因。<br><br>这里需要解释一下，线上故障排查比我们平时用 AI 写代码、改 Bug 要复杂得多。AI 写代码的时候，可以不断运行程序、执行测试、观察错误、修改代码，形成反馈闭环。<br><br>但线上很多故障是偶现的，而且崩溃时留下的信息非常有限。<br><br>所以，线上故障排查其实更像警察破案。Agent 需要根据已有的线索提出假设，再调用不同的工具寻找证据，验证自己的假设。<br><br>如果发现新的证据与之前的判断不符，就需要重新调整排查方向。整个过程可能要经历几十轮的推理和工具调用。<br><br>目前，柯南 Agent 已经能够在排查过程中，将阶段性的判断同步到报警群里，最终给出故障根因、相关证据和处置建议。<br><br>如果证据不足以确认根因，它也会明确说明当前的推测，以及还需要哪些关键信息。<br><br>当然，对于根因已有足够证据、且属于单点业务缺陷的问题，柯南还可以进入独立的修复流程，生成修复代码或 MR，交给研发工程师 Review。<br><br>也许有人会说，这事难吗？接入一个比较强的模型，然后在外层做一些 Harness 是不是就可以搞定了？<br><br>说实话，难。<br><br>因为线上故障排查高度依赖企业内部的数据和工具，以及资深工程师长期积累的经验。尤其是缺少关键的现场证据，模型的推理能力再强，也很难找到故障的根因。<br><br>所以，过去一年多，为了做好柯南这个 Agent，快手团队做了大量的工程建设。我挑几个对我比较有启发的地方跟大家分享一下。<br><br>一、面向 Agent 改造现有的 Infra<br><br>拿线上故障排查来说，快手内部有几千个代码仓库，一次线上故障的调用栈可能涉及 5～10 个仓库。<br><br>而且，Agent 需要获取的是故障发生时线上运行的那个版本的源码。如果直接读取仓库里最新的代码，很可能会得出错误的结论。<br><br>光是为了解决这个问题，快手就专门建设了一套聚合源码检索服务，子仓打包时上报仓库地址和 Commit，主工程确定依赖版本后，归拢对应源码。<br><br>让 Agent 能够跨仓库检索指定版本的源码。<br><br>光有代码还不够。排查故障还需要查询监控、网关、实验开关、CDN 等十多个内部系统。工程师熟悉这些系统，知道去哪里获取信息。<br><br>但要让 Agent 独立完成排障，就需要把这些系统的查询能力封装成适合 Agent 调用的工具。<br><br>甚至为了做好这个 Agent，快手还改造了手机端的监控技术，iOS 线上内存图谱把采集时的线程挂起 P50 压到约 300ms；Android 的 Omni Trace 把原本难以在线上采集的多类时序信息带到真实现场，覆盖 10 大类、200+ 数据源，并控制采集开销。<br><br>这样 Agent 能够获取到故障现场的更多信息。<br><br>听完之后，我有一个挺强烈的感受。<br><br>这套东西听起来很“重”，但它说明一件事：模型的推理能力，得有真实现场和基础设施支撑，才能在排障中发挥出来。<br><br>十多年前，互联网公司陆续开始组建自己的 Infra 团队，为业务研发人员建设各种公共组件、基础框架、监控平台和研发工具。<br><br>发展到今天，稍微有点规模的互联网公司，基本上都有一套自己的 Infra。接下来，这些基础设施可能都需要面向 Agent 重新迭代一遍。<br><br>二、把资深工程师的排障经验沉淀为 Skill<br><br>这部分挺让我意外的。我原本以为，现在模型的推理能力已经这么强了，只要给到足够的 Context，Agent 应该就能够自主完成故障排查。<br><br>但听完后我才反应过来，像快手这种体量的 App，内部有大量自研的技术框架和组件，这些知识通用大模型在预训练或者后训练阶段很难接触到。<br><br>遇到某种异常，应该优先排查哪些模块，哪些现象可能只是表象，这些判断还是比较依赖工程师的经验。<br><br>所以，他们需要想办法把资深工程师的排障经验交给 Agent，通过 Skill 的方式。<br><br>过去一年多，快手组织了四十多场专家 Case Review，通过复盘真实的排障案例，逐步提炼专家的经验。<br><br>为什么要花这么多时间复盘真实案例？<br><br>这里涉及一个挺有意思的概念，叫波兰尼悖论（Polanyi's Paradox），大致意思是，人知道的东西，往往比他能够表达出来的东西更多。<br><br>很多资深工程师看到某种异常，下意识地就知道应该往哪个方向排查。但如果让他坐下来，把自己多年来积累的经验全部写成文档，其实是很难的。<br><br>所以，快手通过复盘具体的案例，让工程师解释自己为什么会做出某个判断、依据是什么，再将这些隐性的经验沉淀为 Skill。<br><br>在 Skill 的设计上，他们也踩过一些坑。<br><br>早期，他们会把排障经验写成固定的执行步骤，告诉 Agent 遇到某类故障，第一步应该做什么，第二步应该做什么。<br><br>但随着模型能力的提升，他们发现，流程规定得越细，反而越容易限制模型的发挥。<br><br>因为复杂故障的排查路径本身就是不确定的，下一步应该怎么排查，往往取决于刚刚发现的证据。<br><br>所以，他们后来将数据查询、日志解析、反汇编等操作封装成独立的脚本，在 Skill 中提供必要的领域知识和排障经验，至于什么时候调用什么工具、按照什么顺序排查，则交给模型自主判断。<br><br>其实这也是我最近观察到的 Skill 设计上的一个趋势：尽量提供可独立调用、灵活组合的原子能力，减少对执行流程的预设，把任务的编排交给 Agent。<br><br>三、手把手带 Agent 成长<br><br>可能很多团队做完类似的 Agent，发现效果没那么好，就觉得技术还不够成熟，于是又回到了原来的工作流程。<br><br>快手刚开始做柯南的时候，全栈排障的 L3 根因直接采纳率约为 30%，但经过一年多的持续迭代，目前已经提升到了 80% 以上。<br><br>其实我们做很多 AI 应用都是这样，需要投入大量精力去优化整个 Agent 系统。否则，即便基座模型的能力在不断提升，很多问题也不会自动消失。<br><br>快手的做法，我感觉就像资深工程师手把手带着 Agent 成长。<br><br>他们早期每周都会组织专家 Case Review，让资深工程师完整回放 Agent 的排障过程，分析失败的原因。<br><br>比如，柯南没有找到 App 崩溃的根因，到底是因为没有获取到关键的日志，还是拿到了日志，却没有识别出里面的重要线索？<br><br>如果是缺少现场信息，就需要改进底层的数据采集能力或者查询工具；如果是缺少相关的排障经验，就得去完善对应的 Skill。<br><br>甚至对于成功定位根因的案例，他们也会复盘，看看 Agent 有没有调用一些不必要的工具，排障时间能不能进一步缩短。<br><br>通过这种方式，快手累计精审了一千多个真实案例，合入了三百多个改进 MR。前面提到的很多 Infra 和 Skill，也是在这个过程中逐步完善的。<br><br>后来，随着柯南的使用量越来越大，专家已经忙不过来了。于是，他们又做了个独立的 Review Agent，辅助专家评估排障结果、分析失败原因。<br><br>每周的案例标注工作量也从 3 人日降到了 0.5 人日。<br><br>最近，他们还在探索让 AI 根据评测结果修改 Skill，再重新运行历史案例。因为修改 Skill 之后，有可能这类故障的排查效果变好了，其他类型的故障反而排查不准了。<br><br>所以，每次修改都需要做回归验证，最终由工程师决定是否采用。<br><br>四、让 Agent 持续获得可靠的反馈<br><br>当然，柯南目前的能力也还有瓶颈。<br><br>文章判断的是，如果仅依赖日志、源码、监控快照这些静态信息，柯南的根因结论直接采纳率可能最多接近 90%。<br><br>因为有些故障即便找到了很多线索，也很难进一步验证自己的判断。<br><br>所以，快手下一阶段重点探索的方向，是让 Agent 具备动态环境验证的能力。<br><br>比如，Agent 对故障根因有了初步判断之后，能够主动在测试环境中复现故障，通过实际运行的结果来验证自己的判断。<br><br>这一点我最近挺有感触的。团队刚招了几个新人，我也在思考怎么让大家快速成长。我觉得很重要的一点，就是缩短反馈周期：做了什么、结果如何，尽快看见，再根据反馈调整。<br><br>如果我没有足够的精力及时给大家反馈，那就尽快把做出来的东西发布出去，让大家直接从市场上获取反馈，再根据反馈去迭代。缺少反馈，人的成长速度其实也很难快起来。<br><br>在这件事上，人和 Agent 其实挺像的。但排障 Agent 需要的反馈不能只是一句“答案不错”，更关键的是：新的现场证据，究竟能不能支持它提出的根因。<br><br>AI 让写代码变便宜了，但线上故障不会因此自动变少，排障和止损也不会自动变快。<br><br>这个缺口，只能靠基础设施、专家经验、可靠反馈，以及人在关键决策上的把关，一点点补上。</section>
+  
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
