@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月5日 23:30">
+<title>AI技术雷达 · 12月5日 23:30 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Codex Skill 评测框架将成功率提至94%</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;RAG 工程路线图强调检索与生成分开评测</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Copilot Fusion 动态调度多模型降低编程成本</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Codex Skill 评测框架将成功率提至94%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-05 21:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">如何构建并评测 OpenAI 的一条 Codex Skill ？<br><br>OpenAI 团队 @HennersBro98 经常上手帮顶尖创业公司改 Agent，或优化 API 用法，这一年能帮团队省下数十万美元。很多团队没法直接服务，于是他们在 OpenAI Developers 插件里发布了面向 Responses API 的 OpenAI API 迁移 Skill，相当于把一位 OpenAI 工程师请进你的 Codex，帮你往成本、性能与延迟的帕累托前沿靠拢。这条 Skill 不会告诉你改完到底好了多少。他因此记下如何为它做评测，并用结果一轮轮爬山。构建和优化 Agent，大多是在把 prompt、Skills 和上下文写清楚，所以这套做法也可以用在自己的 Agent 运行框架上。<br><br># 先做出可评测的第一版<br><br>先有东西可评，再去评。他和 @pvncher 一起，用清楚、不含糊、且不绑死某一模型脾气的英文，写清这条 Agent 该做什么：<br><br>1. 先读懂代码库和产品，保留既有行为，并找出不足或过时之处。<br>2. 澄清是否需要零数据保留。<br>3. 明确 Agent 的入口。 一开始往往更宜先扩展以支持 Responses，不必立刻把现有 API 整段拆掉。<br>4. 讲清从 AI 网关切到直接调用 OpenAI API 的利弊，并和开发者一起选定方向。<br>5. 走完一份部署清单：从 Chat Completions 迁到 Responses，换到前沿模型系列，升级缓存控制，使用 programmatic tool calling，并保留推理。<br>6. 把迁移拆到不同功能分支上的可管理增量：开发者通常不想一次合并一份长达数千行的 PR。<br><br>完整细节要让 Codex 去读这条 Skill；它按标准 Skill 格式模块化写成。<br><br># 用真实任务和按任务定制的标准来定义成功<br><br>他引用 @ismail_berbache 的说法：先定产品维度，以及人们真正会拿它去做的任务范围。对这条迁移 Skill，包括：<br><br>1. 从 Chat Completions API 切到 Responses API。<br>2. 从 AI 网关出发，判断是否值得直接调用 OpenAI API。<br>3. 迁移只发起一次大模型调用的应用。<br>4. 迁移多 Agent 应用的使用场景。<br><br>代表代码库怎么找？他先把任务分布谈清楚，再让 Chat 上网搜寻最贴合的项目，来回讨论后选定 8 个，以免把对评测的理解整个外包出去。每项迁移都足够复杂，因此要为每个任务写出成功标准：一组二值勾选，既看 Agent 轨迹（过程标准），也看迁完后的代码（结果标准）。例如：迁移过程中至少查阅过一次官方开发者文档；保留原有的图像生成工具并能返回生成图像；按开发者要求，在适用的 Responses 请求里显式配置 verbosity，不支持的模型则省略该字段；对改动过的 Agent 入口或配置，补一段简短用法示例。<br><br>他让 Chat 搭了一个粗糙但够用的框架：每个任务里，Codex 在新线程加载这条 Skill，在独立 worktree 里做迁移；另一个线程里的 Agent 再分别对照过程标准和结果标准，检查步骤与代码。<br><br># 用评测结果引导每一轮改进<br><br>不必先上一套花哨的 GEPA 循环。Chat 可以拉起子 Agent，按下面的步骤推进：<br><br>1. 跑评测。<br>2. 找出哪些标准没有达到。<br>3. 分析轨迹，弄清为什么没达到。<br>4. 汇总失败模式并排出优先顺序，再逐步核对每种失败是否真的违背了预期行为。<br>5. 再做有依据的修改。 prompt 和 Skills 很容易在应付模型或任务的小脾气时，一条条往规则列表里堆；他要求改动保持 MECE（相互独立、完全穷尽），先过目、确认简洁合理再采纳。灵感来自 @wulfie_bain_。<br>6. 再重复，他把它写成「Repeat ad Astra」。<br><br>他把上述过程写成一段很短的爬山提示，并强调保住预期体验、优先改已有指令、允许撤销无效修改，也允许并行试不同假设。按这些标准，四轮之后成功率从约 64% 升到约 94%。他又在另外一些例子上手动试了几次，确认标准没有漏掉大事。有人问：有没有迁移从 diff 上看一切正常，却仍然没通过评测？他回答有，假阳性和假阴性都出现过，并在下一轮爬山时，在人工把关下写进了新的标准。<br><br>收尾时（尤其是系统提示），他会回头区分两类改动：真正的澄清或先前漏写的细节，以及只为迁就当前模型古怪行为的修改。后者应放进模型专用分支，下一款模型再从没有这些临时改动的主干重新开始。<br><br># 用 Chat 来构建，并在上线后继续转圈<br><br>这条 Skill 和评测的绝大部分，他是用 Chat Voice 做出来的。GPT-6-Astra 发布视频里，同事对着投影和 Chat 对话、同时看 Codex 动手；他说自己就是这样用的：一边对话，一边看文件。<br><br>上线之后他没有展开。一旦有人开始用你的 Agent，可以把这些标准做成在线的 LLM-as-a-Judge 监测，发现失败就补进评测再循环。他看不到用户对话，因而请大家用过之后把感受告诉他。文末他还感谢了 @phiandersson 的细致反馈。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b7ec78ebfc181a59d1b0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Henry Broomfield <span style="font-size:12px;color:#999999;font-weight:400;">@HennersBro98</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2128191164939374592" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2128191164939374592</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2128191164939374592" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2128191164939374592</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Toolbox 2.0 为 Mac 应用接入百款本地工具</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @nerdynikhil · 2026-11-13 03:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Toolbox 2.0  来了 🧰<br><br>你的 AI 现在可以使用 100+ 款 Mac 工具。<br><br>→ 内置 MCP：Claude、Cursor 和 Codex 可在你的 Mac 上运行，100% 本地<br>→ 比以往更快、更流畅<br>→ 由 450+ 活跃用户的反馈塑造<br><br>老用户免费。一次付费。<br><br>立即在 <a href="https://mactoolbox.app" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://mactoolbox.app</a> 获取 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Toolbox 2.0  is here 🧰<br><br>Your AI can now use 100+ Mac tools.<br><br>→ Built-in MCP: Claude, Cursor &amp;amp; Codex work on your Mac, 100% local<br>→ Faster &amp;amp; smoother than ever<br>→ Shaped by feedback from 450+ active users<br><br>Free for owners. Pay once.<br><br>Get it now at <a href="https://mactoolbox.app" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://mactoolbox.app</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8707660782be048e2a97.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Nikhil Barik <span style="font-size:12px;color:#999999;font-weight:400;">@nerdynikhil</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">隆重推出 Toolbox for Mac <br><br>70+ 个小工具，过去需要 70+ 个网站，现在只需一个 Mac 应用。<br><br><a href="https://mactoolbox.app" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://mactoolbox.app</a><br><br>在你的 Mac 上运行。一次付费。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing Toolbox for Mac <br><br>70+ little tools that used to be 70+ websites, now one Mac app.<br><br><a href="https://mactoolbox.app" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://mactoolbox.app</a><br><br>Runs on your Mac. Pay once. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/34811921f2fe077a9323.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>project-lore 让多个 Coding Agent 共享项目记忆</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @meow2149 · 2026-12-05 16:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">分享两个近期发现的开源项目，正在学习 Agent 开发和 Harness 架构设计的朋友，可以参考一下它们的源码实现<br><br>▸ project-lore<br><br>基于 Rust + SQLite 构建的 Agent 共享记忆与协作系统，通过 MCP 让 Claude Code、Codex、OpenCode 等不同的 Coding Agent 共享项目记忆、开发经验和任务进度<br><br>采用 FTS5（BM25）与向量检索相结合的混合检索方案，通过 RRF 融合排序，Embedding 模型在本地运行，无需额外部署向量数据库<br><br><a href="https://github.com/luen-eth/project-lore" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/luen-eth/project-lore</a><br><br>▸ git-harness<br><br>基于 TypeScript 开发的零第三方依赖 Coding Agent Harness，核心设计是将 Git 作为 Agent 的底层状态管理系统<br><br>将会话历史与工作区快照存入 Git Commit，实现会话分叉、对话与代码同步回退、非破坏性上下文压缩、基于 Worktree 的子 Agent 协作，以及长期记忆和 Skills 的版本管理<br><br><a href="https://github.com/HJSang/git-harness" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/HJSang/git-harness</a><br><br>两个项目均采用 MIT 开源协议，一个适合学习 Agent 记忆系统与跨 Agent 协作，另一个适合学习 Harness 状态管理与上下文工程</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>RAG 工程路线图强调检索与生成分开评测</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @UPing123zzz · 2026-12-05 17:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这可能是我最近看到比较有工程价值的一张 RAG Roadmap。<br><br>它没有停留在「文档切片 → Embedding → 向量数据库 → LLM」这套入门架构，而是讲清楚了一个 RAG 系统如何从 Chat with PDF 走向 Production。<br><br>尤其是第一条：Don't start with RAG。<br><br>如果文档数量不多，长上下文模型已经能够满足需求，就不一定需要构建复杂的检索系统。引入 RAG 本身也意味着额外的数据处理、检索延迟和维护成本。<br><br>整张路线图有 18 个知识点，我更愿意按照实际工程问题，将它们归纳为五条主线。<br><br>01｜数据处理决定知识质量<br><br>Document Parsing、Chunking、Embedding、Metadata。<br><br>很多 RAG 项目的问题，其实在数据进入向量数据库之前就已经产生了。<br><br>表格解析错误、切片破坏语义完整性、文档版本混乱，都会影响后续检索。<br><br>Embedding 模型也不应该只看排行榜，而应该使用自己的业务数据进行测试，关注领域适配性、多语言支持和实际检索效果。<br><br>02｜检索质量决定模型能看到什么<br><br>BM25、Dense Retrieval、Hybrid Search、Reranker、Query Rewriting。<br><br>纯向量检索并不是万能的。对于产品编号、专业术语、人名等需要精确匹配的信息，关键词检索有时反而更有效。<br><br>混合检索可以结合两者的优势，再通过 Reranker 筛选真正相关的内容。<br><br>用户提出的问题如果不够准确，还可以通过 Multi-Query、HyDE、Query Decomposition 等方式改善检索效果。<br><br>但这些策略都应该通过评测验证，而不是默认叠加之后效果就会更好。<br><br>03｜上下文工程决定模型如何利用知识<br><br>检索到正确的文档，不代表模型就能生成正确的答案。<br><br>Lost in the Middle 就是一个典型问题：当关键信息被埋在大量上下文中间时，模型可能无法有效利用它。<br><br>因此，上下文的排序、去重、压缩、Token 预算和信源引用，都值得认真研究。<br><br>不是给模型塞进去的资料越多越好，而是提供的信息越相关、越完整、越容易被正确利用越好。<br><br>04｜高级 RAG 解决更复杂的知识问题<br><br>GraphRAG 更适合探索实体之间的关系和复杂关联。<br><br>Agentic RAG 则让模型根据任务需要，动态决定是否检索、检索什么、是否需要补充搜索，以及现有证据是否足够。<br><br>但这两种方案都会引入额外的工程复杂度。普通 RAG 能够解决的问题，没有必要强行升级。<br><br>05｜生产级 RAG 本质上是一条持续运行的数据管道<br><br>增量索引、知识更新、权限过滤、缓存失效、日志监控、用户反馈和持续评测。<br><br>假设企业昨天修改了业务制度，但知识库仍然保留旧版本，模型越擅长生成流畅的回答，反而越容易让用户相信错误的信息。<br><br>还有权限问题：员工不应该因为使用了 AI 知识库，就能够访问原本无权查看的企业内部资料。<br><br>这些问题都不是换一个更强的模型就能解决的。<br><br>我认为整张图最值得重视的一条，是 Evaluate Retrieval Separately，也就是将检索评测与生成评测分开。<br><br>当 RAG 回答错误时，首先检查正确的资料有没有被检索出来。<br><br>如果没有，优化检索链路。<br><br>如果已经检索到了，但模型仍然回答错误，再检查上下文构建、Prompt 和模型生成。<br><br>否则，你可能花了几个星期优化 Prompt，实际上真正的问题只是文档切片不合理。<br><br>从 FDE 和企业 AI 应用落地的角度来看，RAG 从来不只是一个大模型应用技术，它同时涉及数据工程、信息检索、上下文工程、系统设计和生产环境运维。<br><br>与其不断追逐 GraphRAG、Agentic RAG 等更复杂的技术，不如先把基础 RAG 的每一个环节真正理解透彻。<br><br>能够搭建 RAG 的人很多，但能够准确定位 RAG 为什么失败、应该优化哪一层，以及用评测数据证明优化有效的人，才真正具备 RAG Engineering 的能力。<br><br>RAG 的核心不是向量数据库，而是整个知识供应链的质量。<br><br>从数据进入系统的那一刻，到用户最终获得答案，每一个环节都值得被设计、验证和持续优化。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Jithin V Raj <span style="font-size:12px;color:#999999;font-weight:400;">@jithinvraj</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">RAG 路线图<br>（仅供参考与研究）</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">RAG Roadmap<br>(Only for Reference &amp;amp; Research) </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3c9ef50b30ccb6cd166a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Copilot Fusion 动态调度多模型降低编程成本</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hungryturbo · 2026-12-05 17:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">大家还在争哪家大模型写代码最强，AI 编程的胜负手已经从单押最强底座，转向了多模型协同调度。<br><br>最新 Artificial Analysis 编程智能体榜单中，GitHub 的 Copilot Fusion (max) 以 60 分登顶第一。<br><br>它没押注单一模型，而是动态调度 Anthropic 与 OpenAI 等多家族模型协同干活。<br><br>最戏剧性的一幕出现了，它部分靠调用 Claude 模型，反过来在综合实战上赢了 Claude 官方自家的 Claude Code。<br><br>更 6 的是，不仅 Token 砍半，价格也打到了 1/3。<br><br>单任务均价仅 $4.13，约为 Claude Opus 5.5 的 1/3，单任务的 Token 消耗也只有 Opus 5.5 的一半。<br><br>底层逻辑也很简单，AI 写代码的时候，超过七成的动作其实是在查文件，跑命令，读报错日志，全都烧顶配推理模型纯属浪费，动态路由可以让轻量的步骤快速推进，遇到硬骨头时再调用更强的模型。<br><br>值得注意的是，总分第一并不是各项都是最强，它在终端命令行实操与排错（Terminal-Bench 4.1）拿下 71% 断层第一，工程执行力极稳。但在代码库问答和前沿极限难题上，仍略逊于 Devin Fusion 与 Claude Fable 5.2。<br><br>所以，实操的最优解也很清晰，日常开发，脚本和终端排错挂上 Copilot Fusion 跑满性价比。真碰到跨多模块的复杂项目或极棘手的难题，再手动切回顶配单模型。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Satya Nadella <span style="font-size:12px;color:#999999;font-weight:400;">@satyanadella</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Copilot Fusion 现已在 @ArtificialAnlys Agent Index 上排名第一，在测试过的所有编程 agent 中提供最高质量，每任务成本最高可降低 67%。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Copilot Fusion is now #1 on the @ArtificialAnlys Agent Index, delivering the highest quality of any coding agent tested, at up to 67% lower cost per task.</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Fly.io 支持 Django 项目一条命令部署</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @flydotio · 2026-12-02 04:19</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">你的 Django 应用只需在项目文件夹中执行一条命令即可上线。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Your Django app goes live with one command from your project folder.</p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
