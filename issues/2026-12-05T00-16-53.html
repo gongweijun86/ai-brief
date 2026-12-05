@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月5日 08:16">
+<title>AI技术雷达 · 12月5日 08:16 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;OSC 7501 统一终端 Agent 状态上报</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Atlantic-CC 开源 17.1T token 语料</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Qwen4-35B-A3B 权重实际 56.8B</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OSC 7501 统一终端 Agent 状态上报</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @parkgo_dev · 2026-12-04 23:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Rex 发布，很多开发者都很兴奋，但比起 Rex 本身，它的作者 Mitchell Hashimoto 推动的开放协议，对整个 Agent 生态的影响可能更大 🤔🤔<br><br>如果大家做过基于 Terminal 的 agent runtime，就知道很难去追踪不同 harness 的状态，以前主流的做法是 hooks、甚至通过正则匹配 TUI 的字符输出<br><br>像 Orca 之前是通过注入 Hook 来获取 Agent 的运行状态，但这种做法在社区引起了争议，Hook 的管理和清理是个大问题，甚至卸载 Orca 后，这些 Hook 仍可能残留在 Harness 的配置中<br><br>早期的 Herdr 则通过正则匹配终端内容来判断 Agent 的状态，仅仅为了适配 Claude Code，三个月就修改了十次相关代码<br><br>但 Mitchell 改变了这一切<br><br>10 月 6 日，Mitchell 提出了 OSC 7501，让 Harness 主动向 Terminal 上报自己的运行状态<br><br>Harness 只需要在状态发生变化时，通过 PTY 输出约定好的控制序列，支持 OSC 7501 的 Terminal 就能知道 Agent 是在工作、等待审批，还是已经完成任务，不需要注入 Hook，也不需要额外的通信通道<br><br>协议发布仅仅 24 小时，Amp、Factory AI 等就完成了集成，Claude Code、Codex、Pi、OpenCode 等也纷纷响应<br><br>两天后 Claude Code 就正式支持了这个协议，后来 Herdr 和 Orca 也开始使用 OSC 7501，来追踪 agent 的状态<br><br>11 月，Rex 又与 Herdr 共同推出了 OSC 7577，解决程序重启后的会话恢复问题<br><br>今天很多人觉得 Rex 能做的事情 Herdr 也能做，但 Herdr 现在使用的状态追踪协议，恰恰就是 Mitchell 推动建立的<br><br>真的很感叹 Mitchell 在开发者社区的影响力，通过一个产品，带动了整个生态的进步</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Atlantic-CC 开源 17.1T token 语料</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-05 08:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">斯坦福大学团队开源 17.1 万亿 token 语料 Atlantic-CC，同等网页池上保留量是 DCLM 的 13.5 倍<br><br>斯坦福大学 @stanfordnlp 团队 @michaelryan207 宣布开源 Atlantic-CC：一份从 Common Crawl 加工而来、共 17.1 万亿 token 的开放预训练语料。项目属于 Marin Project，数据由 Common Crawl Foundation 托管。<br><br>他们的核心判断是：预训练已在模型上投入大量算力，网页策展却仍主要依赖廉价启发式规则。Generative Curation with LLMs（GC-LLM）用一份自然语言规范，让大模型把原始 HTML 整理成训练文本，或整页丢弃。在同一份 Common Crawl 网页池上，GC-LLM 得到的训练 token 是 DCLM 的 13.5 倍、Nemotron-CC 的 1.3 倍；用 157M、1B 和 2.9B 模型与两套评测训练，bits per byte（bpb）最多比这两个基线低 12.9%。为把这套判断铺到全网，他们再把 GC-LLM 蒸馏成快速级联 GC-Cascade，并做成 Atlantic-CC：<a href="https://atlantic-cc.org" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://atlantic-cc.org</a><br><br># 规则过滤会误伤有用内容<br><br>FineWeb、DCLM、Nemotron-CC 等开放语料为了跑得过全网规模，大量依赖语言识别、n-gram 重复率、删掉过短行一类规则。论文举了两个典型例子：一道带 LaTeX 的数学问答会被语言识别和重复率规则丢掉；一段 Python 教程虽然留下了，却因为“删除单单词行”把关键代码裁掉，缩进也乱了。Generative Curation 把去留和版式交给规范和模型，数学公式与代码块可以以干净 Markdown 保留下来。<br><br># GC-LLM 的三个设计点<br><br>1. 模型：以 GPT-OSS-120B 为教师，蒸馏出 Qwen3-8B。这份 8B 模型在内容保真和规范遵循上接近教师，也明显强于未蒸馏的同尺寸版本。<br><br>2. 调用框架：先把页面转成纯文本，用过滤规范决定去留；留下的页面再按提取规范，从去掉脚本后的 HTML 正文里抽出训练文本，长页按块处理。<br><br>3. 规范本身：作者在 2013 至 2026 年的分层网页样本上迭代，力求覆盖各类有信息量的网页。双规范系统在留出测试集上达到 93.4% 的去留准确率，全部顶级页面都被留下。现行过滤规范以英语正文为主，源代码按英语处理。<br><br># 再蒸馏成能跑完全网的级联<br><br>即便只用 8B 模型，扫一遍整个 Common Crawl 也要约 1.78×10²⁶ FLOPs，大约是预训练 GPT-4.5 一半的算力；推文估计约 1 亿 GPU-hours。他们把教师系统再蒸馏成 GC-Cascade：<br><br>1. 提取：把判断蒸馏进一份定制的 Resiliparse Rust 分支，避免在生产环境用大模型改写正文，从而把幻觉压下来。<br><br>2. 过滤：FastText、一个从零训练的约 2600 万参数 pooled transformer，再加上约 6800 万参数的 Ettin（ModernBERT 变体），三者串联，总参数约 9400 万。阈值联合调好后，与 LLM 过滤器在 94.6% 的去留决策上一致，吞吐量约提升 921 倍。整网一遍的代价不超过 5.3×10²¹ FLOPs。<br><br># 同一网页池上，数据更多，损失也更低<br><br>为了只比较策展本身，他们对 DCLM-400M-1x 池（约 4.74 亿页，2013–2022）复现了各家流水线，并用 Olmix 做事后配比。该池上各语料的 token 量分别是：DCLM 95 亿，Nemotron-CC 952 亿（其中有机数据 692 亿），GC-Cascade 1035 亿，GC-LLM 1283 亿。在 1B 和 2.9B 规模上，GC-Cascade 取得了最低的最佳观测 bpb，并比 GC-LLM 再低 5.3%–9.1%；2.9B 时，相对文中基线低 7.6%–14.6%。DCLM 在小预算时最好，但独特 token 用尽后很快变差。按领域单独配比时，GC-Cascade 在 MMLU 的 STEM、人文和社会科学上也都最好。消融表明，级联在更大规模上反超教师，主要是因为提取质量更好、少了幻觉。<br><br># 从 3270 亿页到 99.5 亿篇文档<br><br>他们用 GC-Cascade 处理了 2013 至 2026 年共 249 次抓取、858 万个 WARC 文件。级联从约 3270 亿篇 HTML 页面中留下 18.7%，即 612 亿篇；经过全局精确与近似去重后剩 99.5 亿篇，再单独存放与评测集重叠的约 135 万篇，最终得到 17.1 万亿 token（按 Llama 3 分词器计）。完整数据约 23 TB，可按次抓取流式读取。Hugging Face 上的 atlantic-cc-v1.0 提供干净的 train 划分，以及单独存放的 contaminated 划分。代码为 Apache 2.0，分类器权重为 OpenMDW 1.1；数据由 Common Crawl 按使用条款分发，删除请求由其按常规抓取同样处理。大模型仍可能把规范里没有写明的偏好带进来，例如因内容“有害”而拒抽某些页面；换一份规范，就要重新打标签并重训级联。评测主要在 157M 到 2.9B 与固定网页池上完成，全量 17.1 万亿 token 的效果还有待更大规模验证。语料以英语信息性网页为主。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a380eb5cb541941788f5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Michael Ryan <span style="font-size:12px;color:#999999;font-weight:400;">@michaelryan207</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我很高兴宣布 Atlantic-CC 🌊，一个全新的、规模巨大的开放 17.1T token 预训练数据集！<br><br>模型开发者已经在预训练上花费了大量算力，但网络数据整理通常依赖廉价的规则。如果我们投入更多算力，使用强大的模型来进行数据整理，会怎样？<br><br>结果：数据量大得多，质量也高得多！🔥<br><br>看看我们是怎么做的！🧵 (1/9)</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">I’m thrilled to announce Atlantic-CC 🌊, a huge new open 17.1T-token pretraining dataset!<br><br>Model developers already spend massive amounts of compute on pretraining, but web data curation usually relies on cheap rules. What if we invest more compute in curation using powerful models?<br><br>The result: much more data, at much higher quality! 🔥<br><br>See how we did it! 🧵 (1/9)</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/77d9714d1a44d697fa8b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Edgent 在 iPhone 本地离线转写语音</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @TheStageAI · 2026-11-24 23:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Edgent 发布了：iPhone 和 Mac 上的语音 AI，质量与你使用的云端应用相当。免费，无需账户。<br><br>可在任何 Mac 应用中进行听写、带说话人标识的会议记录、可打断的语音聊天。一切都在设备上运行，即使在飞行模式下也可以。<br><br>试用：<a href="https://app.thestage.ai/blog/ASRKit-and-Edgent:-offline-transcription-with-speaker-labels?id=28" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://app.thestage.ai/blog/ASRKit-and-Edgent:-offline-transcription-with-speaker-labels?id=28</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Edgent is out: speech AI on iPhone and Mac, at the quality of the cloud apps you use. Free, no account.<br><br>Dictation in any Mac app, meeting notes with speakers, voice chat you can interrupt. It all runs on the device, even in airplane mode.<br><br>Try it: <a href="https://app.thestage.ai/blog/ASRKit-and-Edgent:-offline-transcription-with-speaker-labels?id=28" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://app.thestage.ai/blog/ASRKit-and-Edgent:-offline-transcription-with-speaker-labels?id=28</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/989f5e631462eec18ed3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>许愿式编程提示词提升代码质量</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @rchen1386 · 2026-12-05 05:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">经过我的实测，土豆姐这个许愿式编程，是真有东西啊！👍👍<br><br>按照他的思路，我总结了以下几条许愿提示词，在你的项目里面试试效果吧！<br><br>1. 把耗时压低 100 倍，不许加机器或套缓存，只准动数据结构和算法。<br><br>2. 删掉一半代码，功能不减，把所有“以防万一”的过度抽象全拆了。<br><br>3. 用并发竞争、极端输入和网络抖动往死里测，拎出所有会导致静默失败的漏洞。<br><br>4. 忘掉历史包袱，假设今天从零重写，给出最优方案并指出当前最致命的技术债。<br><br>5. 用最挑剔的 Principal Engineer 标准过一遍，把放到 PR 里会被打回的地方直接改掉。<br><br>6. 按“凌晨三点被 P0 叫醒”的标准重构代码和日志，让接手的人五分钟就能定位根因。<br><br>7. 如果把整个模块全删了，有没有一种最土、但能解决 90% 问题的替代方案？<br><br>8. 剥离非必要的第三方库，只用标准库重写核心逻辑，清掉没必要的黑盒依赖。<br><br>9. 别写凑覆盖率的废话单测，找出最容易在线上偷偷算错的 5 个角落，写出能拦住事故的用例。<br><br>10. 假设调用方完全不看文档，重构 API 和报错信息，让错误用法在第一步直接暴露。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen4-35B-A3B 权重实际 56.8B</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dohewater · 2026-12-05 07:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">冲着「35B 单卡可跑」去下刚开源的 Qwen4-35B-A3B，打开 Hugging Face 会发现不对劲：BF16 权重足足 113.6 GB，连 4-bit 量化文件也要 32 到 36 GB，几乎是常规 35B 模型的两倍。<br><br>因为名字只算了 MoE 主干，实际权重一共 56.8B——35B 主体（每次激活 3B）之外，还塞了一张 20B 的第 2 层 N-gram 查表嵌入（Engram）和一个 2B 的多 token 预测头（MTP）。<br><br>多出来的 20B 查表之所以没把显存撑爆，是因为它不用常驻 GPU：vLLM 默认把 20.5 GB（FP8）的 N-gram 表卸载到主机内存，显卡只扛 39.7 GB 权重；本地用 llama.cpp 或 Unsloth 跑 4-bit 时，占文件约三成的 Engram 表直接留在内存或 SSD 上按需查表。算下来，24GB 显存显卡（如 RTX 4090）或 24GB 统一内存的 Mac 确实能跑动 UD-IQ4_XS，社区也有人用 16GB 显存的 RTX 5060 Ti 靠内存卸载跑出 200k 上下文、31 tok/s。再加上原生 1M 上下文用了 3:1 线性注意力配稀疏注意力，以及原生 NVFP4 KV cache（vLLM 称比 BF16 KV 省约 3.6 倍显存），长文本门槛降得很实。<br><br>官方宣传「约 1/3 体积追平 Qwen3.8-Flash-Next」。体积账确实对得上（Flash-Next 总权重 180B，Qwen4-35B-A3B 刚好约 31.6%，还把授权从自定义社区协议换回了可商用的 Apache 2.0），但官方 12 项基准对 Flash-Next 其实是 6 胜 6 负：DeepSWE v1.1（61.8 vs 58.7）、NL2Repo（51.7 vs 48.1）这类 Agent 和仓库任务真反超了；硬核编码 FrontierCode-AA 2.0 落后 11 分（16.1 vs 27.1），纯科学推理 GPQA 拿到 86.9，甚至低于稠密版 Qwen3.8-27B 的 89.2。<br><br>真要拉到本地跑，有两个实操坑提前避开。别随便用通用脚本压 4-bit，Unsloth 实测标准 mlx_lm.convert -q 会让困惑度比 BF16 暴涨 21.04%，动态量化版才控制在 +3.94%。另外官方参考 Tokenizer 改靠 tiktoken 并要求 trust_remote_code=True，硬套兼容目录里的老 Jinja 模板虽然拼出来的文本一样，但底层 Token ID 会不一致（正文里带 &lt;think&gt; 这类标签时容易和协议控制符混掉）。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google 五库串联前端设计流水线</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KobinFlow · 2026-12-04 22:19</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">吹爆 Google 这套累计超 5 万星的官方前端开源武器库！不用懂配色、不用手写 CSS，把 5 个库串进 Antigravity，甩个网址就能一键扒出 DESIGN.md 复刻大厂质感 👇<br><br>写代码大家都知道在根目录放份 AGENTS.md 锁架构，可一到写页面，99% 的人还在聊天框里靠嘴喊「高级一点、极简一点、像苹果官网」。<br><br>模型根本靠形容词记不住你的视觉系统。真正缺的，是一份像 AGENTS.md 一样把色板、字体层级、留白和动效节奏全部写死的 DESIGN.md。<br><br>Google 在 GitHub 上悄悄凑齐了整条闭环（5 个官方开源库累计超 5 万星），按「扒审美 → 立规矩 → 写页面 → 加动效 → 做质检」直接串成一条流水线：<br><br>1️⃣ 先扒审美：google-labs-code/stitch-skills（16.4k⭐）<br>Google Labs 按开放标准做的 Agent 技能库，Antigravity、Claude Code、Cursor 全通用。最绝的是里面的 /extract-design-md 和 /enhance-prompt：看到惊艳的网站，直接把网址或代码甩进去，一键反向抽成结构化设计规范，顺手把你随口说的大白话需求扩成完整设计稿。<br><br>2️⃣ 再立规矩：google-labs-code/design.md（29.4k⭐）<br>Google Labs 官方开源的 DESIGN.md 格式规范，专门用来给 Coding Agent 持久化锁死整套视觉语言。懒得自己扒的话，仓库里还自带 Atmospheric Glass 这类官方成品模板，丢进根目录就能直接起飞。<br><br>3️⃣ 干掉模板脸：google-gemini/demolab 里的 gemini-frontend-design（4.5k⭐）<br>Google 自己做 Gemini 官方演示用的前端设计 Skill，专治大模型偷懒狂堆居中大圆角卡片的毛病，逼着它按真实产品的信息密度去排层级和呼吸感。<br><br>4️⃣ 拉满大厂动效：GoogleChrome/modern-web-guidance<br>Chrome 团队整理的现代 CSS 实战指南，覆盖 View Transitions 丝滑转场和原生滚动驱动动画。以后彻底告别 AI 手搓一堆卡顿又臃肿的 JS 动画。<br><br>5️⃣ 上线前自动体检：ChromeDevTools/chrome-devtools-mcp 里的 a11y-debugging<br>页面跑出来别光靠肉眼扫，直接让 Agent 自动过一遍文字对比度、48x48 触控热区和键盘焦点，把那些一眼露怯的细节全抹平。<br><br>把这 5 个库装好后，不管做 SaaS 官网、产品发布页还是个人作品集，直接把下面这段总控指令粘进 Antigravity 或 Claude Code 就能一键出片：<br><br>---<br>先用 stitch-skills 里的 extract-design-md，对照我给的参考站（或当前仓库）在根目录生成一份 DESIGN.md；接着调用 enhance-prompt 补全页面交互规格，加载 gemini-frontend-design 与 modern-web-guidance 严格按 DESIGN.md 重构前端界面与现代动效；完成后用 a11y-debugging 自检对比度、触控区和键盘焦点并直接修完。<br>---<br><br>5 个 Google 官方 GitHub 仓库直链，按上面 1 到 5 的流水线顺序全放 1 楼 👇</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/cc2f796ebd2c0b9e2b61.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
