@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月6日 20:10">
+<title>AI技术雷达 · 12月6日 20:10 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;MiniMax M4用SSD预取KV缓存提效</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;OpenAI Agents SDK两种Agent通信</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Unsloth让Qwen4 35B-A3B本地可跑</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;云盘超2万IOPS的架构分水岭</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax M4用SSD预取KV缓存提效</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hungryturbo · 2026-12-06 18:49</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今天，MiniMax 2026 伙伴日现场，MiniMax 创始人兼 CEO 闫俊杰登台分享，完成了新一代模型 M4 爆火后的首次公开亮相。<br><br>前几个月，国内大模型圈还在集体焦虑“高端算力受限、堆卡红利消退、蒸馏海外捷径失效”，结果两天前 2.74 万亿参数的 M4 突袭发布，一夜逆转口碑让全球社区排队道歉。<br><br>但闫俊杰在现场复盘，聊到从上一代 M3 掉队到 M4 逆袭的全过程时，却只给这位国模新王打了 50 分。<br><br>短短 5 个月，一家大模型公司到底做对了什么？下面一块来看下核心内容：<br><br>1、M4 的预训练两个月前就跑完了，憋到现在是在用万卡集群死磕强化学习。<br><br>先在代码、科学、Agent 等方向训出 28 个领域专家模型，再通过多教师同策略蒸馏整合成统一模型。只打 50 分，是因为目前 RL 消耗的算力，仅相当于预训练的约 20%，下一版直接推向 50%，后训练潜力才刚起步。<br><br>2、国内极缺高带宽显存（HBM），M4 走通了“模型-系统-硬件协同设计”。<br><br>一是靠极致稀疏注意力，百万长上下文单步只计算最关键的千分之二数据（提效 500 倍），二是靠全球首创在计算过程中，直接调用普通固态硬盘（SSD），提前两层预判索引，趁前向计算的间隙从低成本、大容量 SSD 异步预取 KV 缓存，用计算掩盖硬盘延迟，把芯片利用率推到功率极限。<br><br>3、强化学习本质，是 70% GPU 推理采样 + 30% CPU 沙盒执行。<br><br>他们一面自研高频 CPU 沙盒，避免昂贵的 GPU 空转干等，一面利用 RL 训练任务完全可控的上帝视角做预测调度，给长尾慢任务动态切入低延迟引擎，实时热切换预填充与解码算力，两个月把万卡 RL 吞吐拉升 5 倍。同时，在大规模 Agent 训练中打磨出的自研 Harness，不仅大幅压低推理成本，还推高了模型能力上限，即将开源。<br><br>4、底层集群不仅支持跨卡混跑，还能把同一个模型拆开。<br><br>比如将视觉模块分给常规算力卡，把高性能芯片留给核心语言部分，手里有什么卡都能榨出效率。在国产芯片上的实测更猛，面对纸面参数低不少的华为昇腾 950DT，M4 单卡解码吞吐依然高达 1589 TPS（单用户 100 TPS），反超国内同级模型在英伟达旗舰卡（GB300）上的 2–3 倍。推理越快，RL 采样进化越快。未来叠加下一代新芯片（再快 3 倍），就是 9 倍的强化学习提速，极致效率才是时间的朋友。<br><br>5、复盘 M3 掉队，病根极其朴素，当时全公司只有一个部门在做语言模型。<br><br>过去 5 个月全员重构，定义真正的 Founder Mode 并非创始人盯细节，而是全公司只优化唯一目标函数，冲击前沿智能。在生物制药、机器人、安全等高价值深水区，他们打通基建让领域专家从传统的迭代数据做评测，升级为直接下场参与迭代模型，垂直进化飞轮大幅提速。<br><br>6、开源 4 个月下载破 2 亿次的视频底座 H3，接下来将与语言底座 M4 深度协同。<br><br>文字只是一维交互，而视频模型（DiT）既是把 LLM 世界知识投影出来的三维可视化器，也是提供物理空间反馈的奖励器。闫俊杰预判，几个月内，生成就将从离线渲染跨越到实时可交互。<br><br>算力的物理短板，正在被全栈工程用系统架构抹平，当极致效率本身成为新的 Scaling Law，内部只打 50 分的 M4，恰恰证明国产前沿智能的上限远未封顶，好戏才刚刚开始。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1757cb8c1e4405706193.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>小团队四个轻量任务队列方案</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XiaotiaoWang · 2026-12-06 15:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">后端需要发邮件、跑定时汇总或异步处理上传文件，没必要一上来就运维笨重的 Kafka 和 RabbitMQ。小团队最稳的 4 个轻量队列与定时方案：<br><br>1、pg-boss：直接复用现有 PostgreSQL 做可靠任务队列，不引入任何新中间件，事务一致性天然拉满。<br><br>2、BullMQ：Node 生态最成熟的 Redis 队列，自带重试、延时任务、限速和可视化面板，踩坑资料最全。<br><br>3、River：Go 和 Postgres 结合的现代任务队列，高性能且与业务写入同一事务，绝不丢任务。<br><br>4、Upstash QStash：专为 Serverless 打造的 HTTP 消息队列与定时调度，零服务器运维，按量极便宜。<br><br>系统架构每少一个独立中间件，深夜被报警叫醒的概率就降一半。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenAI Agents SDK两种Agent通信</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Liz_LizLi · 2026-12-06 00:15</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">做多 Agent 系统，Agent 之间怎么&quot;说话&quot;？OpenAI Agents SDK 给了两种答案：Handoff 和 Agent as Tool。核心区别一句话——控制权归谁。<br><br>① Handoff：转移控制权<br><br>当一个 Agent 决定把任务交给另一个 Agent 时，完整的对话历史会一并交给新 Agent。可以理解为&quot;换掉当前这组工具&quot;——context 保留，系统写一条消息说明下一步要做什么，然后切换到下一个 Agent。<br><br>适合场景：专家 Agent 应该直接与用户交互，并负责接下来的步骤。比如客服系统里，分诊 Agent 把退款问题直接转给退款专员，后续对话由退款专员接管。<br><br>② Agent as Tool：保留控制权<br><br>主 Agent 把另一个 Agent 当作工具调用——&quot;我需要你做一些 QA 测试，做完向我汇报&quot;。调用完成后结果返回给主 Agent，主 Agent 继续负责和用户对话。这就是 orchestrator 模式的一种实现。<br><br>适合场景：需要统一规划、汇总多个 Agent 结果，用户不需要知道中间哪个 Agent 做了哪一步。<br><br>两者怎么选？<br><br>控制权：Handoff 转移控制权，Agent as Tool 保留控制权。<br>上下文：Handoff 共享完整对话历史，Agent as Tool 只把特定输入传给被调用的 Agent。<br>对话归属：Handoff 后用户消息直接给新 Agent；Agent as Tool 的消息仍然发给主 Agent，子 Agent 只是幕后执行者。<br>用例：委派整个任务用 Handoff，执行特定子任务用 Agent as Tool。<br><br>一个判断框架：这一步需要&quot;接管最终回复&quot;，还是只是在后台帮忙？接管回复用 Handoff，后台帮忙用 Agent as Tool。如果只是固定分支流程，直接写 workflow 就好，不要为了高级感硬拆角色。<br><br>和上一篇讲的多智能体编排架构是什么关系？Handoff 和 Agent as Tool 是具体的通信通道实现，而独立式、中心化、去中心化、混合式是更高层的编排模式。Agent as Tool 本质上就是中心化编排的一种落地方式。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/40243df87869f042c3e8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>extract-taste 提取设计风格为画布</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @vikingmute · 2026-12-06 20:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">一个非常好的设计实践，作者总结了一个 skill 叫 extract skill <a href="https://github.com/ibelick/skills/blob/main/skills/extract-taste/SKILL.md" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/ibelick/skills/blob/main/skills/extract-taste/SKILL.md</a><br><br>看到喜欢的设计，啥都包括，网站，图片，视频等等，可以使用这个 skill 提取出提取成一个可交互的 canvas，后续让这个 agent 按照这个 canvas 的标准去写代码。<br><br>canvas 里面有Palette色板，Fonts + Type scale字体，Signature 设计最亮眼的点，有各种状态的关键 UI 元素，motion动效，然后最后还有一个很好的点，用这套风格做的一个新场景，这样就可以让用户感觉是否完美还原了参考网站的风格，可以后续微调等等。<br><br>我觉得是一条很好的借鉴自己心仪设计的思路。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Ibelick <span style="font-size:12px;color:#999999;font-weight:400;">@Ibelick</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">“extract-taste”真的对任何东西都有效。<br><br>我给它喂了一些新世纪福音战士的片段，它就在画布上用代码完整重现了它的视觉语言 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">&quot;extract-taste&quot; really does work with anything.<br><br>I gave it some evangelion footage and it recreated its visual language on a canvas, all in code </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a79c4b703f1d7b0f2c77.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Unsloth让Qwen4 35B-A3B本地可跑</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Sumanth_077 · 2026-12-06 19:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">在本地运行Qwen4 35B-A3B！<br><br>Qwen4-35B-A3B是一个多模态MoE模型，主模型参数为35B，每个token仅激活3B。<br><br>它还有一个相当不寻常的架构。<br><br>解码器有40层，按重复模式排列：三个Gated DeltaNet层后接一个Qwen Sparse Attention层。<br><br>每一层使用256个路由专家，每次激活8个路由专家+1个共享专家。<br><br>Qwen4还增加了一个大型n-gram嵌入表和一个MTP头，同时支持1,048,576个token的原生上下文窗口。<br><br>Unsloth发布了动态GGUF量化版本，使该模型在本地运行变得实际可行。<br><br>他们推荐的4-bit量化版本运行大约需要21–25 GB的组合RAM/VRAM，因此你可以在24 GB GPU或24 GB Apple Silicon机器上运行它。<br><br>对于内存较低的配置，3-bit量化版本需要大约17–19 GB，而更激进的2-bit版本可以适配大约12–16 GB。<br><br>使其变得实用的很大一部分在于Unsloth如何处理Qwen4的n-gram嵌入表。<br><br>它不必将整个表保留在加速器内存中，而是可以从SSD进行内存映射并按需加载，Unsloth称这可将RAM/VRAM使用量减少30%以上。<br><br>你可以通过Unsloth Desktop或llama.cpp运行这些GGUF，并且还支持视觉。<br><br>这些GGUF还包含Qwen4的MTP头，用于投机解码。<br><br>在Unsloth的测试中，MTP在包括RTX 5090和M5 Max在内的系统上将解码速度提高了约1.3倍。<br><br>我认为这里的本地推理设置尤其有趣。<br><br>你拥有一个参数池远大于每个token实际激活量的模型，而量化和SSD支持的嵌入将内存需求降低到开发者可以实际自行运行的硬件水平。<br><br>我在下面分享了指南！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Run Qwen4 35B-A3B locally!<br><br>Qwen4-35B-A3B is a multimodal MoE model with 35B main-model parameters and only 3B activated per token.<br><br>It also has a pretty unusual architecture.<br><br>The decoder has 40 layers arranged in a repeating pattern: three Gated DeltaNet layers followed by one Qwen Sparse Attention layer.<br><br>Each layer uses 256 routed experts, with 8 routed experts + 1 shared expert active at a time.<br><br>Qwen4 also adds a large n-gram embedding table and an MTP head, while supporting a native context window of 1,048,576 tokens.<br><br>Unsloth released Dynamic GGUF quants to make the model practical to run locally.<br><br>Their recommended 4-bit quant runs on around 21–25 GB of combined RAM/VRAM, so you can run it on a 24 GB GPU or a 24 GB Apple Silicon machine.<br><br>For lower-memory setups, the 3-bit quants need around 17–19 GB, while more aggressive 2-bit versions can fit in roughly 12–16 GB.<br><br>A big part of making this practical is how Unsloth handles Qwen4's n-gram embedding table.<br><br>Instead of keeping the whole table in accelerator memory, it can be memory-mapped from SSD and loaded on demand, which Unsloth says reduces RAM/VRAM usage by more than 30%.<br><br>You can run the GGUFs through Unsloth Desktop or llama.cpp, with support for vision as well.<br><br>The GGUFs also include Qwen4's MTP head for speculative decoding.<br><br>In Unsloth's tests, MTP improved decoding by around 1.3× on systems including the RTX 5090 and M5 Max.<br><br>I think the local inference setup is especially interesting here.<br><br>You have a model with a much larger parameter pool than what gets activated for each token, while quantization and SSD-backed embeddings bring the memory requirements down to hardware developers can realistically run themselves.<br><br>I've shared the guide below!</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2a962517a33fe2acfdf5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Qwen <span style="font-size:12px;color:#999999;font-weight:400;">@Alibaba_Qwen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Qwen4-35B-A3B以Apache 2.0开放权重，准备好应对你的真实世界任务！🎉<br><br>⚡ Qwen4-35B-A3B：<br>- 原生多模态MoE模型（总计35B，激活3B），100万token原生上下文。<br>- 性能超过稠密Qwen3.8-27B，并以约1/3的规模匹配Qwen3.8-Flash-Next。<br>- 增强了面向专业任务的智能体能力，在长文档分析、企业知识库和边缘部署等实际场景中表现出色。<br><br>量化后可在单GPU上运行。试试该模型并开始构建。👇<br>- Hugging Face：<br><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/Qwen/Qwen4-35B-A3B</a><br>- ModelScope：<br><a href="https://modelscope.cn/models/Qwen/Qwen4-35B-A3B" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://modelscope.cn/models/Qwen/Qwen4-35B-A3B</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Qwen4-35B-A3B is open-weight under Apache 2.0, ready to tackle your real-world tasks! 🎉<br><br>⚡ Qwen4-35B-A3B:<br>- A native multimodal MoE model (35B total, 3B activated), 1M-token native context.<br>- Outperforms dense Qwen3.8-27B, and matches Qwen3.8-Flash-Next at ~1/3 the size.<br>- Enhanced agentic capabilities for professional tasks, excelling in practical scenarios like long-document analysis, enterprise knowledge bases, and edge deployment. <br><br>Runs on a single GPU when quantized. Try the model and start building. 👇<br>- Hugging Face: <br><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/Qwen/Qwen4-35B-A3B</a><br>- ModelScope: <br><a href="https://modelscope.cn/models/Qwen/Qwen4-35B-A3B" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://modelscope.cn/models/Qwen/Qwen4-35B-A3B</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6a6b91be47bf5c5f5b63.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen4 35B-A3B量化压缩至12GB</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @lencx_ · 2026-12-06 19:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Michael Helcig（ISTA 的 GSQ-RCO 方法创建者）发布了 Qwen4-35B-A3B（混合注意力 MoE）的 GSQ-RCO 量化版，可将原本约 69GB 的模型压缩到约 12GB 左右，并在 3.25 bpw 下保留基座模型 99.6% 的性能；其中 IQ3_XXS 版本在 AIME25、GPQA-Diamond 和 LiveCodeBench v6 测试中表现最佳，GGUF 文件已在 Hugging Face 提供下载，后续还将推出更小版本。<br><a href="https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b28e6f52c28237e54f60.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Michael Helcig <span style="font-size:12px;color:#999999;font-weight:400;">@mhelcig</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Qwaiting结束了。<br><br>我们发布12GB以下的Qwen4 35B A3B GSQ-RCO模型。<br><br>在3.25 bpw下达到基础模型99%以上的性能。<br><br>更多细节见下文。更小的版本即将推出。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The Qwaiting is over. <br><br>We release Qwen4 35B A3B GSQ-RCO models under 12GB. <br><br>Achieving over 99% of the base model's performance at 3.25 bpw.<br><br>More details below. Smaller versions are coming soon. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b36fab90583be6ea432c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>云盘超2万IOPS的架构分水岭</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @plantegg · 2026-12-06 19:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">给 DBA / 成本治理的直接落地决策线——2万以上iops买单前好好计算一下，如图1，AWS的计算结果如图2<br><br>  2 万 IOPS 是一个极佳的架构分水岭：<br>      • ≤ 1.2 万 – 2 万 IOPS：AWS 用 RDS gp3 (≥400G) 或 EC2 gp3；阿里云用 ESSD PL1<br>      (≥460G)，刚好把云盘带宽甜点（350–500 MB/s）和 8C–16C 实例基准带宽吃满，性价比最高。<br>      • 真有持续 &gt; 2 万 IOPS 的 MySQL 写盘需求时，不要在单块云盘上硬怼高 IOPS：优先顺序应该是 ① 加内存/优化 SQL<br>      与刷脏参数降物理 IO → ② 水平拆分/多实例分摊（白拿多份免费基线带宽）→ ③ 切本地 NVMe 实例（如 AWS<br>      i4i/i4g）或回迁 IDC 物理 NVMe，而不是把钱烧在 AWS io2（Multi-AZ $200/千IOPS/月）和阿里云 PL2/PL3<br>      的容量绑架税上。<br><br>  参考官方数据源：<br><br>  • AWS RDS Pricing Bulk API（us-east-1，2026-12-02）：<br>  <a href="https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRDS/current/us-east-1/index.json" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonRDS/current/us-east-1/index.json</a><br>  • AWS EBS 计费与 I/O 块大小说明：<br>  <a href="https://docs.aws.amazon.com/ebs/latest/userguide/ebs-io-characteristics.html" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://docs.aws.amazon.com/ebs/latest/userguide/ebs-io-characteristics.html</a><br>  • AWS RDS 存储配置文档：<br>  <a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_Storage.html" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_Storage.html</a><br>  • 阿里云 ESSD 云盘规格与性能公式文档：<br>  <a href="https://help.aliyun.com/zh/ecs/user-guide/essds" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://help.aliyun.com/zh/ecs/user-guide/essds</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/152512ea380f9c0cb6ac.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3ee987f6901aacffd21f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Linux 7.3跑上1986年Mac Plus</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-06 18:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Linux 7.3现在可以在1986年标志性的Macintosh Plus上运行，仅有4 MB内存和软盘。<br><br>Nugget Linux在Mac Plus原装的68000芯片上以7.83 MHz运行，该芯片没有MMU。<br><br>一张800K软盘即可启动BusyBox shell。双软盘组增加了网络连接和一个仿照Mac、Lisa和NeXT风格的小型桌面，带有类似Finder的文件管理器、终端和文本编辑器。<br><br>内核是Linux 7.3.5，并打了适用于Mac Plus软盘、串口、SCSI以太网、键盘、鼠标和显示器的驱动补丁。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Linux 7.3 now runs on the iconic Macintosh Plus from 1986, with just 4 MB of RAM and floppy disks.<br><br>Nugget Linux runs on the Mac Plus's original 68000 chip at 7.83 MHz, which has no MMU.<br><br>One 800K floppy boots a BusyBox shell. A two-floppy set adds networking and a small desktop styled after the Mac, Lisa and NeXT, with a Finder-like file manager, a terminal and a text editor.<br><br>The kernel is Linux 7.3.5, patched with drivers for the Mac Plus floppy, serial, SCSI Ethernet, keyboard, mouse and display.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d1f5edfd2dfd3db49ccc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/6e1dd15d8085b71945db.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
