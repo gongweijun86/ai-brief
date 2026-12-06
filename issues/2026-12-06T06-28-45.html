@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月6日 14:28">
+<title>AI技术雷达 · 12月6日 14:28 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;LangChain 用四种工单模式组织 Agent 协作</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;动手学 Pi 教程从零构建编码 Agent</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;土豆姐规则文档瘦身法省四成 token</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Harness Engineering 六层构建可靠 Agent</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LangChain 用四种工单模式组织 Agent 协作</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-06 10:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">LangChain 创始人 Harrison Chase：工单系统对 Agent 有超乎寻常的效用<br><br>LangChain 创始人 @hwchase17 认为：工单系统听起来老派乏味，却是人和 Agent、以及 Agent 之间沟通的好办法。它能应对当下 Agent 工程里几件最难的事：评测与规格、长程状态，以及异步的人在回路。对公司和对 Agent 来说，沟通往往都是最难的一环；工单本来就是为公司内部沟通发展出来的，拿来启发 Agent 的沟通方式，也说得通。他后来还提到，有人觉得进入 Agent 时代就可以少写工单，他反倒认为工单可能比以往更重要；也不必上一套专门系统，用 git 或文件同样能跟踪。<br><br># 用法可以按「谁开单、谁做单」分成四种。<br><br>1. 人开单，人做单。 这是今天常见的工单，比如图中的 Jira、Linear、Zendesk，以及 IT 服务台和客户支持。它能把长期项目组织起来，把要做的事情说清楚，也能从已完成的工单里看出做了什么、是谁做的。图里把它标成协作的基线：传递的是任务归属和状态，适合协调人与人的团队。<br><br>2. 人开单，Agent 做单。 这一节的想法，来自他和 Databricks 的 Ali Ghodsi 谈企业如何把 AI 用起来。企业内部有许多定制流程，适合用 Agent 来改，但怎样真正做出效果并不显然。关键是先做出工单系统：「如果想把一件事自动化，就为它开一张工单，做完再关掉。」这种用法最适合大量相似、彼此独立、又便于人清点和验收的任务。客户支持是眼下最明显的例子，一部分是因为工单系统本来就在，Agent 容易接进去；像 Decagon 这类公司就在做 Agent 客户支持。即使原来没有工单，也可以新做一套。它让人容易看出完成了哪些工作，从而衡量结果、对应到回报，也给 Agent 提供了可以一路改进的指标。这就帮企业解决了评测与规格这个难题。<br><br>3. Agent 开单，人做单。 这一节来自 LangChain 内部的 GTM 工程团队。他们有一个 GTM Agent，协助销售做外拓、回复进线、跟进客户，会持续在后台运行，但还不是完全自主：发邮件、发 LinkedIn 消息这类敏感或重要动作，仍希望有人把关。既然 Agent 一直在跑，就需要把求助和审批传给人。他们用的就是工单：每位销售都有一块看板，能看到 Agent 卡在自己这里的任务。有人问需要人时谁开单、谁关单，Chase 的回答是：Agent 开，人关。这种用法最适合主动、持续在线、自己能做不少事、但某些动作仍要人帮忙或批准的 Agent，解决的是异步人在回路。<br><br>4. Agent 开单，Agent 做单。 这一节的启发，来自他和 Factory 的 Eno Reyes 的一次对谈。Factory 新上线了 workstreams：Agent 推动长时间、偏自主的目标，还常常拉起子 Agent。把这些工作都放在上下文里跟踪，效果不会好。于是 Factory 给 Agent 自己做了一套工单。推进过程中，Agent 会给自己或子 Agent 开单，主要供这套 Agent 系统使用，用来拆分和跟踪不同工作，并不主要写给人看。这种用法最适合能够自主推进长程目标、并且常常可以拉起子 Agent 的系统，同时解决长程状态和 Agent 之间的沟通。<br><br>这四种用法也可以随能力往前移。例如 GTM 团队希望走到这一步：人先帮 Agent 做完前几件事，Agent 从中学习，再开始自己完成工单，从而进入 Agent 对 Agent 的状态。Chase 也认为，聊天和工单会并存；要使这套办法成立，工单本身还需要能够验收。他后来还补了一句原先没写进去的话：工单很适合做审计。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d2b7285996934644ac2f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Harrison Chase <span style="font-size:12px;color:#999999;font-weight:400;">@hwchase17</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">工单系统听起来无聊又老旧，但它们解决了智能体工程中一些最难的问题：<br><br>1/ 人类 → 智能体：评估与规格<br>2/ 智能体 → 人类：异步 HITL<br>3/ 智能体 → 智能体：长时程状态 <a href="https://x.com/i/article/2129254598766628864" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2129254598766628864</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Ticketing systems sound boring and legacy, but they solve some of the hardest problems in agent engineering:<br><br>1/ Human → Agent: evals and specs<br>2/ Agent → Human: async HITL<br>3/ Agent → Agent: long-horizon state <a href="https://x.com/i/article/2129254598766628864" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2129254598766628864</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>动手学 Pi 教程从零构建编码 Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hgg1668 · 2026-12-05 22:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">琢磨着自己写个编码 Agent，原理文章翻了一箩筐，真到动手那一刻，第一行就卡那儿了。<br><br>最近翻了《动手学 Pi》这本中文教程，它拿一段真实的离线 Agent 日志开场，15 个关卡带你一路闯到底。<br><br>从零起步，实打实撸出一个完整的编码 Agent，每一步配的都是能跑起来的代码，拉下来就能验证。<br><br>路线这么走：消息和模型协议 → 工具与 Agent 循环 → 会话树存储 → 上下文压缩 → 组装运行时跑评测。<br><br>每章都摆齐四样：正文、对应提交、聚焦测试、故障实验。<br><br>练习目录一行命令就生成，答案一概不给，把说明甩给 AI 让它当陪练就成。<br><br>传送门：<br><a href="https://github.com/hahhforest/pi-textbook" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/hahhforest/pi-textbook</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7bbf2450b7471c70e7c8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>土豆姐规则文档瘦身法省四成 token</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yeemio · 2026-12-05 17:19</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">土豆姐（@poteto）最近封神，她 12 月 4 日又发了一套神技，专门给仓库里的规则文档和技能文件减肥。我直接拿自己一个真实仓库跑完了全套 18 场隔离对照，效果很炸裂（详细的看我实际截图）：<br><br>1. 同样把 bug 修到满分，token 直接省了 40%。<br>2. 辛苦写的技能，大半根本没看，勤快看的反而白烧额度。<br>3. 把仓库里的“暗坑”全扫出来了，揪出 60 处重复规则和过时版本号，16 条文字规矩直接改成了代码测试。<br><br>照着跑只提醒一件事：别听原提示词最后一句把没加分的文档全删了，保命红线和按需手册得留着。<br><br>英文原版看引用贴直接复制给你的 AI，不过说实话这版本的 Grok 翻译质量挺高的。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7ad2a2c5c25949aacbac.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">lauren <span style="font-size:12px;color:#999999;font-weight:400;">@poteto</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">这里有一个你可以尝试的提示词<br><br>审计此仓库中所有面向智能体的非结构化文本（AGENTS.md、skills、cursor 规则、架构/规格 markdown 文档），并尽可能多地将其替换为可执行代码、类型、lint 和测试。然后用实证证明哪些文本真正值得占用其上下文窗口。<br><br>1. 盘点：列出每个文档、规则和 skill 文件及其字节大小，并将每个声明分类为：<br>   - 复述代码或类型（删除）<br>   - 可机械强制执行（转换为 linter、编译器检查、类型化 API 或测试，然后删除散文）<br>   - 不可约的判断题（保留候选，仅当简洁时）<br><br>2. 修剪并强制执行：先将可强制执行的规则移入 CI/lint/测试，删除死散文，并将根指令缩减到仅剩自动化检查无法捕获的内容。<br><br>3. 在保留任何剩余指令/skill 之前，运行盲法消融评估：<br>   - 从此仓库中挑选 1 到 2 个具有客观评分标准和压力测试的代表性真实任务。<br>   - 在运行前预注册一条修剪规则（例如：除非较大文本集的中位数比小集至少高 2 分，否则丢弃较大文本集）。<br>   - 在仅在被测文本上不同的干净提交上，对每种条件运行 3 次全新的隔离重复：<br>     - A：完整的当前指令/skill<br>     - B：仅领域指令<br>     - C：仅最小根指令（0 个 skill/额外文档）<br>   - 审计转录以查找泄漏（验证哪些文件实际被打开，而不仅仅是存在于系统提示中）。<br>   - 仅对盲法 diff + 构建产物评分（剥离分支名、SHA 和注释），使用单独的评判模型 + 自动化探测测试。<br><br>4. 报告记分卡、哪些文档/skill 从未被打开、额外文本在何处有害或有益，并删除所有未通过预注册修剪规则的内容。将任何反复出现的失败模式转化为测试或 lint，而不是新的散文。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">here's a prompt you can try<br><br>Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.<br><br>1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:<br>   - Restates code or types (delete)<br>   - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)<br>   - Irreducible judgment call (candidate to keep, only if concise)<br><br>2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.<br><br>3. Run a blinded ablation eval before keeping any remaining instructions/skills:<br>   - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.<br>   - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).<br>   - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:<br>     - A: full current instructions/skills<br>     - B: domain-only instructions<br>     - C: minimal root instructions only (0 skills/extra docs)<br>   - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).<br>   - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.<br><br>4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Orca 用定时 Agent 管理四百个任务</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sunyuzheng · 2026-12-06 01:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">一个人同时跑400多个AI任务，怎么管得过来？8月访谈Orca CEO @JinjingLiang 的时候，我也是这么问她的。<br><br>她说，400多个里面有200多个是自动在跑的流程。比如发版：有一个agent每小时跑一次，自己去Linear和Slack里收内测版的bug反馈、做决定，需要问她的时候在Slack上给她发消息。Discord、微信群和X上的用户反馈，也是每天自动整理好的。<br><br>当时Orca团队4个人，每天发一个版本。<br><br>重复的事交给定时跑的agent，有事它来找你。这一点不用Orca也能做。<br><br>利益相关：我投资了Orca。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/560bbd64990f762695c7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent 全天候读日志自动修复前端崩溃</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @chunxiangai · 2026-12-05 23:39</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">如果你不把 Agent loop 24 小时开着，监控服务器最近 15 分钟日志及前端埋点崩溃报告，自己修复、热滚、持续监控，那我不敢和你说话。<br><br>别忘了，第一步，先是让 AI 把所有容器日志改造为信息密度巨大、AI 阅读性强，人类阅读体验极差的模式（你别告诉我你自己还看日志）。这能省去它许多的调查时的工具调用，且避免脑裂。<br><br>第二步，规定好夜间值班边界文档，一定不通过新增破坏性功能来修复错误。<br><br>反正，我已经通过这个发现并兜底了无数的 360、QQ 浏览器，还有神他妈的搜狗浏览器的雷霆错误了。如果你不管，这些用户就是默默走掉了。<br><br>虽然异步修复他第一时间还是享受不到，还是会走掉。没问题呀，走也要留下崩溃报告！</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>四款本地优先开源笔记库对比</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XiaotiaoWang · 2026-12-05 21:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">本地优先笔记库在 2026 年底彻底成了 AI 时代的基础设施——只要资料存在自己硬盘里，任何本地模型和 Coding Agent 都能零门槛为你工作。这 4 个开源项目各有所长：<br><br>1、Logseq（开源大纲双链王者）：以每日日记和块级引用为核心，极适合程序员随手记碎片调研、待办任务和跨天项目思考，所有文件纯文本存在本地。<br><br>2、AFFiNE（8.2 万星开源文档 + 白板一体）：把 Notion 的结构化块编辑和 Miro 的无限画布融合在本地硬盘里，做产品规划和头脑风暴极爽。<br><br>3、SiYuan 思源笔记（国产开源本地优先硬货）：块级引用、中文全文检索、多端加密同步和丰富社区插件做到了极高水准，中文深度知识管理口碑极稳。<br><br>4、Anytype（开源点对点加密对象知识库）：离线优先加设备间端到端加密直连，不依赖中心云端服务器，用对象和关系组织你的全部书单、项目和人脉。<br><br>不管选哪一款，第一底线都是“数据纯本地可读、随时可无损导出”，绝不把十年思考锁进封闭云黑盒。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Harness Engineering 六层构建可靠 Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @UPing123zzz · 2026-12-06 10:34</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">同一个大模型，为什么放在不同的 Agent 系统里，实际完成任务的能力会有那么大的差距？<br><br>这也是理解 Harness Engineering（智能体运行支撑工程）的一个很好的切入点。<br><br>ByteByteGo 的这张图，把大模型之外支撑 AI 可靠运行的工程体系讲得很清楚。<br><br>过去我们讨论 AI 应用开发，更多关注 Prompt Engineering，后来开始关注 Context Engineering，现在则进一步延伸到了 Harness Engineering。<br><br>这三者关注的问题其实有所不同：<br><br>• Prompt Engineering：如何向模型表达任务。<br><br>• Context Engineering：如何在正确的时间给模型提供正确的信息。<br><br>• Harness Engineering：如何构建一套运行机制，让模型能够在明确的约束下执行任务、验证结果，并从失败中恢复。<br><br>一个相对完整的 Agent Harness，需要解决以下几个问题：<br><br>1. Context Builder（上下文构建）<br><br>从文档、数据库、历史记录和当前任务状态中获取相关信息，动态组织模型执行任务所需要的上下文。<br><br>不是把所有信息都塞给模型，而是管理信息的相关性、时效性和 Token 预算。<br><br>2. Reasoning（推理与决策）<br><br>让模型根据任务目标和当前环境，判断下一步应该采取什么行动。<br><br>模型负责提出行动方案，但不应该天然拥有执行所有操作的权限。<br><br>3. Policy Gate（策略与权限控制）<br><br>在模型提出行动之后、真正执行之前，由独立的机制检查操作是否合法、是否超出授权范围、是否需要人工审批。<br><br>安全边界不能仅仅建立在 System Prompt 上。<br><br>4. Tools &amp; Runtime（工具与运行环境）<br><br>通过 API、MCP、代码执行环境和外部业务系统，将模型的决策转化为实际行动。<br><br>同时处理工具调用、超时、异常、资源限制、状态持久化和失败恢复。<br><br>5. Verification（结果验证）<br><br>通过自动化测试、数据校验、业务规则和评测机制，判断任务是否真正完成。<br><br>模型说自己完成了，不代表任务真的完成了。<br><br>6. Feedback &amp; Observability（反馈与可观测性）<br><br>记录执行轨迹、工具调用、错误信息、延迟和成本，并将验证失败的信息反馈给 Agent，让它在有限的预算和重试次数内调整执行策略。<br><br>举个很典型的例子。<br><br>让一个 Coding Agent 修复项目中的 Bug。<br><br>如果只是给大模型一段 Prompt，它可能会生成一份看起来正确的代码。<br><br>但一个设计完善的 Harness，会让它读取项目结构、定位相关文件、修改代码、运行测试、检查错误日志，并根据测试结果继续修复，直到满足验收条件，或者遇到无法解决的问题后请求人工介入。<br><br>这里真正产生价值的，不只是模型的代码生成能力，还有整个系统提供的环境、工具、约束和反馈机制。<br><br>这也解释了为什么单纯更换更强的模型，并不一定能够解决 AI 应用中的所有问题。<br><br>上下文缺失、工具权限不合理、任务状态丢失、验收标准不明确、缺少反馈闭环，这些都属于模型之外的工程问题。<br><br>我觉得 Harness Engineering 最有意思的地方，是它改变了我们对 AI 系统优化的思考方式。<br><br>以前遇到问题，我们习惯问：是不是模型不够强？是不是 Prompt 写得不好？<br><br>现在更应该问：是不是整个执行环境没有给模型提供成功完成任务的必要条件？<br><br>尤其是在 Agent 逐渐进入真实业务场景之后，开发者需要设计的不仅是模型的输入和输出，更是模型工作的整个环境。<br><br>让它获取信息，让它拥有合适的工具，让它在权限范围内行动，让它能够发现错误，也让它知道什么时候应该停止。<br><br>大模型提供的是智能能力，而 Harness 决定了这些能力能否被充分、可靠地利用。<br><br>未来值得深入研究的，可能不仅是如何让模型变得更聪明，而是如何为智能设计一个更好的工作环境。<br><br>从优化 Prompt，到管理 Context，再到构建 Harness。<br><br>这背后真正发生的变化，是 AI 开发正在从单次模型交互，走向完整的系统工程。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Gauri Tripathi <span style="font-size:12px;color:#999999;font-weight:400;">@GauriTripa94282</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Harness Engineering：构建可靠的 AI<br><br>目标 → 定义任务<br>↓<br>上下文 → 提供数据<br>↓<br>推理 → 规划步骤<br>↓<br>护栏 → 强制执行规则<br>↓<br>执行 → 使用工具<br>↓<br>验证 → 检查<br>↓<br>反馈 → 修复失败<br><br>结果：可靠的 AI 系统，超越更好的提示词。 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Harness Engineering: Building Reliable AI<br><br>Goal → Define task<br>↓<br>Context → Supply data<br>↓<br>Reasoning → Plan steps<br>↓<br>Guardrails → Enforce rules<br>↓<br>Execution → Use tools<br>↓<br>Verification → Check<br>↓<br>Feedback → Fix failures<br><br>Outcome: Reliable AI systems, beyond better prompts. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4d682667c6b97f835fd5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen4 35B 无审查版 16G 内存可跑</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dapeng667 · 2026-12-05 18:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">太强了。现在几乎所有 Mac 用户都能跑起无审查的 Qwen4 35B，16G 内存就够发挥它的性能。<br><br>用的是 AtomicCha 团队的 Qwen4-35B-A3B-Uncensored GGUF。几个要点：<br><br>消融强度直接开到 1.8，据说能做到零拒绝。<br><br>搭配 llama.cpp 的 SSD 懒加载（PLE），16GB 内存的纯 CPU 机器也能丝滑跑 IQ2 量化版。<br><br>支持多模态识图，Ollama / LM Studio 一键开跑。<br><br>本地部署的新玩具。@Alibaba_Qwen<br><br>传送门</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/646a3a699fbe4a119f95.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
