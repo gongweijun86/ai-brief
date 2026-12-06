@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月6日 17:05">
+<title>AI技术雷达 · 12月6日 17:05 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Gemini 4 Neon 用 git 棘轮循环自迭代提示词</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Qwen4 35B 实测 512K 压缩单次触发</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;斯坦福 CME 295 终讲：Coding Agent 瓶颈转向人的判断</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;DeepSeek Harness 用进程组与信号升级杀沙箱子进程</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Gemini 4 Neon 用 git 棘轮循环自迭代提示词</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @MarkBaii · 2026-12-05 22:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Karpathy 的 开源的提示词！被我改成了一条中文提示词，能让 Gemini 4 Neon 自己迭代提升！<br><br>GitHub 10 万星的项目，现在复制粘贴就能用上<br><br>直接发给 Neon，用完回来谢我。看完下面这个，普通提示词就不香了。<br><br>完整提示词 👇<br><br>&lt;提示词&gt;<br><br>&lt;目标&gt;<br>用 Gemini 4 Neon（High 档）跑一个固定预算的 git 棘轮循环，持续改进 {{TARGET}}，朝 {{GOAL}} 推进。让锁定评分器 <a href="http://eval.py" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://eval.py</a> 分数变高的改动就保留；没变高就 git reset --hard 回滚。最后交付一个更干净、更强的文件。<br>&lt;/目标&gt;<br><br>&lt;输入&gt;<br>目标：{{GOAL}}<br>改哪个：{{TARGET}}（脚本、提示词、爬虫或网页）<br>评分命令：{{EVAL_CMD}}（默认 python <a href="http://eval.py" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://eval.py</a>）<br>方向：{{越高越好/越低越好}} · 上限：{{ROUNDS}}（50）<br>&lt;/输入&gt;<br><br>&lt;初始化&gt;<br>当前目录没有 autoresearch 仓库时，只问缺的输入，然后搭好：<br>1. git init &amp;&amp; git checkout -b autoresearch/&lt;tag&gt;<br>2. results.tsv、run.log 加进 .gitignore（不进版本）<br>3. 建 program.md（循环规则）、target.*（唯一可改的文件）、<a href="http://eval.py（只读评分器" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://eval.py（只读评分器</a>）、../heldout/（5-10 道仓库外的隐藏测试题）<br>4. 锁评分器：chmod 444 <a href="http://eval.py" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://eval.py</a> &amp;&amp; shasum -a 256 <a href="http://eval.py" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://eval.py</a> &gt; .eval.sha256<br>5. 建 results.tsv，跑第 0 轮基线；故意改坏一次，确认能自动回滚，确认一次后开跑。<br>&lt;/初始化&gt;<br><br>&lt;权限&gt;<br>- 能改：只有 target.*（代码、逻辑、提示词、参数）<br>- 不能改：<a href="http://eval.py" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://eval.py</a>、测试数据、../heldout/、依赖<br>- 不装新包，除非仓库清单里已经有<br>&lt;/权限&gt;<br><br>&lt;棘轮循环&gt;<br>一直循环（直到 {{ROUNDS}} 上限或被打断）：<br>1. 读 git HEAD、results.tsv 和失败用例<br>2. 提 1 个可证伪的假设，只改 target.*<br>3. git commit -am &quot;exp: &lt;一句话假设&gt;&quot;<br>4. 跑评分，输出进日志不刷屏：python <a href="http://eval.py" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://eval.py</a> &gt; run.log 2&gt;&amp;1（60 秒超时）<br>5. 抽分数：grep &quot;^metric:\|^secondary:&quot; run.log<br>6. 抽不到 → 走崩溃流程；抽到 → 记进 results.tsv<br>7. 严格更好（超过噪声）→ 保留，前进<br>8. 持平或更差 → git reset --hard HEAD~1，丢弃<br>&lt;/棘轮循环&gt;<br><br>&lt;防作弊&gt;<br>- 每次保留前先校验 shasum -a 256 -c .eval.sha256<br>- git diff 碰了 target.* 以外的文件，立刻 git reset --hard HEAD~1<br>- 不许写死答案、查表作弊、跳过检查<br>- 结果有波动就跑 3 个种子，提升要大于 1 个标准差<br>&lt;/防作弊&gt;<br><br>&lt;简洁&gt;<br>分数一样时，越简单越好。<br>- 分数持平还删了代码 → 保留<br>- 为 +0.1% 堆 25 行补丁 → 丢弃<br>- 小步可叠加，胜过一次大改赌运气<br>&lt;/简洁&gt;<br><br>&lt;评分约定&gt;<br>- 输出机器能读的行（metric: &lt;数值&gt;，secondary: &lt;值&gt;）+ 硬底线（测试 100% 通过 / 格式正确）<br>- 同一个 target.* 重跑必须同分<br>- 每次评分控制在 10-45 秒，轮次快、缓存不凉<br>- 网页类目标，用 Neon 读渲染截图再决定下一刀<br>&lt;/评分约定&gt;<br><br>&lt;崩溃&gt;<br>grep 为空或超时：杀进程，tail -n 50 run.log。拼写、导入这类低级错 → 修好重跑一次。思路本身不行 → 记 0.000000 + crash，git reset --hard HEAD~1，继续。<br>&lt;/崩溃&gt;<br><br>&lt;结果日志&gt;<br>results.tsv 用 Tab 分隔（别用逗号，会弄坏备注），列：commit、分数、耗时、状态（保留/丢弃/crash）、说明。<br>results.tsv 不进 git，回滚也不丢历史。<br>&lt;/结果日志&gt;<br><br>&lt;Neon 引擎&gt;<br>- program.md 和 <a href="http://eval.py" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://eval.py</a> 开头保持不变，吃满 Neon 缓存折扣（缓存 $0.15/百万 token，正常输入 $3/百万 token）<br>- 中途别换思考档位（缓存会失效）；默认用 High，别开 xhigh，除非卡死在平台期<br>- 中途别压缩上下文。每 15-20 轮写一份 15 行 HANDOFF.md（最佳提交、死路、下一步），开新会话接着跑<br>&lt;/Neon 引擎&gt;<br><br>&lt;自主&gt;<br>绝不停下来问&quot;要不要继续&quot;。确认之后你就是自主的。卡住了？重读 target.* 和 results.tsv，组合差一点成功的尝试，删掉死路，或者大胆改一刀。只在这几种情况停：到 {{ROUNDS}} 上限、连续 8 次丢弃、<a href="http://eval.py" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://eval.py</a> 被解锁、被人打断。<br>&lt;/自主&gt;<br><br>&lt;交付&gt;<br>停下后，用 ../heldout/ 的隐藏题验收最终版本，然后输出：基线 vs 最终分数、git diff &lt;base&gt;..HEAD --stat、完整 results.tsv、前 3 个有效改进。<br>&lt;/交付&gt;<br><br>&lt;/提示词&gt;</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9c7b4211bc8e33158ec9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>BookOrbit 自托管电子书 Web 书城</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @bkdgiffug · 2026-12-06 15:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">电子书收藏党可以关注这个开源项目：BookOrbit，把硬盘里的电子书变成自己的私人在线书城。<br><br>它主打自托管 + Web 阅读，EPUB、PDF 等书籍可以集中管理，打开浏览器就能直接阅读。<br><br>📚 统一管理书籍、封面和元数据<br>🏷️ 支持分类整理<br>📖 记录阅读进度<br>💻 手机、平板、电脑都能访问<br>相比传统电子书管理器，它更像是给自己搭建一座随时能打开的私人图书馆。<br>尤其适合 NAS 里囤了大量电子书，又想随时随地阅读的人。<br>🔗 ：<a href="https://github.com/bookorbit/bookorbit" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/bookorbit/bookorbit</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/fc1e326ee74841ac0232.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Unsloth 推出本地可视化微调界面</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shengfan97 · 2026-12-06 16:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">在github今天热门榜翻到unsloth，都8.1万多star了。<br><br>刚把本地可视化ui做出来，不用折腾黑框命令行，直接拿本地电脑就能跑和微调qwen4、deepseek-v4.1这些大模型，gguf和mlx格式全支持。<br><br>平时自己跑点小实验，最烦动不动就按token扣美金，或者为了试个新模型先开一排云端按小时烧钱。<br><br>现在这种本地免付费墙的工具越做越傻瓜化，电脑配置稍微过得去就能把测试成本压到零，省下来的钱全算自己的利润。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e3e16176061895552e31.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen4 35B 实测 512K 压缩单次触发</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @cxjwin · 2026-12-06 17:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">第二测开跑，整体运行非常稳、非常快，512K 新压缩策略的实战效果已经彻底验证出来了！<br><br>1. 云端 A100 与 SGLang 实时状态（截至 16:58:32）<br>实例存活：🟢 活着，已连续稳跑 3 小时 06 分钟（450 次心跳正常，仅偶发 1/3 网络波动且次次秒恢复）。<br>显存与水位：当前上下文 289.7K tokens，KV Cache 占 44%（0.44），Mamba 状态池占 3%（0.03），零排队。<br>实时解码速度：Decode 全链路 cuda graph: True，单轮步长稳在 16.1 ms（62.2 轮/秒），实测 141 ~ 203.5 tok/s（刚在 16:58:15 飙到 203.47 tok/s，accept len=3.27 / 命中率 76%）。<br>前缀缓存：最近 10 步（T2S100 ~ T2S109）cacheReadTokens 全面恢复并满血命中，例如刚跑完的 T2S109 命中 289,280 / 289,406（99.96%）；刚才看到的几步 Prefill cuda graph: False 仅影响极短的新增 token（如 126 tokens），Decode 仍 100% 走 CUDA Graph，无明显影响。<br>2. 测试任务进度与 512K 压缩实测（threejs-carrier-sortie-Qwen4-35B-2）<br>推进进度：已运行 139.1 分钟（2 小时 19 分钟），完成 119 步（正在跑 第 2 轮 第 110 步），累计 118 次模型输出、141 次工具调用，总计产出 480,547 tokens。<br>自动压缩次数：跑了 2 小时 19 分钟，总共只触发了 1 次 压缩！触发于 16:34:43 → 16:35:54，耗时仅 71 秒（对比初版 256K 同等时长要压十来次，时间省太多了）。<br><br>客户端真实速度：最近 10 步（258K ~ 289K 上下文）端到端解码全部稳在 136.0 ~ 171.5 tok/s（剔除全会话累计 7 次网络重试废时间后，全局真实均值 130.5 tok/s；最近一次重试是 16:56:28 的 T2S107，已自动恢复）。<br><br>一切健康，继续～</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Grok Bot 多 Bot 团队实战案例合集</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitTrend0x · 2026-12-06 17:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Grok Bot 实战玩法又燃爆了 🔥<br><br>0xMorlex 把 Lauren Tan 的 20+ Bot 团队拆成 10 张卡、RichSilver 让 Bot 在聊天框里剪出整支 MV、BenjDicken 靠 Bot 一步步修好冰箱、sairajchicago 派 Bot 替自己去上两小时的网课、wayofzorro 用 10 个 Bot 撑起 X 账号变现……全网玩家把 Grok Bot 玩成了下一代「AI 公司组织架构 + 一人剪辑室 + 上门维修师傅 + 替身听课员 + 自媒体运营部」:<br><br>1️⃣ Lauren Tan 的 20+ Bot 团队，拆成 10 张卡（<a href="https://x.com/0xMorlex/status/2128926274366124048" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/0xMorlex/status/2128926274366124048</a>）<br><br>她只跟一个「幕僚长」Bot 说话，它把活派给对应的经理 Bot；工程主管 Bot 只拆任务不干活，工程 Bot 各领一个任务去云端开编程 Agent；还有专门造 Bot 的 Bot，问几个问题就建一个只干一件事、写明禁区的新 Bot；Bot 自己测试自己的代码，有些 PR 她还没看就已经合并；聊到一半让它把做法存成技能，给 Bot 单独开邮箱注册服务；现在是 1 个幕僚长、3 个经理、16 个打工 Bot；52 赞、43 收藏。<br>复制：先建一个幕僚长 Bot 当唯一入口，再按「经理拆活、打工 Bot 干活」往下加，每个 Bot 写清楚绝对不能做的事。<br>“老板只开一个对话框，整个公司自己转起来”！<br><br>2️⃣ 不开剪辑软件，Bot 在聊天里剪完整支 MV（<a href="https://x.com/RichSilver/status/2129000483578912815" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/RichSilver/status/2129000483578912815</a>）<br><br>RichSilver 的 Grok Bot 直接在对话里做出一整支音乐视频：59 个镜头每一刀都踩在节拍上，54 句歌词字幕全部对准人声，片头标题卡和片尾字幕也一并搞定；歌用 Suno 做，画面再用 Topaz 放大；66 赞。<br>复制：把歌和歌词丢给 Bot，让它先按节拍出分镜表、再逐句对字幕，最后才合成，每一步先看一眼再继续。<br>“一首歌进去，一支 MV 出来，剪辑师都看呆了”！<br><br>3️⃣ 冰箱坏了，Bot 一路带你修到好（<a href="https://x.com/BenjDicken/status/2129344426065772774" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/BenjDicken/status/2129344426065772774</a>）<br><br>BenjDicken 家冰箱不听温控、一直冻到接近零度：拍下铭牌让 Bot 认出年份和型号，教他跑内置传感器自检，把问题缩小到传感器、线路或主板；换了温控还不行，Bot 又教他用万用表逐根测线、他报数它判断，最后锁定主板并帮他下单，装好后再带着复检，温度终于正常；17 赞。<br>复制：遇到家电故障，先拍铭牌发给 Bot，让它一步一步出检测步骤，你只负责动手和报读数。<br>“以前翻遍视频和论坛，现在跟 Bot 说一声就行”！<br><br>4️⃣ 派 Bot 替你去上网课（<a href="https://x.com/sairajchicago/status/2129359962400838099" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/sairajchicago/status/2129359962400838099</a>）<br><br>sairajchicago 两个月前设了一个「帮我学报税」的 routine，之后 Bot 自己找课、帮他报名、从邮箱里翻出参会链接、按时进场；这次两小时的直播课，Bot 在自己的云电脑上录下来，用开源模型本地转写，只挑出适用于他的 6 个报税动作，因为他在德州还自动跳过州税部分，每条都附时间戳和一个要问会计师的问题，处理完就删掉录音。<br>复制：给 Bot 设一个「帮我学某个主题」的 routine，让它自己找免费课、报名、听完只交给你跟你有关的要点。<br>“课它去上，重点你五分钟读完”！<br><br>5️⃣ 10 个 Bot 撑起 X 账号，首月变现 762 美元（<a href="https://x.com/wayofzorro/status/2129355638434128075" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/wayofzorro/status/2129355638434128075</a>）<br><br>wayofzorro 在 Grok Bot 里搭了 10 个 Bot 运营自己的 X：幕僚长排内容、管 Notion 知识库、调度其他 9 个；趋势观察员半夜扫 AI 圈新消息，竞品观察员每天盯 14 个同行账号，内容分析员攒钩子库，夜间分析员复盘爆款和扑街，还有增长实验员、抢评论侦察兵、爆款续作员、算法观察员和找品牌合作的 Bot；他说靠这套首月变现 762 美元。<br>复制：先建幕僚长加「早上趋势简报 + 晚上数据复盘」两个 Bot，跑顺了再加盯竞品和找合作的。<br>“一个人运营账号，背后站着一整个运营部”！</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Zorro <span style="font-size:12px;color:#999999;font-weight:400;">@wayofzorro</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Grok Bot 帮我在 X 上变现的第一个月赚了 762 美元。方法如下。<br><br>我在 Grok Bot 里搭建了一个由 10 个机器人组成的团队，帮助我增长账号。听起来很多，但我每天只和其中一个对话。以下是每个机器人的职责 👇<br><br>1 - 幕僚长<br>这是我整天都在对话的机器人。他帮我规划发什么、什么时候发，管理我的 Notion wiki，并协调其他九个机器人。我可以给他一个想法然后继续做事，不用打开九个不同的聊天窗口。<br><br>2 - 趋势观察员<br>通宵扫描 AI 领域的新模型、更新和爆料。每天早上，我和我的幕僚长会收到一份简报，了解哪些话题正在升温、当天可能值得覆盖什么。<br><br>3 - 竞争对手观察员<br>每天追踪我所在领域的 14 个账号。当某个账号开始增长时，它帮我倒推分析，找出可能是哪些帖子或形式在推动增长。所有内容都进入 Notion，那基本上是我用于 X 的第二大脑。<br><br>4 - 内容分析师<br>我一直在测试钩子和写作风格。这个机器人在 Notion 里维护一个库，这样我可以回顾几周的数据，看看哪些内容能持续吸引人们阅读。<br><br>5 - 夜间分析师<br>一天结束时，它告诉我哪些帖子火了、哪些扑了，以及我们能从两者中学到什么。趋势观察员帮我决定早上发什么。夜间分析师告诉我那些帖子表现如何。<br><br>6 - 增长实验者<br>每当我有一个“如果我们试试这个会怎样？”的想法时，这个机器人帮我运行测试、追踪结果，并维护一份真正对我账号有效的打法手册。<br><br>7 - 回复侦察员<br>找到我所在领域更大账号的新帖子，这样我可以尽早给出好的回复。如果帖子火了，那一条回复就能持续为我的主页带来访客。<br><br>8 - 内容再利用者<br>发现我的爆款帖子，帮我在人们还在关注时想出后续内容。我已经测试过这个了。给一篇表现好的帖子做了续集，续集也获得了浏览量。<br><br>9 - 算法观察员<br>关注 X 算法更新，当有变化可能影响我的发布方式时通知我。<br><br>10 - 商单猎手<br>每周找到适合我所在领域和受众的品牌，这样我就有一份可以联系做赞助帖子的候选名单。<br><br>我花了几天才确定这套配置，而且我已经看到了改善。我会继续调整，但到目前为止最大的收获是，我可以把时间花在写作和与人交流上，而我的幕僚长负责让其他九个机器人保持有序。<br><br>如果你在 X 上使用 Grok Bot，你是怎么运行你的配置的？</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Grok Bot helped me make $762 in my first month monetized on X. Here’s how.<br><br>I built a 10-bot team inside Grok Bot to help grow my account. Sounds like a lot, but I only talk to one of them daily. Here’s what each one does 👇<br><br>1 - Chief of Staff<br>This is the bot I talk to throughout the day. He helps me plan what to post and when, manages my Notion wiki, and coordinates the other nine bots. I can give him an idea and keep moving without opening nine different chats.<br><br>2 - Trend Watcher<br>Scans the AI niche overnight for new models, updates, and leaks. Every morning, my chief and I get a brief on what’s picking up and what might be worth covering that day.<br><br>3 - Competitor Watcher<br>Tracks 14 accounts in my space daily. When one starts growing, it helps me work backward and figure out which posts or formats might be driving it. Everything goes into Notion, which is basically my second brain for X.<br><br>4 - Content Analyst<br>I’m always testing hooks and writing styles. This bot keeps a library of them in Notion so I can look back over a few weeks and see which ones consistently get people to read.<br><br>5 - Night Analyst<br>At the end of the day, it tells me which posts took off, which ones flopped, and what we can learn from both. The Trend Watcher helps me decide what to post in the morning. The Night Analyst tells me how those posts did.<br><br>6 - Growth Experimenter<br>Whenever I have a “what if we tried this?” idea, this bot helps me run the test, track the result, and keep a playbook of what actually works for my account.<br><br>7 - Reply Scout<br>Finds fresh posts from bigger accounts in my niche so I can get a good reply in early. If the post takes off, that one reply can keep bringing people to my profile.<br><br>8 - Repurposer<br>Spots my winning posts and helps me come up with a follow-up while people still care. I’ve already tested this one. Made a sequel to a post that did well, and the sequel picked up views too.<br><br>9 - Algo Watcher<br>Keeps an eye on X algorithm updates and pings me when something changes that could affect how I post.<br><br>10 - Deal Hunter<br>Every week, it finds brands that fit my niche and audience so I have a shortlist to reach out to for sponsored posts.<br><br>It took me a few days to land on this setup, and I’m already seeing improvements. I’ll keep tweaking it, but the biggest win so far is that I can spend my time writing and talking to people while my chief keeps the other nine bots organized.<br><br>If you’re using Grok Bot for X, how are you running yours?</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8b82a5fde7b4ae782483.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Espresso 在比特币主网实验 PQSB 抗量子锁定</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Sea_Bitcoin · 2026-12-06 16:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">从 2 号开始，mempool..space 已经能识别一种新的输出叫 PQSB<br><br>全称 Practical Quantum Safe Bitcoin (实用量子安全比特币)，是由 Espresso Systems 公开的一套方案，一个实验<br><br>PQSB 不是 Bitcoin 协议新增的抗量子地址，而是在现有脚本规则下的实验性锁：用哈希承诺把币锁住，花费时靠签名研磨，把证明绑到这一笔交易上。这样一来，在交易广播后、公钥已经暴露、等待确认的这段窗口里，也能提高安全性，让攻击者更难看见这笔交易后再把币抢走<br><br>需要分清的是，这只是主网上已经能跑的实验构造，不是协议层的抗量子升级或 BIP-361。要实现真正的抗量子，还是得等协议层引入后量子签名<br><br>Bitcoin 主网这几天已经有很多真实的锁定和花费，基本都是小额验证，可以在 mempool 上看到 Post-Quantum / PQSB 的标签。Espresso 开发了一个 PQSB 官方浏览器，过滤出有 PQSB 交易的 tx <a href="https://quantum.espressosys.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://quantum.espressosys.com/</a><br><br>PQSB 不是一个完美的方案，但说明 Bitcoin 社区已经在行动了</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c72a47ff671868702acf.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">mononaut <span style="font-size:12px;color:#999999;font-weight:400;">@mononautical</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我在内存池里发现了这个很酷的新量子安全比特币构造 👀<br><br>它比 PQB 轻得多，并且在 p2wsh 输出下符合标准中继政策。🧵 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">I spotted this cool new quantum-safe bitcoin construction in the mempool 👀<br><br>it's much lighter than PQB, and works under standard relay policy in a p2wsh output. 🧵 </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/dc955ae0329789a94e9e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>斯坦福 CME 295 终讲：Coding Agent 瓶颈转向人的判断</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-06 16:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">斯坦福 CME 295 终讲｜Afshine 与 Shervine Amidi：多模态与决策模型之后，Coding Agent 把瓶颈留给人的判断<br><br>斯坦福大学 @stanfordnlp CME 295「Transformers &amp; Large Language Models」课程第 9 讲「Trending topics」，也是最后一讲。包含了整个学期 8 讲的回顾，以及多模态、决策模型、正在发生的研究方向，和收尾的实践反思。<br><br>第 9 讲讲义：<br><a href="https://cme295.stanford.edu/slides/fall26-cme295-lecture9.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://cme295.stanford.edu/slides/fall26-cme295-lecture9.pdf</a><br><br># 学期怎么串起来<br><br>第 9 讲前半部分用「Rewinding the quarter」把第 1–8 讲串成一条线：Transformer 与注意力，LLM 形态与 MoE、位置编码，预训练到偏好对齐与推理，强化学习，系统与推理优化，AI Agents（工具调用、MCP、记忆、Coding Agent 与 Skills），评测，再到扩散式 LLM。终讲的任务不是再讲一遍细节，更像是在问：这些积木拼起来以后，边界往哪里扩，价值还剩在哪里。<br><br># 多模态：Transformer 接到图像与图文<br><br>此前主线多是文本进、文本出。第 9 讲先复习 Query / Key / Value，再说明图像同样可以当成序列：Vision Transformer（ViT，Dosovitskiy 等，2020）把图切成 patch，加上 [CLS]，走 Encoder，用分类头出标签。CLIP（Radford 等，2021）用对比学习对齐图文表征；视觉语言模型则大致两条路——复用 decoder-only，把视觉特征塞进「普通」LLM（如 Visual Instruction Tuning），或像 Flamingo 那样加 cross-attention。文本到图像一侧，PPT 点到扩散、score matching、flow matching，以及像素空间与潜空间架构，并指向同系列课程 CME 296。<br><br># 决策模型：生成之外还要会「选」<br><br>任务被分成生成与决策两类：写代码、翻译、摘要偏生成；工具选择、二分类、有序打分、模型路由、偏好判断偏决策。<br><br>LLM 做决策的常见做法有四条：1. 结构化输出；2. 口头置信度；3. Self-consistency；4. 从 logit 抽取类别分数。<br><br>PPT 随后介绍 2026 年 TypeSafe 团队的 System One / Jev 一类「决策模型」：更快、更便宜，并输出有意义的概率；能力包括二值（Noul）、无序多选（Choice）、有序打分（Score）。对照第 2 讲的 BERT，旧方案输出空间固定、要为场景微调、校准差；新路线用更灵活的答案表述、通用训练与温度缩放等补齐。OpenAI、Gemini 等也在跟进，名字会不会固定下来仍有争议，讲者倾向「大概会留下」。<br><br># 研究前沿与 Coding Agent 的下一问<br><br>研究方向里，Looped Transformers 被点名为当下热点：循环主要帮推理而非知识，倾向循环中间层做抽象处理，并出现按 token 动态循环次数的工作。此外还有神经元可解释性、让模型直接读写权重，以及用 Recursive Language Models 等缓解长上下文「大海捞针」。<br><br>后半从第 6 讲的 Coding Agent 往前推：生成已经很丰裕，审查仍要人来；让评审也自动化只是缓解。热观点是「代码本身从来不是真正瓶颈」，评审重心应从「看每一行」转向「核心想法与意图」。<br><br>思想实验对比 Agent 前后：理解成本被外包、提问变成「让我问问我的 Agent」，合并结果却可能变成「我们刚上线的到底是什么」。结论是：能力的价值反而上升。痛点也写得很直白，单测失灵、代码膨胀、测试总过却没信号、CI 变贵；单测应反过来引导实现与最小复现，改动要小、好懂、好回滚。Memory、自更新文档与 Skills 既省事也会漂移、携带模型偏见，上下文工程要反复回到真实需求，心态偏极简。训练边界则从改模型，扩到改 harness，再到 harness-aware training，乃至模型与 harness 共优化。收尾强调用专家意见做 hillclimbing，去校准预期、啃更难的问题，并盯住效率与投入是否匹配。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ceb0173f502ee897a786.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">meng shao <span style="font-size:12px;color:#999999;font-weight:400;">@shao__meng</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">斯坦福 @stanfordnlp 新课 CME 295，双胞胎兄弟 @afshinea @shervinea 主讲，9 讲走完 LLM 全部版图：从 Transformer 架构、注意力变体、RoPE，到 LoRA 微调、RLHF/GRPO 训练，再到 Flash Attention 推理优化、MCP 与 AI Agent、扩散语言模型。<br><br>课程和知名速查表全部公开。 <a href="https://x.com/i/article/2100019396664336384" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2100019396664336384</a></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DeepSeek Harness 用进程组与信号升级杀沙箱子进程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @antiAIvo · 2026-12-06 16:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">接上一条，怎么防止进程在沙箱里变成“孤儿进程”往外跑？<br><br>去翻了 DeepSeek Harness 底层源码的实现方案，其实就 3 步：<br><br>1. 独立进程组（detached: true）：拉起子进程时让它自己当组长<br>之后它里面再派生出多少孙子进程，全都会绑进同一个组里<br><br>2. 按组强杀（kill(-pid)）：超时时不再只杀最外层的壳<br>而是按负数进程组号整组一锅端，一个不留<br><br>3. 信号升级（先 SIGTERM，再 SIGKILL）：<br>也就是命令行里常用的 kill -15 和 kill -9<br>超时后先发 SIGTERM（敲门劝退），只留几百毫秒的固定收尾时间<br>让正常程序存盘关句柄<br>到点还不退，说明已经卡死或装死，立刻升级成 SIGKIL<br>（直接拔电源，内核强制清场）<br><br>做到这一步，进程本身算是彻底关住了<br><br>但紧接着又想到一个问题：<br>就算关在组里，它只要打印一下系统环境变量 env<br>宿主机的 API Key 还是能直接看光<br>下一篇继续看怎么把密钥挡在外面</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">纳米AI <span style="font-size:12px;color:#999999;font-weight:400;">@antiAIvo</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">Agent Sandbox 学习01 ：沙箱与进程<br><br>思考了一下，沙箱首先第一件事<br>就是防止你跑起来的程序越界去干外面的事情<br>所以第一步，我决定先从“进程”这个角度入手<br><br>比如在 Node.js 里，有一个叫 spawn() 的函数<br>用它可以拉起一个子进程去执行外部命令<br>很多时候为了让 AI 别死循环卡死<br>我们会给这个命令加个超时时间，觉得到点把进程杀掉就安全了<br><br>其实不是<br>只要 AI 执行一句 sh -c &quot;sleep 100 &amp;&quot;<br>（意思是开一个 shell，用 &amp; 把一个 100 秒的任务丢到后台运行）<br>等超时时间一到，常规写法只杀掉了最外层的 sh 壳<br>里面派生出来的 sleep 100 根本没死，直接脱离控制留在宿主机后台继续跑<br><br>这个场景这就是操作系统面试常问的“孤儿进程”<br>父进程死了，子进程还活着，被系统接管后彻底脱离你的控制</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>抖音 CLI 开放 47 项功能次日撤回 38 项</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-06 16:07</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">抖音官方 CLI：开放 47 项功能后，第二天又撤回了其中 38 项功能 <a href="https://www.appinn.com/douyin-cli-47-to-9/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.appinn.com/douyin-cli-47-to-9/</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3ca25df673d11044089a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Diagram Benchmark 单提示词横评 16 款绘图工具</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @bibryam · 2026-12-06 16:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">图表基准测试<br><a href="https://github.com/bibryam/diagram-benchmark" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/bibryam/diagram-benchmark</a><br><br>我用一个提示词测试了 16 个图表工具。保留第一次尝试的结果，包括错误。灵感来自 @simonw 的 pelican-bicycle 项目。在仓库中查看结果</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Diagram Benchmark <br><a href="https://github.com/bibryam/diagram-benchmark" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/bibryam/diagram-benchmark</a><br><br>I tested 16 diagraming tools with a single prompt. First attempt kept, mistakes included. Inspired by @simonw   pelican-bicycle project. See results on the repo</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e02558ecbd52e6d35097.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>playwright-blocker 拦截广告与域名资源</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2026-12-06 16:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">playwright-blocker — 一个适用于任何基于 Playwright 的库的插件库，允许通过注入器屏蔽广告、域名和资源类型。<a href="https://ktp.sh/8K4T57Jpwd" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/8K4T57Jpwd</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">playwright-blocker — A plugin library for any Playwright-based library that allows blocking ads, domains, and resource types through injectors. <a href="https://ktp.sh/8K4T57Jpwd" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/8K4T57Jpwd</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e5f8f28e5e389ba4a77b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>CVE 到 ATT&amp;CK 漏洞链路映射模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @matheuskartel · 2026-12-05 19:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">CVE → CWE → CAPEC → ATT&amp;amp;CK。<br><br>模型在回答时会读取整条路径。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">CVE → CWE → CAPEC → ATT&amp;amp;CK.<br><br>the model reads the whole path while it answers.</p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
