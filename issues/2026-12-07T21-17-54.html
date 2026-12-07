@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月8日 05:17">
+<title>AI技术雷达 · 12月8日 05:17 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Open Artifacts 打造本地优先 Agent 作品</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Uber 用 CLI 投影降低 Agent Token 消耗</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;FrontierExperiment 评测 Agent 实验设计能力</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;MiniMax 开源 MFlashKV SSD 缓存引擎</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Open Artifacts 打造本地优先 Agent 作品</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-07 23:34</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">MCP 解决了工具调用的统一标准<br>Skill 解决了 LLM 专业领域技能不足的问题<br>Artifacts 要解决的是所见即所得编辑以及 Agent 和人一起协作的问题。<br><br>1. 所见即所得<br><br>Skill 很好，但是它的结果除非你起个浏览器页面，否则看不到。<br><br>比如你让 Agent 做一个视频，你希望马上就能看到做成了什么样子，而不是等半小时以上才看到最终成品视频，这时候想调整已经烧了很多 Token 了。<br><br>2. Agent 和 人一起更好的协作<br><br>比如说你让 Agent 帮你写一篇文章，你需要修改，最佳交互不是你截图或者写一堆提示词，而是像 word 里面的批注，写几句评论让 Agent 去修改，Agent 可以给你建议，并且 Agent 修改的记录在 History 里面可以查可以看。<br><br>比如说团队设计师做好了设计稿，除了可以让 Agent 修改，还应该可以让团队其他同事在设计稿上评论批注给出反馈，最后设计师让 Agent 直接去基于批注去统一调整修改。<br><br>3. Agent 友好的作品<br><br>所有传统软件都是为人设计的，就算你加上 MCP，Agent 用起来并不一定顺手。<br><br>让 Agent 直接操作 PowerPoint，做出来的多半不好看，因为这不是它熟悉的格式，而 HTML 就不一样，它有足够的训练，能做的很漂亮，并且生成的结果交给其他 Agent 也很容易读取和修改。<br><br>Figma 很专业，通过 MCP 也能操作，但是当 AI 把有效的注意力都花在怎么操作时，就难用它做出好看的页面。<br><br>剪映很专业，通过 MCP 也能操作，但是不如 Agent 自己写脚本编辑视频高效。<br><br>4. 本地优先<br><br>Claude Artifacts 做的最好，但是你所有的数据都在它的云端，你无法本地做版本管理，你的账号一被封就都没有了。<br><br>所以 Artifacts 作品应该是你本地的资产，让你随时随地可以访问和管理。<br><br>这就是 Open Artifacts 在做的事情。<br><br>你可能不需要再多一个 Agent Harness 了，但每个 Harness 都需要 Artifacts。<br><br><a href="https://github.com/openartifactsai/open-artifacts" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/openartifactsai/open-artifacts</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/fabc5406428312a1dbd1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">赖叔 | LaiShu.ai <span style="font-size:12px;color:#999999;font-weight:400;">@hiheimu</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">卧槽，感觉宝玉这个开源项目是 aiagent 下一阶段必争之地啊<br><br>初看介绍还以为是 orca 内置浏览器的编辑功能<br>让 ai 掰扯了一番，发现大有不同<br>最主要是所见即所得！<br><br>想想每次看 ai 给的 prd、流程是否痛苦<br>但又不得不看，如果做成适合人阅读的可视化界面<br>是不是就轻松多了<br><br>然后再在上面拖拽、增删改<br>避免多次交互的同时还能保持效果<br><br>想想就牛，，接下去得看看如何结合自己的场景用好它～</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/371f683a266bba3730fb.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/bb39d015e2c7d0ea883c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 时代应弃用设计模式</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-08 02:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">在 AI 时代，大部分设计模式不仅不重要，甚至可能是有害的。<br><br>设计模式这个词曾一度很火，本身是好东西，但在 AI 出现之前，它的价值就有限。把大系统拆成职责独立的模块，能帮 AI 减负。在模块内部套太多设计模式、搞层层跳转，就会给 AI 添乱。<br><br>设计模式是前人总结的一套代码组织套路，遇到某类常见问题，就按某种固定结构来写，比如单例、工厂、观察者、策略。最有名的是 1994 年《设计模式》一书收录的 23 个，很多程序员把它当成必修课。<br><br>很多人以为学好设计模式就等于学好了编程和软件工程，这是两回事。<br><br>1. 先有场景，才有模式<br><br>《设计模式》一书里有 23 个模式，是四位作者从已有系统里归纳出来的。<br><br>注意顺序很重要，是先有问题，再有解决方案，最后才有名字。<br><br>但现实中很多人顺序是反的，拿着模式找地方套，三行能写完的逻辑，加上工厂、策略、观察者，变成十几个类。<br><br>这和过早优化是同一类问题，可以叫过早抽象：需求还没稳定，就为想象中的变化付了成本。<br><br>但也不用笑话谁，学习设计模式然后滥用模式这是大部分古法编程程序员的必经之路，我自己经历过，很多人都经历过。<br><br>《重构与模式》的作者 Joshua Kerievsky 也写过，他自己也有过一段滥用模式的时期。他后来的做法是在重构时按需引入模式，不在一开始就设计进去。<br><br>2. 很多模式是在弥补语言的不足<br><br>Peter Norvig 在 1996 年做过分析：23 个模式里有 16 个，在 Lisp、Dylan 这类动态语言里要么不需要，要么简单得多。<br><br>今天更明显。策略模式就是传一个函数，迭代器模式是语言自带的，观察者模式被各种框架内置了。<br><br>3. 设计模式的优势在 AI 时代已经没什么了<br><br>设计模式过去有两个实际用处。一是沟通，说一句“这里用适配器”，同事就懂。二是预留灵活性，以后改代码很贵，所以先把扩展点留好。<br><br>现在所有模式 AI 都学过，你把场景讲清楚，它会选合适的写法，不需要你背。改代码的成本也大幅下降，等变化真的来了再重构也来得及，提前留的扩展点大多用不上。<br><br>4. 提早套模式会拖慢 AI 的反馈效率。<br><br>智能体改代码要先读代码。一个功能被拆进接口、工厂、适配器、装饰器，逻辑散在十几个文件里，它得一层层跳转才能拼出完整流程，改的时候也更容易漏掉某一处。<br><br>抽象层越多，一个小改动要碰的文件就越多。简单直接、一眼能看完的代码，人好读，AI 也好改。<br><br>5. 真正重要的是软件工程和系统架构<br><br>设计模式管的是局部代码怎么组织，系统架构和软件工程管的是全局：数据结构怎么定，模块边界划在哪，改完代码怎么靠自动化测试去验证。这正是 AI 能低成本重构代码的前提。<br><br>只要模块边界干净、有测试闭环兜底，就算单个模块内部写得粗糙一点，问题也限制在局部，随时让智能体推倒重写的成本都很低。<br><br>反过来，如果系统边界一团乱麻，又没有测试和反馈循环，局部套再多设计模式也救不回来。<br><br>在 AI 时代，人的精力该放在定边界、理数据和搭验证闭环上。模块内部先用简单直接的代码跑起来，等业务演进到真有瓶颈的时候，再让 AI 按需重构就够了。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">宝玉 <span style="font-size:12px;color:#999999;font-weight:400;">@dotey</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">作为《软件工程之美》作者，我是懂软件工程的。<br><br>1. 是不要“过早” 优化，不是不要优化<br><br>2. 过早优化不是说没价值，而是你花了大量精力收益是有限的<br><br>3. 要先 Make it work 跑起来是因为你要尽早建立 Loop 循环，让 Agent 和你自己能得到反馈。<br><br>4. Make it fast 放在最后，是因为要等模糊的需求变得清晰，让功能稳定，要识别出瓶颈再优化<br><br>5. 真正有效的性能性能优化是：先度量 -&gt; 找瓶颈 -&gt; 再优化 -&gt; 后复测，也是一个 Loop<br><br>6. 有了 AI 让屎山重构的成本大幅下降，前提是你懂软件工程和系统架构，设计模式不重要：）<br><br><a href="https://x.com/Jason_yes1/status/2129935053497270427?a=6pduSl25nzYHg7mw8BQ&amp;s=20" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/Jason_yes1/status/2129935053497270427?a=6pduSl25nzYHg7mw8BQ&amp;s=20</a></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Uber 用 CLI 投影降低 Agent Token 消耗</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @0xexcurrent · 2026-12-08 03:39</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">这简直疯了。<br><br>Uber 刚刚揭开了支撑其 70% 以上拉取请求的智能体基础设施的面纱——让每位工程师的代码产出翻倍，并自动化了 900 万行迁移。<br><br>他们并不是靠把原始 API 密钥和更大的提示词交给智能体走到这一步的。他们重建了整个运行框架：<br><br>直接吞上下文的 MCP 目录 → CLI 投影 + 动态脚本（token 消耗降低 40%+）<br>信任智能体首轮生成的 diff → 内循环模拟器检查 + 附加到每个 PR 的证明表<br>无限制的后台循环 → 低于 100ms 的 PII/安全门禁、支出上限，以及将事故复盘转化为永久技能<br><br>在这段 18 分钟的演讲中，Uber 的工程师逐层拆解了每一层：<br><br>1:46 Model Gateway：20+ 个 PII 脱敏器和 5 个安全防护，在 100ms 内完成<br>4:49 将 1,000+ 个 MCP 工具移到 CLI 之后，如何让全集群 token 用量降低 40%+<br>5:41 预置的 DevPods 在数秒内启动隔离沙箱<br>8:37 他们拥有 4000 万条目的 Context Graph，将代码、Jira 和事故关联起来<br>14:14 在自主 diff 触及 CI 之前进行内循环验证<br><br>Uber 证明了，你没法靠感觉来扩展智能体——你得靠边界、检查和门禁来扩展它们。<br><br>收藏这段 18 分钟的演讲，今晚就去看。<br><br>然后阅读完整的 7-Stage Agent Ladder 和配置，自己动手落地，链接如下 ↓</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">This is f*cking insane.<br><br>Uber just pulled back the curtain on the agent infrastructure behind 70%+ of their pull requests — doubling code output per engineer and automating 9 million lines of migrations.<br><br>They didn't get there by handing agents raw API keys and bigger prompts. They rebuilt the entire harness:<br><br>Direct MCP catalogs eating context → CLI projection + dynamic scripts (40%+ lower token spend)<br>Trusting first-pass agent diffs → inner-loop simulator checks + proof tables attached to every PR<br>Unbounded background loops → sub-100ms PII/safety gates, spend caps, and incident reviews turned into permanent skills<br><br>In this 18-minute talk, Uber’s engineers break down every layer:<br><br>1:46 Model Gateway: 20+ PII redactors and 5 safety guards in under 100ms<br>4:49 how moving 1,000+ MCP tools behind CLI cut fleetwide token usage by 40%+<br>5:41 pre-provisioned DevPods spinning up isolated sandboxes in seconds<br>8:37 their 40-million-entry Context Graph linking code, Jira, and incidents<br>14:14 inner-loop validation before autonomous diffs ever touch CI<br><br>Uber proved you don't scale agents with vibes — you scale them with walls, checks, and gates.<br><br>Bookmark this 18-minute session and watch it tonight.<br><br>Then read the full 7-Stage Agent Ladder and configs to ship it yourself below ↓</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/330e9d01d38109598813.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">rcy <span style="font-size:12px;color:#999999;font-weight:400;">@rcyxbt</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">如果你的编码智能体不断重复失败的修复，或者编辑错误的文件，换一个新提示词救不了它。<br><br>这里是 7 个阶段的拆解，说明每一层修复什么、破坏什么，以及如何接起来：<a href="https://x.com/i/article/2128564939669344256" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2128564939669344256</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">If your coding agent keeps repeating failed fixes or editing the wrong files, a new prompt will not save it.<br><br>Here is the 7-stage breakdown of what each layer fixes, breaks, and how to wire it: <a href="https://x.com/i/article/2128564939669344256" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2128564939669344256</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>FrontierExperiment 评测 Agent 实验设计能力</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @chenru_duan · 2026-12-07 20:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AI 可以在数学上表现出色、编写科学工作流，或许还能分析实验结果。但实验设计呢——一切科学发现的源头？<br><br>我们推出 FrontierExperiment，一个包含 100 份全周期私密实验记录的基准，来自十个专为此项目设立的实验室，其中包含失败的运行。给定人类科学家的意图或假设，模型和智能体需要设计实验、编写实验方案，并且仅使用科学家在每一步当时所知的信息来解释原始数据。<br><br>最佳智能体 Fable-5.2 搭配 claude code harness，平均通过率也只有 28%。Kimi K3.1-pro 在开源模型中领先，Hy4 flash 则拥有最佳成本效率。即便是 Fable-5.2，在 100 份记录中也只有四份通过了实验的全部三个阶段。为什么？🧵</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">AI can excel at math, write scientific workflows, and probably analyze experiment results. But what about experiment design, the origin of all scientific discovery?<br><br>We’re introducing FrontierExperiment, a benchmark that contains 100 full-cycle private experimental records from ten labs dedicated for this project, with failed runs included. Given an intent or hypotheses from human scientists, models and agents are asked to design an experiment, write a protocol, and interpret raw data with only what scientists knew at each step.<br><br>The best agent, Fable-5.2 with claude code harness, only has an averaged pass rate of 28%. Kimi K3.1-pro leads open models and Hy4 flash gets the best cost efficiency. Even Fable-5.2 only passes all three stages of an experiment for four out of 100 records. Why? 🧵</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4ba3c7196f18300625b6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax 开源 MFlashKV SSD 缓存引擎</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @MinLiBuilds · 2026-12-07 09:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">😮 MiniMax 的至暗时刻过去了，掌门人 闫俊杰昨天被问这几个月怎么抗压，想了想说：反正就把富途给卸了。<br><br>还有几个技术判断很有趣：<br><br>十一假期就把 M4 训完了，当时就知道会很好，而且还有很大提升空间。<br><br>被问到 LLM 会不会吃掉 Diffusion，他说半年后的 DiT 可能就不是现在这样了。DiT 不是渲染器，而是一个实现器。<br><br>————————<br><br>今天凌晨，MiniMax 又开源了 MFlashKV。<br><br>非常符合我的品味，想办法把GPU打满，让SSD和DRAM做辅助。跟我一直折腾的 Strata 非常像：把大量数据放在廉价的 SSD 上，提前读取，利用模型计算掩盖 I/O 延迟。<br><br>MiniMax 给出的每 GB 预估成本：<br>· HBM：220 美元<br>· DRAM：10–34 美元<br>· SSD：1.25 美元<br><br>在 768 个会话的 M4 回放测试中，SSD 方案与全 HBM 方案的每 Token 中位延迟都是 14.2ms。<br>当会话增加到 1152 个，KV Cache 超出显存容量后：<br><br>· 全 HBM：2,100 tok/s<br>· MFlashKV：47,600 tok/s<br><br>吞吐相差 22.7 倍。<br><br>🚀 看一下背后的原理：<br><br>Strata 把 28.8GB 的 n-gram 记忆表放在 SSD 上，根据最近几个 Token 提前确定要读取的数据。<br><br>MiniMax 则把历史 KV Cache 放在 SSD 上，在模型训练阶段就引入了跨层设计，提前两层确定 Attention 所需的 KV 块，利用中间层的计算时间掩盖读取延迟。<br><br>一个面向消费级单机，一个面向数据中心，却走向了相似的技术路线。<br><br>🔥 改进模型架构和推理，通过SSD改进，尽可能让 GPU 不用等 SSD。<br><br>感觉我的 4090 又能多战几年了。<br></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/114ce941f260b56ba995.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">RyanLee <span style="font-size:12px;color:#999999;font-weight:400;">@RyanLeeMiniMax</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">今天我们开源 MFlashKV，一个用于 SSD 上 KV 缓存的高性能 NVMe I/O 引擎。<br><br>每 GB 估算成本<br>• HBM $220<br>• DRAM $10–34<br>• SSD $1.25<br><br>在 768 会话的 MiniMax-M4 回放中，SSD 支撑的 KV 与全 HBM 持平，每个输出 token 的中位数为 14.2 ms。<br><br><a href="https://github.com/MiniMax-AI/MFlashKV" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MiniMax-AI/MFlashKV</a><br><br>论文 ↓ 技术博客 day (4/6)</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Today we’re open-sourcing MFlashKV, a high-performance NVMe I/O engine for KV caching on SSDs.<br><br>Estimated cost per GB<br>• HBM $220<br>• DRAM $10–34<br>• SSD $1.25<br><br>In a 768-session MiniMax-M4 replay, SSD-backed KV matched all-HBM at 14.2 ms median per output token.<br><br><a href="https://github.com/MiniMax-AI/MFlashKV" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MiniMax-AI/MFlashKV</a><br><br>paper ↓ tech blog day (4/6)</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/087e1cba06d2f0b62f3a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
