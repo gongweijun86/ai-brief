@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月7日 11:29">
+<title>AI技术雷达 · 12月7日 11:29 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Qwen4-35B-A3B 端侧编码提速 3.27 倍</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;AI Systems Engineering 提出四类约束框架</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;DeepSeek Harness 运行时架构系列完结</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen4-35B-A3B 端侧编码提速 3.27 倍</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jolestar · 2026-12-07 08:54</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">端侧跑 Coding Agent 真正进入实用阶段，Qwen4-35B-A3B 算是一个标志性的分水岭。<br><br>这次 Holon 测了 36GB 的 Qwen4-35B-A3B（UD-Q4_K_XL 量化），在 M5 Pro 上单任务平均 115 秒跑完。相比同设备、同 llama.cpp 引擎与同 65k 上下文下的上一代稠密模型 Qwen3.8-27B，8 个真实任务总耗时从约 50 分钟（3014.9s）直接压到 15.4 分钟（922.9s），端到端整整提速了 3.27 倍。<br><br>过去本地跑多轮 Agent 总在两难里打转：小参数模型理解力不够，30B 级稠密模型虽然能收敛，但解码只有 10~12 tok/s，跑一个多轮任务动辄 7-10 分钟；而上一代 30B MoE（如 qwen3-coder:30b）虽然吐字快，多轮却极易反复试探兜圈子（动辄走 20-30 轮），近半数任务拖到超时。Qwen4 这种 35B 总参数、仅激活 3B 的 MoE，既保留了 Dense 的收敛纪律（平均约 5 轮收工），又把端侧解码速度拉到了 50~90 tok/s。<br><br>两类主流个人设备的实战表现也非常鲜明：<br><br>- 64GB M5 Pro（大统一内存路线）：<br><br>解码 53.7 tok/s，单任务 115 秒，通过率 22/24（91.7%）。最大的优势是从容：跑 65k 上下文常驻内存仅 11~14GB；即便一路压到 127k tokens（占 131k 窗口的 97%），内存也才吃 26.5GB，毫无爆显存焦虑。大内存 Mac 依然是长上下文和大模型最舒服的轻薄生产力。<br><br>- RTX 3090 24GB（高算力混合卸载路线）：<br><br>36GB 量化模型塞不进 24G 显存，通过 `--n-cpu-moe 3` 卸载 3 个专家到 CPU 跑混合推理，解码直接飙到 89.5 tok/s，单任务 73 秒搞定，任务通过率 24/24（100%）。但代价是全栈压榨到极限，显存吃到 23.3/24 GiB（97%），核心温度贴在 88°C 满载飞行。<br><br>完整复盘与 Metal/CUDA 启动配置参考官方 Thread：</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Holon <span style="font-size:12px;color:#999999;font-weight:400;">@holonrun</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">1/6 在64GB M5 Pro上运行本地编码智能体：Qwen4-35B-A3B + llama.cpp 在8个真实仓库任务的3次冷启动中通过了22/24（91.7%）（平均15.4分钟，每任务115.4秒）。在同一引擎和65k上下文下，比Qwen3.8-27B快3.27倍。<br><br>线程 🧵 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">1/6 Local coding agents on 64GB M5 Pro: Qwen4-35B-A3B + llama.cpp passed 22/24 (91.7%) across 3 cold starts of 8 real-repo tasks (15.4 min mean, 115.4s/task). That's 3.27x faster than Qwen3.8-27B on the same engine &amp;amp; 65k ctx.<br><br>Thread 🧵 </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d22c6589d4596352a85d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI Systems Engineering 提出四类约束框架</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-07 08:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">swyx 在 AI Engineer Sydney 提出 AI Systems Engineering：用四类约束和系统杠杆，替代口号式归因<br><br>Shawn Wang 把 AI Engineer Sydney 的主题演讲写成了文章「The Case for AI Systems Engineering」，Vibe Coding 时代充斥着各种口号：「软件已经被解决了」「品味才是瓶颈」「野心才是瓶颈」「试试我的 Skill，它能改变一切」「这是我们迄今最强的新模型」。这些说法听起来很唬人，但更多是个人玩具。AI Engineering 需要一套系统方法，就像 ML Engineering 多年来慢慢建立起的那种可信度。<br><br><a href="https://latent.space/p/aisys/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://latent.space/p/aisys/</a><br><br># 增产已经出现，宏观影响却对不上<br><br>距离他写下「The Rise of the AI Engineer」已经三年半。他用「一百万名 AI Engineer 之后」形容圈子扩张。夸张叙事对应着真实进步，可 Satya 在 Latent Space 播客里的追问仍然成立：既然生产力高出这么多，影响为什么还没显现？他认为影响已经出现：模型实验室把人均收入提高到原来的三倍，Agent 实验室扩张很快，Jeff Dean 新成立的 Discovery Loop 这类小团队，灵活到能在一天内换掉 git，可对公司 CFO 来说，激增的 AI 开支仍难交出回报。他引用高盛与美联储的估计，称 2026 年 AI 对 GDP 的拉动大约只有 0.1%。把责任推给品味、理解力或野心，有现场感，但停在轶事上。<br><br># 先把卡住的地方分成四类<br><br>经典软件工程常在 CPU bound 与 I/O bound 之间摆动。他套用 Amdahl 定律，问的是：今天觉得没法用 AI 做成某件事，原因到底是什么。他给出四类约束。<br><br>1. Intelligence-bound（智力约束）：无论预算多大，模型仍推不出来。随着模型能力上升，这一条越来越少成为真正的卡点；对必须使用开源模型的团队，开源模型够不够聪明仍是单独一层。<br><br>2. Efficiency-bound（效率约束）：在现实预算里太贵，代价可以是时间或金钱。他曾考虑单列「可靠性约束」，最后把它归进效率：多堆几个 Agent 往往能提高可靠性，只是成本上去了，再用评测和后训练把效率拉回来。<br><br>3. Context-bound（上下文约束）：再多预算也没把该给的信息给到 Agent。组织层面是 RAG、知识图谱和上下文层，个人层面是记忆与持续学习。<br><br>4. Throughput-bound（吞吐约束）：算力和基础设施不够，无法在时限内做完所有任务。自建模型时常变成 GPU 不够，调用闭源模型则变成速率限制。<br><br>对应就是能力对容量、Agent 对外部环境这张 2×2：智力看 Agent 能不能想明白，上下文看信息有没有给够，效率看单次跑不跑得起，吞吐看所有任务能不能按时做完。Agent 没做成，应能把问题落到其中一类，再用工具箱去解。<br><br># 找到约束之后，按五步处理，也别把队列灌满<br><br>他起初想把这套框架叫做「AI 的约束理论」，后来核对了 Goldratt 1984 年在「The Goal」里的正本，并把重点放在找约束、打破约束的流程上：<br><br>1. 识别系统的约束。<br>2. 决定如何充分利用它。<br>3. 让其余一切服从这个决定。<br>4. 提升该约束的能力。<br>5. 约束被打破后，防止惯性，再从第一步开始。<br><br>现实里多数约束来自政策：组织架构、批次规则、仪式和角色交接，很少是光速那样的物理上限。更隐蔽的是过度利用。按 Little 定律，若吞吐被瓶颈锁死，AI 却把进行中的工作（PR、原型、分支）灌满，周期时间不会变短，只会爆炸；Kingman 公式则说明，利用率靠近 100% 时，周期时间会非线性上升，再乘上方差，而这正是 LLM、尤其是更长程任务会带来的东西。Ackoff 区分的是在现有系统里「解决问题」，和靠重新设计让约束消失。文中还提到，Elon 的五步算法顺序不同，但大致对应这套流程；poteto 则提醒，管理 Agent 很值得重读安迪·格鲁夫的「High Output Management」。<br><br># 把力气花在更高的杠杆上<br><br>Donella Meadows 把干预点排成效力递增的 12 级，并分成参数、反馈、设计和意图四层。花时间微调推理强度、Skills 或 harness，往往只是在较低杠杆上打转。他更看重两档。第 6 到第 8 项是信息流和反馈环：荷兰两栋一模一样的住宅，只因为电表装在门厅而不是地下室，用电就少了 30%；把性能、构建和 token 效率日志直接交给 Agent 或工程师，他们常常就能自我改进。第 1 到第 4 项是系统自我组织的能力：能改写自身代码、自我调用、朝目标做 Autoresearch，必要时还能改目标的 harness，比静态工作流有力得多。<br><br>他希望由此形成与 ML Systems Engineering 相对的一层，把系统思考用到 AI Engineering 本身，让讨论离开「只剩 Vibe」。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7208d7114a576d7554af.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">swyx @NeurIPS &amp; AIEi Sydney 🇦🇺🦘 <span style="font-size:12px;color:#999999;font-weight:400;">@swyx</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🆕 AI系统工程的理由<br><br><a href="https://latent.space/p/aisys/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://latent.space/p/aisys/</a><br><br>“软件已被解决”<br>“品味是瓶颈”<br>“雄心是瓶颈”<br>“试试我的技能，它改变一切”<br>“隆重推出NewModel，我们迄今为止最强大的模型”<br><br>很酷……但根本不严肃！<br><br>AI工程需要一种系统方法，就像ML工程随着时间积累了大量真正的信誉一样。<br><br>新演讲正在@aiDotEngineer Sydney直播！<a href="https://www.youtube.com/watch?v=foA3Iio0Uzs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.youtube.com/watch?v=foA3Iio0Uzs</a><br><br>感谢邀请！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🆕 The Case for AI Systems Engineering<br><br><a href="https://latent.space/p/aisys/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://latent.space/p/aisys/</a><br><br>&quot;Software is solved&quot;<br>&quot;Taste is the bottleneck&quot;<br>&quot;Ambition is the bottleneck&quot;<br>&quot;Try my skill, it changes everything&quot;<br>&quot;Introducing NewModel, our most powerful model yet&quot;<br><br>Cool... but fundamentally unserious!<br><br>AI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. <br><br>new talk livestreaming now at @aiDotEngineer Sydney! <a href="https://www.youtube.com/watch?v=foA3Iio0Uzs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.youtube.com/watch?v=foA3Iio0Uzs</a><br><br>thanks for having me!</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/cb67effd542ca2f95f86.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>cn-math-taxonomy 覆盖沪教版初中生物</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hassanyehiaa · 2026-12-06 20:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">正式突破一万颗star！！一个半月的时间，共4234个知识点、17104道题，11个学科！<br><br>今日完成更新：沪教版初中生物，66个知识点，264道题，至此初中上海版全部完成！<br><br>另外今天收到反馈有些题目没配图，今天也一并修复，题库配图今天刚补上。<br><br>具体如下：55道题面提到图但没图的题动完工，43道已经画好，全站带图题目从869道涨到912道。剩下12道判定不用配，有的画出来等于直接把答案给出来，有的题面本身就没给具体画面。<br><br>图形类型挺杂：折线、条形、直方、扇形、箱线这些统计图，几何图形，碳循环模式图，还有语文看图说话的场景插画。<br><br>仓库地址：<a href="https://github.com/xiaoyang111222/cn-math-taxonomy" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/xiaoyang111222/cn-math-taxonomy</a><br><br>直达网站：<a href="http://math.pansgo.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://math.pansgo.com</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6911ea140400f88c2944.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/995848b9f2359f3f80af.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">风清扬 <span style="font-size:12px;color:#999999;font-weight:400;">@hassanyehiaa</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">马上1万星了！！！9900多了，一个月的时间，知识图谱即将突破万星<br><br>今天把沪教版初中地理也映射了，50个知识点，200道题目！，至此沪教版知识图谱已经完成大半！<br><br>另外前几天一个非常重要的消息很多机构已经开始布局了：教育部 11 月 30 日印发《中小学生人工智能素养框架（2026年版）》。<br><br>四维度（价值观、知识、技能、思维）共 12 项指标，分学段递进——小学感知体验、初中理解应用、高中综合创新，纳入学生综合素质评价和教育质量评估体系。<br><br>新时代教培行业，谁先在ai方向铺开谁就掌握了未来的流量，知识图谱正好猜中了这次教育部发文方向，冲，少年！！</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4ccbaa5229643c8d2548.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>某语言 0.3.2 新增 ARM 与 Zig 后端</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hlangdev · 2026-12-07 07:26</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">0.3.2版本更新来了，增加了ARM支持，以及可选的LLVM支持和Zig发射器/后端。这门语言既为向上扩展而构建，也为向下扩展而构建，涵盖高层和低层用例，并在大多数合成基准测试中实现了与C语言的真正接近。告诉我你的想法！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Update 0.3.2 is here, adding ARM support, as well as Optional LLVM support, and a Zig Emitter/backend. This language is built to scale up as much as it is down, high and low level use cases, and achieving a real closeness to C in most synthetic benchmarks. Let me know what you think!</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DeepSeek Harness 运行时架构系列完结</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @antiAIvo · 2026-12-07 11:19</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这段时间在 𝕏上连载的 《DeepSeek Harness 设计与实现》 系列<br>我全部整理并同步到个人网站上了，一共 15 篇<br>其中单 Agent 主循环（8 篇）和 Subagent 多 Agent 编排（5 篇）<br>Agent Sandbox 沙箱部分刚开坑更新了 1 篇<br><br>注：之前在 X 上配套发的很多图解、源码标注和可视化<br>效果视频这次还没来得及同步过去<br>目前先放了纯文字版，后续再慢慢补上<br><br>第一部分：单 Agent 主循环源码精读（已完结，8 篇）<br>1. DSH学习路线与发送一条提示词后发生了什么？<br>2. 敲下回车之后，DSH 是如何安全启动并维持单实例运转的？<br>3. DSH主循环启动之后，为什么不直接把消息发给大模型？<br>4. 消息拿到后，DSH 发给大模型前还要做哪些准备工作？<br>5. 拿到提示词之后，DSH 是怎么跟模型“对话”的？<br>6. 面对LLM返回散乱的信息碎片，DSH 是怎么拼回结构化消息的？<br>7. 当 Agent-Loop 结束时，DSH 到底在收拾什么“烂摊子”？<br>8. DSH完整Loop循环：你敲下回车后到底发生了什么？<br><br>第二部分：Subagent 多 Agent 编排（已完结，5 篇）<br>9. 从 Loop 到 Graph：DSH 多 Agent 编排是怎么实现的<br>10. 用 Linux 进程管理，理解 DSH 的多 Agent 编排<br>11. 单进程内，如何像操作系统一样管住多任务<br>12. DSH 子 Agent 隔离与安全边界：怎么防套娃、防失控<br>13. DSH 是怎么用子 Agent 调用 Claude Code 的<br>第三部分：Agent Sandbox 沙箱设计<br>14. 从零设计一个 Agent Sandbox：沙箱到底能做到什么<br><br>如果你也在学习Agent<br>或者想从零理解工业级 Agent 运行时的底层架构<br>欢迎收藏、阅读已更新的篇章🙂<br><br><a href="https://namiai.tech/deepseek-harness/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://namiai.tech/deepseek-harness/</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ReelCue 按画面节奏自动为视频配乐</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @0xlangeai · 2026-12-07 11:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">给 AI 视频配乐还在用 Suno 盲抽卡、卡不准画面节奏的，直接换这个开源 Skill！！<br><br>ReelCue 用真实乐器采样 + 代码自动对齐画面动作和音效，不满意哪几秒直接嘴说局部改<br><br>MIT 协议完全免费开源，做 AI 视频和自动剪辑的兄弟赶紧装上！！<br><br>看看我做的这个开源项目录屏的音效, 用的就是 ReelCue 给配的  <br><br><a href="https://x.com/cashinmyhouse/status/2129191808811053466?a=fxdbJi_uI8YwGc8tpsM&amp;s=20" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/cashinmyhouse/status/2129191808811053466?a=fxdbJi_uI8YwGc8tpsM&amp;s=20</a>   </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/94099b7458108ee69bbf.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">CASH 卡师 <span style="font-size:12px;color:#999999;font-weight:400;">@cashinmyhouse</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">🔥🔥🔥为视频自动配乐的 Skill 来了！！使用 Agent 操控，结合代码和真实乐器演奏的采样，看懂你的视频并为它配乐，根据你的反馈精准修改，再也不用盲目的反复抽卡了！ <a href="https://x.com/i/article/2129176262883340288" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2129176262883340288</a></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Baguette Remote 用手机接管 Mac 应用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @itshanrww · 2026-12-06 21:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Mac版Baguette Remote<br>一个小型菜单栏应用，告诉你的手机哪个应用在前台。然后图片下方的按键就会适配它——浏览器中的新标签页、终端中的⌃C——应用栈会在你打开的应用之间切换。<br><a href="https://baguette.tddworks.com/remote/#mac-app" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://baguette.tddworks.com/remote/#mac-app</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Baguette Remote for Mac<br>A small menu-bar app that tells your phone which app is in front. The keys under the picture then fit it — a new tab in a browser, ⌃C in a terminal — and the app stack switches between your open apps.<br><a href="https://baguette.tddworks.com/remote/#mac-app" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://baguette.tddworks.com/remote/#mac-app</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/94f9e92d7d7b6c93406c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Frigate 0.18.4 本地实时目标检测 NVR</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2026-12-07 10:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">frigate v0.18.4 — 面向IP摄像头的实时本地目标检测NVR <a href="https://ktp.sh/r48k13cicM" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/r48k13cicM</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">frigate v0.18.4 — NVR with realtime local object detection for IP cameras <a href="https://ktp.sh/r48k13cicM" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/r48k13cicM</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8f02a7bd4759d2d0d28b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
