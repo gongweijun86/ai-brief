@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月7日 08:18">
+<title>AI技术雷达 · 12月7日 08:18 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;TraceMetis 将 Agent 原始日志重组为目标树</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Gemini Notebook 开放 API 与 MCP 服务器</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;GitHub Copilot 推出 Agent Host Protocol</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;软银关联采购撑起 Arm 六成新增营收</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">10</span>&nbsp;&nbsp;Datadog 开源 PG Proxy 统一连接池与路由</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>TraceMetis 将 Agent 原始日志重组为目标树</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @snwiki238337 · 2026-12-06 18:44</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Agent 运行的原始 Trace 大部分都是原始工具输出，但是如果可以通过一种方式转换为可以供我们看的就很好了。<br><br>一篇由腾讯和北大团队发布的论文TraceMetis: Towards Agent Comprehensibility，是关于Agent 可理解性的，他们还开源了本地轨迹的解析工具 TraceMetis。<br><br>这里的核心思路比较简单其实，是将扁平的原始日志实时重组成一棵目标树。<br><br>这样系统可以直接解析 agent 的原生日志，把散落在时间线各处、但服务于同一目的的操作聚拢到同一个目标节点下，然后转换为我们可以看的 trace。<br><br>但是这个树的质量是高度依赖模型能力的，纯粹的模型越强，最终的树结构质量越好，理解效果也越好，成本还是很高的。<br><br>比如论文中的GPT-6.1 Sol、Gemini 4 Carbon 和 Claude Opus 5.5 组成的梯队中有用率能达到 84.0% 到 92.0%，但是Claude Sonnet 5.5、DeepSeek V4.1 Flash 和 GLM-5.3 的有用率会下降到 65.6% 到 70.5%，下降的还是很明显的。<br><br>arxiv：<a href="https://arxiv.org/abs/2612.05953" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.05953</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c5854f71a25cdb22582a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Gemini Notebook 开放 API 与 MCP 服务器</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @rikidznh · 2026-12-06 15:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">NotebookLM已经变成了“可以完全交给AI的知识库”🤯📚<br><br>Gemini Notebook（原NotebookLM）面向个人用户公开了官方API和MCP服务器。公测期间可免费使用⚡<br><br>有什么变化🔥<br><br>1️⃣ 知识库构建全自动化<br>从创建笔记到批量导入资料，全部通过API在后台自动执行。不再需要逐个打开页面手动上传<br><br>2️⃣ 资料格式覆盖面广<br>网页、YouTube视频、Markdown、PDF、音频、图片全都支持。只需把找到的文章或视频链接丢进去即可<br><br>3️⃣ 通过官方MCP从智能体操作<br>只要完成初始设置，就可以用自然语言让AI智能体创建笔记或添加资料。无需自己编写自动化脚本<br><br>这是一个可以在睡觉时自动收集资料、让知识库自行成长的时代。<br><br>官方文档在这里👇<br><a href="https://developers.google.com/notebook/docs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://developers.google.com/notebook/docs</a><br><br>#NotebookLM #Gemini #AI活用 #AIツール #MCP</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">NotebookLMが「AIに丸ごと任せられる知識庫」に変わりました🤯📚<br><br>Gemini Notebook（旧NotebookLM）が個人向けに公式APIとMCPサーバーを公開。公測の間は無料で使えます⚡<br><br>何が変わるか🔥<br><br>1️⃣ 知識庫づくりが全自動に<br>ノートの作成から資料のまとめ入れまで、APIで裏側で自動実行。いちいちページを開いて手でアップロードする作業が消える<br><br>2️⃣ 資料の形式が広い<br>Webページ、YouTube動画、Markdown、PDF、音声、画像まで。見つけた記事や動画のリンクを放り込むだけ<br><br>3️⃣ 公式MCPでエージェントから操作<br>初期設定さえ済めば、AIエージェントに言葉で頼むだけでノート作成や資料追加ができる。自分で自動化スクリプトを書く必要なし<br><br>寝てる間に資料が集まって知識庫が育つ、みたいな組み方もできる時代。<br><br>公式ドキュメントはこちら👇<br><a href="https://developers.google.com/notebook/docs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://developers.google.com/notebook/docs</a><br><br>#NotebookLM #Gemini #AI活用 #AIツール #MCP</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Theo 用真实用户路径构建编码 Agent 基准</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hongming731 · 2026-12-07 08:18</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">读见早报 · 12-07<br><br># 产品原型 / 任务工单 / 真实基准 / 编程沙箱 / 语音智能体<br><br>[1] ★ 精讲｜Basecamp CEO Jason Fried：AI 降低原型成本之后，团队怎样决定做什么 [视频]<br>弗里德把两种取舍放在一起谈：工具让 HEY 的多端重做有了新条件，团队却暂停了改写 Shape Up，先观察方法会怎么变。产品负责人可以据此分开算两笔账：让想法变成可试原型要花多少，维护团队长期依赖的工具又要承担什么。原型适合拿来减少争论，是否承诺交付仍要看产品方向和协作成本。<br>来源：Every<br><a href="https://dujian.net/content/3241b8ab8?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=3241b8ab8" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dujian.net/content/3241b8ab8?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=3241b8ab8</a><br><br>[2] ★ 精讲｜Datawhale 飞书实测：DeepSeek 超级 Agent 怎样并行处理长期任务<br>Datawhale 在飞书群里测试 DeepSeek 超级 Agent 原型，能在同一个入口提问，同时让不同工单各自继续。要接入研发协作，可以先拆清楚谁负责对话、任务状态放在哪里，以及服务重启后能恢复什么。文中的演练也给了一个检查点：任务有回复和工作有进展，是两件需要分别核对的事。<br>来源：Datawhale<br><a href="https://dujian.net/content/2e6c1bad3f?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=2e6c1bad3f" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dujian.net/content/2e6c1bad3f?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=2e6c1bad3f</a><br><br>[3] ★ 精讲｜给编码智能体一个大胆目标，再用真实基准检验结果 [视频]<br>Theo 发现应用从后台恢复得慢，早期智能体却优化了冷启动。把真实用户经历的路径变成基准之后，他用大改动确认上限，再从中提取范围更小的可合并补丁。做性能改造的团队可以沿这条顺序分开衡量探索效果与交付价值，特别是先确认测到的是否正是用户抱怨的那段等待。<br>来源：Theo - t3․gg<br><a href="https://dujian.net/content/cf6cd647b?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=cf6cd647b" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dujian.net/content/cf6cd647b?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=cf6cd647b</a><br><br>[4] MiniMax 闫俊杰谈 H3 架构与组织如何支撑持续扩展<br>闫俊杰从 H3 的视觉表达谈到研究与工程如何协同，适合用来理解模型团队为何要把效率与组织设计放在同一张扩展路线图上。<br>来源：MiniMax 稀宇科技<br><a href="https://dujian.net/content/c13be6b95c?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=c13be6b95c" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dujian.net/content/c13be6b95c?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=c13be6b95c</a><br><br>[5] 腾讯深化与 OpenClaw 基金会的合作<br>基金会公告写清腾讯参与维护与安全协作的方式，可据此区分企业提供项目治理资源与发布一项独立产品。<br>来源：OpenClaw Blog<br><a href="https://dujian.net/content/b1adefd466?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=b1adefd466" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dujian.net/content/b1adefd466?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=b1adefd466</a><br><br>[6] 对话卡兹克：AI 内容创作的年度复盘<br>卡兹克用具体经历复盘 AI 为内容创作者打开的新玩法。适合想分清一时新鲜感、长期创作兴趣和生活节奏的人。<br>来源：十字路口 Crossing<br><a href="https://dujian.net/content/fc5253f980?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=fc5253f980" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dujian.net/content/fc5253f980?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=fc5253f980</a><br><br>[7] 沙箱入门：如何给编程智能体一个隔离的运行环境 [视频]<br>Vercel 用动手案例讲编程智能体的运行边界。部署团队可先明确环境保留多久、凭证由谁管理，再给自动执行开权限。<br>来源：Vercel<br><a href="https://dujian.net/content/8cb6936e1?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=8cb6936e1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dujian.net/content/8cb6936e1?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=8cb6936e1</a><br><br>[8] 语音智能体的演变：从级联语音到 GPT-Live [视频]<br>同一个午餐请求让三种语音架构可以直接对照。做语音产品的人可从自然插话和后台任务两条路径比较选型。<br>来源：OpenAI<br><a href="https://dujian.net/content/96eec9f62?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=96eec9f62" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dujian.net/content/96eec9f62?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=96eec9f62</a><br><br>[9] NeurIPS 2026 前瞻：alphaXiv 的年度百篇论文指南<br>用 alphaXiv 的主题索引把论文阅读对准手头问题，例如推理成本或智能体轨迹，再回到原论文核对主张。<br>来源：<a href="http://Latent.Space" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://Latent.Space</a><br><a href="https://dujian.net/content/6084d616c3?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=6084d616c3" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dujian.net/content/6084d616c3?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=6084d616c3</a><br><br>[10] Swyx 谈 AI 系统工程：提速前先找交付瓶颈<br>Swyx 借约束理论提醒交付负责人先定位等待和审查堆积的位置，再决定在哪个环节投入智能体和如何计量结果。<br>来源：<a href="http://Latent.Space" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://Latent.Space</a><br><a href="https://dujian.net/content/129fbc9dd8?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=129fbc9dd8" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dujian.net/content/129fbc9dd8?column=ai-daily-brief&amp;issue=2026-12-07&amp;entry=129fbc9dd8</a><br><br>---<br>BestBlogs 出品<br>在读见看完整早报和播客：<a href="https://dujian.net/columns/ai-daily-brief/issues/2026-12-07" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dujian.net/columns/ai-daily-brief/issues/2026-12-07</a><br>在读见订阅《AI 每日早报》：<a href="https://dujian.net/columns/ai-daily-brief" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dujian.net/columns/ai-daily-brief</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">ginobefun <span style="font-size:12px;color:#999999;font-weight:400;">@hongming731</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2129731603614334977" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2129731603614334977</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2129731603614334977" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2129731603614334977</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Avrea 在 RunnersBench 跑赢 GitHub 与 Blacksmith</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HannuValtonen · 2026-12-04 23:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Avrea是RunnersBench的Redis构建测试中最快的GitHub Actions运行器：比GitHub快2.7倍，比Blacksmith快1.6倍。<br><br>我们为了让Avrea变快投入了大量工作，很自豪能在24个运行器中排名第一。<br><br>免费试用Avrea。<br><a href="https://avrea.com/blog/avrea-runnersbench-ci-benchmark" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://avrea.com/blog/avrea-runnersbench-ci-benchmark</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Avrea is the fastest GitHub Actions runner in RunnersBench’s Redis build test: 2.7x faster than GitHub and 1.6x faster than Blacksmith.<br><br>We’ve put a lot of work into making Avrea fast, and we’re proud to finish first of 24 runners.<br><br>Try Avrea for free.<br><a href="https://avrea.com/blog/avrea-runnersbench-ci-benchmark" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://avrea.com/blog/avrea-runnersbench-ci-benchmark</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GE-Proton 11-17 修复 WoW 随机崩溃</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-07 02:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">GE-Proton 11-17发布了，修复了Linux上《魔兽世界》的随机崩溃问题。<br><br>这些崩溃是从上一个版本11-16开始出现的。这个版本修复了它们。<br><br>它还修复了一批其他游戏：<br><br>《Warframe》在GNOME上每次恢复窗口时不再自动最小化<br>《Burnout Paradise Remastered》在开场视频后不再卡在黑屏<br>《Max: The Curse of Brotherhood》在视频开始时不再崩溃<br>基于WebView2构建的启动器（如Tauri应用）不再渲染为黑屏<br>《Atomfall》的HDR选项恢复正常<br><br>在Wayland上，Alt+Tab不再让某些全屏游戏丢失窗口。《Warhammer Survivors》在KDE上就是其中之一。<br><br>GE-Proton是GloriousEggroll对Valve的Proton的社区构建版本，Proton是在Linux上运行Windows游戏的工具。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">GE-Proton 11-17 is out, and it fixes random World of Warcraft crashes on Linux.<br><br>The crashes started with the last release, 11-16. This one fixes them.<br><br>It also fixes a batch of other games:<br><br>Warframe no longer minimizes itself every time you restore it on GNOME<br>Burnout Paradise Remastered no longer gets stuck on a black screen after its intro videos<br>Max: The Curse of Brotherhood no longer crashes when a video starts<br>Launchers built on WebView2, like Tauri apps, no longer render black<br>Atomfall's HDR option works again<br><br>On Wayland, Alt+Tab no longer makes some fullscreen games lose their window. Warhammer Survivors on KDE was one of them.<br><br>GE-Proton is GloriousEggroll's community build of Valve's Proton, the tool that runs Windows games on Linux.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/86493f2f501738454c28.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/6a351b74872d8156fa51.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>CubeSandbox 为 AI Agent 提供轻量沙箱</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2026-12-07 02:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">CubeSandbox — 已更新！— 面向AI智能体的即时、并发、安全且轻量的沙箱。<a href="https://ktp.sh/L0GPPRwTnj" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/L0GPPRwTnj</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">CubeSandbox — Updated! — Instant, Concurrent, Secure &amp;amp; Lightweight Sandbox for AI Agents. <a href="https://ktp.sh/L0GPPRwTnj" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/L0GPPRwTnj</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1769a617fb8ceb47e814.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GitHub Copilot 推出 Agent Host Protocol</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @github · 2026-12-07 02:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">如果你的智能体会话在你关闭窗口后还能继续呢？<br><br>GitHub Copilot中开放的Agent Host Protocol让你可以在任何地方接着继续。它是如何设计的👇<br><a href="https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/?utm_source=x-promoting-agent-host-protocol-article&amp;utm_medium=social&amp;utm_campaign=agent-host-protocol-nov-2026" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/?utm_source=x-promoting-agent-host-protocol-article&amp;utm_medium=social&amp;utm_campaign=agent-host-protocol-nov-2026</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">What if your agent session kept going after you close the window?<br><br>The open Agent Host Protocol in GitHub Copilot lets you pick up anywhere. How it was engineered 👇<br><a href="https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/?utm_source=x-promoting-agent-host-protocol-article&amp;utm_medium=social&amp;utm_campaign=agent-host-protocol-nov-2026" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/?utm_source=x-promoting-agent-host-protocol-article&amp;utm_medium=social&amp;utm_campaign=agent-host-protocol-nov-2026</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>软银关联采购撑起 Arm 六成新增营收</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @MrPingChecks · 2026-12-07 02:34</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">上一财年，芯片设计巨头 Arm 账面营收涨了 23%，但其中 61% 的新增收入都是大股东软银自己掏钱买出来的。把软银这笔钱剔掉后，Arm 的实际增速只剩 9%，远没有账面上那么风光。<br><br>这件事是做空机构 Hunterbrook 刚扒出来的。报告发布时，旗下基金 Hunterbrook Capital 也公开披露持有 Arm 空头头寸。<br><br>Arm 卖给软银关联公司的收入，从 IPO 首财年的 440 万美元，飙升到上一财年的 7.04 亿美元，最新年化已经约 8 亿美元。<br><br>这笔收入占了 Arm 上一财年总营收的 14%。虽说最新一季度 Arm 外部销售跳升，软银占当季营收增量的比例降到了 10%，但过去靠着这笔稳定进账，Arm 稳稳撑住了 34 倍市销率的高估值。<br><br>光给 Arm 送订单还不够，软银还在外面替它扛下了烧钱的活。Arm 打算从只卖芯片图纸转向自己造芯片，研发极其烧钱。按 Arm 投资者关系负责人的原话，公司本来也可能自己买下芯片公司 Graphcore 和 Ampere，但实在买不起，于是软银出面把这两家全资收了。<br><br>被收进软银体系后，这两家体外公司几乎没有外部收入，却都在大举投入研发。光 Graphcore 的员工就从 373 人扩招到近 1000 人，不少人还是直接从 Arm 调过去的。两家公司甚至给员工发挂钩 Arm 股价的虚拟股，也就是不发真股票，但员工奖金直接跟着 Arm 股价涨跌走，干活全在帮 Arm 抬轿子。<br><br>不光员工互通，连掌舵人都是同一位。Arm 的 CEO 雷内·哈斯同时管着软银负责这两家公司的部门，月初刚升任软银副董事长。结果就是，截至 9 月底的半年里，软银打包了 Arm、Graphcore 和 Ampere 等业务的 AI 计算部门税前亏了约 20 亿美元，同一时间单独上市的 Arm 却报出了 4.61 亿美元的税前盈利。利润留在 Arm 账上，大额亏损留在了体外非上市子公司和大股东母公司的合并报表里。<br><br>当然，这目前还不能直接定性为财务造假实锤。Hunterbrook 没能证实两家公司的具体研发产出是否直接进入 Arm 的新芯片 AGI CPU。Arm 在截至 9 月的半年里，只在账上对 Ampere 计入了 740 万美元直接研发外包费，也没披露和 Graphcore 有直接关联交易。面对质疑，Arm 回应称这种对比不完整，否认姐妹公司替自己承担研发成本；软银也表示，自家公司之间的这类关联交易都按市场价执行，由独立商业目标驱动。<br><br>但把这几件事拼在一起，背后的资金闭环已经很清楚。软银手里拿着 Arm 约 86% 的股份，已经把其中约六分之五，也就是 7.69 亿股质押了出去。<br><br>软银靠这笔质押借入 250 亿美元，拿去投 OpenAI 和数据中心。对软银来说，Arm 市值越高，能借出来的钱就越多，整个盘子才能继续转下去。<br><br>眼下这个闭环正面临松动。随着 OpenAI 和数据中心开发商软银能源的 IPO 双双推迟，软银急需的新现金没能如期到账，财务官上个月已经表态短期内要进入“防御模式”。截至 12 月 2 日收盘，Arm 股价跌到 173.82 美元，比 9 月底已经跌去约 40%，软银手里这笔核心抵押物的价值大幅缩水。<br><br>一旦软银真的需要收缩现金，不管是砍掉提前 10 天就能终止的 Arm 关联订单，还是停掉体外两家公司的研发投入，又或者被迫卖掉 Arm 股票还债，最终压力都会直接砸到 Arm 股价头上。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5895076e8f308de86375.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>美政府要求 AI 实验室暂停密码学相关研究</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-07 02:33</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 据Axios报道，美国政府要求AI实验室暂停可能有助于破解加密的工作。<br><br>Anthropic、OpenAI以及在较小程度上Google告诉NSA，他们的模型在相关数学方面取得了“远超预期的进展”。<br><br>他们还没有破解加密。但他们相信“现在如果有足够的算力，确实有可能做到”。<br><br>Axios称，目前不清楚这三家实验室是否都已停止。<br><br>这些私下会谈始于今年夏天。它们促使NSA比这些公司预期的更早发布了12月2日的后量子警告。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 The US government asked AI labs to pause work that could help break encryption, Axios reports.<br><br>Anthropic, OpenAI and, to a lesser extent, Google told the NSA their models were making &quot;way faster-than-expected progress&quot; on the math behind it.<br><br>They haven't cracked encryption. But they believe they &quot;now plausibly COULD if they threw enough compute at it.&quot;<br><br>Axios says it's unclear whether all three labs stopped.<br><br>The private talks started in the summer. They pushed the NSA to issue its 2 December post-quantum warning sooner than even the companies expected.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/dadf7a79fc8bb95f7b7f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/659efc2af39f1f683349.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Datadog 开源 PG Proxy 统一连接池与路由</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-07 02:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Datadog开源PG Proxy，以统一PostgreSQL连接池与路由 <a href="https://bit.ly/4kX8fNA" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4kX8fNA</a> 作者 @bush_dev</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing <a href="https://bit.ly/4kX8fNA" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4kX8fNA</a> by @bush_dev</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>雪豹全球成熟个体约剩 6118 只</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @AMAZlNGNATURE · 2026-12-07 01:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">据估计，12个国家中仅剩约6,118只成年雪豹<br><br>最新全球评估警告称，未来24年内其种群数量可能至少缩减10% </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Only around 6,118 mature snow leopards are estimated to remain across 12 countries<br><br>The latest global assessment warns that their population could shrink by at least 10% over the next 24 years </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/dbe3496078d92cfe6b11.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/8ac71a957ff72bcd80cf.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>D7VK 让 GTA2 on Linux 解锁 Glide 渲染</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-07 01:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">GTA2现在可以在Linux上以原始的3dfx Glide模式运行，无需对游戏打补丁。<br><br>D7VK 2.5是DXVK的一个分支，可通过Vulkan运行旧的Direct3D 7、6、5和3游戏，它新增了一个选项，告诉游戏你的PC中有一块3dfx Voodoo 4 4500。<br><br>GTA2信以为真，并在其启动器中解锁了Glide——这是为90年代末标志性Voodoo显卡打造的渲染模式。<br><br>“这使得在《Grand Theft Auto 2》中可以选择Glide作为渲染API，而无需借助任何二进制/注册表修改，”发布说明写道。<br><br>D7VK只负责让该选项出现。另一个独立项目GXVK负责以Glide渲染游戏。该选项默认关闭，因为它可能导致某些游戏在Direct3D模式下应用3dfx兼容性变通方案。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">GTA2 can now run in its original 3dfx Glide mode on Linux, without patching the game.<br><br>D7VK 2.5, the DXVK fork that runs old Direct3D 7, 6, 5 and 3 games through Vulkan, has a new option that tells games there's a 3dfx Voodoo 4 4500 in your PC.<br><br>GTA2 believes it and unlocks Glide in its launcher, the rendering mode built for the iconic Voodoo cards of the late 90s.<br><br>&quot;This opens up the selection of Glide as a rendering API in Grand Theft Auto 2, without having to resort to any binary/registry hacks,&quot; the release notes say.<br><br>D7VK only makes the option appear. GXVK, a separate project, draws the game in Glide. The option is off by default because it can make some games apply 3dfx workarounds in Direct3D mode.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2f80506a8389194f19ba.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/b02d964f00235141c4c9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
