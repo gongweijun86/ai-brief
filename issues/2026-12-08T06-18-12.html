@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月8日 14:18">
+<title>AI技术雷达 · 12月8日 14:18 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Anthropic FDE 拆解生产级 Agent 五阶段</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;十万级知识库单机混合检索引擎选型</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;MiniMax M4 用 SSD 缓存追平 GB300 吞吐</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;CachyOS 修复 PGO 构建并提速 nginx</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;Kandle 让 AI Agent 直接操作 K 线图</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic FDE 拆解生产级 Agent 五阶段</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiangding01 · 2026-12-08 11:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">搭出能跑的 AI Agent 原型往往只要几天，但要把它真正推上生产，尤其在强监管行业，耗时要长得多。这篇文章拆解了 Anthropic 前线部署工程（FDE）团队在真实客户项目里跑通的一套方法，涵盖从选题立项、架构设计、评测爬坡到上线维护的 5 个阶段和 13 个步骤。 <a href="https://x.com/i/article/2130138291441942528" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2130138291441942528</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>十万级知识库单机混合检索引擎选型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XiaotiaoWang · 2026-12-08 13:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">知识库才几千到几万篇文档，一上来就搭吃掉 8G 内存的分布式向量集群纯属自找运维爹。十万级以内，这 4 个单文件与轻量混合检索引擎一台小机轻松扛：<br><br>1、SQLite-vec：纯 C 编写的单文件向量扩展，直接和你的业务表、FTS5 全文索引躺在同一个 .db 文件里，零独立服务、备份直接拷文件。<br><br>2、DuckDB VSS：既能跑极速向量检索又能直接对本地 Parquet/CSV 做复杂 SQL 聚合分析，做个人数据 Agent 底座极其爽手。<br><br>3、LanceDB：基于列式存储的嵌入式多模态数据库，直接把向量和原始文档存在本地目录或对象存储上，冷热数据扩展几乎零成本。<br><br>4、Qdrant（单机/嵌入式模式）：Rust 编写、内存占用极克制，支持丰富的元数据过滤和稀疏+稠密混合检索，需要平滑升级到服务端时无缝衔接。<br><br>别为不存在的千万级并发提前买单，先把单机混合检索跑透。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GitHub Copilot Fusion 登顶编程 Agent 榜</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @rwteefzsdu · 2026-12-08 12:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">GitHub Copilot Fusion 刚刚登顶 Artificial Analysis 编程 Agent 榜单，成本约为参与对比的 Claude Opus 方案的三分之一。<br><br>或许 AI 编程的下一次突破不是更强的模型，而是更好的模型调度。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax M4 用 SSD 缓存追平 GB300 吞吐</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ShenHuang · 2026-12-08 14:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">中国 AI 现在的打法很清楚：芯片差一截，就用模型和系统设计补回来。<br><br>MiniMax 这周给了最完整的样本：2.74T 的 M4 跑在华为昇腾 950DT 上，单芯片吞吐追平 GB300 上的同级模型。<br><br>背后的关键之一是这个开源项目 MFlashKV：把 KV cache 放到 SSD。<br><br>逐字读了一下到底怎么做到的。<br><br>1/ 芯片对比<br><br>昇腾 950DT （DT 代表的是生成用的芯片）对比 NVIDIA GB300：<br><br>显存：144 GB vs 288 GB <br>显存带宽：4 TB/s vs 8 TB/s FP4 <br>算力：2 vs 15 PFLOPS<br><br>单看芯片，带宽一半，算力约 13%。 <br><br>2/ 模型<br>M4：2.74T 总参数，每个 token 激活 66B，1M 上下文。<br><br>每用户 100 tok/s 时，每颗芯片吞吐：<br><br>M4      @ 昇腾 950DT：1,589 <br>DeepSeek V4-Pro @ GB300：1,626 <br>GLM-5.3         @ GB300：1,191 <br>Kimi K3.1 Pro @ GB300：517<br><br>API 价格 $0.80 / $3.10 每百万 token，约为 Kimi K3.1 Pro 的三分之一。<br><br>3/ 为什么可以这么快？ Token 优化<br>生成 token 卡在显存带宽，不在算力。所以 13% 的算力影响不大，要解决的是&quot;每步从显存读多少&quot;。参考 DGX Spark 也是<br><br>M4 的做法：<br><br>a) 每个 token 只激活 66B（Kimi K3.1 Pro 是 104B）<br>b) 稀疏注意力：不管上下文多长，每层只看最相关的 2,048 个 token<br>c) KV 缩成原来的四分之一<br>d) 投机解码：小模型先猜几个 token，大模型一步验证，读一遍权重出好几个 token。 5 层的小模型，一次猜 7 个。对比 Qwen4 是一个一层MTP<br><br>4/ 为什么可以这么快？ KV 放 SSD<br><br>每 GB 成本：<br>HBM $220，<br>内存 $10–34，<br>SSD $1.25。<br><br>MFlashKV 把全部历史放 SSD，显存只留索引和常用块。显存腾出来，就能同时服务更多用户：1,589 ÷ 100 ≈ 每颗芯片同时约 16 个用户<br><br>5/ 为什么可以这么快？专门训练模型<br>SSD 慢，所以训练模型就要提前两层就知道下一步读哪些块。然后可以提前读而不是到了才开始读。<br><br>MiniMax 训了专门的选块器，继续训练约 420B token 才追回来。KV 的格式也按 SSD 的 4 KiB 页定制。这样每次可以直接读整页。<br><br>别的模型拿来直接套不上。<br><br>6/ 为什么可以这么快？硬件上专门优化<br><br>读 SSD 这一步，CPU 不参与，由 AI 芯片自己发读请求。<br><br>NVIDIA：GPU → 独立网卡（ConnectX）→ 网络 → SSD，要额外的网卡和 SDK <br><br>昇腾：网络接口直接做在芯片总线（灵衢 UB）上，芯片的向量核直接发请求，少一张卡。速度上理论是会更快。结构上华为路径更短<br><br>7/ 总结<br>1. 差距在从&quot;芯片&quot;转向&quot;系统&quot;：单芯片显存和带宽差一半、算力差 7 倍多，靠模型架构 + 存储设计，在主流速度档能追平。<br>2. AI 芯片可能会催生更多模型和硬件一起设计的团队。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">RyanLee <span style="font-size:12px;color:#999999;font-weight:400;">@RyanLeeMiniMax</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">今天我们开源了 MFlashKV，一个用于 SSD 上 KV 缓存的高性能 NVMe I/O 引擎。<br><br>每 GB 估算成本<br>• HBM 220 美元<br>• DRAM 10–34 美元<br>• SSD 1.25 美元<br><br>在 768 会话的 MiniMax-M4 回放中，SSD 支持的 KV 与全 HBM 相当，每个输出 token 的中位数为 14.2 毫秒。<br><br><a href="https://github.com/MiniMax-AI/MFlashKV" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MiniMax-AI/MFlashKV</a><br><br>论文 ↓ 技术博客日（4/6）</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Today we’re open-sourcing MFlashKV, a high-performance NVMe I/O engine for KV caching on SSDs.<br><br>Estimated cost per GB<br>• HBM $220<br>• DRAM $10–34<br>• SSD $1.25<br><br>In a 768-session MiniMax-M4 replay, SSD-backed KV matched all-HBM at 14.2 ms median per output token.<br><br><a href="https://github.com/MiniMax-AI/MFlashKV" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MiniMax-AI/MFlashKV</a><br><br>paper ↓ tech blog day (4/6)</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/087e1cba06d2f0b62f3a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Supabase 开发者数增至 1700 万</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kiwicopple · 2026-12-08 13:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">现在有 1700 万开发者在使用 @supabase——比我三月份发推时多了 1000 万 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">there are now 17M developers using @supabase - 10M more than when I tweeted in March </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/eeac35d99da7259a7268.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Paul Copplestone - e/postgres <span style="font-size:12px;color:#999999;font-weight:400;">@kiwicopple</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">现在有 700 万开发者在使用 @supabase<br><br>自今年年初以来，注册人数一直在加速增长<br><br>我们现在的增长速度与 YC 时期一样快，只不过我们是在数百万开发者的基数上做到这一点，而不是数千人 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">There are now 7M developers using @supabase<br><br>Signups have been accelerating since the start of the year<br><br>Our growth rate right now is as fast as it was during YC, except that we are doing it from a base of millions of developers instead of thousands </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7c791570ea595f4f24b9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>CachyOS 修复 PGO 构建并提速 nginx</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-07 19:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">CachyOS 重新审查了自己的速度优化，发现有些已被悄悄破坏。有一项则从未生效过。<br><br>这个基于 Arch 的发行版用 PGO 构建了许多软件包，PGO 会在观察程序实际运行方式后编译程序，从而让它运行得更快。对于 PHP，它表示“自 2024 年以来其实从未真正应用过”。<br><br>修复并重新训练的构建现在测得：<br><br>nginx +15.9%（此前为 +8.2%）<br>Valkey +26%（此前为 +18%）<br>SQLite +8.7%<br><br>新的 PGO 构建：fish +16.7%，bash 在脚本密集型运行中最高 +18.6%，git 在 blame、diff 和 log 上 +3–6%。<br><br>它还在 cachyos-settings 1.4.9 中将 NVMe 驱动器切换回“none”I/O 调度器。在其测试中，缓冲 4K 随机读取从 142k 提升到 4.49M IOPS，这是它通过深入分析最近一项 CachyOS 与 Fedora 的基准测试发现的修复。<br><br>接下来是 Python。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">CachyOS went back through its own speed tweaks and found some had been silently broken. One had never worked at all.<br><br>The Arch-based distro builds many packages with PGO, which compiles a program after watching how it really runs so it comes out faster. For PHP, it says that &quot;had never actually been applied since 2024.&quot;<br><br>The fixed and retrained builds now measure:<br><br>nginx +15.9% (was +8.2%)<br>Valkey +26% (was +18%)<br>SQLite +8.7%<br><br>New PGO builds: fish +16.7%, bash up to +18.6% on script-heavy runs, and git +3–6% on blame, diff and log.<br><br>It also switched NVMe drives back to the &quot;none&quot; I/O scheduler in cachyos-settings 1.4.9. Buffered 4K random reads went from 142k to 4.49M IOPS in its test, a fix it found by digging into a recent CachyOS vs Fedora benchmark.<br><br>Python is next.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/29a6e442b188b1f6ef74.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/61c2b5eb52482ba28ab1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>QEMU 有限度放开 AI 生成代码</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-07 23:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">QEMU 已取消对 AI 编写代码的禁令。<br><br>到目前为止，该项目拒绝任何被认为源自 AI 生成内容的贡献。12 月 4 日合并的新政策允许有限使用，并在提交信息中添加“AI-used-for:”行。<br><br>LLM 编写大部分功能代码的大型补丁仍然不被允许。提交信息、封面信和对审阅者的回复必须由人类撰写。<br><br>QEMU 的规则：LLM“被允许作为工具，用来写得更好，而不是更快。”</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">QEMU has dropped its ban on AI-written code.<br><br>Until now the project declined any contribution believed to derive from AI-generated content. The new policy, merged on 4 December, allows limited use and adds an &quot;AI-used-for:&quot; line to commit messages.<br><br>Large patches where an LLM writes most of the functional code are still not allowed. Commit messages, cover letters and replies to reviewers must be written by humans.<br><br>QEMU's rule: LLMs are &quot;allowed as a tool to write better, not faster.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2f4a5c4b2e3b9b81159a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/38a9fca9e49c6ef07047.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>HappyWan 单次生成 45 秒有声视频</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @tuturetom · 2026-12-08 13:55</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">AI 视频模型的牌桌，今天多了一个能掀桌的人🔥<br><br>HappyWan 今天在 OpenDesign Day 0 上线：<br>一次生成 45 秒，画面和声音一起出；最多 70 个参考；画质对标 Seedance 2.5，1080P 成本只要约 1/3。<br><br>对做内容的人，这意味着两件事：<br>以前要拼十几个镜头的一场戏，现在一次出完；<br>以前跑一版都心疼的成本，现在可以多跑几版，挑最好的那条。<br><br>模型会一直变强、变便宜，这件事是确定的。我们要做的，是让每一个最强的模型第一时间到你手里，嵌入工作流，变成你的作品。<br><br>HappyWan 只是开始。我们正在把最强的模型和设计、视频、游戏装进同一个 Super Agent：不用再在十几个 AI 工具之间来回切，一个想法从头做到尾。coming soon👀<br><br>下一个想让我们 Day 0 接进来的模型是哪个？评论区点名👇</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">OpenDesign <span style="font-size:12px;color:#999999;font-weight:400;">@OpenDesignHQ</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Happy Wan 已在 OpenDesign 上线，起价 0.05 美元/秒。<br><br>对这个你曾称为 Black Falcon 的 SOTA 视频模型提供第 0 天支持。<br><br>&amp;gt; 单次生成最长 45 秒并带声音<br>&amp;gt; 最多 70 个参考输入<br>&amp;gt; Seedance 2.5 级质量，1080P 成本约为其 1/3<br><br>使用 Go Plus、Go Pro 或 Go Max 试用。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Happy Wan is live on OpenDesign from $0.05/sec.<br><br>Day 0 support for this SOTA video model you knew as Black Falcon.<br><br>&amp;gt; Up to 45s with sound in one generation<br>&amp;gt; Up to 70 reference inputs<br>&amp;gt; Seedance 2.5-level quality at ~1/3 the 1080P cost<br><br>Try it with Go Plus, Go Pro, or Go Max. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3323c641a09f1b0f6e65.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kandle 让 AI Agent 直接操作 K 线图</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_zheergen · 2026-12-08 13:52</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">卧槽！TradingView 的开源平替又来了，这次居然能让 Claude、Codex 直接在 K 线图上画线、添加指标和运行策略！<br><br>不用注册账号，也不用订阅会员，36 种技术指标、策略回测和 28 个 MCP 工具全部免费开放！<br><br>Kandle，一套支持 AI Agent 操作的金融图表与量化研究工具。<br><br>以前让 AI 分析行情，还得手动上传 K 线截图，现在可以直接让 AI 读取图表数据，标记关键价位。<br><br>核心亮点：<br><br>1️⃣ 多市场行情：支持 Binance、Coinbase、Bybit、OKX、Kraken，以及全球股票、ETF 和外汇。<br><br>2️⃣ 36 种技术指标：内置 MACD、RSI、VWAP、SuperTrend、一目均衡表和成交量分布。<br><br>3️⃣ AI + MCP：通过 28 个工具，让 Claude、Codex、Cursor 和 Gemini CLI 直接操作图表。<br><br>4️⃣ 自定义策略回测：内置 Kandle Script 编辑器，支持跨周期数据调用、收益曲线、胜率和最大回撤分析。<br><br>5️⃣ 专业图表分析：支持趋势线、斐波那契、多标的走势对比及最多 4 屏 K 线布局。<br><br>6️⃣ 行情回放与预警：支持逐根 K 线复盘，以及价格、趋势线和技术指标触发提醒。<br><br>我比较喜欢它的 AI 绘图功能。<br><br>比如直接告诉 Claude：“找出最近的波段高低点，画出斐波那契回撤和关键支撑区域”，AI 就能在图表上完成操作。<br><br>软件没有自己的后台服务器，行情直接从数据源进入浏览器，脚本和配置均保存在本地。<br><br>Crypto 行情无需 API Key，股票、ETF 和外汇需要配置数据接口。目前尚未完全兼容 Pine Script。<br><br>想找免费 TradingView 平替、研究 AI 量化或者开发个人交易终端的，这套源码值得收藏！<br><br><a href="https://github.com/Kernel-Hunter/kandle" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Kernel-Hunter/kandle</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/89d0dfa644e2092f8e62.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">爱吃折耳根的Ace <span style="font-size:12px;color:#999999;font-weight:400;">@_zheergen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">好家伙！TradingView 上有人把裸 K 交易中的关键价位做成了自动识别指标，连哪种价格结构的历史命中率更高，都能直接统计！<br><br>从双顶双底、支撑阻力互换到 QML 反转形态，超过 2200 行 Pine Script 源码全部公开！<br><br>pine-price-action-indicator，一套基于 Pine Script v5 的价格行为与 SMC 市场结构分析指标。<br><br>核心亮点：<br><br>1️⃣ 市场结构：自动识别 Swing 高低点、BOS 和 CHoCH，追踪趋势变化。<br><br>2️⃣ 关键区域识别：支持 QML、TJL、双顶双底、支撑阻力互换和 D-CHOCH。<br><br>3️⃣ SMC 聪明钱：自动绘制 FVG 缺口、订单块及伦敦、纽约交易时段。<br><br>4️⃣ 动态区域管理：支持影线触碰、收盘价触碰，自动停止延伸已触及的区域。<br><br>5️⃣ 多周期趋势面板：同时监控从分钟线到月线的 13 个周期，观察多空方向。<br><br>6️⃣ 关键位命中率统计：自定义盈利与亏损距离，统计不同价格结构的历史表现并排名。<br><br>我比较喜欢它的关键位统计功能。<br><br>普通指标画完支撑阻力就结束了，而它还会追踪价格触及区域后的表现，看看哪些结构更值得深入研究。<br><br>支持股票、期货、外汇和 Crypto 行情分析，不同市场需要自行调整参数。<br><br>做 TradingView、Pine Script、裸 K 交易或者 ICT/SMC 研究的，这套源码值得收藏！<br><br>GitHub：<br><a href="https://github.com/manthenamahendravarma-IO/pine-price-action-indicator" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/manthenamahendravarma-IO/pine-price-action-indicator</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0e50cd5405093f439f5e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Firefox 162 复制链接时清除追踪参数</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-08 13:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Firefox 162 今天发布，它现在可以在你复制链接时剥离跟踪参数。<br><br>使用复制当前标签页地址的快捷键，Firefox 会先移除跟踪垃圾。<br><br>在 Linux 上，Firefox 现在可以在 GNOME 51 及更高版本中恢复上次会话时把窗口放回你离开时的位置。还有一个新的 --start-maximized 选项以及从 Arc 浏览器导入数据。<br><br>在 Android 上，标准跟踪保护现在会阻止更多指纹识别。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Firefox 162 is out today, and it can now strip tracking parameters from links when you copy them.<br><br>Use the shortcut that copies the current tab's address, and Firefox removes the tracking junk first.<br><br>On Linux, Firefox can now put windows back where you left them on GNOME 51 and later when it restores your last session. There's also a new --start-maximized option and data import from the Arc browser.<br><br>On Android, Standard tracking protection now blocks more fingerprinting.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a58e1b6cef5507358799.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/98eff75a449aa7a06853.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>HappyWan 视频模型支持 70 路参考输入</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @nsketchai · 2026-12-08 10:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">介绍 HappyWan，<br>阿里巴巴的下一代视频模型。<br><br>&amp;gt; 单次通过生成 45 秒完整故事<br>&amp;gt; 最多 70 个全模态参考<br>&amp;gt; 精确编辑，灵活控制<br>&amp;gt; 下一级细节和清晰图像<br>&amp;gt; 数十种语言和方言<br><br>现已在 Nsketch 上线。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing HappyWan,<br>Alibaba's next-generation video model. <br><br>&amp;gt;45-second complete stories in a single pass <br>&amp;gt;Up to 70 omni-modal references <br>&amp;gt;Precision editing with flexible control<br>&amp;gt;Next-level detail and sharp image<br>&amp;gt;Dozens of languages and dialects<br><br>Now live on Nsketch.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>KytyPS5 在 Linux 上启动 PS5 游戏</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-08 13:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">PS5 游戏现在可以在 Linux 上启动，这要归功于一个名为 KytyPS5 的免费开源项目。<br><br>KytyPS5 自称是“PlayStation 5 转译层”而非模拟器。它面向 Linux 和 Windows，实验性支持 macOS，采用 GPL-2.0 许可。<br><br>其 GitHub 页面显示《赛博朋克 2077》《宇宙机器人》《恶魔之魂》和《寂静岭：短讯》在其中运行。<br><br>它是 Kyty 的高度修改版本，Kyty 是一个较早的 PS4 和 PS5 研究模拟器。它不附带游戏或索尼系统软件，其开发者警告你可能会遇到崩溃和图形故障。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">PS5 games are now booting on Linux, thanks to a free, open-source project called KytyPS5.<br><br>KytyPS5 calls itself a &quot;PlayStation 5 translation layer&quot; rather than an emulator. It targets Linux and Windows, has experimental macOS support, and is GPL-2.0 licensed.<br><br>Its GitHub page shows Cyberpunk 2077, Astro Bot, Demon's Souls and Silent Hill: The Short Message running in it.<br><br>It's a heavily modified version of Kyty, an older PS4 and PS5 research emulator. It ships no games or Sony system software, and its developers warn you may hit crashes and graphical glitches.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5ddf8f3e2601598f2c68.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/b6d544ad988bc6d3977e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qubes OS 4.3 剪贴板安全修复失效</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-08 13:43</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Qubes OS 表示，其自己的 4.3 版本悄悄撤销了针对其剪贴板的一项旧安全修复。<br><br>Qubes 是一个以安全为重点的操作系统，每个应用都在自己隔离的 VM 中运行，只有一个共享剪贴板供你有意复制进去。<br><br>该漏洞让恶意 VM 将自己的文本塞入该剪贴板，因此之后的粘贴可能会落入你从未复制过的内容。它还可以清空剪贴板。<br><br>“不幸的是，Qubes OS 4.3 中的一项更改使此前的修复失效了，”Qubes 团队写道。一个计时 bug 也在约 50 天运行时间后破坏了旧修复。<br><br>所有受支持的版本都受影响。修复是 qubes-gui-daemon 4.3.20，目前位于安全测试仓库中。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Qubes OS says its own 4.3 release quietly undid an old security fix for its clipboard.<br><br>Qubes is the security-focused OS that runs every app in its own isolated VM, with one shared clipboard you copy into on purpose.<br><br>The bug lets a malicious VM slip its own text into that clipboard, so a later paste could drop in something you never copied. It can also wipe the clipboard.<br><br>&quot;Unfortunately, a change in Qubes OS 4.3 rendered this prior fix ineffective,&quot; the Qubes team wrote. A timing bug also broke the old fix after about 50 days of uptime.<br><br>All supported releases are affected. The fix is qubes-gui-daemon 4.3.20, in the security-testing repos for now.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0313d06a57d8e4687921.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/03fa17c39b4ceb9b6004.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Page Extract API 将 PDF 转为结构化 JSON</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @PageIndexAI · 2026-12-07 23:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">介绍 Page Extract API：将任何 PDF 转换为符合你 schema 的 JSON。<br><br>在 JSON Schema 中定义你的字段，然后从页面中取回值，即使是从长篇文件、扫描件和拥有数千行的表格中也可以。<br><br>在 ExtractBench 上排名第一，每页 0.03 美元起。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing Page Extract API: turn any PDF into JSON that fits your schema.<br><br>Define your fields in JSON Schema and get back the values from the page, even from long filings, scans and tables with thousands of rows.<br><br>#1 on ExtractBench, from $0.03 a page. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6197f9a85629cc429b06.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">15</span><span style="color:#b5bbc2;font-weight:400;">｜</span>海光信息本月发布深算四号 GPU</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fxtrader · 2026-12-08 13:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">周二财联社报道，接近海光信息人士透露，海光信息将于本月发布新一代国产高端GPU深算四号（DCU-4G）。该人士透露，基于该款GPU打造的新一代超节点，综合性能有望对标国际主流旗舰级超节点产品，具体产品规格及性能表现尚待正式发布。<br>记者致电海光信息方面，接线人员表示，以公开报道为准。（每经）</section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
