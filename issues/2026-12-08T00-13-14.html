@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月8日 08:13">
+<title>AI技术雷达 · 12月8日 08:13 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;本地数字人直播方案实现双平台低延迟</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Agent 沙箱架构分云端托管与本地嵌套</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Gemini API 速率限制提升至三倍</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;字节放弃蒸馏转向自研超大模型</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>本地数字人直播方案实现双平台低延迟</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @laozhang1982 · 2026-12-07 23:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">虚拟数字人直播<br>抖音和x第一次测试结束。<br><br>💻 硬件<br><br>一台服务器：2 张 RTX PRO 6000 + 2 张 RTX 5090<br>模型、声音、画面全部本地运行，没有按次计费<br><br>🧠 大脑：理解弹幕、组织回答<br><br>Qwen3-14B（通义千问 3），用 vLLM 本地部署<br>第一个字约 0.2 秒出来，一句话不到 1 秒<br>人设、说话风格、平台规则都写在提示词里；中文、日文、英文弹幕分别用对应语言回答<br>自带「老观众记忆」：记得谁来过几次、上次聊了什么<br><br>🗣️ 声音：把回答念出来<br><br>中文：ChatTTS，选了一把温柔、偏慢的女声<br>日文：VoxCPM2（OpenBMB 开源），用克隆的专属声音<br>边生成边播放，开口延迟约 0.1 秒<br><br>👄 脸和口型：实时说话的画面<br><br>SoulX-FlashHead Pro：根据声音实时生成说话的脸和口型，两张 RTX PRO 6000 并行推理<br>画面通过 LiveTalking（开源数字人框架）用 WebRTC 实时推出来<br><br>🎬 待机动作和形象<br><br>定妆照：H3 Image、Qwen Image 出图，同一张脸做了居家、和服、吊带睡裙几套造型<br>待机动作：用 MiniMax H3 视频模型，每套造型生成 100 多段小动作，比如喝茶、撩头发、看手机，首尾帧都和说话画面对齐，切换时不跳<br>现成回答：常见弹幕（打招呼、夸好看、问是不是 AI、问会不会唱歌）提前录好，命中后零延迟直接播放<br><br>🎵 背景音乐<br><br>MiniMax Music 3 本地生成的原创纯音乐，无版权问题<br><br>📡 接平台<br><br>抖音：开源抓取工具读弹幕、进场和礼物，画面用抖音直播伴侣推流<br>X：自己写的 Chrome 扩展读直播聊天，画面用 OBS 推流<br>一台服务器同时开两个直播间，各自独立回复，互不串音<br><br>🛡️ 内容安全<br><br>中文房间有两层敏感词过滤：弹幕进来先查，她开口前再查一遍<br>遇到「不想活了」这类话，会回固定的关怀话<br>抖音开播已按平台要求做了 AI 内容声明</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/265d786e24f6f03159ff.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/0593659e4f505c5c0300.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/91ae86de391b143f8950.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent 沙箱架构分云端托管与本地嵌套</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @antiAIvo · 2026-12-07 16:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">写 Agent 沙箱系列之前，我其实对一个问题一直有点模糊：<br>到底是“整个 Agent 跑在沙箱里”，<br>还是“Agent 跑在电脑上，再在里面开一个沙箱”？<br><br>今天顺着源码理了一遍，发现这其实是两种完全不同的架构，一层套一层：<br><br>1. 云端托管型 Agent（比如远程虚拟机 / E2B / 容器方案）<br> 这种给人的直观感受就是“整个东西都在沙箱里”<br>它本身就跑在一台隔离出来的虚拟环境里<br>从你本地的视角看，整套执行环境就是一个大沙箱<br><br>2. 本地运行型 Agent（比如 Claude Code、DeepSeek Harness 这类） <br>它是三层嵌套的关系： <br>你的电脑（宿主机） -&gt; Agent 主进程 -&gt; 沙箱（受限子进程）<br><br>简单的概括：<br>Agent 本体直接跑在你的电脑操作系统上，拥有正常权限<br>只有当大模型生成了一条命令要执行时<br>Agent 才在自己下面临时划出一块“隔离区”（沙箱），把那条命令关进去跑</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Gemini API 速率限制提升至三倍</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @2363yzzy · 2026-12-08 07:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">大家不要高兴的太早了‼️<br><br>昨天 Logan Kilpatrick 提到，团队正在推动将速率限制（Rate Limits）提升到之前的 3 倍。<br><br>不过这里有几个概念千万别搞混：<br><br>⚠️ 3 倍速率限制 ≠ 3 倍使用额度<br>⚠️ 3 倍速率限制 ≠ 模型推理速度提升 3 倍<br><br>那这次升级到底有什么用？<br>我觉得主要体现在这几个地方：<br><br>1️⃣ 多 Agent 协作更顺畅：Swarm 这类多智能体任务可以更密集地发起请求，不用频繁排队等限流。<br><br>2️⃣ 长流程执行更稳：Agent 连续调用模型、反复执行任务时，没那么容易因为请求频率过高而中断。<br><br>3️⃣ 高并发开发更舒服：面对大型代码库、复杂工作流和多个 Agent 同时运行，调用空间会更充裕。<br><br>说白了，这次提升的核心是「单位时间内能发起更多请求」，而不是让你凭空多出三倍 Token。<br><br>所以，真正值得关注的是 Gemini API 开发者的体验改善，普通 Antigravity 订阅用户暂时别急着期待额度直接翻三倍！</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Logan Kilpatrick <span style="font-size:12px;color:#999999;font-weight:400;">@OfficialLoganK</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">@nestersk @Keshavatearth 我让团队把所有速率限制提高了两倍，将于太平洋时间明天早上上线</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">@nestersk @Keshavatearth I asked the team to triple all the rate limits, will be live tomorrow morning PST</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>后训练应聚焦 verifier、reward 与 env</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @LanceZPF1 · 2026-12-07 21:52</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近常被问接下来什么值得做，我自己的判断就三件事。<br>第一是数据。模型能力的上限越来越由数据决定，怎么合成、怎么筛、怎么配比、怎么让模型自己产出能再拿来训练的数据，这些比改一个模块值钱得多。而且data-centric本身就是正经的research，完全可以发论文，合成数据管线就是一整个方向，当年Quiet-STaR让模型自己生成推理过程再拿来训练，就是很好的例子。只是大家公开讲得还太少。<br>第二是训练管线。个人和小团队基本碰不到预训练了，能下手的就是后训练。真正问题所在的是verifier 、reward、env等相关问题。谁能把这三样做扎实，谁就能真的推动agentic rl进入下一个milestone<br>第三是efficient架构设计。线性注意力、稀疏、混合结构这类东西，改变的是同样算力下能跑多长的上下文、加速多少的训练时间、做多少推理，这是真杠杆。反过来，在非efficient的架构上小修小改涨一两个点，放在今天已经没什么意义了，下一个基模一出就被抹平。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>字节放弃蒸馏转向自研超大模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @w15038510619 · 2026-12-08 08:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">字节跳动在大模型研发节奏上出现显著变化。自6月发布豆包2.1后，原计划8月推出的2.2版本推迟至今未上线，而同期Kimi、MiniMax等竞品密集迭代。面对外界关于研发停滞的猜测，字节大模型后训练负责人朱文佳在近期技术分享中首次公开回应，承认当前与海外前沿实验室存在差距，并明确了新的技术路线。<br><br>核心策略是放弃通过蒸馏外部领先模型来快速提升评测表现的捷径。朱文佳指出，大量使用蒸馏数据会掩盖预训练环节的真实问题，阻碍团队积累完整的自研方法论。随着海外模型转向“潜空间思考”，蒸馏的价值将进一步降低。字节选择集中资源，自研预训练参数规模达到5万亿乃至10万亿的超大模型，旨在探求智能上限并建立底层研发方法论。<br><br>为支撑这一目标，字节在算力与架构上进行了多重布局。算力方面，团队已在国产芯片上完整跑通开源模型Seed-OSS的预训练，以应对高端GPU获取受限的挑战。系统效率上，持续迭代MegaScale系列训练系统，并在模型架构上提出Hyper-Connections、Loop Transformer（Ouro模型）及Recycler架构，以提升计算效率并减少信息损失。此外，强化学习框架VeRL已扩展至Agent RL和多模态方向，支持通用Agent及物理世界智能的研发。<br><br>组织层面，字节于今年8月重组Seed基础模型团队，打破文本、代码、视觉等模态的团队界限，设立预训练数据、强化学习等四个一级部门，统一向Seed负责人吴永辉汇报。尽管面临自研AI芯片性能未达预期、算子适配进展有限等现实制约，管理层仍表示愿意接受短期落后，以换取长线技术突破。原文：<a href="https://www.36kr.com/p/4101960032666880" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.36kr.com/p/4101960032666880</a> #人工智能 #AI #LLM #ByteDance</section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
