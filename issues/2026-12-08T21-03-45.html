@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月9日 05:03">
+<title>AI技术雷达 · 12月9日 05:03 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;字节Seed拒绝蒸馏闭源模型</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;AWS云产品六项架构设计问题</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Gemini Decisions API批量视频筛选</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;AI软件工厂的隔离评审流程</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;七个让Agent少犯错的工程约束</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>字节Seed拒绝蒸馏闭源模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @leo114119 · 2026-12-08 21:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">字节 Seed 内部三年三次想蒸馏补课，全被否了，张一鸣直接定了死规矩：闭源不能蒸，连 Kimi K3 这种开源模型也不能蒸。<br><br>后训练负责人朱文佳首次对外拆解了内幕：<br><br>1. 三轮争论全被拍死：DeepSeek-R1 发布、Blackwell 断供、Kimi K3 爆火后，内部先后提过蒸闭源甚至只蒸开源 K3，全被张一鸣否掉，会后还上了 API 排查防偷蒸。<br><br>2. 不蒸全是算工程账：未来推理往潜空间走，思考链迟早蒸不动；而且灌蒸馏数据刷榜等于给对照组打兴奋剂，会盖死预训练真实反馈，误判一次耽误一整代。<br><br>3. 代价也摊明面上了：张一鸣全员会直言追平海外最前沿最早要到 2029 到 2030 年，同时不投外部通用模型厂，彭博称资本开支今年 700 亿美元、2027 年上看 1000 亿美元，Seed Edge 直接取消 OKR。<br><br>工程理由确实服气，但创业公司不刷榜活不到下个月，敢硬扛三四年、一年砸千亿美元死磕自研的，国内也就字节这种现金牛赌得起。<br><br>就看下一代 Seed 能不能证明绕远路真能走更远了。。。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AWS云产品六项架构设计问题</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @plantegg · 2026-12-08 18:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">读懂这6条，你也能成为AWS 云产品专家，不掉坑：<br><br>  1. RDS 高可用一刀切：强制全跨 AZ，不给用户“2+1 / 同 AZ 主备”选择权<br>  • 反直觉之处：要 HA 就必须跨 AZ（1+1 或 1+1+1），想同 AZ 只能单点裸奔；三节点 Multi-AZ DB Cluster<br>  明明花了 3 台钱，死活不让主 AZ 放 2 节点 + 灾备 AZ 放 1 节点（2+1）。<br>  • 实测代价：传统 Multi-AZ 靠存储层跨 AZ 块同步，同 AZ 读 0.45ms，一提交直接跳到 7.0ms（[1ms, 5ms)<br>  零样本断层）；Cluster 跨 AZ 读也近 1ms、写 3~5ms。低并发、只求单请求 RT 最低的业务吃不到 Group<br>  Commit，被迫拿全年每笔交易的延迟去防几年一遇的整 AZ 灾难。<br>  • 对比：阿里云、华为云 RDS 均支持同 AZ 主备，阿里云集群系列还原生支持 2+1 按节点指定 AZ。<br><br>  2. RDS 集群小版本升级：既“必漂移 AZ”，又人为制造“两次中断”，还称 by design<br><br>  • 两次中断：官方升级报告白纸黑字还原——先对旧主做预防性 Failover（第 1 次断连）→ 刻意留出 2<br>  分钟让旧主降级在线（DNS 缓存把重连流量导回旧主）→ 2 分钟后才真正 shutdown 升级（第 2 次断连）。<br>  • AZ 漂移炸弹：滚动升级必把 Writer 切到别的 AZ，上线时辛辛苦苦对齐的同 AZ 拓扑，升一次级就变永久跨<br>  AZ（每条 SQL 凭空多 +0.7ms RTT）。<br>  • 傲慢之处：不把 Failover + Patch 做成连贯动作，反手定义为 by design，教客户去改连接池校验<br>  @@read_only、手动刷 JVM DNS 缓存、维护完再手动 failover-db-cluster 强切回原 AZ。<br><br>  3. Nitrov6 ENI 350s 静默丢包：六大公有云最毒的“三重激进组合” + 全链路不透明<br><br>  • 设计之毒：第 8 代实例（M8/C8/R8）把 ENI TCP Established 默认超时从 432000s（5 天）骤降 1234 倍到<br>  350s，且同时选了六大公有云里最容易坑死业务的三重组合：最短超时（350s，与 NLB 齐平无余量）+<br>  静默丢包（0 个 RST，比 NAT/NLB 更哑）+ 强制 stateful 无出站自愈（对比：GCP 600s 出站包自愈、阿里云<br>  910s 比 LB 留 10s 余量、Azure 默认不启用、OCI 86400s）。<br>  • 傲慢之处：为了省 Nitro 卡 DRAM 成本，无独立公告（Wayback 实锤文档滞后补录）、DescribeInstanceTypes<br>  API 滞后超 6 个月（直到 2026-03-18 botocore 1.42.71 才支持程序化查询）、连 Nitrov6 都不支持 Traffic<br>  Mirroring 堵死常规排障手段。<br><br>  4. EMR 默认 JDBC 驱动：白嫖开源不测试不回馈，出事让客户自己换 jar<br><br>  • 事件：EMR 默认打包 LGPL 协议的 MariaDB Connector/J 2.7.2 连自家 RDS MySQL 8.0（合法参数<br>  lower_case_table_names=1），Hive Metastore 直接报 MetaException 建表失败。<br>  • 傲慢之处：连“自家 EMR 默认驱动 × 自家 RDS 合法配置”这种核心通路都不做回归测试、不写 Known<br>  Issues、不回馈上游，官方直接让客户写 bootstrap 脚本自己换 jar——最后是客户自己去 MariaDB 社区提了issue，且社区迅速认账并在 3.5.11 / 4.0.0 修复。<br><br>  5. EBS 云盘又慢又贵 + 反向割韭菜的选型陷阱<br><br>  • 性能垫底：单队列（iodepth=1）写延迟 gp3 994μs、io1 868μs，最贵的 io2 也要 306μs（2TB io2<br>  年费约为同规格机器的 8 倍），Sysbench 单线程写入大幅落后于 IDC 和阿里云普通云盘。<br>  • 隐性坑：RDS MySQL gp3 &gt;= 400GB 自动条带化免费带 12,000 IOPS，而买更贵的 600GB io1 3000 IOPS<br>  反而既多交双份 IOPS 费、性能上限还只有免费 gp3 的 1/4；传统 Multi-AZ（2 台钱，暗备不可读）+ 1<br>  台只读副本 = 已付 3 台钱，却扛着最慢的 7ms 写和 60~120s 切换。<br><br>  6. 单边霸王式的流量与合约条款<br><br>  • 一边逼你跨 AZ，一边对跨 AZ 流量双向收过路费：同 Region 跨 AZ 流量双向计费合计 $0.<br>  02/GB（阿里云、华为云 VPC 内跨 AZ 免费，Azure 也已取消）。<br>  • 变相倒逼升级却不退 RI：买了 1 年 RDS 预留实例（RI），中途 MySQL 8.0 标准支持到期，不升 8.4 就按<br>  vCPU/小时加收昂贵的 Extended Support 附加费（RI 折扣不覆盖）；业务不兼容 8.4 想停用，RI<br>  合同不给退费照旧扣满一年。<br>  ──────<br>  <br>一句话收尾：这 6 条本质是同一套逻辑——仗着全球第一的先发红利和生态锁定，架构上替用户做“正确但不管死活”的决定，工程上把平台该干的脏活累活甩给用户自助，商务上把单边变更的成本全推给账单。<br><br>#AWS #云计算 #Cloud</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>CosmoEdge v1.2适配RK3588</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitHub_Daily · 2026-12-08 18:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">想给厂区摄像头加上安全帽、明火检测，很多人以为把视觉模型训练出来就差不多了。<br><br>真放到现场才发现，换块边缘芯片代码得重写，车灯扫过就误报火警，改个检测区域还得重新编译。<br><br>开源项目 CosmoEdge（C++17 / Apache-2.0）能给摄像头接入一套 AI 视频分析系统，刚升级到 v1.2 版本，把热门芯片 RK3588 也适配好了。<br><br>GitHub：<a href="https://github.com/cosmo-wander-ai/cosmo-edge" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/cosmo-wander-ai/cosmo-edge</a><br><br>接入 RTSP、ONVIF 或 GB28181 摄像头后，同一路画面只做一次硬件解码，就能同时跑 4 到 6 项检测，安全帽、工服和明火一起盯，芯片也不容易吃满。<br><br>网页画布里有 16 种算子模块能拖拽拼流程（支持 YOLO26），遇到车灯反光、小动物路过拿不准，还能交给 VLM 视觉大模型再看一眼。<br><br>还自带工服底库，对着穿标准工装的人抓拍一张存进去，换了工服也不用重新标注数据、训练模型；另外也配套了开源的 MCP 连接器和训练 Skill。<br><br>手头没有边缘盒子，可以先用电脑上的 Docker 接一段本地视频试跑，有 RK3588、BM1688 等开发板的直接拿安装包上板。<br><br>不想折腾硬件和模型，也能选官方认证的预装盒子，出厂自带打架、跌倒、攀爬、抽烟、人车流量统计等 60 多款商用算法，性价比拉满。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/84ab3823e1181692e3c7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Gemini Decisions API批量视频筛选</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-09 04:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">很好的 Gemini Decisions API 应用案例，原推花 1.5 美分，让 AI 看完 160 段视频、做完 1440 次判断，挑出最合适的 7 段。<br><br>gemini-decision-1 是 Google 发布的类似于 Jev 的快速决策模型，可以根据输入快速给出一组问题回复（是或否、多选一、按等级打分），Google 的这个能支持多模态，所以除了文本，视频、图片都没问题。<br><br>5.8TB 素材，4.6 万多个视频和照片。以前想找一段特定镜头，只能一小时一小时地拖进度条，跳过黑乎乎的房间、晃糊的镜头、台上放幻灯片的演讲。这次按一个具体的选片要求给每段视频设了 9 个检查项，160 段 x 9 项 = 1440 次判断，模型一遍看完，直接选出前 7 名。<br><br>按这个价格，全部 11,479 个视频各打约 60 个标签，总共只要 1 到 6 美元，每 TB 不到 1 美元，几年没法搜的素材一夜之间变成能查询的数据库。<br><br>如果你用 Google AI Studio 的话，可以免费试用，API 也有免费额度用来做原型。<br><br>不想写代码，可以直接让能操作文件的 AI Agent（比如 Claude Code、Codex） 帮你做：<br>&quot;我有一个文件夹的视频（或通话录音、照片、PDF）。用 Gemini Decisions API 对每个文件回答这 10 个是/否问题：【你的问题列表】。把答案放进表格，拿不准的标出来让我核对。先跑 20 个文件，先给我看成本。&quot;<br><br>能做的事很多，凡是那种你需要反复做并且结果只要回答是否或者打分的事都可以试试。<br><br>比如：<br>手机相册几万张照片，逐张问：是不是糊了、有没有人闭眼、是不是截图等等，一次清掉废片。<br><br>公司报销，对每张发票 PDF 问：抬头对不对、金额有没有超标、是不是餐饮类。<br><br>客服中心的通话录音，逐条问：客服有没有道歉、客户有没有提退款、挂电话前是不是还不满意。<br><br>餐馆后厨监控，按时段问：厨师有没有戴帽子和手套、地上有没有积水。<br><br>签合同前，对一摞合同问：有没有自动续约条款、违约金是不是超过合同金额的 20%。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">timour kosters <span style="font-size:12px;color:#999999;font-weight:400;">@timourxyz</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Google 的新 Gemini Decisions API 相当惊艳。我刚用它清理了我们整个媒体档案。<br><br>在 @JoinEdgeCity，我们有 5.8 TB 的素材（46,000 多个视频和照片），散落在多年来的聚会、项目、孵化等活动之中，而要找到某一个特定片段，通常意味着要在数小时的昏暗房间、模糊摇镜、以及台上有人配着幻灯片讲话的画面中来回拖拽查找。<br><br>gemini-decision-1 不生成文本，而是单次通读片段，输出经过校准的 yes/no 分数，输出 token 为 0；在这里，它针对一个特定需求扫描了 160 个真实片段，每个片段做 9 项检查（共 1,440 次视觉判定），并挑出了最匹配的前 7 个，总共只花了 1.5 美分。<br><br>按这个费率，给我们 5.8 TB 档案中全部 11,479 个视频预打上约 60 个结构化视觉标签，总共大约只需 1 到 6 美元（每 TB 不到 1 美元），这基本上可以在一夜之间把多年无法检索的素材变成一个实时数据库。<br><br>接下来要做全档案扫描；很好奇大家还在拿它做什么！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Google's new Gemini Decisions API is pretty amazing. I just used it to clean up our whole media archive. <br><br>At @JoinEdgeCity we have 5.8 TB of footage (46,000+ videos and photos) scattered across years of gatherings, projects, incubations, etc., and finding one specific clip usually means scrubbing through hours of dark rooms, blurry pans, and people on stage with slides.<br><br>Instead of generating text, gemini-decision-1 watches clips in a single pass and outputs calibrated yes/no scores with 0 output tokens; here it scanned 160 real clips across 9 checks each (1,440 visual decisions) for a specific brief and pulled the top 7 matches for 1.5 cents total.<br><br>At these rates, pre-tagging all 11,479 videos in our 5.8 TB archive with ~60 structured visual tags costs roughly $1 to $6 total (under $1 per terabyte), which basically turns years of unsearchable footage into a live database overnight.<br><br>Doing the full archive pass next; curious what else people are throwing at this!</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4d1649b559c6e3907e9b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI软件工厂的隔离评审流程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @akshay_pachaar · 2026-12-08 22:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AI 软件工厂剖析！<br><br>TL;DR<br><br>𝗔𝗜 𝘀𝗼𝗳𝘁𝘄𝗮𝗿𝗲 𝗳𝗮𝗰𝘁𝗼𝗿𝘆（AI 软件工厂）是一个定义明确、可重复的流程：它接收一个请求，让请求经过若干由编码 agent 在隔离工作区中值守的工位，独立于构建它的 agent 对结果进行验证，安全地合并，并记录发生了什么，以便流程本身可以改进。<br><br>它位于 harness 之上的一层。Claude Code 是一个工位上的一个工人，而工厂把许多工位连成一条流水线，并在工位之间设置检查。<br><br>每个工位都是 Claude Code 中的一个普通文件，每个工人对应一个 subagent，每个流程对应一个 skill，每个自动检查对应一个 hook，每个 agent 的代码副本对应一个 git worktree。<br><br>一张 ticket 进入流水线，一个 𝘀𝗽𝗲𝗰-𝘄𝗿𝗶𝘁𝗲𝗿 把它转成可检查的验收标准。一个 𝗯𝘂𝗶𝗹𝗱𝗲𝗿 实现它，一个 𝗲𝘃𝗮𝗹𝘂𝗮𝘁𝗼𝗿 验证它，一个 𝗮𝗽𝗽𝗿𝗼𝘃𝗲𝗿 合并它，或者把它转交给一个人。<br><br>设计中有两个理念比其它一切都重要。<br><br>1. 没有 agent 评估自己的工作。被要求给自己的输出打分的 agent 会可靠地夸赞自己的输出，所以 evaluator 是一个从未见过构建过程的独立 agent。它会重新运行测试，自己收集截图，并且没有编辑工具，无法悄悄修补它发现的问题。<br><br>2. 每个 agent 都在自己隔离的工作区中工作。在工厂中，这意味着每个 builder 一个 𝗴𝗶𝘁 𝘄𝗼𝗿𝗸𝘁𝗿𝗲𝗲，而在你能搭建完整沙箱的地方，每个 agent 一个完整沙箱甚至更好。共享同一个 checkout 的 agent 最终会出现竞态条件，其中一个 agent 半完成的编辑会破坏另一个 agent 的测试运行。<br><br>隔离在 agent 工作时防止冲突，而一个 𝗺𝗲𝗿𝗴𝗲 𝗾𝘂𝗲𝘂𝗲 在工作汇合时处理它们。它一次合并一个分支，并在合并后的代码上重新运行检查，这样两个单独通过检查的改动就不能一起破坏 main。<br><br>随后硬性规则决定哪些内容必须由人审查，例如 schema 变更和依赖编辑，这样你只需看少数有风险的部分，而不是每个 diff。<br><br>我分享这个不是为了推另一个关键词。隔离工作区、独立审查、合并队列和 CI 检查，都是软件团队几十年来不断完善的 fundamentals。<br><br>工厂把这些同样的 fundamentals 应用到一种新型工人上，而这正是让 agent 能够大规模构建软件而不产出垃圾的原因。<br><br>下面这篇文章涵盖了工厂的全部八个部分，跟踪一张真实 ticket 从 spec 到 merge 的全过程，并把整个东西作为一个你今天就能运行的开源 Claude Code 插件发布出来。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Anatomy of an AI Software Factory!<br><br>TL;DR<br><br>An 𝗔𝗜 𝘀𝗼𝗳𝘁𝘄𝗮𝗿𝗲 𝗳𝗮𝗰𝘁𝗼𝗿𝘆 is a defined, repeatable process that takes a request, runs it through stations staffed by coding agents in isolated workspaces, verifies the result independently of the agent that built it, merges it safely, and records what happened so the process itself can be improved.<br><br>It sits one layer above the harness. Claude Code is one worker at one workstation, and a factory joins many workstations into a line with checks between them.<br><br>Each station is a plain file in Claude Code, with a subagent for each worker, a skill for each procedure, a hook for each automatic check, and a git worktree for each agent's copy of the code.<br><br>A ticket enters the line and a 𝘀𝗽𝗲𝗰-𝘄𝗿𝗶𝘁𝗲𝗿 turns it into checkable acceptance criteria. A 𝗯𝘂𝗶𝗹𝗱𝗲𝗿 implements it, an 𝗲𝘃𝗮𝗹𝘂𝗮𝘁𝗼𝗿 verifies it, and an 𝗮𝗽𝗽𝗿𝗼𝘃𝗲𝗿 merges it or sends it to a person.<br><br>Two ideas matter more than anything else in the design.<br><br>1. No agent evaluates its own work. Agents asked to grade their own output reliably praise it, so the evaluator is a separate agent that never saw the build. It reruns the tests, collects its own screenshots, and has no edit tools to quietly patch what it finds.<br><br>2. Every agent works in its own isolated workspace. In the factory that means a 𝗴𝗶𝘁 𝘄𝗼𝗿𝗸𝘁𝗿𝗲𝗲 per builder, and a full sandbox per agent is even better where you can set one up. Agents sharing one checkout end up with race conditions, where one agent's half-finished edit breaks another agent's test run.<br><br>Isolation prevents collisions while agents work, and a 𝗺𝗲𝗿𝗴𝗲 𝗾𝘂𝗲𝘂𝗲 handles them when the work comes back together. It merges one branch at a time and reruns the checks on the combined code, so two changes that pass alone can't break main together.<br><br>Hard rules then decide what a person must review, such as schema changes and dependency edits, so you look at the risky few instead of every diff.<br><br>I'm not sharing this to push another keyword. Isolated workspaces, independent review, merge queues and CI checks are fundamentals software teams have refined over decades.<br><br>A factory applies those same fundamentals to a new kind of worker, and that is what lets agents build software at scale without producing slop.<br><br>The article below covers all eight parts of the factory, follows one real ticket from spec to merge, and ships the whole thing as an open-source Claude Code plugin you can run today.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/46679d4d2598bde35647.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Akshay 🚀 <span style="font-size:12px;color:#999999;font-weight:400;">@akshay_pachaar</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AI 软件工厂剖析！<br><br>大多数人运行一个编码 agent，并审查每个 diff。顶尖工程师每月发布数千个 PR，靠的是围绕他们的 agent 建立的一套流程。<br><br>这里是一份关于构建该流程的第一性原理指南：<a href="https://x.com/i/article/2129588860137230336" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2129588860137230336</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Anatomy of an AI Software Factory!<br><br>Most people run one coding agent and review every diff. Top engineers ship thousands of PRs a month with a process around their agents.<br><br>Here's a first-principles guide to building that process: <a href="https://x.com/i/article/2129588860137230336" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2129588860137230336</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Earendil五个Agent基础设施项目</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaomovps · 2026-12-08 09:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">很多人只知道 Pi Agent，其实它母公司已经悄悄做了这 5 个重磅项目🔥<br><br>平时大家聊得最多的都是 Pi，今天顺手把 Pi 母公司 Earendil 的官网和 GitHub 仓库翻了一遍，才发现他们根本不只是做个写代码工具<br><br>从普通人直接能用的邮件助手、省钱网关，到给 Agent 兜底的沙盒和防崩溃底座，整条产品线已经铺得很齐了<br><br>挑出最值得关注的 5 个项目整理成清单，直接按需收藏<br><br>1、Radius｜Pi 官方模型网关和控制台<br><br>Earendil 目前最核心的商业产品，专门帮你统一管理多家大模型账号和费用<br><br>它会根据任务难度自动切换性价比更高的模型，还能自动裁剪工具吐出来的冗余内容省上下文，团队用可以按成员设月度预算<br><br>比较方便的是直接接进了 Pi，想改路由规则或查上周花了多少钱，跟 Pi 说句话就能搞定<br><br>官网：<a href="https://radius.earendil.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://radius.earendil.com</a><br><br>2、Lefos｜藏在邮件和 Telegram 里的 AI 助手<br><br>底层同样跑在 Pi 上，但是专门做给非程序员的普通人用，目前还在公测阶段<br><br>不用单独下载新软件，直接发邮件或在 Telegram 里找它干活，还能顺手抄送同事或家人一起参与对话，顺带帮 AI 把关防胡说<br><br>能处理 PDF、Word、Excel 和 PPT，支持定时提醒和定期调研汇报，也能接进谷歌日历和文档<br><br>官网：<a href="https://lefos.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://lefos.com</a><br><br>3、Gondolin｜2.5K+ Star，专门关住 AI 的轻量沙盒<br><br>大家用 Agent 最怕的就是权限太大把本机文件改乱，Gondolin 就是官方做的本地隔离方案<br><br>它能很快拉起一个独立的轻量虚拟环境，让 AI 只在划好的范围里读写文件和联网，安全性比直接在本机裸奔高很多<br><br>项目：<a href="https://github.com/earendil-works/gondolin" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/earendil-works/gondolin</a><br><br>4、Absurd｜2.5K+ Star，极简任务防崩溃引擎<br><br>做长周期自动任务最头疼的就是跑一半断电或报错，重头再来既费钱又费时间<br><br>Absurd 直接只靠一个 PostgreSQL 数据库就搞定了任务持久化和断点续跑，不用搭一堆复杂的消息队列和调度集群，思路非常克制<br><br>项目：<a href="https://github.com/earendil-works/absurd" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/earendil-works/absurd</a><br><br>5、Pi Durable｜把本地 Pi 变成 24 小时后台助理<br><br>标准版 Pi 是你在电脑前盯着用的，Pi Durable 则把每一步对话和工具调用提前存盘，哪怕程序崩了或休眠，重启照样从断点接着干<br><br>官方还给出了直接跑在 Cloudflare 上的完整示例，想自己搭长期在线的私人助理可以直接拿来参考<br><br>项目：<a href="https://github.com/earendil-works/pi-durable-cloudflare" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/earendil-works/pi-durable-cloudflare</a><br><br>这 5 个里面，普通玩家先看 Lefos 和 Radius，能直接看懂 Earendil 的产品方向<br><br>如果平时自己也在折腾 Agent 安全和常驻任务，Gondolin 和 Pi Durable 最值得点开源码研究一下</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6d2c835a5871102cffd5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">小墨同学 <span style="font-size:12px;color:#999999;font-weight:400;">@xiaomovps</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2092485154510188544" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2092485154510188544</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2092485154510188544" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2092485154510188544</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>七个让Agent少犯错的工程约束</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xulijian1994 · 2026-12-08 13:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">土豆姐这次分享的东西，建议所有正在使用 AI 开发项目的朋友都收藏一下！<br><br>与其天天研究怎么搭建所谓的 Software Factory，不如直接改造自己的代码库，让 Agent 从工程层面就很难犯错<br><br>她分享了七个非常实用的工程方向，我把它们整理成了可以直接丢给 Coding Agent 的 Prompt，无论你用 Codex、Claude Code 还是其他编程工具，都可以在自己的项目里实践<br><br>1️⃣ Codebase Shape — 代码库设计<br><br>让正确的做法成为最容易实现的做法<br><br>Prompt：Audit the codebase for structural issues that increase agent errors. Make illegal states unrepresentable through type systems, improve encapsulation and module boundaries, remove dead code and deprecated APIs. Prefer AST-based codemods over textual search-and-replace for repository-wide changes.<br><br>2️⃣ Static Analysis — 静态分析<br><br>在代码真正运行之前，就把问题找出来<br><br>Prompt：Audit type checking, linting, formatting, dependency rules, and architectural constraints. Convert coding conventions into automated checks. Detect circular dependencies, import-boundary violations, unused exports, and dead code. Integrate checks into the CI pipeline.<br><br>3️⃣ Testing — 自动化测试<br><br>通过具体的测试用例验证软件行为是否符合预期<br><br>Prompt：Identify critical testing gaps. Prioritize integration and end-to-end tests. Evaluate snapshot, golden, property-based, fuzzing, model-based, differential, and contract testing. Use mutation testing to verify whether existing tests actually detect defects.<br><br>4️⃣ Formal Methods — 形式化验证<br><br>通过数学方法证明系统在所建模的所有输入下都满足指定性质<br><br>Prompt：Identify critical correctness requirements in state machines, concurrency, financial calculations, and authorization. Evaluate TLA+, Lean, Coq, Z3, and design by contract. Choose verification methods based on business risk and implementation cost.<br><br>5️⃣ Runtime — 运行时验证<br><br>检查软件在真实生产环境中究竟发生了什么<br><br>Prompt：Identify runtime invariants and business constraints. Introduce assertions, runtime verification, observability, and tracing. Evaluate deterministic simulation, record and replay, feature flags, and canary releases. Ensure failures can be detected, reproduced, and diagnosed.<br><br>6️⃣ Feedback Loop — 反馈闭环<br><br>让 Agent 能够快速执行并验证前面的所有工程机制<br><br>Prompt：Identify bottlenecks in build, testing, and CI workflows. Establish hermetic and reproducible builds, sandboxed environments, fast test loops, and automated CI gates. Minimize validation latency and token consumption. Provide actionable failure diagnostics.<br><br>7️⃣ Agent Judgment — Agent 判断<br><br>只有前面六种工程手段无法解决的问题，才需要交给 Agent 判断<br><br>Prompt：Audit existing AGENTS.md files, rules, skills, prompts, and code review instructions. Convert mechanically enforceable rules into deterministic checks. Retain instructions only for decisions requiring agent judgment. Build evals to measure task success, error rates, and token consumption.<br><br>建议先让 Agent 审计项目，制定改造方案和验收标准，再分阶段实施<br><br>把概率性的模型判断转化为确定性的工程约束，既能提高交付质量，又能节省 Token，还不绑定任何模型和 Harness<br><br>作为一个从事软件开发十来年的从业者，我确实深有感触，单纯靠 Vibe Coding 搓出来的永远只是玩具，想要真正实现产品化，最终一定绕不开工程化，只不过现在我们把几十年的软件工程经验写成了 Prompt，交给 Agent 去执行</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">lauren <span style="font-size:12px;color:#999999;font-weight:400;">@poteto</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">关于“software factory”——这个术语在语义上已经被扩散到成了一个毫无意义的含糊词——这是我最后要说的话。我真的希望这个词很快消失。几个月前它或许还有用，但如今我认为更值得做的是更具体地谈论你可以实际用来借助 agent 改善结果的具体技术。<br><br>这里是我从我的 AIE 演讲中提炼出的一大份（非穷尽）清单，你可以让你的 agent 帮你研究并解释。最好的地方在于，作为软件工程师，你可以提升自己的手艺、学习这些东西，并在你自己的代码库中亲手实现。<br><br>这些技术大多把 agent 的判断推向确定性，从而带来更可预测的结果，以及高得多的 token 效率，因为你的代码库在自我治理。而且它不会把你锁定到任何厂商的专有产品上，因为这是你自己拥有的代码。<br><br>只有很小一部分东西需要以 rules 或 skills 形式存在的 agent 判断。这些需要做 eval，这样你才能严格确认它们是否真的改善了结果。但你可以用任何 harness 自己轻松构建一套 eval 套件，只要让你的 agent 去做就行。<br><br>最好的“工厂”是你用自己代码亲手构建和设计的那些！<br><br>---<br><br>1. 代码库形态（让正确的事成为容易的事）<br><br>• 类型系统，让非法状态无法表示，精化类型<br>• 重构，深模块，清晰的模块边界<br>• 用于全仓库改动的 codemod，用编辑语法树的工具完成，而不是查找替换<br>• 删除死代码和遗留 API，这样 agent 无法复制错误的模式<br><br>2. 静态分析（在任何东西运行之前捕获问题）<br><br>• 类型检查、自定义 lint 规则、格式化工具<br>• 架构和导入边界检查、依赖规则<br>• 死代码和未使用导出检测<br><br>3. 测试（在示例上检查行为）<br><br>• 集成测试和端到端测试（少写单元测试）<br>• 快照/expect 测试和黄金测试<br>• 基于属性的测试、模糊测试<br>• 基于模型的测试、差分测试（比较两个实现）、契约测试<br>• 变异测试，用来检查你的测试是否真的能捕获 bug<br><br>4. 形式化方法（在所有输入上证明行为）<br><br>• 用 TLA+ 做模型检查<br>• Lean 或 Coq 之类的证明助手<br>• Z3 之类的 SMT 求解器，契约式设计<br><br>5. 运行时（检查生产环境中实际发生了什么）<br><br>• 运行时验证、断言、不变量<br>• 确定性模拟测试（FoundationDB 和 Antithesis 就这么做）、记录与回放<br>• 可观测性与追踪、功能开关、金丝雀发布<br><br>6. 反馈回路（让上述一切可被 agent 使用的东西）<br><br>• CI 门禁、封闭且可复现的构建、沙箱环境<br>• 快速测试回路、evals<br><br>7. Agent 判断<br><br>• rules、skills、prompts 和代码审查，只用于上述任何工具都无法决定的事情<br><br><a href="https://www.youtube.com/watch?v=O_zcc6Xl12g" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.youtube.com/watch?v=O_zcc6Xl12g</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">here's the last thing i'll say about &quot;software factory&quot; - a term that has been so semantically diffused to become a meaningless weasel word. i really hope that this term dies off soon. it was perhaps useful a couple of months ago, but these days i think it's worth being more concrete and to talk about concrete techniques you can use to actually improve outcomes with agents. <br><br>here's a big (not exhaustive) list of things i extracted from my AIE talk you can ask your agents to research for you and explain. the best part is that you as a software engineer can upgrade your craft and learn about these things and implement it yourself in your codebase. <br><br>most of these techniques push agent judgment into determinism, leading to more predictable results, and much more token efficiency as your codebase governs itself. and it doesn't lock you into any vendor's proprietary products, since it's code you own yourself. <br><br>there is a tiny sliver of things that require agent judgment in the form of rules or skills. these need to be eval-ed so you can rigorously confirm if they actually improve outcomes or not. but you can build an eval suite for this yourself easily with any harness, just ask your agent<br><br>the best &quot;factories&quot; are the ones you build and design yourself with your own code! <br><br>---<br><br>1. Codebase shape (the right thing is the easy thing)<br><br>• Type systems, making illegal states unrepresentable, refinement types<br>• Refactoring, deep modules, clear module boundaries<br>• Codemods for repo-wide changes, done with tools that edit the syntax tree instead of find-and-replace<br>• Deleting dead code and legacy APIs so agents can't copy the wrong pattern<br><br>2. Static analysis (catches problems before anything runs)<br><br>• Type checking, custom lint rules, formatters<br>• Architecture and import-boundary checks, dependency rules<br>• Dead code and unused-export detection<br><br>3. Testing (checks behavior on examples)<br><br>• Integration, and end-to-end tests (less unit tests)<br>• Snapshot/expect and golden tests<br>• Property-based testing, fuzzing<br>• Model-based testing, differential testing (comparing two implementations), contract tests<br>• Mutation testing, which checks whether your tests would actually catch a bug<br><br>4. Formal methods (proves behavior on all inputs)<br><br>• Model checking with TLA+<br>• Proof assistants like Lean or Coq<br>• SMT solvers like Z3, design by contract<br><br>5. Runtime (checks what actually happens in production)<br><br>• Runtime verification, assertions, invariants<br>• Deterministic simulation testing (FoundationDB and Antithesis do this), record and replay<br>• Observability and tracing, feature flags, canary releases<br><br>6. The feedback loop (what makes all of the above usable by agents)<br><br>• CI gates, hermetic and reproducible builds, sandboxed environments<br>• Fast test loops, evals<br><br>7. Agent judgment<br><br>• Rules, skills, prompts, and code review, only for things no tool above can decide<br><br><a href="https://www.youtube.com/watch?v=O_zcc6Xl12g" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.youtube.com/watch?v=O_zcc6Xl12g</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>16GB Mac mini跑Qwen4-35B实测</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XiaotiaoWang · 2026-12-08 10:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">16GB 入门 Mac mini 跑 Qwen4-35B-A3B 实测飙到 23.8 tok/s、首字延迟 710ms，不用再自己拉源码编译 llama.cpp 了。<br><br>直接换 Unsloth 桌面版加载同一个 2-bit 动态量化文件，吐字速度已经明显超过人眼正常阅读速度，而且 16G 小主机连风扇都不怎么转。<br><br>以前入门 Mac 跑本地大模型最劝退的不是算力，是新架构一出老客户端不兼容、还得手敲编译参数。现在点两下就能跑满内存带宽，手里有 16G Mac mini 的可以直接试了。</section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
