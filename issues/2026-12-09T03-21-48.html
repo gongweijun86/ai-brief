@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月9日 11:21">
+<title>AI技术雷达 · 12月9日 11:21 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Pi 用事件树解耦聊天历史与模型输入</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Anthropic FDE 公布企业 Agent 落地五阶段</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Anthropic 提出精简 Agent Harness 规则</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;Linux 合入 Spectre v1 防护补丁</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;Ling-3.2-flash 开源原生多模态 MoE</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Pi 用事件树解耦聊天历史与模型输入</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XiaotiaoWang · 2026-12-09 07:36</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">为什么顶级 Coding Agent 绝不用扁平数组 messages[] 存聊天记录，而是做成一棵 Event Sourcing 追加树？拆开 Pi（earendil-works/pi）真实源码 session-manager.ts 就全懂了：<br><br>如果把 messages[] 同时当成持久化原件、UI 历史和发给模型的输入，只要一做压缩、回退或开分支，三者立刻互相破坏：删旧消息省了 token 却丢了排错证据，复制文件又造出一堆平行副本。Pi 的解法极其干净：<br><br>1、只追加不修改的 JSONL 事件树：每条记录带唯一 id 和单个 parentId。用户点击 branch 回溯旧节点继续聊时，只需把 leafId 移回旧节点，新消息自然长出新分支，老路径一字节都不删。<br><br>2、压缩只是追加一条 compaction 节点：触发压缩时绝不覆盖原历史，而是往日志里追加含 summary 和 firstKeptEntryId 的新事件。<br><br>3、模型看到的是动态投影（Projection）：每次发请求前，buildSessionProjection 从当前 leaf 沿 parentId 逆向回溯，取该分支最新压缩节点拼出“摘要 + 保留区 + 后续增量”；若磁盘写入抛错，_appendEntry 会立刻撤回内存索引，防悬空父节点。<br><br>把“事实原件”和“模型工作视图”彻底解耦，压缩、撤回、分叉和审计回放四件事瞬间全部迎刃而解。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic FDE 公布企业 Agent 落地五阶段</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-08 20:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic FDE 团队公开企业 Agent 落地手册：5 个阶段、13 个步骤，从用例筛选、评测到上线签字<br><br>Anthropic「Notes from the Field」系列记录 FDE 在真实客户项目中的做法。这篇文章由 Abby Sticha 与 FDE 团队撰写，讲他们如何把一个 Agent 从想法推到生产。<br><br><a href="https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents</a><br><br># 为什么原型快，上生产慢<br><br>原文指出：企业团队几天就能做出能跑的 Agent 原型，但送进生产要长得多，尤其在受监管行业。拖慢进度的大多不是 Agent 本身，而是它周围的工作：打通系统权限、请业务专家（SME）审输出、拿到风险与合规方的签字。问题常拖到很晚才暴露，比如验收标准反复变动、上线前一周才第一次安全评审。<br><br># 五个阶段、13 个步骤<br><br>阶段一：优先排序<br><br>1. 筛选用例。 每个用例过两道检查。第一道看是否「适合 Agent」：先排除更简单的方案（预测用 ML 模型，优化用求解器，确定的流程写代码，一次性任务调一次 API），再用清单从技术面（是否需要跨系统推理和判断、有无 SOP 引导、输出能否核查等）和商业面（价值、业务量、错误容忍度、补偿控制、一年后是否仍值得做）判断。第二道看是否具备开工条件：系统与环境、流程知识、生产数据权限、人员、安全评审。原文说，项目大部分进度风险都在这份就绪清单里。<br><br>阶段二：发现与设计<br><br>2. 发现用例。 与 SME 做深挖会，完整观察现状流程，记录处理量、周期时间、错误率等基线，产出 Agent 需求文档（ARD）。建议第一天就起草，用空白处定每次会议的议题。<br><br>3. 设计 Agent 架构。 先重新设想有 Agent 后的目标流程：哪些步骤给 Agent、哪些留给人、在哪里复核、处理不了的个案怎么转交；再确定触发方式、工具、决策点和子 Agent 划分。<br><br>4. 设计 Agent 平台。 包括连接企业系统的 MCP 服务器、沙箱化运行时和配套设施。原文建议一个企业或业务单元共用一套平台。<br><br>5. 设计验收标准。 包括准确率目标、与风险合规方商定的严重错误清单、人工介入点、权限范围等。开工前与签字方书面约定，进入生产测试前锁定。<br><br>阶段三：构建、评估、在生产中验证<br><br>6. 做原型。 以 SOP 和 ARD 搭第零天原型，组合系统提示词、Skill、工具和知识。SME 对着原型给反馈比看规格快得多。<br><br>7. 建评测。 用黄金数据集衡量 Agent，最好来自生产系统快照，通过模拟生产的 mock MCP 服务器提供。SME 只需标出错处、写下应该怎么做，另一个 Agent 把反馈转成修改建议。原文不建议依赖合成数据。评测集要保留数据原本的凌乱、版本化锁定，并留出保留集。<br><br>8. 对着评测爬山。 全量跑、SME 读轨迹、用 Claude Code 聚类失败模式、先修最常见的、改系统提示词或 Skill 后重跑。有时也要修正标准答案本身。<br><br>9. 搭建生产环境。 把 MCP 服务器、运行时部署到生产，接上生产系统和触发流程，再跑冒烟测试。<br><br>10. 生产影子模式。 Agent 与现有流程并行处理真实个案，但结果不生效，由 SME 用同一套评分细则打分。发现的错误补进黄金数据集。原文建议尽早进入影子模式。<br><br>阶段四：上线<br><br>11. 完成上线签字。 理想情况下决策接近照章执行：标准在阶段二已约定，证据在阶段三已收集。常见卡点是没有唯一的决策负责人，或运营没准备好（无负责人、无回滚触发条件）。<br><br>阶段五：持续运行<br><br>12. 规划推广。 可以全量推广、先上部分个案类型或做限期试点；人工复核随信任增加而减少；预先定义具体的回滚触发条件，并做好培训与变革管理。<br><br>13. 维护 Agent。 上线前指定负责人，把 Agent 纳入现有发布流程。上线后做两件事：抽样质检、每次变更（包括模型升级）跑回归评测；让 Agent 指令与 SOP 同步更新。<br><br># 可复用的流程本身也是产出<br><br>除了生产 Agent，还会留下用例筛选检查点、MCP 服务器、运行时、评测套件、验收标准框架、运行手册，以及走过一遍的团队。FDE 的经验是：构建本身很少是最长的一环，更长的是环境、权限、专家时间、范围界定和签字。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bf9113922b801b81bbec.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>CSS 方法量化视觉语言模型场景描述偏差</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-12-09 11:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">哪些对象实际上塑造了模型对场景的描述？<br><br>加州大学圣巴巴拉分校的研究人员提出了反事实语义显著性（Counterfactual Semantic Saliency，简称CSS），用于将视觉语言模型与人类观察者进行比较。<br><br>瓶颈在于：许多闭源模型无法获取注意力图，而被动相关性无法确定哪些场景元素影响了一个答案。<br><br>机制是：移除一个对象，生成新的描述，并测量语义变化。使用307个原始场景、1,306个反事实变体和16,603条有效的人类描述，在多个模型和人类基线之间比较这些干预。<br><br>收获是：在所测试的模型中，场景重要性系统性地偏离人类判断。模型更依赖大小、中心性和低级显著性，而对人的存在响应较弱。对象大小依赖性有助于解释模型与人类差距中的变异。这涉及的是场景描述中的重要性，而非模型是否能够检测到人。反事实图像构建和描述评分仍是测量设计的一部分。<br><br>通过反事实语义显著性揭示人类与VLM场景描述之间的差距<br><br>论文：<a href="https://arxiv.org/abs/2605.13047" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2605.13047</a>  <br>项目：<a href="https://starsky77.github.io/Counterfactual-Semantic-Saliency" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://starsky77.github.io/Counterfactual-Semantic-Saliency</a>  <br>代码：<a href="https://github.com/starsky77/Counterfactual-Semantic-Saliency-Data" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/starsky77/Counterfactual-Semantic-Saliency-Data</a>  <br>我们的报道：<a href="https://www.jiqizhixin.com/articles/2026-11-21-3" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-11-21-3</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Which objects actually shape a model's description of a scene?<br><br>UC Santa Barbara researchers introduce Counterfactual Semantic Saliency, or CSS, to compare vision-language models with human observers.<br><br>The bottleneck: Attention maps are unavailable for many closed models, and passive correlations cannot establish which scene elements affect an answer.<br><br>The mechanism: Remove one object, generate a new description, and measure the semantic change. Compare these interventions across models and a human baseline, using 307 original scenes, 1,306 counterfactual variants, and 16,603 valid human descriptions.<br><br>The payoff: Across the tested models, scene importance differs systematically from human judgments. Models rely more on size, centrality, and low-level saliency, while responding less strongly to the presence of people. Object-size dependence helps explain variation in the model–human gap. This concerns importance in scene descriptions, not whether models can detect people at all. Counterfactual image construction and description scoring remain part of the measurement design.<br><br>Revealing the Gap in Human and VLM Scene Description through Counterfactual Semantic Saliency<br><br>Paper: <a href="https://arxiv.org/abs/2605.13047" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2605.13047</a>  <br>Project: <a href="https://starsky77.github.io/Counterfactual-Semantic-Saliency" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://starsky77.github.io/Counterfactual-Semantic-Saliency</a>  <br>Code: <a href="https://github.com/starsky77/Counterfactual-Semantic-Saliency-Data" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/starsky77/Counterfactual-Semantic-Saliency-Data</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-11-21-3" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-11-21-3</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/cf4b4c577b8ff36dfb2e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>interoperable.md 倡导开放格式与数据迁移</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @lencx_ · 2026-12-09 10:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">interoperable.md 是 Obsidian CEO Steph Ango（@kepano）发起的公开信与工具目录，主张「互操作性无需许可」。把数据保存为自己掌控的 Markdown、JSON、CSV、SQLite 等开放格式，换了应用或 AI 工具，也能用兼容工具离线读取、编辑和迁移，无需登录原平台或取得厂商许可。<br><a href="https://interoperable.md" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://interoperable.md</a><br><br>它反对把互操作性重新定义为大厂用专有 API 把各自的数据孤岛连起来。网站提供可按格式和协议筛选的签署方目录，邀请支持开放格式和协议的项目加入，倡导本地优先，共同捍卫用户对自己数据的所有权。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">kepano <span style="font-size:12px;color:#999999;font-weight:400;">@kepano</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Interoperable Context（interoperable.md）现在有了一个可筛选的工具目录，包含开放格式和协议。添加你的工具！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Interoperable Context (interoperable.md) now has a filterable directory of tools with open formats and protocols. Add yours! </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/107aca905f8a74f7f6d3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Linux 基金会启动 Space Grade Linux</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-09 10:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">航天项目几乎每次任务都要从零重建他们的操作系统。NASA和欧洲空间局希望为所有任务用一个Linux。<br><br>Linux基金会刚刚成立了Space Grade Linux基金会，为面向航天器构建的开源Linux提供新家园。<br><br>该项目始于NASA戈达德太空飞行中心的一次研讨会。目前有30多个组织参与，包括波音、索尼和Wind River。<br><br>“使Linux具备太空使用资质是一项巨大的挑战，”欧洲空间局的Dietmar Pilz说。<br><br>其创始成员包括欧洲空间局、NEC和卫星运营商SES。NASA戈达德的Michael Monaghan担任技术委员会主席。<br><br>它采用MIT许可证，代码已在GitHub上。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Space programs rebuild their operating system from scratch for almost every mission. NASA and the European Space Agency want one Linux for all of them.<br><br>The Linux Foundation just launched the Space Grade Linux Foundation, a new home for an open-source Linux built for spacecraft.<br><br>The project started in a workshop at NASA's Goddard Space Flight Center. More than 30 organisations now take part, including Boeing, Sony and Wind River.<br><br>&quot;Qualifying Linux for use in space is an enormous challenge,&quot; said ESA's Dietmar Pilz.<br><br>Its founding members include ESA, NEC and satellite operator SES. NASA Goddard's Michael Monaghan chairs the technical committee.<br><br>It's MIT licensed, and the code is already on GitHub.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/cb82747285d3460bf0fc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/6ae94988c6fc9cd90f41.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Looped Qwen4 循环中间层提升推理表现</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yibie · 2026-12-09 10:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">所以  Qwen4 真是个好模型，现在基于它来重新训练，就能够得到一个更好的模型。<br><br>比如 Looped Qwen4 这个第三方版本，它只是做到了前后层单次执行中间层循环执行 2-3 次，表现就有了很大的提升。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6d41db51740539dbe445.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">0xBakeer <span style="font-size:12px;color:#999999;font-weight:400;">@0xBakeer</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Looped Qwen4刚刚又向前迈出了一大步。感谢所有反馈——我认真阅读并测试了每一份报告，在适配器中发现了几个bug，目前正在修复。<br><br>同样的冻结35B权重，整体上比原始Qwen4更强：<br><br>✴️ AIME 2025数学上+13.3%（53.3% → 66.7%）<br><br>✴️ AIME 24/25整体+8.3%——同时使用更少的思考token<br><br>✴️ 编码能力下降已完全修复——现在在LiveCodeBench上领先原始Qwen4<br><br>✴️ 工具调用达到100%<br><br>✴️ 800次压力测试零失败<br><br>接下来完成最后的长上下文检查。开放权重即将发布。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Looped Qwen4 just took another big leap forward. Thank you for all the feedback — I read and test every report carefully, found a few bugs in the adapter, and I'm fixing them now.<br><br>Same frozen 35B weights, stronger across the board vs. original Qwen4:<br><br>✴️ +13.3% on AIME 2025 math (53.3% → 66.7%)<br><br>✴️ +8.3% across AIME 24/25 — using fewer thinking tokens<br><br>✴️ Coding dip completely fixed — now ahead of original Qwen4 on LiveCodeBench<br><br>✴️ 100% on tool calling<br><br>✴️ 0 failures across 800 stress tests<br><br>Wrapping up the final long-context checks next. Open weights coming soon.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2fba4177ef14289e6a1a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 提出精简 Agent Harness 规则</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Gorden_Sun · 2026-12-09 10:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这篇文章值得AI从业者好好读。<br><br>首先是提示词工程没什么用了，然后是Skill没什么用，现在Harness也开始没用了。<br><br>Anthropic发布了一篇文章，内容是随着Claude等AI模型越来越聪明，开发者应该学会减少不必要的规则和限制，让AI自己发挥，也就是Harness应该变薄。<br>过去模型还不够聪明，开发者为了防止AI出错，在Harness里加了很多繁琐的限制。现在AI能力大幅提升，这些限制反而会拖慢速度和增加花费。<br><br>应该在Harness里去掉的限制：<br>1、过度频繁的检查。以前AI做完事容易忘掉核对，Harness里就要求AI“每做一步都要重新检查一遍”。现在的Claude已经学会了自主检查工作，继续保留这些复查步骤，只会让任务的运行成本增加20%到90%。现在的方案是，只要在所有工作最终完成时做一次验收就够了。<br><br>2、过度干预实现过程。现在的AI已经能自己规划路径和分工，删掉固定步骤和死板规则、只交代最终目标和验收标准，AI反而能根据上下文做出更合理的判断，完成速度更快，消耗token更少。<br><br>3、向AI隐瞒时间和预算。可用token额度和超时时间的限制，应该对AI透明，提前告诉AI，如果快用完时才通知AI，AI会草草收尾。另外，提示词里不要加“必须”、“极其重要”、“务必格外小心”等词汇，这些词汇会诱导AI去做额外的不必要的工作。<br><br>Claude Code和claude-api里推出了prompt-audit与harness-audit两项检查命令，可以检查出提示词和Harness里的冗余限制。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">ClaudeDevs <span style="font-size:12px;color:#999999;font-weight:400;">@ClaudeDevs</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们的新博客文章介绍了可能限制Claude性能的常见智能体框架反模式。我们还分享了一项技能，帮助你发现并修复它们。<br><br><a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://claude.dev/blog/unhobbling-agent-harnesses/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.<br><br><a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://claude.dev/blog/unhobbling-agent-harnesses/</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Linux 合入 Spectre v1 防护补丁</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-09 10:34</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Linus Torvalds刚刚合并了内核代码，他说这“部分是为了让LLM的报告闭嘴”。<br><br>他添加了新的辅助函数，用于阻止Spectre v1风格的攻击，即CPU在检查失败后推测性执行并泄露数据。<br><br>“应该不会有实际的性能损失，”他写道。他包含了x86和Arm64的版本。<br><br>他的示例修复加固了管道、套接字、定时器、eventfd和inotify中的文件类型检查。<br><br>他没有等待下一个合并窗口，而是现在合并，因此它将进入Linux 7.4，预计在圣诞节前发布。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Linus Torvalds just merged kernel code that he says is &quot;partly to shut up LLM reports.&quot;<br><br>He added new helpers that block Spectre v1 style attacks, where the CPU speculatively runs past a failed check and leaks data.<br><br>&quot;There should be no actual performance downside,&quot; he wrote. He included versions for x86 and Arm64.<br><br>His example fixes harden the file type checks in pipes, sockets, timers, eventfd and inotify.<br><br>He merged it now instead of waiting for the next merge window, so it lands in Linux 7.4, due just before Christmas.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5c5e318779f2b49dba96.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/2017539f4dbc74ac0a66.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Ling-3.2-flash 开源原生多模态 MoE</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @AntLingAGI · 2026-12-08 00:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们开源了Ling-3.2-flash，一个原生多模态MoE，总参数560B，每token激活25B，上下文窗口1M token。<br>它在Artificial Analysis Intelligence Index v5.0.2上得分33，比Ling-3.1-flash-1019（30）提高了3分。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We're open-sourcing Ling-3.2-flash, a native multimodal MoE with 560B total parameters, 25B active per token, and a 1M-token context window.<br>It scores 33 on the Artificial Analysis Intelligence Index v5.0.2, up 3 points from Ling-3.1-flash-1019 (30). </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3c50965393ba592b80a7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Grok Imagine 登顶 Vercel 视频榜</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @0xlangeai · 2026-12-09 10:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Grok Imagine 在 Vercel AI Gateway 的视频模型榜上排第一<br>生成视频数和请求数，两个榜都是第一<br><br>不过这份榜单肯定没有算上今天火热炸街的 Nano Banana 3 <br><br>统计区间是 9 月 9 日到 12 月 7 日<br>两边的份额一模一样<br><br>1️⃣ Grok Imagine 16.1%<br>2️⃣ Seedance 2.5 15.3%<br>3️⃣ Seedance 2.0 Mini 9.2%<br>4️⃣ Seedance 2.0 8.7%<br>5️⃣ Wan v3.0 Video 8.0%<br>6️⃣ Veo 3.1 5.5%<br>7️⃣ Veo 3.1 Fast Generate 4.6%<br>8️⃣ Kling v3.0 Image-to-Video 4.1%<br>9️⃣ Grok Imagine Video 1.5 Lite 3.6%<br>🔟 Other 24.9%<br><br>原帖点名的对比是<br>它压过了 Seedance 2.5、Google 的 Veo 3.1、Wan v3.0 Video 和 Kling<br><br>Other 是一组合并项，份额 24.9%<br>比单列的第一名还高<br>所以这是榜上单列模型里的第一</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">DogeDesigner <span style="font-size:12px;color:#999999;font-weight:400;">@cb_doge</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">突发：Grok Imagine现在在Vercel AI Gateway排行榜上，视频生成量和请求量均排名第一。<br><br>在两个视频使用量排名上都领先于Seedance 2.5、Google的Veo 3.1、Wan v3.0 Video和Kling。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">BREAKING: Grok Imagine now ranks #1 in BOTH videos generated and requests on Vercel’s AI Gateway leaderboard.<br><br>Ahead of Seedance 2.5, Google’s Veo 3.1, Wan v3.0 Video and Kling across both video usage rankings. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/628b558dac76f459c951.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>TrueNAS 27.0 改用年度版本命名</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-09 10:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">TrueNAS刚刚放弃了它的鱼代号命名。版本现在以你实际运行它们的年份命名，就像汽车一样。<br><br>“想想汽车的车型年份：2027款在2026年秋天到来，没人会期望它被称为2026款，”TrueNAS团队写道。<br><br>TrueNAS 27.0现已发布，是新的一年一次发布周期的第一个版本。<br><br>你现在可以从网页浏览器浏览和搜索NAS文件，运行S3对象存储（每个桶都是一个ZFS数据集），以及运行带GPU直通的容器。<br><br>一个可选的MCP服务器还让ChatGPT和Claude等AI工具读取你已有权限访问的文件。<br><br>它运行在Linux 6.18和OpenZFS 2.4上。如果你从25.10升级，请先阅读破坏性变更，因为REST API已被移除。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">TrueNAS just dropped its fish code names. Releases are now named after the year you'll actually run them, like cars.<br><br>&quot;Think of a car's model year: the 2027 model arrives in the fall of 2026, and nobody expects it to be called the 2026,&quot; the TrueNAS team wrote.<br><br>TrueNAS 27.0 is out now, the first of a new once-a-year release cycle.<br><br>You can now browse and search your NAS files from a web browser, run S3 object storage where every bucket is a ZFS dataset, and run containers with GPU passthrough.<br><br>An opt-in MCP server also lets AI tools like ChatGPT and Claude read the files you already have rights to.<br><br>It runs on Linux 6.18 and OpenZFS 2.4. If you're upgrading from 25.10, read the breaking changes first, because the REST API has been removed.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3021d5193dc96816bf7d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/df7229657cefdf5215c4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/250402bf09524515cfb9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Windows OpenSSH 曝未认证远程代码执行</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-09 10:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 Windows内置的SSH服务器有一个漏洞，允许网络上的任何人在机器上运行代码，无需登录，无需点击。<br><br>微软给它评了10分中的9.8分，然后将其标记为“重要”而非“严重”。<br><br>“未经身份验证的攻击者可以向受影响的OpenSSH服务器发送特制请求，”微软说。<br><br>它影响Windows 10、Windows 11以及Windows Server 2019、2022和2025上的OpenSSH Server功能。<br><br>微软将功劳归于NavSec和“使用来自<a href="http://z.ai的GLM的Yuki" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://z.ai的GLM的Yuki</a> Chen”，一个AI模型。<br><br>微软表示该漏洞尚未公开或已被利用，修复程序已在12月8日的补丁星期二更新中发布。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 The SSH server built into Windows had a bug that lets anyone on the network run code on the machine, with no login and no click.<br><br>Microsoft scored it 9.8 out of 10, then labelled it &quot;Important&quot; rather than &quot;Critical&quot;.<br><br>&quot;An unauthenticated attacker could send a specially crafted request to an affected OpenSSH server,&quot; Microsoft says.<br><br>It hits the OpenSSH Server feature on Windows 10, Windows 11 and Windows Server 2019, 2022 and 2025.<br><br>Microsoft credits NavSec and &quot;Yuki Chen using GLM from <a href="http://z.ai" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://z.ai</a>&quot;, an AI model.<br><br>It says the bug isn't public or exploited yet, and the fix shipped in the 8 December Patch Tuesday updates.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c94bdba9781cfe0c9cca.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ef08beae434171261fdc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
