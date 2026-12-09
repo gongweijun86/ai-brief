@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月9日 14:31">
+<title>AI技术雷达 · 12月9日 14:31 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Anthropic精简Harness：删八成System Prompt无性能损失</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;MiniMax M4昇腾950DT解码吞吐超GB300三倍</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Claude Code经Bun预编译为原生代码提速</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;GitHub推gh secure一键开启五项安全设置</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;safeclone在无凭据沙箱中审查陌生仓库</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic精简Harness：删八成System Prompt无性能损失</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @vincemask · 2026-12-09 12:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Agent Harness Engineering 开始进入做减法的阶段。<br><br>Anthropic 最新文章《Unhobbling Agent Harnesses》披露了几个非常有意思的实验结果：<br><br>• Claude Code 删除超过 80% 的 System Prompt，编码评测表现没有可测量的下降。<br>• 重复验证，成本增加 23%。<br>• 每次工具调用都引入审查 Agent，成本增加 89%，准确率没有提升。<br>• 强制委派 Subagent，成本增加 55%。<br><br>Anthropic 给出的最新工程建议：<br><br>→ 明确目标和验收标准，减少固定执行流程。<br>→ 提供 Shell、SQL 等通用工具，减少过度封装。<br>→ 让模型自主决定何时调用 Subagent。<br>→ 使用 Effort 参数控制推理投入。<br>→ 在任务完成后进行有效验证，减少中间重复审查。<br>→ 让模型感知真实的时间和 Token 预算。<br><br>Harness 需要随着模型能力持续演进。过去的最佳实践，可能就是今天的性能瓶颈。<br><br>好的 Harness 应该提供能力、环境、反馈和安全边界，把更多决策权交给模型。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">ClaudeDevs <span style="font-size:12px;color:#999999;font-weight:400;">@ClaudeDevs</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们的新博客文章涵盖了可能限制 Claude 性能的常见 agent harness 反模式。我们还分享了一项技能，帮助你发现并修复它们。<br><br><a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://claude.dev/blog/unhobbling-agent-harnesses/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.<br><br><a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://claude.dev/blog/unhobbling-agent-harnesses/</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax M4昇腾950DT解码吞吐超GB300三倍</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KernelAILab · 2026-12-09 09:18</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">梁文锋7月说过一句大实话：华为大概要4颗GPU才顶得上英伟达1颗，技术差距两年。<br><br>现在才过去不到半年这个说法得改改了。<br><br>SemiAnalysis测MiniMax M4，单用户100 Token/s的输出速度下，M4在昇腾950DT上的单芯片解码吞吐是1589 Token/s，比GB300上跑Kimi K3.1高出约3倍。而950DT的HBM容量只有GB300的一半，算力只有13%。<br><br>硬件差出去两三倍，跑出来反超3倍，靠的不是芯片。M4把68层注意力全换成稀疏注意力MSA2，单Token的KV缓存压到上一版的四分之一，再用MFlashKV把大部分KV缓存从显存挪到SSD，拿存储带宽换HBM。<br><br>DeepSeek那边的数更实在。12月1号开源昇腾生产级推理代码，同时公布V4.1 Flash在950DT上的线上实盘：平均9.8万Token输入、缓存命中率97.2%，首字时延中位277毫秒，闲时价折算每卡每小时收入118元。<br><br>徐直军上周说得很直白：现在能产多少就供应多少，希望产业链加快扩产，快一点、多产一点。约束不在设计，单芯片华为已经打通了，卡在国内制造工艺。从能统计到的数据看，昇腾在国内的市占率应该已经超过英伟达。<br><br>950DT的超节点主要用来训练，现在还在测试，规模供货预计年底或明年初。910C超节点已经部署超过1000套。<br><br>预计全球算力供需要到2029年才平衡，中国还得再慢一点。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Vim成为CVE编号授权机构</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @linuxiac · 2026-12-09 07:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Vim 项目成为 CVE 编号管理机构，使其能够直接分配 CVE ID 并管理安全漏洞记录。<br><a href="https://linuxiac.com/vim-project-gains-authority-to-assign-its-own-cve-ids/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://linuxiac.com/vim-project-gains-authority-to-assign-its-own-cve-ids/</a><br><br>#OpenSource</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The Vim project becomes a CVE Numbering Authority, allowing it to directly assign CVE IDs and manage security vulnerability records.<br><a href="https://linuxiac.com/vim-project-gains-authority-to-assign-its-own-cve-ids/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://linuxiac.com/vim-project-gains-authority-to-assign-its-own-cve-ids/</a><br><br>#OpenSource</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Code经Bun预编译为原生代码提速</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-09 13:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Bun 还能把 TypeScript 代码预编译为原生代码？<br><br>Claude Code 通过使用 Bun 预编译为原生代码后性能大幅提升。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Jarred Sumner <span style="font-size:12px;color:#999999;font-weight:400;">@jarredsumner</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Claude Code 现在通过 Bun 提前编译为原生代码<br><br>- 内存减少 40%<br>- CPU 减少 40%<br>- 启动速度提升 20%<br>- 二进制体积缩小 22% </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Claude Code is now compiled ahead of time to native code with Bun<br><br>- 40% less memory<br>- 40% less CPU<br>- 20% faster startup<br>- 22% smaller binary </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e3346ab7e6e1091d9851.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GitHub推gh secure一键开启五项安全设置</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-09 13:26</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">GitHub 刚刚让保护你的仓库变成了一行命令。<br><br>gh secure 是 GitHub 命令行工具的免费附加组件，一次性开启五项基本安全设置。<br><br>“你不应该需要浏览一遍仓库设置才能开启基本的安全保护，”GitHub Security Lab 的 Xavier René-Corail 写道。<br><br>它会开启分支保护、私有漏洞报告、带推送保护的密钥扫描、Dependabot 警报和更新，以及 CodeQL 代码扫描。<br><br>它只更改设置，绝不改动你的代码，而且 --dry-run 会先预览每一项更改。<br><br>它适用于你作为管理员管理的公开仓库：gh extension install GitHubSecurityLab/gh-secure</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">GitHub just made securing your repo a one-line command.<br><br>gh secure, a free add-on for GitHub's command line tool, switches on five basic security settings in one pass.<br><br>&quot;You shouldn't need a tour of repository settings to turn on basic security protections,&quot; wrote Xavier René-Corail of the GitHub Security Lab.<br><br>It turns on branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot alerts and updates, and CodeQL code scanning.<br><br>It changes only settings, never your code, and --dry-run previews every change first.<br><br>It works on public repos you admin: gh extension install GitHubSecurityLab/gh-secure</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f0a70c95a920039b0595.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/dbbe982884e11e91f441.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>safeclone在无凭据沙箱中审查陌生仓库</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2026-12-09 13:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">safeclone — 打开陌生仓库（面试回家作业、PoC、“review my project”压缩包）而不用把笔记本电脑交出去：发现 git-hook/VS Code/devcontainer/npm 自动执行陷阱，解除它们，在无凭据的沙箱中运行安装，并配有诱饵密钥。<a href="https://ktp.sh/9QfgPOMHJf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/9QfgPOMHJf</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">safeclone — Open stranger repos (interview take-homes, PoCs, 'review my project' zips) without handing over your laptop: find git-hook/VS Code/devcontainer/npm auto-exec traps, disarm them, run installs in a credential-free sandbox with decoy keys. <a href="https://ktp.sh/9QfgPOMHJf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/9QfgPOMHJf</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f27917e3ec526490920a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>用确定性工程替代AI判断的七类技术</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HeLi8866 · 2026-12-09 13:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">当整个 AI 圈都在疯狂追捧「软件工厂」时，土豆姐 @poteto 却直接站出来给这个概念泼了一盆冷水！<br><br>在她看来，Software Factory 这个词已经被滥用到快要失去实际意义了。<br><br>与其追逐各种新概念、研究复杂的 Agent 工作流，不如回归软件工程本身，思考如何让 AI 写出来的代码更加可靠、可控、可验证。<br><br>她结合自己在 AIE 大会上的演讲，总结了 7 个值得开发者深入研究的技术方向。<br><br>1、代码库设计（Codebase Design）<br><br>让 AI 更容易做对的事情，更难犯错。<br><br>→ 类型系统与精化类型 → 深模块与清晰的模块边界 → 基于抽象语法树（AST）的代码修改工具 → 清理死代码和遗留 API，避免 AI 学习错误的代码模式<br><br>2、静态分析（Static Analysis）<br><br>在代码真正运行之前，就把问题揪出来。<br><br>→ 类型检查 → 自定义 Lint 规则 → 代码格式化 → 架构边界与依赖检查 → 未使用代码检测<br><br>3、软件测试（Testing）<br><br>用实际测试结果验证 AI 写出来的代码，而不是听它解释自己为什么写得对。<br><br>→ 集成测试、端到端测试 → 快照测试、黄金测试 → 属性测试、模糊测试 → 模型测试、差分测试、契约测试 → 变异测试，验证测试本身是否有效<br><br>4、形式化方法（Formal Methods）<br><br>从验证几个具体案例，进一步走向数学层面的正确性证明。<br><br>→ TLA+ 模型检验 → Lean、Coq 证明助手 → Z3 等 SMT 求解器 → 契约式设计<br><br>5、运行时验证（Runtime）<br><br>持续检查代码在真实生产环境中的表现。<br><br>→ 运行时断言与不变量检查 → 确定性仿真测试 → 录制与回放 → 可观测性与链路追踪 → 功能开关与金丝雀发布<br><br>6、反馈循环（Feedback Loops）<br><br>让 AI 能够及时发现错误、修复错误，并验证修复结果。<br><br>→ CI 自动化质量门禁 → 可复现的构建环境 → 沙箱隔离 → 快速测试循环 → Agent 评估体系（Evals）<br><br>7、智能体判断（Agent Judgment）<br><br>只有当上述确定性工具无法解决问题时，才应该依赖：<br><br>→ Rules → Skills → Prompts → AI 代码审查<br><br>而且这些东西也需要经过严格评估，确认它们是否真的改善了结果。<br><br>//<br><br>土豆姐这套观点的核心，其实可以浓缩成一句话：<br><br>凡是能够用代码确定性解决的问题，就不要浪费 Token 让 AI 反复判断。<br><br>这样做不仅能提高代码质量、减少 Token 消耗，还能让代码库逐渐具备自我治理能力。<br><br>更重要的是，这些工程能力都掌握在你自己手里，不会因为更换模型、Agent 或服务商而失效。<br><br>我觉得这也是 AI 编程时代，软件工程师真正值得积累的长期能力。<br><br>模型会迭代，框架会过时，今天流行的 Agent 工作流明天可能就被淘汰。<br><br>但一个设计合理、测试完善、能够自动验证结果的代码库，会持续受益于 AI 能力的进步。<br><br>最好的「软件工厂」，就是你亲手设计、搭建并拥有的工程体系。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ebc067d8a266661ba6f5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">lauren <span style="font-size:12px;color:#999999;font-weight:400;">@poteto</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">这是关于“软件工厂”我要说的最后一点——这个词在语义上已经被扩散得如此严重，以至于变成了一个毫无意义的含糊其辞之词。我真的希望这个词能尽快消亡。它也许在几个月前还有用，但如今我认为值得更加具体，去谈论你可以用来真正提升 agent 成果的具体技术。<br><br>以下是我从我的 AIE 演讲中提取的一大份（非详尽）清单，你可以让你的 agent 为你研究并解释。最棒的是，作为软件工程师，你可以提升自己的技艺，学习这些东西，并在你自己的代码库中自行实现。<br><br>这些技术大多将 agent 的判断推向确定性，从而带来更可预测的结果，以及高得多的 token 效率，因为你的代码库会自我治理。而且它不会把你锁定在任何供应商的专有产品中，因为这是你自己拥有的代码。<br><br>只有极小一部分事情需要以规则或技能的形式依赖 agent 判断。这些需要经过 eval，这样你才能严格确认它们是否真的改善了成果。但你可以用任何 harness 轻松自己构建一套 eval 套件，只要让你的 agent 去做就行。<br><br>最好的“工厂”是你用自己代码构建和设计的那些！<br><br>---<br><br>1. 代码库形态（让正确的事成为容易的事）<br><br>• 类型系统，让非法状态无法表示，精化类型<br>• 重构，深层模块，清晰的模块边界<br>• 用于全仓库更改的 codemod，用编辑语法树而非查找替换的工具来完成<br>• 删除死代码和遗留 API，使 agent 无法复制错误的模式<br><br>2. 静态分析（在任何东西运行之前捕获问题）<br><br>• 类型检查、自定义 lint 规则、格式化工具<br>• 架构和导入边界检查、依赖规则<br>• 死代码和未使用导出检测<br><br>3. 测试（在示例上检查行为）<br><br>• 集成测试和端到端测试（少用单元测试）<br>• 快照/期望测试和黄金测试<br>• 基于属性的测试、模糊测试<br>• 基于模型的测试、差分测试（比较两种实现）、契约测试<br>• 变异测试，检查你的测试是否真的能捕获 bug<br><br>4. 形式化方法（证明在所有输入上的行为）<br><br>• 使用 TLA+ 进行模型检查<br>• Lean 或 Coq 等证明助手<br>• Z3 等 SMT 求解器，契约式设计<br><br>5. 运行时（检查生产环境中实际发生的情况）<br><br>• 运行时验证、断言、不变量<br>• 确定性模拟测试（FoundationDB 和 Antithesis 这样做）、记录与回放<br>• 可观测性和追踪、功能标志、金丝雀发布<br><br>6. 反馈循环（让上述一切能被 agent 使用的关键）<br><br>• CI 门禁、封闭且可复现的构建、沙箱环境<br>• 快速测试循环、evals<br><br>7. agent 判断<br><br>• 规则、技能、提示词和代码审查，仅用于上述工具都无法决定的事情<br><br><a href="https://www.youtube.com/watch?v=O_zcc6Xl12g" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.youtube.com/watch?v=O_zcc6Xl12g</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">here's the last thing i'll say about &quot;software factory&quot; - a term that has been so semantically diffused to become a meaningless weasel word. i really hope that this term dies off soon. it was perhaps useful a couple of months ago, but these days i think it's worth being more concrete and to talk about concrete techniques you can use to actually improve outcomes with agents. <br><br>here's a big (not exhaustive) list of things i extracted from my AIE talk you can ask your agents to research for you and explain. the best part is that you as a software engineer can upgrade your craft and learn about these things and implement it yourself in your codebase. <br><br>most of these techniques push agent judgment into determinism, leading to more predictable results, and much more token efficiency as your codebase governs itself. and it doesn't lock you into any vendor's proprietary products, since it's code you own yourself. <br><br>there is a tiny sliver of things that require agent judgment in the form of rules or skills. these need to be eval-ed so you can rigorously confirm if they actually improve outcomes or not. but you can build an eval suite for this yourself easily with any harness, just ask your agent<br><br>the best &quot;factories&quot; are the ones you build and design yourself with your own code! <br><br>---<br><br>1. Codebase shape (the right thing is the easy thing)<br><br>• Type systems, making illegal states unrepresentable, refinement types<br>• Refactoring, deep modules, clear module boundaries<br>• Codemods for repo-wide changes, done with tools that edit the syntax tree instead of find-and-replace<br>• Deleting dead code and legacy APIs so agents can't copy the wrong pattern<br><br>2. Static analysis (catches problems before anything runs)<br><br>• Type checking, custom lint rules, formatters<br>• Architecture and import-boundary checks, dependency rules<br>• Dead code and unused-export detection<br><br>3. Testing (checks behavior on examples)<br><br>• Integration, and end-to-end tests (less unit tests)<br>• Snapshot/expect and golden tests<br>• Property-based testing, fuzzing<br>• Model-based testing, differential testing (comparing two implementations), contract tests<br>• Mutation testing, which checks whether your tests would actually catch a bug<br><br>4. Formal methods (proves behavior on all inputs)<br><br>• Model checking with TLA+<br>• Proof assistants like Lean or Coq<br>• SMT solvers like Z3, design by contract<br><br>5. Runtime (checks what actually happens in production)<br><br>• Runtime verification, assertions, invariants<br>• Deterministic simulation testing (FoundationDB and Antithesis do this), record and replay<br>• Observability and tracing, feature flags, canary releases<br><br>6. The feedback loop (what makes all of the above usable by agents)<br><br>• CI gates, hermetic and reproducible builds, sandboxed environments<br>• Fast test loops, evals<br><br>7. Agent judgment<br><br>• Rules, skills, prompts, and code review, only for things no tool above can decide<br><br><a href="https://www.youtube.com/watch?v=O_zcc6Xl12g" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.youtube.com/watch?v=O_zcc6Xl12g</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent重试风暴致下游数据库宕机</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-09 13:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">一个真实的线上事故：<br>下游一家合作方的老旧查询接口偶尔抖动超时，我们的 Agent 编排层配置了“工具失败自动重试三次”。<br>结果高峰期五百个并发同时触发重试，瞬间打出两千 QPS 的重试风暴，直接把对方那台跑了八年的老数据库干趴下了。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>山西用机器人清除高压输电线覆冰</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XHNews · 2026-12-09 13:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">机器人正在为中国北方山西省的高压输电线除冰。#DeIcing #Robots #Shanxi </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Robots de-ice high-voltage transmission lines in north China's Shanxi Province. #DeIcing #Robots #Shanxi </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bb0ef6b08aa831cfc83b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
