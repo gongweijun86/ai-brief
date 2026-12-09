@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月10日 05:08">
+<title>AI技术雷达 · 12月10日 05:08 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Google Anneal 用 Lean 4 验证 Rust unsafe</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;20 个仓库搭建全自动软件工厂</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;苹果开源 coreai-models 本地跑模型</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>NeurIPS 论文揭示数据难度混合的金发姑娘效应</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @AvivOrly · 2026-12-10 02:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">你的LLM调优集和测试集是否需要类似比例的简单题和困难题？<br><br>不需要。在构建数据集时，你不需要仔细匹配难度分布。<br><br>我们的NeurIPS论文（与@orishemur合作）表明，金发姑娘效应（Goldilocks effect）对分布偏移提供了指数级的保护。这里有一个简单的数学基础，我们很希望听取你的建议，如何扩展它以放宽创建ML数据集所需的假设。<br><br>我们非常希望在这里看到你的评论，也欢迎合作。如果你恰好在巴黎的NeurIPS现场，欢迎来看我们的海报（12月10日周四，11:00-13:00， #P251）。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Do your LLM tuning and test sets need a similar mix of easy and hard questions?<br><br>No. You don't need to carefully match the difficulty distribution when building your dataset.<br><br>Our NeurIPS paper (with @orishemur) shows the Goldilocks effect gives exponential protection against distribution shift. There's a simple mathematical foundation here, and we'd love your advice on how to extend it to relax the assumptions needed for creating ML datasets.<br><br>We'd really love to see your comments here, and we're open to collaborating. If you happen to be at NeurIPS in Paris, just come visit our poster (Thu Dec 10, 11:00-13:00, #P251).</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/14f55a3afe59cea4be0f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google Anneal 用 Lean 4 验证 Rust unsafe</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @mingzi206 · 2026-12-09 20:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这是铁了心要逼着所有人全员转 Rust 了？！<br><br>前有 rust-anything 横空出世，业务不停机就能把 Python、JS、TS、Go、Java、Ruby 六大语言的老代码一块块吃成 Rust；<br>中有 ohmyrust 专治 AI 写 Rust 拉屎山，给 Claude Code、Antigravity、Codex 焊死四道工程铁门；<br>结果今天 Google 官方亲自下场，又甩出一个狠货 Anneal，直接用 Lean 4 数学证明，把 Rust 最后一道后门 unsafe 也给彻底焊上了！<br><br>平时写 Rust，safe 代码有编译器类型系统兜底，但只要一写进 unsafe，编译器就撒手不管了，传个非法参数照样触发未定义行为当场炸掉。<br><br>Google 开源的 Anneal（Apache 2.0 协议）直接把形式化验证塞进了 cargo 里。你准备好 Rust 代码、预期行为规范和 Lean 4 证明，敲一行 cargo anneal verify，它当场交叉验证完，直接给你开出一张清清楚楚的“证明回执”：哪段代码已经被数学证明绝无未定义行为、哪块依赖了外部假设、哪块直接藏着 Bug，一眼看穿。<br><br>不过官方自己也把话挑明了，这项目目前还在 Alpha 早期快速迭代阶段（规范暂时得写在外面的 Lean 模块里，FFI 和内联汇编也还不在验证范围内）。现在指望它当“绝对正确”的终极裁判还早，但拿来专抓 unsafe 隐藏 Bug 已经相当狠了。<br><br>从迁移老代码、管住 AI 写 Rust，到数学级焊死 unsafe——工具链都铺到这份上了，怕是真躲不过 Rust 了。<br><br>GitHub 官方仓库：<br><a href="https://github.com/google/anneal" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/google/anneal</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>20 个仓库搭建全自动软件工厂</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @mr_mofun · 2026-12-09 19:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Lauren Tan整理了20个GitHub仓库，用GrokBot搭建从零到全自动的软件工厂，每月可省下1万美元以上的开发成本。<br><br>7个机器人负责设计、构建、审查和测试，最后由人合并。<br><br>1. pstack：一键设置poteto-mode和完整技能包<br><a href="https://github.com/cursor/plugins" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/cursor/plugins</a><br><br>2. noodle：用技能编排Agent团队<br><a href="https://github.com/poteto/noodle" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/poteto/noodle</a><br><br>3. Agent Skills：工厂里每个机器人都基于的技能格式<br><a href="https://github.com/anthropics/skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/anthropics/skills</a><br><br>4. brainmaxxing：持久记忆，让机器人自我改进技能<br><a href="https://github.com/poteto/brainmaxxing" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/poteto/brainmaxxing</a><br><br>5. how：在拆分工作前先解释架构的技能<br><a href="https://github.com/poteto/how" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/poteto/how</a><br><br>6. MCP servers：把机器人接入文件、git、fetch和记忆<br><a href="https://github.com/modelcontextprotocol/servers" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/modelcontextprotocol/servers</a><br><br>7. GitHub MCP：机器人自己开Issue、PR并读取Actions<br><a href="https://github.com/github/github-mcp-server" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/github/github-mcp-server</a><br><br>8. dependency-cruiser：防止机器人破坏模块边界<br><a href="https://github.com/sverweij/dependency-cruiser" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/sverweij/dependency-cruiser</a><br><br>9. Oxc：Rust实现的快速linter，毫秒级检查改动<br><a href="https://github.com/oxc-project/oxc" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/oxc-project/oxc</a><br><br>10. knip：找出机器人留下的死代码和未使用导出<br><a href="https://github.com/webpro-nl/knip" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/webpro-nl/knip</a><br><br>11. Lefthook：git hooks在每次push前跑检查<br><a href="https://github.com/evilmartians/lefthook" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/evilmartians/lefthook</a><br><br>12. act：在Agent开PR前本地跑GitHub CI<br><a href="https://github.com/nektos/act" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/nektos/act</a><br><br>13. Semgrep：把每次代码审查评论变成规则<br><a href="https://github.com/semgrep/semgrep" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/semgrep/semgrep</a><br><br>14. reviewdog：lint结果直接变成PR审查评论<br><a href="https://github.com/reviewdog/reviewdog" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/reviewdog/reviewdog</a><br><br>15. verification skill：机器人必须证明功能可用，而非只说可用<br><a href="https://github.com/poteto/verification-skill-example" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/poteto/verification-skill-example</a><br><br>16. Chrome DevTools MCP：Agent驱动真实Chrome并读取控制台<br><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/ChromeDevTools/chrome-devtools-mcp</a><br><br>17. Playwright MCP：像真实用户一样点击、输入和截图<br><a href="https://github.com/microsoft/playwright-mcp" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/microsoft/playwright-mcp</a><br><br>18. Lighthouse：每个预览都检查性能预算<br><a href="https://github.com/GoogleChrome/lighthouse" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/GoogleChrome/lighthouse</a><br><br>19. Slack MCP：Slack线程直接唤醒机器人处理任务<br><a href="https://github.com/korotovsky/slack-mcp-server" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/korotovsky/slack-mcp-server</a><br><br>20. Renovate：按计划更新依赖，无需人工干预<br><a href="https://github.com/renovatebot/renovate" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/renovatebot/renovate</a><br><br>一个开发团队每月成本1万美元以上，这些仓库可以把同样的工厂以接近0成本跑起来。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d36e73d5947501108e8b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>苹果开源 coreai-models 本地跑模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yiyirats · 2026-12-10 04:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">苹果这次来真的了，端出整套 coreai-models 开源工具包，不阉割、给得齐。HuggingFace 上基本任何模型都导得出来，iPhone、iPad、Mac 原生就能跑，全程不沾云端。<br><br>三个要点：<br><br>1️⃣ 100% 跑在自研神经引擎上，性能和功耗怎么平衡，它最清楚。<br>2️⃣ 彻底离线，数据焊死在设备里，一点漏不出去。<br>3️⃣ 不用云、不用 API key、不用订阅，按时扣费的 AI 会员一下显得多余。<br><br>它内置了对 Claude Code、Codex、Gemini 这些编程工具的支持：AI 编程助手开箱就知道怎么调，连额外配置都省了。100% 开源。<br><br>苹果不再是只能跑 App 的壳子，而是能在家养 AI 模型的智能设备。<br><br>🔗<a href="https://github.com/apple/coreai-models" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/apple/coreai-models</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7d85369fd2ed13c481a1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Yokera 夜间自动拒绝超时审批</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @eliadele · 2026-12-09 23:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">让编码代理通宵运行会在早上8点制造一个尴尬的问题：<br><br>“我睡觉的时候有什么试图运行？”<br><br>Yokera在夜间自动拒绝超时的审批请求，并生成一份3行的晨间摘要，显示确切的命令、通道以及它为何暂停。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Running coding agents overnight creates one awkward question at 8 AM:<br><br>&quot;What tried to run while I was asleep?&quot;<br><br>Yokera auto-denies timed-out approvals at night and drops a 3-line morning digest showing the exact command, lane, and why it paused. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a251bf877c9977ed0308.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LangChain 发布持久化 Agent 架构指南</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @gofelixpy · 2026-12-09 23:32</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">这是我读过的关于运行数天的代理的最佳架构指南。<br><br>LangChain新发布的持久代理文章涵盖了自调度循环、夜间记忆清理（“做梦”）、大脑与双手分离的沙箱，以及将密钥保存在VM之外。<br><br>链接如下。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Best architecture guide I’ve read on agents that run for days.<br><br>LangChain’s new persistent-agents post covers self-scheduling loops, nightly memory cleanup (“dreaming”), brain-vs-hands sandboxes, and keeping secrets outside the VM.<br><br>Link below. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b20ff3b852fc509487d7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/eca2509ec8347d575a6e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/cedfc8ac2fe862d2244f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/87ff8bd274abb65faf4f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/da7719dd9d61b8ab30fe.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/e6cf9ac620d2c2309d2a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/6c61d7c91b02291bfdfe.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/21a0beb25a28ae87fd90.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
