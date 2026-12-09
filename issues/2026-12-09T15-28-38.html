@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月9日 23:28">
+<title>AI技术雷达 · 12月9日 23:28 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Claude 官方总结九类 Agent harness 反模式</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Bun 用 AOT 把 Claude Code 编译为原生机器码</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;MiniMax Code 开源竞品外框，成本降 55%</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Nano Banana 3 支持图层拆解与 8K 放大</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude 官方总结九类 Agent harness 反模式</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-09 09:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Claude Dev 博客：Lance Martin 讲给 Agent harness 松绑，九个会拖住前沿模型的常见反模式，以及 prompt-audit、harness-audit 两个检查命令<br><br>来自 Claude Dev 博客 Playbooks「Unhobbling agent harnesses」，作者 @RLanceMartin。他的核心判断是：做 harness 常常靠加结构来补模型短板；Claude 变强以后，这些结构可能已经帮不上忙，该拿掉。按三类归纳九个反模式，并在 claude-api Skill 里提供 prompt-audit 和 harness-audit。合适的结构区间会随模型换代而移动。<br><a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://claude.dev/blog/unhobbling-agent-harnesses/</a><br><br># 修补 Claude 已经没有的短板<br><br>1. 例行复查。 早期模型会不检查就宣布完成，harness 于是加上「再检查一遍」。从 Opus 5 起，模型会自己检查。示例客服台基准上，让 Opus 5.5 在退款或升级后再查一次订单，44 张工单平均每张成本上升约 23%，效果没有提升。<br><br>2. 多余的审查步骤。 Opus 4.5 做游戏生成器时，每个构建阶段后都加评估；到 Opus 4.6，改成只检查最终成品。现在可以用 Claude Code 的 /goal 和 Managed Agents 的 dynamic workflows 做完成检查。客服台上，审查模型检查每一次工具调用，每张工单成本上升约 89%，准确率没有提高。<br><br>3. 规定推理写法。 内置 thinking 之前，harness 让模型把推理写出来，或加专门的 think 工具。Claude 4 起可以在工具调用之间原生推理。到 Opus 5.5，要求把推理写出来的指令甚至可能让请求被拒绝。<br><br># 规定 Claude 该怎么解题<br><br>4. 固定流程。 对 Opus 5 和 Fable 5，Claude Code 删掉了超过 80% 的系统提示，包括许多固定规则，编程评测没有可测损失。旧提示默认避免写注释；新提示让它匹配周围代码的注释密度、命名和写法。费马大定理形式化也类似：早期靠 Prove2Me 组织分工；后来换成 git 和 SQL，由 Fable 5.2 的早期版本自己协调 1000 个 Agent，完成更快，输出 token 只用了三分之一。<br><br>5. 过窄的工具。 窄工具能帮较弱的模型找到某个具体动作，但作者预先限定了它能做什么，模型变强后就成了上限。那次形式化给的是共享 SQL 数据库，Claude 自己建了公告、任务分配、笔记、子任务和完成工作等表。<br><br>6. 子 Agent 分工没校准。 若干企业部署里，一个 Agent 用 Skills 管理上下文，常常好过预先定好的专家团队。客服台上，强制把查事实交给专家，每张工单成本上升约 55%：专家查了一遍，主 Agent 往往又查一遍。<br><br># 藏起或扭曲资源信号<br><br>7. token 预算过小。 Opus 4.8 及更早的 Opus，thinking 默认关闭；Opus 5.5 一直开启，输出 token 会更多。客服台一轮 12 张工单，给 6000 token 预算并显示倒计时。上限并没有真正执行，但倒计时将尽时 Claude 停下来写交接笔记，后面没人接着做。每轮最后五张只解决了 41%（18 轮共 90 张里的 37 张）；倒计时从 40000 token 起算，90 张全部解决。<br><br>8. 看不到时间。 有超时却不显示已经用了多久，Claude 可能开始一件做不完的事，也可能还有时间检查却提前停。Opus 5.5 对显示出来的已用时间很敏感，可以据此安排节奏，让更多子 Agent 并行。<br><br>9. 加强语气词。 IMPORTANT、MUST、CRITICAL 以前用来逼模型更用力。现在 effort 参数能控制用力程度，这些词成了第二套、没有校准的信号。「每张工单都格外小心」让退款工单多查了退款历史，成本上升约 11%。<br><br># 当前建议<br><br>完成的工作按明确标准检查，具体失败发回并限制重试。用力程度交给 effort，去掉加强语气词；结果显得浅，先提高 effort。给目标、原因和完成标准，除非顺序本身重要，否则不规定步骤。工具优先 shell、SQL 这类通用接口。委派不要强制，也不要照组织架构设固定角色。真实的时间和 token 上限要展示出来，过小的上限要避免，硬上限仍可兜底。<br><br># 两个审计命令<br><br>审计 Claude Code 的指令，例如 CLAUDE.md 和 Skills，在会话里运行 /doctor prompt-audit。基于 Claude Platform 自建的 harness，用 /claude-api prompt-audit 检查提示、工具描述和 Skills，用 /claude-api harness-audit 检查 harness 代码。<br><br>他们在客服台里一次植入一个反模式，共八个，再跑对应审计。平均每张工单成本下降约 23%，准确率上升约 0.8 分。这些模式是自己植入的，文章说只作示意，是否适合自己的 harness，要在改前改后跑 evals。无人值守时，还可以给 Claude 一个工具，报告缺文件、凭据失效、工具失败却没报错这类问题。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ff8a9b0d2e600e1b1a80.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Lance Martin <span style="font-size:12px;color:#999999;font-weight:400;">@RLanceMartin</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2128913265174716416" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2128913265174716416</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2128913265174716416" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2128913265174716416</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Bun 用 AOT 把 Claude Code 编译为原生机器码</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zuckjetcn · 2026-12-09 15:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这两天刷到 Bun 作者 Jarred 发的一条推：Claude Code 现在用 Bun 提前编译（AOT）成了原生机器码。内存和 CPU 都降了 40%，启动快了 20%，体积还小了 22%。<br><br>看到不少人第一反应是两个疑问：Bun 以前不就有 `--compile` 吗？既然都编成原生机器码了，那是不是跟用 Rust 重写差不多了？<br><br>去翻了下官方刚放出来的原理说明和推文底下的讨论，把这里面最核心的几层逻辑捋一捋。<br><br>先说和以前的区别<br><br>以前的 `bun build --compile` 干的其实是打包的活。它只是把 JS 代码和完整的 Bun 运行时塞进同一个可执行文件方便分发，跑起来还是老规矩：先解释执行字节码，热点代码再交给后台 JIT 现场编译。<br><br>现在的 `bun compile` 是在构建阶段就把你的 TS/JS 连同用到的 npm 包直接编译成了机器码，并且把整个 JIT 编译器从二进制里剔除了，启动后 CPU 直接跑现成指令。<br><br>既然已经是机器码了，为什么里面还得带着 JavaScriptCore（JSC）？<br><br>很多人容易把 JSC 和 JIT 画等号。其实 JIT 只是 JSC 里负责现场生成机器码的一个模块，拆掉它，JSC 里还有对象内存模型、垃圾回收（GC）、`JSON`/`Promise`/正则这些 C++ 内置库，以及一个基础解释器。<br><br>之所以去不掉，是因为 CPU 只认识寄存器、内存地址和整数浮点运算，根本不认识 JS 的语法规则。<br>比如在 C 里写 `a + b`，类型在编译期就锁死了，编出来就是一条加法指令；但在 JS 里，哪怕提前编成机器码，如果确定不了类型，也得先检查类型标签——万一传进来的是字符串或者带 `valueOf` 的对象，还得跳去调运行时的慢路径处理。新建个 `{ x: 1 }` 也得靠 GC 在堆上分配和回收内存；遇到 `eval` 这种运行时才拼出来的代码，还得靠保留的基础解释器兜底。<br><br>这其实跟 Go 很像：Go 编出来的也是原生机器码，但每个二进制里照样打包了 GC 和协程调度器。只有像 Rust 那样在语言层面就把类型和内存生命周期彻底锁死，才能连这套重型运行时一起省掉。<br><br>没有运行时采样，凭什么能省这么多内存、甚至比 JIT 更快？<br><br>按直觉，JIT 能边跑边观察真实数据类型，优化应该更激进才对。但 Jarred 在回复里提到了几个反直觉的细节。<br><br>内存大降，除了进程里不再存字节码、性能分析数据和后台 JIT 编译线程之外，还有两块大头：<br><br>一个是上了 32 位指针压缩，在 64 位机器上把对象引用的体积直接砍半；同时把类型确定的对象属性按固定偏移量紧凑排布，读属性就跟读 C/Rust 的 struct 字段一样，一次内存读取完事。<br><br>另一个很少有人注意的点，是它消掉了大量闭包和作用域分配。平时不论 V8 还是常规 JSC，为了冷启动快都会做惰性解析，编外层函数时不会把内层全解析完，拿不准变量有没有被闭包捕获，往往只能保守地在堆上分配作用域。AOT 构建时直接看全量代码，没逃逸的闭包和作用域全在编译期优化没了，GC 压力小了一大截。<br><br>### 那 TS 类型万一在运行时“骗人”怎么办？<br>写过 TS 的都知道，随便一个 `as any` 或者 `JSON.parse()` 强转，运行时的真实值和 TS 标注就对不上了。而 AOT 没有字节码，也没法像 JIT 那样猜错了随时退回解释器重编。<br><br>所以 Bun 压根不盲信 TS 标注，只把它当优化线索：<br>编译器自己能全局证明类型绝对安全的地方，才彻底去掉检查裸跑；没法百分百证明的地方，会在函数入口加一道轻量校验——类型对上了走全速机器码，万一对不上，直接拐进提前准备好的通用慢路径代码，照样按标准 JS 语义跑，不会崩也不会算错。同时它还把 `Array.prototype.push` 这类内置方法冻住了，防止有人在运行时猴子补丁把优化假设捅破。<br><br>最后客观看看那组 40% 的提升<br><br>Bun 现在已经被 Anthropic 收购，Claude Code 算是自家头号试验田。而且一个近两千个 TS 文件的重型 CLI，每次启动其实只用到一小部分功能，以前光加载字节码和 JIT 预热就吃掉大量内存和 CPU，确实是 AOT 最吃香的场景。<br><br>反过来，如果项目里重度依赖 `new Function` 动态拼代码（比如一些高性能 JSON 校验库），砍掉 JIT 后这些代码只能退回纯解释执行，反而会变慢；高度动态的无类型老 JS 代码，峰值性能也未必干得过热身完的 JIT。<br><br>不过现在用 TS 写本地 Agent、重型 CLI 和 Serverless 服务的人越来越多，大家烦透了冷启动慢和吃内存，又不想真用 Rust 把业务重写一遍。不用换语言就能白捡近一半的内存和冷启动收益，这套方案的吸引力还是挺大的。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">宝玉 <span style="font-size:12px;color:#999999;font-weight:400;">@dotey</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">Bun 还能把 TypeScript 代码预编译为原生代码？<br><br>Claude Code 通过使用 Bun 预编译为原生代码后性能大幅提升。</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax Code 开源竞品外框，成本降 55%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @qiguang78 · 2026-12-09 22:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">很多人以为编程助手只是套壳，其实外框怎么管上下文，账单能差出一倍多。<br><br>MiniMax 刚开源的 MiniMax Code 用同一 M4 模型，在 230 项综合任务里盲测 8 款主流外框：它拿 57.59%，和最高分 Claude Code（58.18%）几乎持平，但单任务 Token 少了 57.1%、成本降 55.1%。<br><br>省钱全靠砍冗余：工具按需检索加载、固定前缀复用缓存，浏览器多步操作合并一轮。<br><br>代码已按 MIT 开源，也支持接 OpenAI 和 Claude 密钥。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LinkedIn 用自动化工具批量升级数千 Java 应用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @java · 2026-12-09 23:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">将 Java 应用升级到更新版本的 JDK 很简单，但当你负责升级数千个应用时就没那么容易了。🙅<br><br>@LinkedIn 的 Java 团队分享了他们的迁移历程，包括他们如何构建用于 A/B 测试、性能监控、自动化创建 PR 的工具，以及如何推动迁移。他们还讨论了未来帮助类似大规模 Java 迁移的道路。#JavaOne <a href="https://social.ora.cl/6012BHLTg6" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://social.ora.cl/6012BHLTg6</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Upgrading Java apps to newer versions of JDKs is simple, but not so easy when you're responsible for upgrading thousands of apps. 🙅<br><br>The Java team at @LinkedIn shares their migration journey, including how they built tooling for A/B testing, performance monitoring, automation for PR creation, and drove the migration. They also discuss the road ahead for helping similar large-scale Java migrations. #JavaOne <a href="https://social.ora.cl/6012BHLTg6" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://social.ora.cl/6012BHLTg6</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/71347521bdff49faedb9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Nano Banana 3 支持图层拆解与 8K 放大</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hungryturbo · 2026-12-09 22:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Nano Banana 3 来了，一块来看下核心内容：<br><br>1、依托更强的空间理解，点一下或写句提示词，就能精准锁定物体边缘，局部修改也不会误伤背景。它还能把一张普通平面图直接拆成背景/主体/文字独立图层，自动脑补填平物体背后被遮挡的画面，并原生直出带 Alpha 通道的透明底素材，省去二次抠图。<br><br>2、在 API 和 Google Flow 中，它能输出分层 SVG 矢量文件，画面里的文字可以直接改写、调排版，同时具备环境物理感知，挪动商品时阴影会跟着变，标签会自动贴合瓶身曲面，连水面倒影和折射都会实时响应。<br><br>3、支持直接输入 Hex 十六进制色号精准改色，指定字体名称就能重排标题，甚至能直接在海报原图里翻译换字。配合多参考图输入，连续多轮修改不糊图、不走样，角色与品牌风格跨镜头保持高度统一。<br><br>4、底层接入 Gemini 现实世界知识与网页搜索，能画出真实建筑，原生 1K/2K 最高支持放大至 8K，内测实测约 1 分钟出真 8K，4K 渲染提速 30%。目前已直接接入 Adobe Firefly、Figma Weave、ComfyUI 和虚幻引擎，全量内置 SynthID 隐形水印与 C2PA 溯源凭证。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Nano Banana 3 <span style="font-size:12px;color:#999999;font-weight:400;">@NanoBanana</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">隆重推出 Nano Banana 3 🍌🍌🍌<br><br>这是我们迄今为止最好、最精确的图像模型，现在具备：<br><br>- 透明背景<br>- 图层分解<br>- 十六进制颜色与字体控制<br>- 最高可放大至 8K<br>- 多轮一致性<br><br>现已在 @GeminiApp、@GoogleAIStudio 等平台逐步推出。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing Nano Banana 3 🍌🍌🍌<br><br>Our best and most precise image model yet, now with:<br><br>- transparent backgrounds<br>- layer decomposition<br>- hex color &amp;amp; font control<br>- upscaling up to 8K<br>- multi-turn consistency<br><br>Rolling out now in @GeminiApp, @GoogleAIStudio, and more. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ceeaf481e19a1236fc52.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>谷歌在密码学警告前更换 Chrome 签名算法</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-09 22:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法 <a href="https://www.appinn.com/chrome-post-quantum-signature-update/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.appinn.com/chrome-post-quantum-signature-update/</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/441279d15b32c021a249.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>谷歌量子团队称 13 台量子机可破解比特币私钥</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-09 22:08</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 谷歌量子团队表示，13 台互联的量子计算机可以在 21 秒内破解一笔待处理比特币支付的私钥，远在 10 分钟的区块时间之内。<br><br>该论文称，这“进一步增加了向后量子密码学迁移的紧迫性”。<br><br>攻击者赢得这场竞赛的几率从 61% 跃升至 96%。这些机器尚不存在，而且这是一篇预印本论文。<br><br>论文预计对 Curve25519 和 Ed25519 也有类似的速度，足以“劫持未能采用后量子密码学的实时 TLS 会话”。<br><br>以太坊更难被竞赛：其 12 秒的时隙将几率降至 9.8%。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 Google's quantum team says 13 linked quantum computers could break a pending Bitcoin payment's private key in 21 seconds, far inside the 10-minute block.<br><br>The paper says it &quot;further increases the urgency of the migration to post-quantum cryptography.&quot;<br><br>An attacker's odds of winning the race jump from 61% to 96%. The machines don't exist yet, and it's a preprint.<br><br>It expects similar speed against Curve25519 and Ed25519, enough &quot;to hijack live TLS sessions that fail to employ post-quantum cryptography.&quot;<br><br>Ethereum is harder to race: its 12-second slots put the odds at 9.8%.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1dc70372260a4b7bbe0b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/7576e8f479946f25fbf1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/6ca6a4793821e392bd4f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/c32027367528acbace35.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PayPal MCP Gateway 承载 360 万次工具调用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-09 22:08</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">PayPal MCP Gateway 在近 200 台服务器上处理了 360 万次工具调用 <a href="https://bit.ly/3VMRWsq" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/3VMRWsq</a> 作者 @KumiliLeela</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers <a href="https://bit.ly/3VMRWsq" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/3VMRWsq</a> by @KumiliLeela</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kubernetes 曝高危漏洞：owner 引用泄露令牌</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kubernetesio · 2026-12-09 22:07</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">CVE-2026-126533：精心构造的 owner 引用可泄露垃圾回收器的服务账户令牌 - <a href="https://github.com/kubernetes/kubernetes/issues/144790" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/kubernetes/kubernetes/issues/144790</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">CVE-2026-126533: crafted owner references can disclose the garbage collector's service account token - <a href="https://github.com/kubernetes/kubernetes/issues/144790" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/kubernetes/kubernetes/issues/144790</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>2026 开发者调查：Anthropic 模型使用率反超 OpenAI</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @StackOverflow · 2026-12-09 22:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">2026 年 LLM 排行榜榜首之争势均力敌。Anthropic（75%）仅以一个百分点的优势击败 OpenAI（74%），Google AI（55%）和 Microsoft（26%）紧随其后。这与 2025 年相比是一个重大转变，当时 OpenAI 模型（81%）的受欢迎程度几乎是 Anthropic 模型（42%）的两倍。<br><br>看看在我们的 2026 年开发者调查中哪些技术赢得了开发者的青睐：<a href="https://survey.stackoverflow.co/2026?utm_medium=social&amp;utm_source=twitter&amp;utm_campaign=dev-survey-2026&amp;utm_content=llm-leaderboard" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://survey.stackoverflow.co/2026?utm_medium=social&amp;utm_source=twitter&amp;utm_campaign=dev-survey-2026&amp;utm_content=llm-leaderboard</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The race to the top of the 2026 LLM leaderboard was neck-and-neck. Anthropic (75%) beat OpenAI (74%) by just one percentage point, with Google AI (55%) and Microsoft (26%) trailing behind them. This is a major shift from 2025, when OpenAI models (81%) were nearly twice as popular as Anthropic models (42%). <br><br>See what technologies won developers over in our 2026 Developer Survey: <a href="https://survey.stackoverflow.co/2026?utm_medium=social&amp;utm_source=twitter&amp;utm_campaign=dev-survey-2026&amp;utm_content=llm-leaderboard" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://survey.stackoverflow.co/2026?utm_medium=social&amp;utm_source=twitter&amp;utm_campaign=dev-survey-2026&amp;utm_content=llm-leaderboard</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/94156e8daf40afc3f94d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>五个常见 JWT 过期 bug 排查清单</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @DZoneInc · 2026-12-09 22:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">在 localhost 上运行正常。在生产环境却把用户登出。在你责怪签名密钥之前，先检查一下时钟。<br><br>当看起来有效的令牌开始被拒绝时，这里有五个需要留意的 #JWT 过期 bug <a href="https://dzone.com/articles/jwt-expiration-bugs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dzone.com/articles/jwt-expiration-bugs</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Works on localhost. Logs users out in production. Before you blame the signing key, check the clocks.<br><br>Here are five #JWT expiration bugs to look for when valid-looking tokens start getting rejected <a href="https://dzone.com/articles/jwt-expiration-bugs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dzone.com/articles/jwt-expiration-bugs</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d3526f81ac34b2374b19.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Sculta 用纯 Rust 为 AI 智能体建模 3D</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @bozhou_ai · 2026-12-09 21:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">给 AI 干 3D 建模的活，Blender 这回真被按在地上摩擦了。<br><br>刚在 Mac 上实测了一个叫 Sculta 的纯 Rust 开源工具。它把 Blender 给人类点的界面全砍了，只留给 AI 智能体建 3D 模型的那部分。<br><br>原帖说它只有 1.2 MB，我自己拉源码编了一遍，原生版本是 2.68 MB，WASM 是 1.40 MB。比宣传的稍微大一点，但跟我本机 907 MB 的 Blender 5.2.3 一比，还是小了 338 倍。<br><br>我拿同一款五孔法兰盘，把 Sculta 和 Blender 5.2.3 无头模式放一块跑了一轮实测：<br><br>4 行代码顶 bpy 34 行，生成中位数 13.5 ms，对比 Blender 的 634 ms（首次冷启动 1.36 秒）快 47 倍，内存 5.6 MB 对 250.8 MB，省了 45 倍<br><br>一条命令 11.7 ms，直接吐出 GLB 模型、四视图 PNG 和矢量蓝图 SVG，还会返回水密性校验，有没有破面 AI 自己就能看懂<br><br>不吃独显，视频里那 4 个模型（维多利亚古堡庄园、行星齿轮涡轮核心、深空轨道卫星、扭转摩天双塔），每件 47 到 69 行代码，19 到 30 ms 全水密算完，直接就能丢进影棚渲染展示<br><br>通过 CLI 或 MCP 接进 Claude Code，普通笔记本就能让 AI 直接搓 3D 模型。重度渲染和影视特效它肯定替不了 Blender，但给智能体当 3D 建模手脚，确实轻快太多了。<br><br>100% 开源，下面 24 秒纯看这 4 个本机现造出来的 3D 成品。<br><a href="https://github.com/wrong-nebula/sculta" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/wrong-nebula/sculta</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/637b57b350b3a7e18378.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">泊舟 <span style="font-size:12px;color:#999999;font-weight:400;">@bozhou_ai</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">我觉得 Claude 对 IP 我觉得是有个基本线的，如果已经完成 kyc 的，只要检测达到个七八十分就可以了，我的这个已经支撑了快三个月了，还活着<br><br>大家也可以来测试一下自己的 ip，看看质量如何<br><br><a href="https://ipqc.cc/claude" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ipqc.cc/claude</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/80820413de30877222fc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LVFS 20 小时完成全部固件后量子签名</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-09 21:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Linux 的固件更新服务在 20 小时内用后量子密码学重新签署了每一个固件文件。<br><br>“呼，20 小时后所有固件现在都由 RSA-3072 *和* ML-DSA-87 签名了，”LVFS 负责人 Richard Hughes 说。<br><br>LVFS 是 fwupd 背后的服务，为 Linux 机器提供来自一百多家厂商的 BIOS、扩展坞和 SSD 固件更新。<br><br>其约 75% 的固件文件需要重新签名。ML-DSA-87 是 NIST 后量子签名标准中最强的级别。<br><br>该签名证明“你从合法的 LVFS 获得了这个固件”。厂商自己的签名仍然保留在里面：“这就像一层层的洋葱，层层深入。”</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Linux's firmware update service re-signed every firmware file with post-quantum crypto in 20 hours.<br><br>&quot;Phew, 20h later all firmware is now signed by RSA-3072 *and* ML-DSA-87,&quot; said LVFS lead Richard Hughes.<br><br>LVFS is the service behind fwupd that delivers BIOS, dock and SSD firmware updates to Linux machines from more than a hundred vendors.<br><br>About 75% of its firmware files needed re-signing. ML-DSA-87 is the strongest level of NIST's post-quantum signature standard.<br><br>That signature proves &quot;you got this firmware from the legitimate LVFS&quot;. The vendor's own signature still sits inside: &quot;it's like an onion all the way down.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6bc08269a406a4124c69.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/28615b3b1fff71f9acd8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Red Hat 工程师拒绝 AI 发现漏洞刷简历者</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-09 21:55</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">一位 Red Hat 工程师对任何用 AI 发现的 CVE 来填充简历的人发出了警告。<br><br>“如果你的简历上自豪地列着一个 CVE，而它只是 AI 发现的漏洞、且没有提供良好的上游修复——那么当你从我这里得到‘强烈不录用’的评价时，不要感到惊讶。”<br><br>说这话的是 Richard Hughes，他领导 LVFS 和 fwupd，并且是 Red Hat 招聘小组的成员。<br><br>对比本周的 Linux 内核：谷歌的 AI 审查工具 Sashiko 标记了 64 个严重 bug，内核开发者 Lee Jones 发布了所有这些 bug 的修复。<br><br>现在找 bug 是容易的部分。修复才是真正的工作。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A Red Hat engineer has a warning for anyone padding their CV with AI-found CVEs.<br><br>&quot;If you have a CVE proudly on your CV that is just an AI-found vulnerability with no good upstream fix provided -- then don't be surprised when you get a &quot;strong do not hire&quot; from me.&quot;<br><br>That's Richard Hughes, who leads LVFS and fwupd and sits on Red Hat hiring panels.<br><br>Compare the Linux kernel this week: Google's AI reviewer Sashiko flagged 64 serious bugs, and kernel developer Lee Jones posted the fixes for all of them.<br><br>Finding the bug is the easy part now. The fix is the work.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f898484dbe76022c9ee0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/de0933fb435d0737756a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">15</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Noctalia 推出首款稳定版 Wayland 合成器</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-09 12:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Noctalia，许多 Niri 和 Hyprland 用户使用的桌面 shell，现在有了自己的 Wayland 合成器。<br><br>Umbriel 1.0 作为首个稳定版本发布。你可以为每个工作区选择滚动、dwindle、master 或堆叠布局，支持标签页、暂存区和用于拖动窗口的概览。<br><br>在游戏方面，它支持 HDR、VRR、撕裂和用于游戏串流的虚拟输出。<br><br>模糊、阴影、圆角和动画均为内置，TOML 配置可实时重新加载。<br><br>它可以独立运行，也可以与 Noctalia 一起运行，文档警告说“你可能会遇到一些粗糙的边缘。”</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Noctalia, the desktop shell many Niri and Hyprland users run, now has its own Wayland compositor.<br><br>Umbriel 1.0 is out as the first stable release. You can pick scrolling, dwindle, master or stacking layouts per workspace, with tabs, scratchpads and an overview for dragging windows around.<br><br>For gaming it supports HDR, VRR, tearing and virtual outputs for game streaming.<br><br>Blur, shadows, rounded corners and animations are built in, and the TOML config reloads live.<br><br>It runs on its own or with Noctalia, and the docs warn &quot;you may encounter rough edges.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/cbfc3feb2fba1fdccd9c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">16</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Vim 成为官方 CVE 编号管理机构</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-09 12:39</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Vim，这款标志性的编辑器，现在可以自行分配 CVE 了。<br><br>CVE 计划于 12 月 8 日接受 Vim 项目为 CVE 编号机构。<br><br>维护者 Christian Brabandt 表示，这使 Vim 能够“直接分配 CVE ID 并维护自己的 CVE 记录”。<br><br>它涵盖 Vim、xxd 以及随 Vim 一起发布的运行时文件。<br><br>Vim 是德国第 30 个 CNA，Red Hat 的项目作为其 Root 对其进行监督。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Vim, the iconic editor, can now hand out its own CVEs.<br><br>The CVE Program accepted the Vim project as a CVE Numbering Authority on 8 Dec.<br><br>Maintainer Christian Brabandt says this lets Vim &quot;assign CVE IDs and maintain its own CVE records directly.&quot;<br><br>It covers Vim, xxd and the runtime files that ship with Vim.<br><br>Vim is the 30th CNA from Germany, and Red Hat's program oversees it as its Root.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2949851448fdf0579fea.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/acf052096bc60b1f7e7d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
