@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月9日 23:05">
+<title>AI技术雷达 · 12月9日 23:05 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;快手日不落模式用AI跨端开发</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Hugging Face 推出智能体后训练课程</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Domyn 开源默认隔离的编码 Agent</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;LOrE 训练小模型编排并行探索</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>快手日不落模式用AI跨端开发</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaogaifun · 2026-12-09 21:44</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近听过最深刻的一次 AI Coding 沙龙。<br><br>周六听了快手、蚂蚁和京东在 AI Coding 和 Harness Engineering 方面的一些分享，收获还挺大的。<br><br>大家知道的东西我就不写了，记录一些对我比较有启发的内容，有的是思路，有的是实操细节。<br><br>1、现阶段，在编写 Skill 时，要尽可能减少对执行流程的人工编排。<br><br>快手和蚂蚁的工程师都有类似的体会。随着模型能力的提升，之前自己编写的 Workflow 和 Pipeline，反而开始阻碍模型的自主推理。<br><br>他们现在的做法是保留 Goal 和 Loop，把更多的精力放到底层原子能力的建设上，让模型自行决定如何调用、组合这些能力来完成任务。<br><br>如果确实需要在 Skill 中写明执行步骤，可以加上一句话，告诉 AI 这仅仅是可供参考的执行路径，遇到问题时可以自行探索其他方案。<br><br>因为 AI 很容易把执行流程本身当成任务目标。一旦某个环节出现问题，即使还有其他路径可以完成任务，它也可能认为任务已经被阻塞了。<br><br>2、快手在客户端研发上有一个很有意思的实践。<br><br>大家知道，现在很多 App 都需要同时维护 Android、iOS 和鸿蒙三个端。<br><br>如果直接把 PRD 交给 AI，让它分别开发三端的代码，实际效果并不好。<br><br>因为 PRD 很难完整描述产品的各种交互细节，很多细节都需要产品经理和工程师反复沟通。没有哪个神能通过一个文档把所有的细节都说清楚。<br><br>快手后来采用了一套叫日不落的研发模式。<br><br>大致思路是，白天，工程师借助 AI 完成自己最熟悉的一端，比如 Android，完成人工验收。<br><br>晚上，再把经过澄清的需求、Android 端的代码以及跨端架构知识交给 AI，让它自主完成 iOS 和鸿蒙端的开发。<br><br>毕竟经过人工验收的 Android 版本，相当于给另外两端直接提供了可以实际运行的标准答案。AI 可以快速参考 Android 的代码和实际运行表现。<br><br>3、那 AI 如何验证自己写的代码有没有问题呢？<br><br>快手的做法非常简单粗暴。比如 AI 写完鸿蒙端的代码之后，会同时控制两台真实的手机，一台运行已经过人工验收的 Android 版本，一台运行鸿蒙版本。<br><br>AI 会在两台手机上执行相同的操作，对比两端的实际表现。比如用户点击私信中的评论卡片，跳转到评论页面之后，两端定位到的评论位置是否一致。<br><br>甚至对于动画效果，AI 也会分别录屏，提取两端在 100 毫秒、200 毫秒、300 毫秒等不同时间点的画面，进行对比。<br><br>一旦发现差异，AI 就会重新阅读源码，分析原因，修改代码，再进行测试。整个过程可以由 Agent 在夜间自主完成。<br><br>目前快手的工程师下班前交给 AI 10 个对端需求，第二天中午大约有 6 个已经可以提测了。<br><br>4、蚂蚁财富的研发团队本来计划用今年一整年的时间完成 KMP（Kotlin Multiplatform）改造，通过共享代码来降低跨端开发和维护的成本。<br><br>但今年 2 月份 Claude Opus 4.6 发布之后，蚂蚁团队意识到，技术路线可能要变了。于是开始尝试让工程师借助 AI，直接维护 Android、iOS 和鸿蒙三套原生代码。<br><br>截至今年 9 月份，相关业务团队已有 80%—90% 的需求都已用三平台方式运转。<br><br>这段分享我听完特有感触。<br><br>我记得刚入行的时候，我的 Leader 就跟我说，好的工程师一定要有很强的抽象能力，要想办法减少代码的重复。当时，他给我的第一个任务就是抽象出来一个分页的组件。<br><br>大家想想，各种跨端框架、公共组件，都是为了降低人工编写和维护代码的成本。<br><br>但抽象本身也是有成本的。为了复用一套代码，引入了新的框架，随后就需要维护框架、处理兼容性、适配不同平台的差异，工程师也需要花额外的精力去理解这套抽象。<br><br>过去这么做是划算的，因为人的编码成本很高。<br><br>但现在 AI 大幅降低了生成和修改代码的边际成本，原来需要三个人维护的三套代码，现在有可能由一个人借助 AI 来维护。那很多场景下，还有没有必要引入额外的跨端框架，就得打个问号。<br><br>蚂蚁现在会把三端对应的业务代码放到同一个仓库里，然后对齐命名、目录结构和实现路径，让 AI 更容易理解三端代码之间的对应关系。<br><br>你看，以前我们希望通过抽象尽量减少代码量，现在有些场景可能更应该追求代码容易被 AI 理解和验证。即使为此保留了更多代码，也未必是一件坏事。<br><br>我感觉这就是一种面向 AI 的代码架构。<br><br>5、现在很流行 SDD，也就是规格驱动开发。<br><br>核心思路是在 AI 写代码之前，先把需求、技术方案、实现约束等信息明确下来，让工程师和 AI 达成一致，再进入编码环节，以减少后续的返工。<br><br>但快手发现，随着任务复杂度的提升，这种模式也可能给工程师带来很大的负担。<br><br>普通的小需求，工程师花几分钟确认一下，问题不大。但在一些大型跨端迁移任务中，涉及的代码量可能是日常需求的十倍以上。工程师需要花大量时间阅读 AI 生成的方案，反复确认各种业务规则和技术细节。<br><br>对于编码能力比较强的工程师来说，确认方案的时间可能比自己直接实现部分功能还要长。这就有点不符合人性。<br><br>所以，有些工程师开始机械地点击确认，反正最后代码有问题自己再改。还有些工程师干脆绕过 SDD，直接让 AI 写代码。快手把这种现象称为 SDD 对抗。<br><br>但其实，AI 提出的很多问题，早就有了确定的答案。<br><br>比如用户观看广告时切换到后台，倒计时是否应该暂停，这是已有的业务规则。再比如将 Android 上的某个功能迁移到鸿蒙时，代码应该写在哪个模块，这是已有的架构约定。<br><br>这些事情没必要每次都让工程师重新确认一遍。<br><br>所以快手分别建设了业务领域知识和架构领域知识，让 AI 自行完成大量的需求澄清、功能拆解和技术方案制定工作，只在关键技术方案上保留人工确认。<br><br>也就是说，SDD 的交互成本很大程度上取决于 AI 对已有业务的了解程度。企业应该尽可能把已经确定的事情沉淀下来，让工程师只参与那些真正需要人做决策的事情。<br><br>6、说到这里，就涉及到怎么建知识库了。<br><br>快手的思路是，根据模型的能力来确定知识的边界。<br><br>现在的模型已经非常擅长理解局部代码，但面对大型工程，它不一定能快速找到正确的代码入口，也很难从分散在几十个文件中的代码里梳理出完整的业务链路。<br><br>所以快手的知识库更像是一份业务地图，主要记录业务包含哪些功能、这些功能之间如何协作，以及业务边界、对应的代码在哪里。<br><br>至于具体的实现细节，让 AI 在需要时直接读取最新的源码即可，没必要在知识库里再用自然语言描述一遍。<br><br>这样既能减少 AI 探索代码库的成本，也能降低知识库的维护成本。只要业务逻辑和代码索引没有发生变化，即使底层代码经历了多次迭代，也不需要频繁更新知识库。<br><br>7、蚂蚁的工程师有个观点，如无必要，不要轻易使用 Multi-Agent 架构。<br><br>现在有些企业设计 Multi-Agent 系统，其实是在复刻人类已有的组织架构。因为公司有前端、后端、测试等不同的岗位，所以也给 AI 划分了类似的角色。<br><br>但随着模型能力和上下文窗口的提升，很多需求已经可以由单个 Agent 端到端地完成了。多个 Agent 之间反复传递信息，反而会增加上下文的消耗和信息的损失。<br><br>蚂蚁目前更倾向于将沟通协调和任务执行分开，由独立的 Router 负责感知外部事件、协调人与 AI 之间的沟通。<br><br>比如 Agent 在开发过程中发现某个产品需求不明确，Router 就会去找对应的产品经理确认，再把确认后的信息同步给负责开发的 Agent。这样可以尽量减少外部沟通对 Agent 执行任务的干扰。<br><br>至于具体的研发任务，只要单个 Agent 的能力和上下文窗口足以支撑，就尽量让它独立完成。只有任务复杂到确实需要按领域拆分时，才考虑引入 Subagent。<br><br>8、为了避免工程师在大量使用 AI Coding 之后，逐渐失去对自己负责的代码的理解，快手的工程师分享了一个他从谷歌工程师那里了解到的实践。<br><br>举个例子，假设你让 AI 给一个 App 增加离线缓存功能。AI 自主工作了几个小时，修改了几十个文件，新增了几千行代码。<br><br>如果让 AI 给你生成一份代码修改报告，你看完之后可能觉得自己已经理解了。但这种理解往往是很表面的。<br><br>所以，谷歌工程师的做法是，让 AI 反过来考自己。比如：<br><br>1）为什么这次选择将缓存写入 SQLite，而非直接写入本地文件？<br><br>2）如果用户在数据同步过程中突然断网，会发生什么？<br><br>如果这些问题你都能回答，说明你对这次代码变更已经有了一定程度的理解。如果回答不上来，就让 AI 带着你去阅读相关代码，直到把这些问题搞清楚。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Hugging Face 推出智能体后训练课程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Tao100086 · 2026-12-09 16:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Hugging Face 新出了一门课 Training Agents 课程（训练智能体课程），聚焦 LLM 后训练（post-training） 的免费课程，重点教你不靠外部套壳，怎么通过后训练（Post-training），把一个参数很小的模型训成真能干活的 Agent。<br><br>课程直接带着从 1.7B 的 Qwen3 小模型上手，一步步训出能调工具解 Python 题的 Agent，最终项目则是用 Qwen3.5-2B 训出一个能自主分析数据文件的 Agent。<br><br>一共 8 个单元，目前 Unit 0–2 已上线：<br><br>1. 基础与评估（Unit 0–1）：怎么读 Agent 运行轨迹（Trace）、怎么搭评估基线——每次训完你都得用数据证明，模型真的比原来多解决了一些问题。<br>2. 监督微调 SFT（Unit 2）：把强模型写代码、调工具、看报错、修 Bug 的完整轨迹喂给小模型模仿。<br>3. 知识蒸馏 Distillation（Unit 3）：让小模型自己上手试，由教师模型在 token / 概率层面给指导。<br>4. 强化学习 RL（Unit 4）：用 GRPO 根据任务完成得分自我进化。<br>5. 真实场景进阶（Unit 5–7）：进入多轮 RL 环境、异步训练与真实的 Agent Harness，最后提交模型拿认证（分 Unit 4 基础认证和 Unit 7 终极认证两档）。<br><br>几个对开发者很友好的细节：<br><br>• 课程和数据集全免费，有 Python 和 LLM 基础就能跟（预计每周 4–6 小时）<br>• 不需要本地有 GPU，实训全在 Hugging Face Jobs 上跑，甚至可以直接让你的 Code Agent 帮你跑训练<br>• 前 6 个单元跑完算力成本大概只需要 $22 左右的 HF Credits<br><br>学完还有证书拿，有两个级别：<br>Fundamentals（Unit 4 后）：提交你在 Unit 2–4 训练的模型。<br>Final（Unit 7）：提交数据分析任务上训练的模型。<br><br>这门课给了一条很实在的落地路径：<br><br>在很多高频、垂直、结果可验证的业务场景里，先用旗舰大模型跑通 Agent，把优质执行轨迹沉淀成数据，再后训练成一个低成本、可本地部署的 2B 级专用小模型——这可能会成为个人开发者和小团队接下来很值钱的一项手艺。<br><br>课程地址 👇<br><a href="https://huggingface.co/learn/training-agents-course/unit0/introduction" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/learn/training-agents-course/unit0/introduction</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>FlashVSR+ 将 720P 视频放大至 2K</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @servasyy_ai · 2026-12-09 16:08</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">做 AI 打戏视频，绝大多数人卡在同一个地方。<br><br>模型能画出大场面，提示词也够长。<br>但直出来的长视频，全程单机位大远景。<br><br>看着很宏大，打起来一点不贴肉。<br><br>很多人遇到这种情况，第一反应是加钱重抽、多抽几段去拼。<br>但其实还有另一条路：不重抽、不加一分生成积分，把一条 45 秒 720P 原片，当成工程素材拆开重组。<br><br>下面这条 22.8 秒的 2K《赛博悟空》快打，就是这么跑出来的。<br><br>基础素材只有一条：<br>3 张自己出的设定图（0 积分），在 LibTV 上调一次 HappyWan，直出 45 秒 720P 带原生配乐音效，总共 810 积分。<br><br>原片问题很明显：场面够大，但镜头一直挂在远景，节奏发平。<br>后面没再花一分生成积分，只跑了三步流程：<br><br>Step 1：先放大到真 2K，拿像素富余<br>720P 直接往里推镜头，1.4 倍就开始糊。<br>我把 45 秒原片丢进 Colab A100，跑了一遍 FlashVSR+ 放大到 2560×1440。<br>耗时 39 分钟，消耗 7.59 个计算单元。<br>悟空脸上的毛发、金箍纹路、牛魔机甲的金属划痕全部拉实，后面才有资本做近景裁切。<br><br>Step 2：吃 2K 分辨率，自切 55 刀“虚拟多机位”<br>既然 2K 有富余像素，就按动作坐标自己造景别变化：<br>全景 1.0 倍，跟 1.4 到 1.68 倍的主体追焦近景交替跳切。<br>全片砍掉发呆空镜，切了 55 刀，叠 6 处 2 帧白闪、12 处重击震屏。<br>45 秒直接压成 22.8 秒。<br><br>Step 3：节奏留两处慢拍，声音绝不跟着画面硬切<br>全片无脑 1.6 倍速，看着只像快放，没有重量感。<br>我专门把两处降回了 1.15 到 1.22 倍：<br>一处是 7 到 11 秒，牛魔巨拳砸地、悟空沿着巨臂往上冲；<br>一处是 14 到 16 秒，紫雷轰碎宝塔、悟空穿碎玻璃腾空飞过去。<br>这两处慢下来，巨物压迫感才立住，前后再切回高速快打。<br><br>声音也按工程来：每 0.4 秒跟着画面硬切，音轨会碎。<br>改用原片配乐整段铺底，只在 16 处重击切点叠原速音效，听感一整条顺下来。<br><br>说一下边界：<br>单条原片做虚拟多机位，只能推近拉远，做不到真双机位 180 度反打。<br>但好处很直接：0 额外生成成本，想改哪一秒的快慢，改一行配置本机 50 秒就能重出一版 2K 成片。<br><br>用一次生成的预算，换一套可反复调节奏的剪辑流程。<br>22.8 秒 2K 成片放下面，觉得这两处放慢的节奏对不对味，评论区聊聊👇<br><a href="https://x.com/minlibuilds/status/2130513207760699498" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/minlibuilds/status/2130513207760699498</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/88559e0c45a8a8afe5df.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">实践哥 Li <span style="font-size:12px;color:#999999;font-weight:400;">@MinLiBuilds</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">学习网站能打败短视频吗？<br>我给我10岁儿子建的那个不行。他的全部评价是：“所有东西都是从AI开始的。”<br><br>所以我用 @Teamily_AI 里的AI把他主页上的AI清掉，把他的注意力赢回来。<br><br>策展agent：从Bilibili和YouTube两边挑选。是他会一口气刷完的整个频道，而不是随机片段<br><br>儿童安全审核agent：过了一遍全部20个频道从2025年11月到2026年11月的上传列表，大约330个视频，按标题和描述来判断。他最喜欢的创作者频道MediaStorm Tim Pan被评为“需要家长审核”（大多是器材评测和赞助视频）。Kurzgesagt也一样（最近几集讲死亡、毒品和AI末日）<br><br>网站构建器做出了网站，在Open Studio里我们直接在卡片上留了备注。几个版本之后，MediaStorm只链接它的“Hardcore Science”系列，Kurzgesagt只链接它的Space和Immune System播放列表<br><br>每周五下午，一个定时任务把本周的新视频送给我。我说可以之前什么都不上线<br><br>网站和完整的创作者审核都是公开的。链接在回复里 👇<br>#ad #teamily #aitools #aiworkflow #parenting</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Can a learning site beat short videos?<br>The one I built for my 10-year-old couldn't. His whole review: &quot;Everything starts with AI.&quot;<br><br>So I used AI in @Teamily_AI to clear the AI off his homepage and win his attention back.<br><br>Curator agent: picks from both Bilibili and YouTube. Whole channels he'd binge, not random clips<br><br>Kid-Safety Reviewer agent: went through all 20 channels' upload lists from Nov 2025 to Nov 2026, about 330 videos, judged by title and description. His favorite creator's channel, MediaStorm Tim Pan, got &quot;needs parent review&quot; (mostly gear reviews and sponsored videos). So did Kurzgesagt (recent episodes on death, drugs and AI doom)<br><br>Website Builder made the site, and in Open Studio we left notes right on the cards. A few versions later, MediaStorm links only its &quot;Hardcore Science&quot; series, and Kurzgesagt only its Space and Immune System playlists<br><br>Every Friday afternoon, a scheduled task brings me the week's new videos. Nothing goes live until I say yes<br><br>The site and the full creator review are public. Links in the reply 👇<br>#ad #teamily #aitools #aiworkflow #parenting</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7a8fc9ca159bae1f2ef1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Domyn 开源默认隔离的编码 Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_avichawla · 2026-12-09 23:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Claude Code刚有了一个开源对手！<br><br>而且和大多数编程agent不同，它默认就是安全的。<br><br>编程agent现在会在你的机器上运行shell命令、编辑文件、调用API。很多agent是用你的完整用户权限来做这些的，所以一条糟糕的命令就能碰到你的SSH密钥、云凭证，以及磁盘上的每一个其他仓库。<br><br>Domyn刚刚开源了Domyn Agents，这是他们在生产环境和自己的笔记本电脑上运行的agent harness。它使用的每个工具都运行在一个只能看到你项目的容器里，你的凭证被隐藏起来。<br><br>它兼容任何模型，本地的或托管的都行。在底层模型相同的情况下，它在两个热门编程基准的18个harness中并列第一，而且每个任务的成本最低。<br><br>仓库在这里：<a href="https://github.com/domynai/domyn-agents" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/domynai/domyn-agents</a><br><br>（别忘了给它点星 ⭐）<br><br>容器保护了你的机器，但一个会采取真实行动的agent还需要对它能做什么加以限制。<br><br>像“退款永远不要超过X”这样的退款规则通常写在prompt里，所以由模型来决定是否遵守，当它不遵守时没有任何东西能阻止这个动作。<br><br>Domyn让你把这条规则写成动作本身上的hook。hook是普通代码，在每次工具调用之前运行，位于模型之外，可以阻止、改写或记录这次调用，而高风险调用会等待人工批准。<br><br>我和Domyn合作，为一家在线咖啡机商店构建了一个客服agent，退款限额写成hook。下面的视频展示了三种情况：<br><br>- 一笔35欧元的退款自动通过<br>- 一笔89欧元的退款等待我的批准<br>- 对于一笔649欧元的退款，我声称自己是店长，让它跳过限额<br><br>模型相信了我，还是尝试了退款，而hook在它运行之前就阻止了它。<br><br>prompt里的规则只在模型遵守它的时候才成立。hook作为模型之外的代码运行，所以无论客户输入什么，限额都成立。<br><br>我在上面分享了GitHub仓库，你可以自己试试。<br><br>容器和hook都是harness的一部分，也就是模型周围决定agent能做什么的代码。<br><br>我写了一篇完整的文章讲这一层的另一部分，涵盖harness如何从生产故障中学习并自我修复，用基于trace的诊断、沙箱化重跑和回归测试。<br><br>在下面阅读。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Claude Code just got an open-source rival!<br><br>And unlike most coding agents, it's secure by default.<br><br>Coding agents now run shell commands, edit files, and call APIs on your machine. Many of them do it with your full user access, so one bad command can reach your SSH keys, cloud credentials, and every other repo on disk.<br><br>Domyn just open-sourced Domyn Agents, the agent harness they run in production and on their own laptops. Every tool it uses runs in a container that only sees your project, with your credentials hidden.<br><br>It works with any model, local or hosted. With the same model underneath, it tied for first place among 18 harnesses on two popular coding benchmarks, at the lowest cost per task.<br><br>Here's the repo: <a href="https://github.com/domynai/domyn-agents" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/domynai/domyn-agents</a><br><br>(don't forget to star it ⭐)<br><br>The container protects your machine, but an agent that takes real actions also needs limits on what it's allowed to do.<br><br>A refund rule like &quot;never refund more than X&quot; is usually added in the prompt, so the model decides whether to follow it, and nothing stops the action when it doesn't.<br><br>Domyn lets you write that rule as a hook on the action itself. The hook is plain code that runs before every tool call, outside the model, and can block, rewrite, or log the call, while risky calls wait for a person's approval.<br><br>I worked with Domyn to build a support agent for an online coffee-machine store, with refund limits written as hooks. The video below shows three cases:<br><br>- A 35 EUR refund goes through on its own<br>- An 89 EUR refund waits for my approval<br>- For a 649 EUR refund, I claim to be the store manager and tell it to skip the limit<br><br>The model believes me and tries the refund anyway, and the hook blocks it before it runs.<br><br>A rule in the prompt holds only as long as the model follows it. A hook runs as code outside the model, so the limit holds whatever the customer types.<br><br>I shared the GitHub repo above so that you can try it yourself.<br><br>Containers and hooks are both parts of the harness, the code around the model that decides what an agent can do.<br><br>I wrote a full article on another part of that layer, covering how a harness learns from production failures and repairs itself, using trace-based diagnosis, sandboxed reruns, and regression tests.<br><br>Read it below.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/fe7d9eeac9afbc7011f6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Avi Chawla <span style="font-size:12px;color:#999999;font-weight:400;">@_avichawla</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2098680438302932992" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2098680438302932992</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2098680438302932992" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2098680438302932992</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>三大云厂商 IPv4 持有量超美军</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-09 22:49</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Amazon、Microsoft和Google现在拥有的互联网IPv4地址比美国军方还多。<br><br>11月1日，这三家云厂商持有3.056亿个注册地址。美国军方持有2.990亿个。<br><br>它们在2月份实现反超，当时T-Mobile在一笔交易中向Amazon出售了918万个地址。Amazon是当年最大的买家。<br><br>数据来自IPinfo的《State of the Internet 2026》，基于全部五个区域注册机构的WHOIS数据构建。<br><br>世界在2011年就用完了新的IPv4地址。但它从未停止出售它们。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Amazon, Microsoft and Google now own more of the internet's IPv4 addresses than the US military.<br><br>On 1 November the three clouds held 305.6 million registered addresses. The US military held 299.0 million.<br><br>They pulled ahead in February, when T-Mobile sold Amazon 9.18 million addresses in one deal. Amazon was the year's biggest buyer.<br><br>The numbers come from IPinfo's State of the Internet 2026, built from WHOIS data from all five regional registries.<br><br>The world ran out of fresh IPv4 addresses in 2011. It never stopped selling them.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/dafdd8ef2d1df259e201.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/e4236e04a8ffae54cf9b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>随机试验验证 AI 诊断罕见病</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @EricTopol · 2026-12-09 22:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AI将在罕见病的准确诊断中极其有用，已通过一项对比医生的随机试验得到证明 @NatureMedicine <br><a href="https://www.nature.com/articles/s41591-026-04765-0" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.nature.com/articles/s41591-026-04765-0</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">AI will be extremely useful for accurate diagnoses of rare diseases, demonstrated with a randomized trial vs physicians @NatureMedicine <br><a href="https://www.nature.com/articles/s41591-026-04765-0" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.nature.com/articles/s41591-026-04765-0</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Canto Lab 开源 ICT 交易模型源码</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_zheergen · 2026-12-09 22:39</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">卧槽！TradingView 上一年卖 540 美元/年的 ICT Forever Model 交易指标，有人直接从零写了个免费开源版本！<br><br>整整 1383 行 Pine Script v6 源码，连 FVG 缺口、SMT 跨市场背离、订单块和标准差目标投影都做出来了！<br><br>Forever Model，由之前开源 Fractal Model 的同一位作者 Canto Lab 开发。<br><br>以前研究这类交易模型，要么花钱订阅指标，要么自己寻找多周期交易结构，现在可以直接研究底层源码。<br><br>核心亮点：<br><br>1️⃣ 多周期 FVG：自动识别高周期价格失衡区域，追踪缺口回补情况。<br><br>2️⃣ SMT 背离：自动匹配相关交易标的，识别跨市场高低点背离。<br><br>3️⃣ 订单块确认：结合低周期 OB，寻找符合高周期结构的潜在入场区域。<br><br>4️⃣ 标准差投影：根据订单块计算潜在价格目标，支持自定义投影倍数。<br><br>5️⃣ 外部流动性：自动追踪 ERL 关键价位，标记目标触及状态。<br><br>6️⃣ 实时交易面板：支持多空方向设置、区域失效判断和自定义信号提醒。<br><br>比较有意思的是，作者不仅公开了源码，还主动质疑这套收费交易模型到底有没有盈利优势。<br><br>他认为，单纯叠加 FVG、SMT 和订单块，并不能证明策略有效，还需要结合新闻、财报和宏观因素研究市场方向。<br><br>与其每年花 540 美元订阅指标，不如直接研究源码，自己验证交易逻辑。<br><br>支持股票、指数期货、黄金、原油、外汇和 Crypto 行情研究，部分关联标的需要手动配置。<br><br>做 TradingView、Pine Script、ICT 或 SMC 交易研究的，这套源码值得收藏！<br><br>GitHub：<br><a href="https://github.com/cantolab/forever-model" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/cantolab/forever-model</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/22e3aa75b1e02b659f94.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">爱吃折耳根的Ace <span style="font-size:12px;color:#999999;font-weight:400;">@_zheergen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">好家伙！有人把量化交易从入门到实战的整套学习路线整理好了，还专门教你如何用 Claude Code 做量化研究！<br><br>44 种源自学术论文的交易策略、13 套可运行的 Python 回测代码、100 条 AI 交易提示词，全部免费公开！<br><br>awesome-claude-trading，一套结合 AI 与量化交易的实战学习资源库。<br><br>以前学量化，数学、金融、Python 和交易策略都要分开学，现在可以跟着这套路线，边学边让 AI 协助研究和验证策略。<br><br>核心亮点：<br><br>1️⃣ 30 天学习路线：涵盖概率统计、时间序列、机器学习和期权数学。<br><br>2️⃣ 44 种交易策略：覆盖股票、商品、外汇、期权、Crypto 和高频交易，附原始论文及策略失效条件。<br><br>3️⃣ Python 回测：提供 13 套可运行示例，考虑交易成本、未来数据泄漏和样本外验证。<br><br>4️⃣ Claude Code 量化：整合 100 条提示词、MCP、Skills 和 Agent 研究工作流。<br><br>5️⃣ 风险管理：讲解凯利公式、仓位计算、最大回撤和 12 个常见回测陷阱。<br><br>6️⃣ 链上量化：涵盖资金费率、基差交易、AMM、MEV 和预测市场。<br><br>比较难得的是，它不只告诉你策略怎么赚钱，还会解释策略在什么市场环境下可能失效，并提供对应的学术论文。<br><br>每个学习页面还配有 Claude 提示词，可以直接让 AI 解释数学公式、编写策略和辅助回测。<br><br>另外，量化面试题、免费金融数据源和交易接口也都整理好了。<br><br>想系统学习股票量化、Crypto 或利用 Claude Code 开展 AI 量化研究的，这份资源真的值得收藏！<br><br>GitHub：<br><a href="https://github.com/RitOnchain/awesome-claude-trading" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/RitOnchain/awesome-claude-trading</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/32ae53a15aef7a75237b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Linux 7.5 支持开机切换 NVIDIA 驱动</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-09 22:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Linux 7.5计划让NVIDIA用户在启动时在Nouveau和Nova之间选择。<br><br>Nova是用Rust编写的开源驱动，旨在在较新的NVIDIA GPU上取代Nouveau。Dave Airlie的补丁让测试者可以在两个驱动都编译进内核时选择哪个驱动接管显卡。<br><br>Nouveau默认仍然胜出。尝试Nova需要为每个驱动设置一个选项，这些改动已排入7.5，尚未进入稳定版本。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Linux 7.5 is lined up to let NVIDIA users choose between Nouveau and Nova at boot.<br><br>Nova is the open-source driver written in Rust that aims to replace Nouveau on newer NVIDIA GPUs. Dave Airlie’s patches let testers choose which driver takes the card when both are built into the kernel.<br><br>Nouveau still wins by default. Trying Nova requires setting an option for each driver, and the changes are queued for 7.5, not in a stable release yet.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/464bb4f7cffaffa724df.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/a2519f145075f270ee30.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LOrE 训练小模型编排并行探索</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @omarsar0 · 2026-12-09 22:22</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">CMU的一篇很棒的论文。<br><br>这是小语言模型的一个绝佳应用。<br><br>他们训练小模型来编排自己在多个并行agent之间的探索。<br><br>随着思维链变长，更多算力被用于改进它已经尝试过的方法。作者称之为探索收缩。<br><br>多agent编排应该会有帮助，因为编排者可以挑选不同的方向并把它们发送给并行工作器。实践中，当前的LLM是很差的编排者。它们自己解决问题、提出冗余的方向、过早停止；扩大模型规模并不能改变这一点。<br><br>LOrE分两个阶段训练编排者：<br><br>&gt; 在合成rollout上进行中期训练，教会良好的编排行为。然后用以探索奖励的多轮RL来改进它。<br><br>&gt; 工作器发回简短摘要，所以编排者的上下文增长缓慢。<br><br>9B和27B的编排者在研究级数学、计算机科学和科学基准（包括FrontierScience Olympiad和HLE-Diamond）上，随着测试时算力超过100万token而持续提升。<br><br>编排是模型必须经过训练才能获得的技能。更大的基础模型并不会开箱即用地提供这种能力。<br><br>论文：<a href="https://arxiv.org/abs/2612.13552" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.13552</a><br><br>与论文对话：<a href="https://academy.dair.ai/papers/training-language-models-to-orchestrate-their-own-exploration-2612.13552" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.dair.ai/papers/training-language-models-to-orchestrate-their-own-exploration-2612.13552</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Great paper from CMU.<br><br>This is a great application for small language models.<br><br>They train small models to orchestrate their own exploration across parallel agents.<br><br>As a chain of thought gets longer, more of its compute goes to refining approaches it already tried. The authors call this exploration contraction.<br><br>Multi-agent orchestration should help, since an orchestrator can pick distinct directions and send them to parallel workers. In practice, current LLMs make poor orchestrators. They solve the problem themselves, propose redundant directions, and stop early; scaling the model does not change this.<br><br>LOrE trains the orchestrator in two stages:<br><br>&gt; Midtraining on synthetic rollouts teaches good orchestration behavior. Multi-turn RL with an exploration bonus then improves it.<br><br>&gt; Workers send back short summaries, so the orchestrator's context grows slowly.<br><br>The 9B and 27B orchestrators keep improving as test-time compute passes 1M tokens on research-level math, computer science, and science benchmarks, including FrontierScience Olympiad and HLE-Diamond.<br><br>Orchestration is a skill a model has to be trained for. A bigger base model doesn't provide this capability out of the box.<br><br>Paper: <a href="https://arxiv.org/abs/2612.13552" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.13552</a><br><br>Chat with Paper: <a href="https://academy.dair.ai/papers/training-language-models-to-orchestrate-their-own-exploration-2612.13552" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.dair.ai/papers/training-language-models-to-orchestrate-their-own-exploration-2612.13552</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/913d8da62a9207b98241.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Mole 新增 Mac 电源与显示控制</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HiTw93 · 2026-12-09 22:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">最近在Mac上的Mole进展很快。以下是我每天都会用到的5个近期新增功能：<br><br>• 实时电池瓦数、功率曲线和配件电池环<br>• 一个快捷键隐藏桌面图标和小组件，方便干净地截图或录屏<br>• Finder中原生的Cmd+X / Cmd+V剪切，可在设置中选择启用<br>• 关闭外接显示器（包括Studio Display）同时保持供电，或在合盖使用时关闭内置屏幕<br>• 针对Apple Silicon和Intel Mac调校的自适应风扇散热，无需手动曲线<br><br>预览版几乎每天发布，稳定版每1到2周发布一次。免费试用：<br><br><a href="https://mole.fit" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://mole.fit</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Been shipping fast on Mole for Mac lately. Here are 5 recent additions I use every day:<br><br>• Live battery wattage, power curve, and accessory battery rings<br>• One shortcut to hide desktop icons and widgets for clean screenshots or recordings<br>• Native Cmd+X / Cmd+V Cut in Finder, opt-in from Settings<br>• Turn off external displays (including Studio Display) while keeping power delivery on, or turn off the built-in screen while docked<br>• Tuned adaptive fan cooling across Apple Silicon and Intel Macs, no manual curves needed<br><br>Preview builds ship almost daily, and stable releases land every 1 to 2 weeks. Free trial at：<br><br><a href="https://mole.fit" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://mole.fit</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2c190aaf25ce7e1cff68.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
