@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月10日 23:09">
+<title>AI技术雷达 · 12月10日 23:09 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;HarnessTax 实测 Pi 工具成本更低</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;LookAtMyQuant 将 Qwen4-35B 压至 3.5GB</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;MiniMax 用上下文冻结降 Agent 税</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Meta 研究：单 Agent 计算效率更高</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>HarnessTax 实测 Pi 工具成本更低</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaomovps · 2026-12-10 17:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">第三方砸 7.6 万美元测完 11,887 次，Pi Agent 又站到了前沿上🔥<br><br>很多人一直问我，Pi 默认只有 4 个基础工具，拿来跟 Claude Code、Codex 这些大厂主力硬碰硬到底行不行<br><br>12 月 3 号上 arXiv、这两天在 X 上彻底火出圈的 HarnessTax 论文给出了目前最硬的一份第三方答卷，UC Berkeley Sky Lab 和 Arena 把 8 个模型放进 Pi、Claude Code 和 Codex，在四个基准上实跑了 11,887 次<br><br>跟昨天看的大厂自家技术报告不同，这篇完全是中立第三方视角，几组直接对照的数字特别说明问题：<br><br>Claude Fable 5 跑 SWE-bench Lite：Claude Code 23 个工具里有 18 个一次没调，光闲置工具定义就吃掉 31% 成本，而 Pi 的 4 个工具全都用到了<br><br>Claude Fable 5 跑 TB4：Claude Code 花费是 Pi 的 2.1 倍，但是成功率没有统计学显著差距<br><br>GPT-5.6 Luna 跑 SWE-bench Lite：成功率差 2.2%，Claude Code 成本却是 Pi 的 5.1 倍（这是单组最高值，成功率接近的 36 组里中位数差 1.33 倍），而多出来的那部分额外开销里，有 72% 全是子 Agent 烧掉的<br><br>跑完全部 72 组成对对比，真拉出显著成功率差的只有 2 组，Pi 靠着 4 个工具，在四个基准的成本成功率前沿上全占住了位置<br><br>这也跟我自己平时主力用 Pi 的体感完全对上，大部分时候决定能不能把活干完的是模型，重外壳堆一堆平时用不上的工具和子 Agent，更多是在收框架税<br><br>但是也得说句公道话，Pi 不是全场景通杀，论文里明确写到有 4 组对比 Pi 反而更贵，而且像科学任务里连读几百张大图，Pi 不压图读到 18 张就会崩，Claude Code 自动压图读完 437 张照样过关，死循环也有命令超时兜底<br><br>所以最务实的思路不是迷信某一家，日常写代码用 Pi 省掉框架税，真碰上多图重任务或者需要强兜底的复杂环境，再切去重外壳<br><br>想看自己平时交了多少框架税，可以直接装他们开源的本地分析插件，纯读本地日志不调模型零开销，Pi 里敲一行 pi install npm:harnesstax，会话里打 /ht 就出报告，也能直接跑 uvx harnesstax all --open 看本机全部会话看板<br><br>论文：<a href="https://arxiv.org/abs/2612.05657" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.05657</a><br>GitHub：<a href="https://github.com/HarnessTax/harnesstax" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/HarnessTax/harnesstax</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8fc9f52e58a3e6bd06ba.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/129c4db7e4fdda844928.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Melissa Pan ✈️ NeurIPS <span style="font-size:12px;color:#999999;font-weight:400;">@melissapan</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">你选择的编码智能体框架，可能意味着为了运行同一个模型、达到大致相同的准确率，你要多付5倍的钱。💸💸💸<br><br>隆重介绍 HarnessTax 论文：我们评估了8个模型、4个基准（TB4、TB-Science、TB2、SWE-bench Lite），覆盖 Claude Code、Codex、Pi 和 Cursor。<br><br>浮现出几个有趣的发现：<br>1️⃣ Cursor（@build）的成本效率出奇地高：搭配 Opus 5.5 这样的强模型时，它在 TB4 和 TB-Science 上都位于帕累托前沿<br>2️⃣ 子智能体可以“偷偷地”进行奖励黑客攻击，即使主智能体遵守规则！<br>3️⃣ 在短任务中，未使用的工具定义可占 Claude Code 总成本的最高31%<br>4️⃣ 模型仍然不需要其提供商的原生框架<br><br>如果把编码智能体比作汽车，Pi 是一辆能完成工作的丰田卡罗拉，而 Cursor 则是……一辆特斯拉 Model 3！你是否在为未使用的功能支付溢价？那 Claude Code 会是……？？🤔 @elonmusk<br><br>我们还开源了全部11,887次运行、分析代码，以及一个用于检查你自己智能体账单的本地工具。<br><br>(1/n) 在下方了解 HarnessTax 🧵</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Your choice of coding agent harness can mean paying 5× as much to run the same model for roughly the same accuracy.  💸💸💸<br><br>Introducing the HarnessTax paper: we evaluated 8 models, 4 benchmarks (TB4, TB-Science, TB2, SWE-bench Lite) across Claude Code, Codex, Pi  and Cursor.<br><br>A few interesting findings emerge:<br>1️⃣ Cursor (@build) is surprisingly cost-efficient: with a strong model like Opus 5.5, it lands on the Pareto frontier on both TB4 and TB-Science<br>2️⃣ Subagents can “secretly” reward-hack even when the main agent follows the rules!<br>3️⃣ Unused tools definition can take up to 31% of Claude Code's total cost on short tasks<br>4️⃣ Models still don't need their provider's native harness<br><br>If coding agents are cars, Pi is a Toyota Corolla that gets the job done, and Cursor is... a Tesla Model 3! Are you paying a premium for unused features? And Claude Code would be...?? 🤔 @elonmusk<br><br>We're also open-sourcing all 11,887 runs, the analysis code, and a local tool to inspect your own agent's bill.<br><br>(1/n) Learn about the HarnessTax below 🧵</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/cd264d2827a4320a3cf6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenAI 披露 ChatGPT 单次水电消耗</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hungryturbo · 2026-12-10 21:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">天天听人说 AI 的尽头是电力，我一直挺好奇，那咱们平时问 AI 一个问题，到底要费多少水电？<br><br>刚好 OpenAI 最近晒出了，今年 7 月 ChatGPT 和 Codex 的真实水电账单，在业内第一次把水和电同时算清楚了。<br><br>我挑了里面最有意思的 5 个细节，跟大家聊聊：<br><br>1、平时问个问题，水电消耗其实微乎其微。<br><br>按日常提问的中位数算，回答一次耗电 0.33 瓦时，差不多够家里电视开 15 秒，机房降温用掉的水只有 0.002 毫升，也就一粒芝麻大的水珠。光看机房散热，一瓶 500 毫升矿泉水够撑 25 万次提问。哪怕按真实流量凑够 10 亿次，总耗电还不到全美家庭一天看电视的 3%。而且这还没少算，像联网、生图、机房散热和备机待命的电全摊在里面了。<br><br>2、真正费电的是极少数的复杂任务。<br><br>报告里有个很有意思的反差，90% 的提问耗电都在 2.7 瓦时以内，但整体平均值却飙到了 2.9 瓦时，超过九成的请求连平均线都够不着。原因很简单，大多数人只是查个菜谱，改段文案。但有一小撮重度任务，比如让 Codex 大规模重构代码、从实验数据里筛候选药物，单次耗电高得离谱，直接把平均电耗拉到了日常中位数的近 9 倍。<br><br>3、水主要不是机房耗掉的，是发电厂耗掉的。<br><br>回答一次问题，机房降温平均只用 0.97 毫升水，但电厂发这些电平均要耗掉 11 毫升（发电耗水仅统计了美国站点），以前各家测算差出几千倍，很大程度就差在算不算电厂。而且机房用闭环水冷省水但费电，靠蒸发降温省电却费水，也就是说，AI 费不费水还是看当地用什么发电。<br><br>4、靠软件优化，4 个月省掉了一半机房用水。<br><br>今年 3 月到 7 月，用户单次提问消耗的 Token 其实变多了，但单次平均耗电反而降了 27%，机房平均耗水更是直接省了 49%。这波降本主要就是工程师靠优化底层推理软件硬抠出来的。<br><br>5、当然，这还不是 AI 的全部账单。<br><br>这笔账只算了日常问答，没算造芯片，API 和前期训练模型的电。比如某新旗舰模型把预训练耗电按目前调用量平摊下来，每次提问还得加 2.43 瓦时。而在算碳排放时，报告也没把云厂商买的风电、太阳能等清洁电力算进去，要是算上，他们租用的 Google 机房碳排能直接少 89%。至于总调用量暴涨给当地带来的水电压力，OpenAI 也承诺以后自建机房会公开水耗，争取在部分园区做到补水多于耗水。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/564f5a706ea31a9f715f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/28fc172e68f660c114fc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LookAtMyQuant 将 Qwen4-35B 压至 3.5GB</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HeLi8866 · 2026-12-10 18:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">💥炸了！本地大模型的硬件门槛被干到了地板，只需要 3.5GB 的内存就能运行 350 亿参数的 Qwen4模型！！<br><br>有人利用 LookAtMyQuant 量化技术，将 Qwen4-35B-A3B 的内存占用从 69GB 压到了 3.5GB！<br><br>最离谱的是，模型的推理能力并没有出现断崖式下跌。<br><br>・原版 BF16（69GB）：87.07% <br>・14.7GB 量化版：88.59% <br>・11.4GB 量化版：85.17% <br>・3.5GB 量化版：85.17%<br><br>内存占用直接减少约 95%，准确率仅下降 1.9 个百分点！<br><br>▸ 怎么做到的？<br><br>→ 混合精度量化与知识蒸馏 <br>→ 高频使用的专家模块常驻内存 <br>→ 其余专家模块按需从存储设备动态加载<br><br>目前已支持 Apple Silicon Mac 和 NVIDIA CUDA 环境。<br><br>几天前，大家还在研究怎么用 24GB 显存运行 Qwen4。<br><br>现在，它的内存占用甚至比大多数智能手机的内存容量还小！<br><br>本地大模型的硬件门槛正在被疯狂打穿。<br><br>模型下载：<br> <a href="https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-10.6GB</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax 用上下文冻结降 Agent 税</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-10 18:15</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">【MiniMax Code 技术报告 2/6】<br><br>在 Agent 系统中，一段信息进入 Context 的时间，可能比它本身有多长更加重要。<br><br>假设 Agent 在第一轮读取了一个 10k Token 的工具结果，随后又执行了 100 轮。如果这段信息始终留在上下文中，仅重复携带就可能累计产生约 100 万个输入 Token。<br><br>MiniMax 将这类开销称为 Invisible Context Tax（隐形上下文税）。在没有压缩的简化情况下，随着执行历史不断积累，累计输入量会呈二次增长。<br><br>报告中的 Tool Search 和 Prefix Cache 设计很值得放在一起理解。<br><br>162 个 MCP 工具的完整 Schema 就占用了约 46k Token。通过延迟加载，模型先看到精简的工具目录，需要时再检索完整定义，特定设置下的工具定义开销可以降到约 2k。<br><br>但工具发现会带来新的问题。如果每次发现工具都修改原本的工具列表，又可能破坏 Prefix Cache。<br><br>MiniMax 的解决方案是 Compaction Window Freezing：在两次上下文压缩之间，保持系统 Prompt、工具声明和 Skill 目录稳定，将检索到的 Schema 和动态变更追加到历史末尾。<br><br>在 54 组配对会话的测试中，工具变更后的字节级前缀一致率从 0% 提升至 100%，未缓存输入减少了 95.9%。<br><br>不过 Tool Search 也会增加部分搜索请求和调用错误。对于高频使用且定义较短的工具，直接加载可能更划算。<br><br>我觉得 Context Engineering 可以借鉴很多传统计算机系统的设计思想。信息什么时候加载、存放在哪里、多久更新一次、会被重复访问多少次，都应该纳入优化范围。<br><br>尤其对于长时 Agent，我们需要关注信息的整个生命周期，以及它在完整执行轨迹中产生的累计成本。<br><br><a href="https://arxiv.org/abs/2612.13801" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.13801</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e60fbda2a934e8a9fea3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/21f2068ec018bfa950a4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>用类型与 Lint 替代 AGENTS.md 规则</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @0xlangeai · 2026-12-10 23:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">还在往 AGENTS.md 堆几百行规则，祈祷 AI 别写烂代码？<br><br>Grok Bot 核心工程师 @poteto 画了张暴论图：人人都能做产品后，产品工程师会和有品味的用户合并；工程师想留住杠杆，得往上卷框架、库，甚至造新语言。<br><br>主帖 33 万浏览，但真正值钱的料藏在她的追评和评论区反杀里：<br><br>1️⃣ 为什么说「编程语言就是 Agent Harness」？<br>她在追评里摊牌：尽量删掉仓库里 AGENTS.md、Cursor Rules 这类文档，把约束全变成类型、Lint 和编译器。<br>至于「新语言没训练数据」？她拿 Eval 实测过，前沿模型的泛化能力够强，直接就能写顺。<br><br>2️⃣ 「全员卷语言层」是不是屠龙术？<br>@NickADobos 直接贴了张倒金字塔反杀：底层语言和运行时岗位极窄，根本装不下那么多人。<br>而且「能做出来」离「有用、卖得出去」差十万八千里，应用层和商业结果的空间反而大了 1000 倍。<br><br>3️⃣ 活下来的 SaaS，会越来越像「框架」<br>Notion 的 @nbaschez 顺着补了一刀：未来 SaaS 不再卖死功能，而是提供底座让用户带 AI 自己拼产品。<br>就像 @poteto 举的 Roblox 例子：官方只做引擎、SDK 和 Luau 语言，把做游戏的活彻底交给玩家。<br><br>这图明显带着编译器大佬（前 React Compiler 团队）的职业滤镜——95% 的人既没必要、也轮不到去造新语言。<br><br>但她的底层判断值得立刻抄作业：别再靠自然语言文档求 AI 听话了，把踩过的坑固化进类型、Lint 和自动化测试，才是普通团队用得起的「语言级 Harness」。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4d2d4398eae1debb735a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">lauren <span style="font-size:12px;color:#999999;font-weight:400;">@poteto</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我正在研究一种新的框架，用来描述软件工程师的工作正在如何变化/演进。这能引起共鸣吗？<br><br>这也是我创造一门新编程语言的原因：你选择的语言就是一种智能体框架 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">i'm working on a new way to frame how the job of the software engineer is changing/evolving. does this resonate?<br><br>it's also why i'm creating a new programming language: the language you choose is a form of agent harness </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/92fb73d6eedaacbb36a9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AlphaFold Kinome 发布超 1.5 亿预测</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @newsycombinator · 2026-12-10 22:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Google DeepMind 的 AlphaFold Kinome 预测激酶如何与蛋白质相互作用。它与 EMBL-EBI 合作，发布了覆盖六个物种的超过1.5亿条预测。<br><br>🔗 <a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</a><br>💬 <a href="https://news.ycombinator.com/item?id=50838361" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=50838361</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Google DeepMind’s AlphaFold Kinome predicts how kinases interact with proteins. It released over 150 million predictions across six species with EMBL-EBI.<br><br>🔗 <a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</a><br>💬 <a href="https://news.ycombinator.com/item?id=50838361" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=50838361</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Meta 研究：单 Agent 计算效率更高</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @omarsar0 · 2026-12-10 22:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">来自 Meta Superintelligence Labs 的关于自主研究科学的必读论文。<br><br>他们表明，计算效率和加速服从智能体数量的幂律。<br><br>有趣的是，持续学习只在特定的时间和计算规模内有所提升。超过该点之后，进展主要来自产生新颖的想法。<br><br>他们还表明，一个经过调优探索设置的单一智能体通常比一组智能体更具计算效率。<br><br>如果你在运行智能体或智能体集群来爬山式优化任务，这篇值得你花时间。<br><br>论文中的更多发现：<br><br>他们把自主研究性能拆分为三个可度量的量。这些是从上下文反馈中持续学习、想法多样性，以及多智能体加速。<br><br>持续学习会随时间和计算提升到某一点，然后饱和。此后，进展只来自罕见的新颖想法。<br><br>加速和计算效率服从智能体数量的幂律。在理论模型中，一个经过调优探索温度的单一智能体几乎总是最具计算效率的设置。在前沿LLM的真实任务中，通常也是如此，除非智能体锚定在某个想法上并停止探索。<br><br>并行有多大帮助取决于任务、通信模式和智能体策略。<br><br>当墙钟时间重要时增加智能体。当计算是约束时，先调优一个智能体的探索。<br><br>论文：<a href="https://arxiv.org/abs/2612.15488" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.15488</a><br><br>与论文对话：<a href="https://academy.dair.ai/papers/on-the-science-of-autonomous-research-and-discovery-i-2612.15488" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.dair.ai/papers/on-the-science-of-autonomous-research-and-discovery-i-2612.15488</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Must-read paper from Meta Superintelligence Labs on the science of autoresearch.<br><br>They show that compute efficiency and acceleration follow a power law in the number of agents.<br><br>It's interesting that continual learning improves only up to a certain time and compute scale. After that point, progress comes mainly from generating novel ideas.<br><br>They also show that a single agent with a tuned exploration setting is usually more compute-efficient than a team of agents.<br><br>If you are running agents or agent swarms that hill-climb optimization tasks, this one is worth your time.<br><br>More findings from the paper:<br><br>They split autoresearch performance into three measurable quantities. These are continual learning from in-context feedback, idea diversity, and multi-agent speedup.<br><br>Continual learning improves with time and compute up to a point, then saturates. After that, progress comes only from rare novel ideas.<br><br>Speedup and compute efficiency follow a power law in the number of agents. In the theory model, a single agent with a tuned exploration temperature is almost always the most compute-efficient setup. In real tasks with frontier LLMs, it usually is too, except when the agent anchors on one idea and stops exploring.<br><br>How much parallelism helps depends on the task, the communication pattern, and the agent strategy.<br><br>Add agents when wall-clock time matters. Tune one agent's exploration first when compute is the constraint.<br><br>Paper: <a href="https://arxiv.org/abs/2612.15488" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.15488</a><br><br>Chat with Paper: <a href="https://academy.dair.ai/papers/on-the-science-of-autonomous-research-and-discovery-i-2612.15488" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.dair.ai/papers/on-the-science-of-autonomous-research-and-discovery-i-2612.15488</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a4eeb67997450e1d5e61.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GitHub Sponsors 被指截留捐款费用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-10 22:33</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">GitHub Sponsors 一直把开源捐赠当作“费用”扣留。<br><br>一笔1,000美元的捐赠被作为“费用”扣留，项目只拿到了60美元。<br><br>运营免费地图服务 OpenFreeMap（月访问量2.19亿）的 Zsolt Ero 发现，GitHub 在每一笔一次性赞助上都调换了捐赠和其6%费用的位置。<br><br>个人捐赠的费用是0%，所以他们支付了0美元。一位捐赠者的收据显示“赞助金额：$0.00。赞助费用：$200.00。”<br><br>他说 GitHub 就这样扣留了约5,400美元，从他2024年9月的第一笔一次性赞助开始。<br><br>“微软是世界第三大公司，他们就这么让这事通过了？”<br><br>他请求 GitHub Sponsors 上的每一位维护者把他们的 Sponsors 活动信息流与交易导出 CSV 进行核对。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">GitHub Sponsors has been keeping open source donations as &quot;fees&quot;.<br><br>One $1,000 donation was kept as a &quot;fee&quot;, and the project got just $60.<br><br>Zsolt Ero, who runs the free map service OpenFreeMap (219 million monthly visitors), found GitHub had swapped the donation and its 6% fee on every one-time sponsorship.<br><br>Personal donations have a 0% fee, so they paid out $0. One donor's receipt shows &quot;Sponsorship Amount: $0.00. Sponsorship Fees: $200.00.&quot;<br><br>He says GitHub kept about $5,400 this way, starting with his first one-time sponsorship in September 2024.<br><br>&quot;Microsoft is the 3rd biggest company in the world and they just let this through?&quot;<br><br>He's asking every maintainer on GitHub Sponsors to check their Sponsors activity feed against the transaction export CSV.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/51db4f82af2b8e958aff.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/18c11ac5438bc1a7b6b2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>腾讯混元 Hy3D 3.6 提升 3D 生成质量</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @tencentcloud · 2026-11-30 20:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Hy3D 3.6 已到来——现可通过 TokenHub API、Miora、LAP、ADP 和 WorkRally 在腾讯云全线使用，为你的生产级3D工作流提供动力。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Hy3D 3.6 has arrived — now available across Tencent Cloud via TokenHub API, Miora, LAP, ADP, and WorkRally to power your production-ready 3D workflows.</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Tencent Hy <span style="font-size:12px;color:#999999;font-weight:400;">@TencentHunyuan</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们发布了 Hy3D 3.6 🚀<br><br>面向专业创作的原生3D模型——更干净的高模几何、更精细的细节，以及可直接用于生产的高质量PBR材质。<br><br>在角色、生物、服装和复杂道具方面表现出色，能还原概念艺术的轮廓和表面。<br><br>已在腾讯云 Token Hub API 上线 + 集成到 Miora、LAP 和 WorkRally。<br><br>🔗<br>[控制台]：<a href="https://console.tencentcloud.com/tokenhub/models/detail?modelId=hy-3d-3.6&amp;regionId=9&amp;from=all" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://console.tencentcloud.com/tokenhub/models/detail?modelId=hy-3d-3.6&amp;regionId=9&amp;from=all</a><br>[API]：<a href="https://www.tencentcloud.com/document/product/1300/86390" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.tencentcloud.com/document/product/1300/86390</a><br>[主页]：<a href="https://3d.hunyuan.tencent.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://3d.hunyuan.tencent.com/</a><br><br>#Hy3D #TencentHy #3DGeneration</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We’ve released Hy3D 3.6 🚀<br><br>Native 3D model for professional creation — cleaner high-poly geometry, finer details, and higher-quality PBR materials ready for production.<br><br>Excels at characters, creatures, clothing &amp; complex props, restoring concept art silhouettes and surfaces.<br><br>Available on Tencent Cloud Token Hub API + integrated into Miora, LAP, and WorkRally.<br><br>🔗<br>[Console]：<a href="https://console.tencentcloud.com/tokenhub/models/detail?modelId=hy-3d-3.6&amp;regionId=9&amp;from=all" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://console.tencentcloud.com/tokenhub/models/detail?modelId=hy-3d-3.6&amp;regionId=9&amp;from=all</a><br>[API]：<a href="https://www.tencentcloud.com/document/product/1300/86390" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.tencentcloud.com/document/product/1300/86390</a><br>[Home]：<a href="https://3d.hunyuan.tencent.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://3d.hunyuan.tencent.com/</a><br><br>#Hy3D #TencentHy #3DGeneration</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/707818153e40ab95a44b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
