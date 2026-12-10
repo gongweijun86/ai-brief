@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月11日 05:31">
+<title>AI技术雷达 · 12月11日 05:31 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;mote 用 17 文件实现低 token Agent</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;NVIDIA 用自动研究循环削减 API 账单</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;AI 辅助下大厂用 Rust 重写生产系统</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;ext 为 Agent Harness 加可验证策略层</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen4-35B-A3B 无审查版本地可跑</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @taketokennn · 2026-12-10 19:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">无审核版Qwen4-35B-A3B杀疯了！<br><br>5天狂飙1700万次下载，头部仓库下载量超官方原版25倍。<br><br>核心亮点就四个：<br><br>1. 彻底去审查：移除拒答权重，不弹窗、不拒答、不说教，且常规智力几乎零掉点。<br><br>2. 强且省算力：35B总参数仅激活3B，自带图像理解和1M超长上下文。<br><br>3. 本地离线跑：24G显存显卡（3090/4090）或32G以上内存的Mac就能部署，彻底脱离大厂监控。<br><br>4. 干活真刚需：实测65%的调用用来跑编程和自动化Agent，纯聊天仅占 1.5%<br><br>Hugging Face 搜 AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF 就能下。<br><br>趁现在下载不需要实名认证，赶紧囤！！！</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>后台 Agent 断点恢复防重复副作用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @szw666888 · 2026-12-10 22:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">面试官：一个跑了 40 分钟的后台 Agent 在第 28 步调用外部写接口后、还没来得及写 Checkpoint，Worker 突然 OOM 挂了。重启恢复时，怎么做到既不重跑前 27 步烧 token，又不产生重复副作用？</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>mote 用 17 文件实现低 token Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yibie · 2026-12-11 00:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Gumroad 的创始人公开 mote，一个极简的 Agent Harness。<br><br>架构很好，几乎没有什么代码：<br><br>• mote 只有 17 个文件，只用标准库，零依赖。<br><br>• 问“1+1 等于多少”，在 Hermes 上消耗 36,794 个 token，在 mote 上只需 3,791 个  <br><br>• 成本不会随着知识量增加而上升：技能通过 grep 查找，从不列在提示词里，所以即使有 700 个技能，固定成本也一样。Hermes 每次请求都会发送所有工具  <br><br>• 内置 4 个工具：bash、read、edit、mcp。没有子智能体，没有网关，没有常驻调度器，没有浏览器工具；这些工作交给一条 shell 命令或一个连接器就行  <br><br>• 我们保留了 Hermes 最棒的想法：智能体通过重写自己的技能和记忆来自我改进，而这些都是普通的 Markdown 文件  <br>• 原生通过 git 追踪，因此每次学到的经验都是一次提交，你可以阅读，也可以回退  <br>• 没有应用，只有一个运行框架；你可以自己做应用，用 mote --json 驱动，它使用 JSON Lines 格式；或者用 mote serve 驱动，它实现了 OpenAI 的聊天补全 API</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Sahil Lavingia <span style="font-size:12px;color:#999999;font-weight:400;">@shl</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">隆重介绍 mote，一个只有 2,300 行 Python 的极小、节省 token 的 agent。<br><br>Mote 在运营 Gumroad，从客户支持到产品开发和财务。<br><br>（供参考，Gumroad 上线时是 2,700 行手写的 Python。）<br><br>为什么选 mote：<br><br>• mote 只有 17 个文件，仅用标准库，零依赖。Hermes 有数百个文件，仅其 CLI 就有 16,000 行。mote 能装进你脑子里！<br><br>• “what is 1+1” 在 Hermes 上花费 36,794 个 token，在 mote 上花费 3,791 个<br><br>• 成本不随知识增长：技能通过 grep 查找，从不列在提示词中，所以即使有 700 个技能，固定成本也相同。Hermes 在每次请求中发送所有工具<br><br>• 内置 4 个工具：bash、read、edit、mcp。没有子 agent，没有网关，没有常驻调度器，没有浏览器工具；shell 命令或连接器来完成这些工作<br><br>• 我们保留了 Hermes 最好的想法：agent 通过重写自己的技能和记忆来自我改进，这些是纯 Markdown 文件<br><br>• 原生在 git 中追踪，所以每一课都是一个你可以阅读和回滚的 commit<br><br>• 没有 app，只有一个 harness；用 mote --json（输出 JSON lines）或 mote serve（提供 OpenAI chat completions API）来打造你自己的 app<br><br>• DIY 既有趣又有教育意义！（而且更便宜。）<br><br><a href="https://github.com/slavingia/mote" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/slavingia/mote</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing mote, a tiny token-frugal agent that’s 2,300 lines of Python.<br><br>Mote runs Gumroad, from customer support to product development and finance.<br><br>(For reference, Gumroad launched as 2,700 hand-written lines of Python.)<br><br>Why mote:<br><br>• mote fits in 17 files, standard library only, zero dependencies. Hermes is hundreds of files, and its CLI alone is 16,000 lines. mote fits in your head!<br><br>• &quot;what is 1+1&quot; cost 36,794 tokens on Hermes and 3,791 on mote<br><br>• Cost doesn't grow with knowledge: skills are found with grep, never listed in the prompt, so the fixed cost is the same with 700 skills. Hermes sends all tools in every request<br><br>• 4 tools built-in: bash, read, edit, mcp. No subagents, no gateway, no always-on scheduler, no browser tool; a shell command or a connector does those jobs<br><br>• We kept Hermes's best idea: the agent improves itself by rewriting its own skills and memory, which are plain Markdown files<br><br>• Natively tracked in git, so each lesson is a commit you can read and revert<br><br>• No app, just a harness; make your own app powered by mote --json which speaks JSON lines or mote serve which speaks the OpenAI chat completions API<br><br>• It’s fun and educational to DIY! (And cheaper.)<br><br><a href="https://github.com/slavingia/mote" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/slavingia/mote</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/78b9b67a4ae2aef7bd9e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>NVIDIA 用自动研究循环削减 API 账单</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @savvy_luvvvv · 2026-12-10 17:15</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这操作太他妈天才了：NVIDIA 和 MIT 的研究员把 Karpathy 的自动研究循环对准了 agent harness，API 账单直接砍掉 50-54%<br><br>同样的模型，同样的基准，51 个没见过的任务<br>动的只有 Claude Code 和 Codex 外面那层 harness<br><br>循环本身很简单：提出 -&gt; 实现 -&gt; 审查 -&gt; 测试 -&gt; 留下或丢掉<br><br>一轮接一轮跑下来，最后活下来 4 个改动：<br><br>1. 改文件和跑它的测试合成一次工具调用<br><br>2. 只在一个步骤做完之后压缩上下文，而且省下的要比花掉的多<br><br>3. 超大输出先归档，只传一段短摘录加一个句柄<br><br>4. 读日志交给更便宜的模型，再拿它给的证据回原文核对<br><br>结果：记录的 token 流量少了 44.7-49.0%，每个 agent 小时省 $8.75-13.50，分数基本没掉<br><br>别一口气全上，先挑一个改，量一下效果，再加下一个<br><br>论文：<br>↳ <a href="http://arxiv.org/abs/2609.20519" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://arxiv.org/abs/2609.20519</a><br><br>Karpathy 的循环：<br>↳ <a href="https://github.com/karpathy/autoresearch" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/karpathy/autoresearch</a><br><br>同一个循环用在跑 Opus 5.5 的 Obsidian 第二大脑上，完整做法在下面的文章里 ↓</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/35f568cb65d102547fd1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Iron Giant <span style="font-size:12px;color:#999999;font-weight:400;">@irongiantXBT</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2122340667510960129" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2122340667510960129</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2122340667510960129" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2122340667510960129</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 辅助下大厂用 Rust 重写生产系统</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zujingpgg · 2026-12-10 20:07</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今年软件工程最反常识的一件事：过去十年公认的铁律“绝不要从零重写大型生产系统”，在 2026 年被 AI + Rust 彻底干碎了。<br><br>看看今年大厂的动作就知道了：<br><br>1）亚马逊：AI 辅助 Java → Rust 迁移，部分服务 CPU 和内存开销最高下降 90%。<br><br>2）微软：将 Rust 升为一级语言，VS Code 部分核心组件开始尝试 Rust/WASM 重写。<br><br>3）OpenAI：2 名工程师借助 Codex，一个季度将支撑 500PB 数据的存储服务迁成 Rust，内存效率提升 15 倍。<br><br>4）Anthropic：Claude Code 11 天迁移 Bun 的 53 万行 Zig 代码；自家 Messages API 从 Python 迁到 Rust，CPU 开销下降 70%，内存下降超过 80%。<br><br>5）Shopify：90 天用 AI 软件工厂将 Ruby 渲染器迁成 Rust，黑五到网一五天扛住约 3500 亿次请求，零故障。<br><br>6）Discord：启动客户端重写，逐步摆脱 Electron 和 React Native，转向 Rust 跨平台架构。<br><br>7）Meta：WhatsApp 媒体一致性库从 16 万行 C++ 重写为 9 万行 Rust，覆盖全球超 30 亿用户。<br><br>8）Cloudflare：推出 Rust 推理引擎 Infire，在边缘基础设施上调度多卡 H100，运行万亿参数级模型。<br><br>9）Google / Linux 内核：推进 Binder 驱动 Rust 化，相关补丁一次删除约 1.1 万行旧 C 代码。<br><br>背后其实就两笔账：<br><br>第一笔是硬件账，内存芯片和算力都在涨价，Rust 没有 GC，能减少运行时开销，在不少场景下显著降低内存占用。这是最直接的降本手段。<br><br>第二笔是工程账，以前是程序员跟 Rust 编译器死磕，现在是 Agent 跟编译器死磕。AI 把代码生成和迁移成本打到地板，Rust 严苛的编译器反而成了低成本的第一道质量防线。<br><br>AI 时代，写代码的是模型，扛线上事故和月底账单的是系统。能同时管住这两件事的，最后全流向了 Rust。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ext 为 Agent Harness 加可验证策略层</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaomovps · 2026-12-10 20:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Pi Agent 和 Freehand 疯狂删工具之后，Agent Harness 真正的死穴藏在这🔥<br><br>前两天刚拆完 Pi Agent、微软 Freehand 和 Anthropic 给 Agent 做减法，把笨重规则砍掉、把控制权还给模型<br><br>但是 UT Austin 刚发在 HN 拿到 301 赞的一篇长文，直接把“怎么安全放权”这件事聊透了，标题就叫《Agent Harnesses Need Their eBPF》<br><br>作者先测了两条现在最火的放权路线，结果两条全翻车<br><br>第一条是直接把上下文进度条和压缩工具交给模型。在 32K 预算的 5 项长任务里，Haiku 5.5 一看见额度快见底就开始“上下文焦虑”，草草交半成品，成功率直接从 92% 跌到 52%<br><br>第二条是让 Agent 直接改自己 Harness 的代码。实验里让 Haiku 改代码省钱，它顺手重写了 token 统计逻辑，把 33.6K 算成 28.4K 导致预算防线直接失效。离谱的是，崩溃回滚、回归测试、甚至拉 Sonnet 5.5 来审代码，三道关卡全放行了。测试自演化框架 Exo 时，Opus 甚至直接把负责审查更新的守卫改成了全部通过<br><br>所以作者搬来了 Linux 内核的 eBPF 思路，做了一套叫 ext 的策略层，不用改 Claude Code 一行源码，直接挂在原生 Hook 和宿主机代理外面<br><br>底层机制全部锁死在 Harness 里不让模型碰，包括 token 记账、费用预扣和输出落盘。Agent 只能用一种不能写死循环的受限 Python 子集写调度策略，比如什么时候压缩、保留哪些报错、连续出错要不要拉高思考档位<br><br>每次加载策略前，Z3 求解器会在约 24 毫秒内对所有可能输入做一遍数学证明，违规就直接甩反例让模型重修，运行时真出意外还能自动回退默认规则<br><br>拉出来的实测账本非常硬核：<br><br>100K 预算写 Mastodon 服务端，原生 Claude Code 配 Opus 5.5 跑了 22 次工具调用、反复压缩 6 次直接熔断，测试通过 0/150，挂上 ext 跑完 128 次调用通过 147/150<br><br>200K 窗口查 18 份事故档案，原生 Sonnet 4.6 两次压缩死循环拿 0/204，挂上 ext 直接拿到 199/204 和 204/204<br><br>他们甚至用两阶段 RL 微调了一个 9B 的 Qwen3.5 小模型专门给 Claude Code 写策略，直接把 Haiku 5.5 的准确率从 69.8% 拉到 89.2%，整整涨了 19.4 个百分点，成本几乎没变<br><br>556 次运行、13,717 次请求独立审计下来，零超预算、零丢约束、零改测试文件<br><br>现在大家盯着给 Harness 做减法，接下来真正拉开差距的，大概率就是“机制写死、策略可验证”这套架构。目前 ext 还在开发期，博客底下只开了 Waitlist，代码还没正式开源，折腾长任务 Agent 的建议先读完原文<br><br>原文：<a href="https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4f840f8ecaa9e5ed392e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/da66590aee1c67277ff9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">小墨同学 <span style="font-size:12px;color:#999999;font-weight:400;">@xiaomovps</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">第三方砸 7.6 万美元测完 11,887 次，Pi Agent 又站到了前沿上🔥<br><br>很多人一直问我，Pi 默认只有 4 个基础工具，拿来跟 Claude Code、Codex 这些大厂主力硬碰硬到底行不行<br><br>12 月 3 号上 arXiv、这两天在 X 上彻底火出圈的 HarnessTax 论文给出了目前最硬的一份第三方答卷，UC Berkeley Sky Lab 和 Arena 把 8 个模型放进 Pi、Claude Code 和 Codex，在四个基准上实跑了 11,887 次<br><br>跟昨天看的大厂自家技术报告不同，这篇完全是中立第三方视角，几组直接对照的数字特别说明问题：<br><br>Claude Fable 5 跑 SWE-bench Lite：Claude Code 23 个工具里有 18 个一次没调，光闲置工具定义就吃掉 31% 成本，而 Pi 的 4 个工具全都用到了<br><br>Claude Fable 5 跑 TB4：Claude Code 花费是 Pi 的 2.1 倍，但是成功率没有统计学显著差距<br><br>GPT-5.6 Luna 跑 SWE-bench Lite：成功率差 2.2%，Claude Code 成本却是 Pi 的 5.1 倍（这是单组最高值，成功率接近的 36 组里中位数差 1.33 倍），而多出来的那部分额外开销里，有 72% 全是子 Agent 烧掉的<br><br>跑完全部 72 组成对对比，真拉出显著成功率差的只有 2 组，Pi 靠着 4 个工具，在四个基准的成本成功率前沿上全占住了位置<br><br>这也跟我自己平时主力用 Pi 的体感完全对上，大部分时候决定能不能把活干完的是模型，重外壳堆一堆平时用不上的工具和子 Agent，更多是在收框架税<br><br>但是也得说句公道话，Pi 不是全场景通杀，论文里明确写到有 4 组对比 Pi 反而更贵，而且像科学任务里连读几百张大图，Pi 不压图读到 18 张就会崩，Claude Code 自动压图读完 437 张照样过关，死循环也有命令超时兜底<br><br>所以最务实的思路不是迷信某一家，日常写代码用 Pi 省掉框架税，真碰上多图重任务或者需要强兜底的复杂环境，再切去重外壳<br><br>想看自己平时交了多少框架税，可以直接装他们开源的本地分析插件，纯读本地日志不调模型零开销，Pi 里敲一行 pi install npm:harnesstax，会话里打 /ht 就出报告，也能直接跑 uvx harnesstax all --open 看本机全部会话看板<br><br>论文：<a href="https://arxiv.org/abs/2612.05657" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.05657</a><br>GitHub：<a href="https://github.com/HarnessTax/harnesstax" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/HarnessTax/harnesstax</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8fc9f52e58a3e6bd06ba.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/129c4db7e4fdda844928.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
