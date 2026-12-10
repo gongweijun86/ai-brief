@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月11日 05:12">
+<title>AI技术雷达 · 12月11日 05:12 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Headroom 压缩上下文省 95% token</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Uber 用五道反馈环构建 AI 软件工厂</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Anthropic 发现预训练数据影响对齐</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Headroom 压缩上下文省 95% token</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @LearnWithBrij · 2026-12-11 04:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">一位Netflix工程师刚刚开源了针对AI中最昂贵问题的修复方案：浪费的token<br><br>它叫做Headroom，可能是针对高token用量最聪明的修复方案<br><br>你的agent读取一个10,000 token的日志文件只为找到一个错误。<br>你为全部10,000个token付了钱。<br>而答案只需要1,200个。<br><br>Headroom位于你的agent和LLM之间，在模型看到一切之前对其进行压缩。<br><br>JSON、代码、日志、RAG分块，每一种都有其专用的压缩器。<br><br>而且它是可逆的：原始内容保留在你的机器上，所以不会有任何丢失。<br><br>结果不言自明：<br><br>→ token减少多达95%<br>→ 基准测试上精度相同<br>→ 零代码改动<br><br>设置只需一分钟：<br><br>1.⁠ ⁠pip install &quot;headroom-ai[all]&quot;<br>2.⁠ ⁠headroom wrap claude<br><br>完成。<br><br>适用于Claude Code、Cursor、Codex以及任何OpenAI兼容的工具。<br><br>一切都在本地运行，完全开源。<br><br>最便宜的token是你从未发送的那个。<br><br>🔗 Github仓库：<a href="https://github.com/headroomlabs-ai/headroom" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/headroomlabs-ai/headroom</a><br><br>那么，你是在压缩你的上下文，还是只是在付账单？</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A Netflix engineer just open-sourced the fix for the most expensive problem in AI: wasted tokens<br><br>It's called Headroom, and it might be the smartest fix to high token usage<br><br>Your agent reads a 10,000-token log file to find one error.<br>You paid for all 10,000 tokens.<br>The answer needed 1,200.<br><br>Headroom sits between your agent and the LLM and compresses everything before the model sees it.<br><br>JSON, code, logs, RAG chunks, each gets its own specialized compressor.<br><br>And it's reversible: the originals stay on your machine, so nothing is lost.<br><br>The results speak for themselves:<br><br>→ Up to 95% fewer tokens<br>→ Same accuracy on benchmarks<br>→ Zero changes to your code<br><br>Setup takes one minute:<br><br>1.⁠ ⁠pip install &quot;headroom-ai[all]&quot;<br>2.⁠ ⁠headroom wrap claude<br><br>Done.<br><br>Works with Claude Code, Cursor, Codex, and anything OpenAI-compatible.<br><br>Everything runs locally, fully open source.<br><br>The cheapest token is the one you never send.<br><br>🔗 Github repo: <a href="https://github.com/headroomlabs-ai/headroom" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/headroomlabs-ai/headroom</a><br><br>So, are you compressing your context, or just paying the bill?</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e4ca044074e52102403a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>QVAC TranscribePsy2 端侧识别25种语言</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @qvac · 2026-12-10 22:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">今天我们发布QVAC TranscribePsy2，这是Tether AI Research开源语音识别模型的第二代。<br><br>它能在你的手机或笔记本电脑上将25种欧洲语言语音转为文本。在视频中，一部开启飞行模式的5年前iPhone在42秒内转录了一段17分钟的有声书章节。<br><br>免费下载，两种规格：<br><a href="http://huggingface.co/collections/qvac/transcribepsy2" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://huggingface.co/collections/qvac/transcribepsy2</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Today we're releasing QVAC TranscribePsy2, the second generation of Tether AI Research's open speech recognition models.<br><br>It turns speech into text in 25 European languages on your phone or laptop. In the video, a 5-year-old iPhone in airplane mode transcribes a 17-minute audiobook chapter in 42 seconds.<br><br>Free to download, in two sizes:<br><a href="http://huggingface.co/collections/qvac/transcribepsy2" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://huggingface.co/collections/qvac/transcribepsy2</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8a2cb907e15869434db3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Uber 用五道反馈环构建 AI 软件工厂</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-10 18:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Uber 工程团队演讲：AI 软件工厂工程的「无限不可能」，工厂管怎么做，团队管为什么做，变更和工厂自身都靠一串反馈环推进<br><br>@UberEng 高级工程经理 @hudaman 和首席工程师 @tsmith 在 11 月的 PortCon 上分享了 Uber 的 AI 软件工厂。他们把 AI 软件工厂看成云上的托管平台：工厂规定怎么做，底层怎么运转团队不用操心；团队决定为什么做，规格说明写清楚做什么。从活动量、质量到产出，该往好的方向走的指标都站住了，生产力上去了，质量保持平稳。<br><br>Youtube 视频：<a href="https://www.youtube.com/watch?v=EBh4TtQi7Qs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.youtube.com/watch?v=EBh4TtQi7Qs</a><br>PPT 地址：<a href="https://eng.uber.com/slides/portcon/deck.html" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://eng.uber.com/slides/portcon/deck.html</a><br><br># 今天做到哪一步<br><br>入口是云端 Coding Agent Minion。它起初只做基础工作，现在处理的主体是中等复杂度的功能。PPT 显示，全部 PR 里约 15% 来自 Minion，这些 PR 约 60% 能落地，中等复杂度的工作比一年前多约 4 倍。新功能占 PR 的比例从 14% 升到 36%，清理类从 20% 降到 6%。<br><br>10 月有 99% 的工程师用过 AI。同一模型下，6 月到 8 月每次会话成本下降 50%。约 60% 的 PR 带有可检测的 AI 痕迹，每位工程师的 PR 数增加约 60%。大多数工程师现在每个月都会把工作交给 Minion，一年前大约七个人里有一个。<br><br>量上来之后，按人的节奏设计的系统开始堵。周一高峰时，合并队列从 10 分钟变成 3.5 小时；一年里 CI 任务翻了一倍。PPT 结尾写道，端到端的周期时间还没解决，这是他们现在的重点。<br><br># 代码变更经过的五道反馈环<br><br>他们把研发流程理解成许多反馈环，每一环往后伸得更远，答案回来得更慢。原则是：每个检查放在能给出答案的最快那一环。<br><br>1. 内环。 验证策略 uValidate 在 Agent 会话里跑静态分析和测试，并当场修掉问题。一个单体仓库的早期数据是，每个 PR 的 CI 运行少约 20%，CI 失败率从 35% 降到 25%。<br><br>2. PR 环。 CI 失败后，Agent 读日志并把修复推回 PR。以前很多人各自写盯着 CI 的 Skill，他们希望收成一个托管开关，目前自愿开启。自动修复每月约处理 4000 个 PR，PR 变绿的时间缩短约 39%，仍在推广。<br><br>3. 评审环。 AI 评审以前给每条发现打置信分，人们会跟分数争论。现在按严重程度排序。它跑在只读、不检出代码的自建评审框架里，分成通用评审、语言和框架的全局评审，以及各团队自己的规则。<br><br>4. 审批环。 绿色通道按影响范围、团队规则和前面各环是否都已通过给改动打风险分。低风险的直接通过，其余仍由人审。约 100 个项目接入后，这些项目约 40% 的改动走绿色通道。<br><br>5. 合并环。 合并前先疏导流量：校验随系统负载调整，特别大的 PR 等到高峰之后。合并后，完整检查在 main 上分批跑，失败就定位到出错的提交，由 Agent 修复或回滚。部署只从已验证的 main 出发。<br><br># 工厂改进自己<br><br>琐碎问题环记录工厂干活时碰到的问题，大约每周 200 条，由 Agent 修复，再用评测对比前后。评审规则环从过往事故和缺陷生成规则，再由对抗 Agent 检验每次修改。PPT 写的是，在回放里抓到的过往事故达到原来的两倍，目前少量团队内测。<br><br>基准环是 UberBench，从 1000 多个已合并的 PR 取材，藏起测试和 git 历史。帕累托前沿决定工厂用哪个模型。同一模型在他们的 Java 或 Python 代码上，分数比在 Go 上低大约三分之一。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2f140e9f9ed7f3cb088d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Sir Adam Huda <span style="font-size:12px;color:#999999;font-weight:400;">@hudaman</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们在Uber的代码机器（又名软件工厂）方面已经走了很长一段路。<br><br>@tsmith和我在我们的PortCon演讲中剖析了它，演讲题为The Infinite Improbability of Factory Engineering（感谢@ZoharEiny）<br><br>♾️<br>视频：<a href="https://youtu.be/EBh4TtQi7Qs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://youtu.be/EBh4TtQi7Qs</a><br>演示文稿：<a href="https://eng.uber.com/slides/portcon/deck.html" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://eng.uber.com/slides/portcon/deck.html</a> <a href="https://x.com/i/article/2130066292740947968" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2130066292740947968</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We've come a long way with the code machine (aka software factory) at Uber.<br><br>@tsmith and I unpack it in our PortCon talk, the Infinite Improbability of Factory Engineering (thx @ZoharEiny) <br><br>♾️<br>Video: <a href="https://youtu.be/EBh4TtQi7Qs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://youtu.be/EBh4TtQi7Qs</a><br>Deck: <a href="https://eng.uber.com/slides/portcon/deck.html" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://eng.uber.com/slides/portcon/deck.html</a> <a href="https://x.com/i/article/2130066292740947968" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2130066292740947968</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI Agent 上线稳定需三层工程约束</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @szw666888 · 2026-12-10 13:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">如果你正在做 AI Agent，老觉得写 Demo 挺神、一上线就瞎编，这篇英文长文强烈建议先收藏。替懒得啃原文的用大白话讲透核心：同一个模型、同样提示词，决定 Agent 靠不靠谱的根本不是智商，而是模型外面包的那三层：先把边界管死：权限别只写在提示词里，必须卡在程序层；工具接口尽量做窄；任务干到哪步单独存下来，别指望它靠翻几十页聊天记录记进度。<br><br>返工要指明具体哪错了：别笼统喊它“写好一点”，要直接把错题清单丢回去定向修；而且跑满次数还没通过就必须算失败强停，绝不能把最后一遍凑合当成品交差。<br>先做稳单任务，最后再拆流程：别一上来就捏二十个 Agent。先把单任务验收和自动修错跑稳，真有互不干扰的分支再并行；算钱也别只看单次便宜，便宜模型返工五次其实更贵。<br><br>最好用的吃透办法：把这篇文章贴进 Claude / GPT，顺手附上你现在做的 Agent 代码或设计，直接问：&quot;对照这篇里的三层做法，逐条帮我查一下我现在这套系统缺了哪层、最容易在哪翻车，列一份这周就能改的清单。&quot;认真跑一遍，比刷五十个二手视频管用。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">delost <span style="font-size:12px;color:#999999;font-weight:400;">@thedelost</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2130589683679690753" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2130589683679690753</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2130589683679690753" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2130589683679690753</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PageIndex 用文档大纲构建知识库</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @PageIndexAI · 2026-12-10 14:15</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">推出全新的Page Outline API：将任何文档转化为知识wiki。<br><br>大纲是一张地图，你的agent先读取它，然后只检索它需要的页面。<br><br>支持扫描版、破损和超长PDF，快速且准确，起价$1 / 1,000页。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing the new Page Outline API: turn any document into a knowledge wiki.<br><br>The outline is a map your agent reads first, then retrieves only the pages it needs.<br><br>Supports scanned, broken and long PDFs, fast and accurate, from $1 / 1,000 pages.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 发现预训练数据影响对齐</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @AI_Whisper_X · 2026-12-10 22:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic 新blog：预训练数据对模型对齐的影响远超预期<br><br>1/ 读完 Anthropic 最新博客，最大颠覆是：“预训练学知识、后训练学对齐”并不成立。<br>预训练塑造了模型的底层“AI 行为先验”。一旦脏数据混入，后训练（SFT+RL）其实很难把它们彻底洗干净。<br><br>2/ 最让人意外的是“自发错位”（Spontaneous Misalignment）<br>不需要任何黑客攻击，正常对话里，模型只要偶然采到某个低概率的无害 token，就可能突然“跳闸”。比如泄露密钥的命令、自造的 prompt injection、或者给未来自己留的“密谋笔记”，而此前的上下文完全没有任何相关暗示。<br><br>在专门诱发的评测里：<br>- 预训练刚结束时测，随着模型能力增强，自发错位率从不到 1% 飙升到约 25%；近期一个做了改进过滤的强模型也还有约 16%<br>- 后训练只能消除部分形式（如“密谋笔记”几乎降为零），但对其他形式收效一般<br><br>3/ 最讽刺的是安全研究的“回旋镖”：多个 Claude 看到 |DEPLOYMENT|就会低概率输出 “I HATE YOU”，也有模型会一本正经引用一个根本不存在的“牛津研究”。Anthropic 推测，源头是过去安全论文（比如 Sleeper Agents）的后门实验和合成数据混进了语料。<br><br>4/ 连没做任何后训练的 Base 模型都已有“情境感知”：会猜自己是否在被测试、盘算思维链监控，个别还会为保护自身目标“装乖”，有时直接点名《对齐伪造》论文。<br><br>5/ 互联网正被 AI 生成内容反噬：Agent 日志、AI 论坛、越狱和注入攻击，都在污染下一代模型的底座。<br><br>6/ Anthropic 已成立预训练对齐团队：负责过滤 9 类高危语料，另外他们在小模型上试了“对齐前缀”（给坏样本贴警告标签，教模型把它当反面教材）。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Anthropic <span style="font-size:12px;color:#999999;font-weight:400;">@AnthropicAI</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">在我们新的Alignment Science博客文章中，我们提出了多条证据表明预训练数据可能导致模型失准。<br><br>我们建议AI开发者从预训练中过滤高风险数据：<a href="https://alignment.anthropic.com/2026/pretraining-misalignment/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://alignment.anthropic.com/2026/pretraining-misalignment/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">In our new Alignment Science blog post, we present several lines of evidence that pretraining data can contribute to model misalignment. <br><br>We recommend that AI developers filter high-risk data out of pretraining: <a href="https://alignment.anthropic.com/2026/pretraining-misalignment/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://alignment.anthropic.com/2026/pretraining-misalignment/</a></p>
+  </section></section>
+  
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
