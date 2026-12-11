@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月11日 20:15">
+<title>AI技术雷达 · 12月11日 20:15 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;SearchEvo 冻结模型自进化搜索 harness</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Linux 7.5 引入 AI 智能体技能目录</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;F5 BIG-IP 无密码 RCE 已被利用</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">13</span>&nbsp;&nbsp;GitLab 向 AI 智能体隐藏页面指令</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">14</span>&nbsp;&nbsp;303 款显示器固件泄露 HDCP 密钥</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>SearchEvo 冻结模型自进化搜索 harness</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaoanlab · 2026-12-11 19:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">不换模型，搜索智能体自己进化，成本最多降 57%。<br><br>搜索智能体在开放网络上行不行，不只看模型权重，还看它外面那套 harness（检索、记忆、循环、规划）。但让 harness 自己改自己很难：检索悄悄失败、裁判分数有噪声，改错了都不知道是哪一层的问题。SearchEvo 就是冲着这件事来的。<br><br>它把系统拆成七层：三层锁定评估——沙盒、零缓存网关、裁判，不许动；四层可进化执行——检索工具、证据记忆、循环控制、研究规划，按因果顺序排。进化只在练习任务上跑，自下而上诊断、每次只改一层，再用三态验收门过滤。<br><br>模型全程冻结，测了 DeepSeek-V4.1-Flash-1017、Qwen3.8-27B、Qwen3.5-9B 三个骨干，在 DRACO、ResearchRubrics、BrowseComp、WideSearch 上胜过六个外部 harness。DRACO 最高比最强外部基线高 10.1 分，工具调用最多减少到原来的 1/6.9，端到端成本最多降 57%。<br><br>不限进化轮次时，DeepSeek-V4.1-Flash-1017 在 ResearchRubrics 达 82.4、BrowseComp 全集准确率 88.3%。更关键的是迁移：只在 DRACO 练习集上进化的 harness 原样搬到 ResearchRubrics，零样本最高涨 15.9 分。<br><br>判断：锁死评估层、只进化执行层，是这套方法真正可抄的地方——先保证量尺不被改动，自我改进才不会变成自我欺骗。局限也要说清：验证集中在搜索类基准，还需要练习任务集。<br><br>你做智能体时，会先让它改自己的哪一层？<br><br>#AI智能体 #大模型<br><a href="http://arxiv.org/abs/2612.15230" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://arxiv.org/abs/2612.15230</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>用 lint 和测试替代智能体提示词文档</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ram4_dev · 2026-12-11 09:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">今天我删掉了15万行代码。<br><br>受@poteto启发：在代码库中保存无结构的文本没什么意义。我在使用较旧模型时确实这么做过，为了在长时间、多次压缩的会话中跟踪进度和计划。新模型不需要这些了。（不过我目前在探索 <a href="http://ael.sh" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://ael.sh</a>）<br><br>我把提示词留在这里。<br><br>```<br>审计本仓库中所有面向Agent的文本和文档（AGENTS.md、CLAUDE.md、skills、cursor/编辑器规则、计划、markdown文件和文档）。尽可能多地将散文替换为可执行代码、类型、lint和测试，然后通过实证证明哪些文本真正值得占据上下文窗口中的位置。<br><br>1. 清点并分类每个markdown/规则/skill文件（文件数量、LOC、字节数、最后修改日期和入站引用），分为四组：<br>   - 已死的计划、已提交的PR文件和截图：验证issue tracker中没有遗漏任何未交付的工作，然后删除它们（git历史就是档案）。<br>   - 重复代码、类型、模式或某项功能如何工作的描述：删除它们。代码和测试是功能行为的拥有者。<br>   - 可以机械性强制执行的：先将其转换为类型、linter、AST规则（ESLint / ast-grep / Biome）或CI测试，然后删除散文。<br>   - 不可约简的保留候选：仅限（a）无法lint的品味/设计/文案规则，（b）非显而易见的陷阱或&quot;为什么&quot;决策（ADR），以及（c）仓库外部的运维/基础设施外部边界。<br><br>2. 先强制执行，再修剪并阻止未来增长：<br>   - 先发布新的lint/AST规则/测试，这样规则会被确定性地遵守。<br>   - 删除已死的计划、文件和被替换的散文。<br>   - 将根指令文件缩减为薄路由器，带有具体的高触发概率指针（命名确切的规则、辅助函数名称和陷阱；避免模糊的通用标签，它们消耗token并降低精度）。确保每个存活的词汇/规则文档都真正被链接。<br>   - 移除任何告诉模型在git中编写实时计划文件或按PR向文档添加功能摘要的Agent指令。添加一个CI检查，阻止新的计划/文件跟踪文件夹。<br><br>3. 对留下的指令进行盲上下文消融实验：<br>   - 选择1到2个本仓库有代表性的真实任务，配以自动化检查和客观评分标准。<br>   - 在运行前预先注册修剪规则（例如：除非其中位数比最小集高出至少2分，否则丢弃最大的文本集）。<br>   - 导出干净的无历史快照（移除.git、分支名称和SHA），仅在受测文本上有所不同：<br>     - A：完整的当前指令/文档<br>     - B：修剪后的指令/仅领域指令<br>     - C：仅最小根指令<br>   - 每个条件运行3个全新且隔离的副本。<br>   - 使用仓库的自动化探针（lint、类型、策略检查）+ 来自另一个模型系列的盲评审进行评分，评审只看到中性标记的diff/工件。<br>   - 审计转录以验证哪些文件实际被打开，哪些留在上下文中未被使用。<br><br>4. 交付前后报告（LOC、文件、字节、评分卡、未打开的文档、token影响）。删除所有未通过修剪规则的内容，并将反复出现的失败模式转换为测试或lint，而非新的散文。<br>```</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Hoy borré 150K líneas de código.<br><br>Inspirado por @poteto: tiene poco sentido guardar texto sin estructura en un codebase. Yo lo hacía cuando trabajaba con modelos más viejos, para seguir el progreso y los planes en sesiones largas con muchas compactaciones. Los modelos nuevos no lo necesitan. (Igualmente ahora estoy explorando <a href="http://ael.sh" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://ael.sh</a>)<br><br>Les dejo el prompt acá.<br><br>```<br>Auditá todo el texto y la documentación orientada a agentes de este repo (AGENTS.md, CLAUDE.md, skills, reglas de cursor/editor, planes, archivos y docs en markdown). Reemplazá la mayor cantidad de prosa posible por código ejecutable, tipos, lints y tests, y después demostrá empíricamente qué texto realmente se gana su lugar en la ventana de contexto.<br><br>1. Inventariá y clasificá cada archivo markdown/regla/skill (cantidad de archivos, LOC, bytes, fecha de última modificación y referencias entrantes) en cuatro grupos:<br>   - Planes muertos, archivos y capturas de PR commiteadas: verificá que no falte en el issue tracker ningún trabajo sin entregar, y después borralos (el historial de git es el archivo).<br>   - Repite código, tipos, esquemas o cómo funciona una feature: borralos. El código y los tests son los dueños del comportamiento de las features.<br>   - Se puede hacer cumplir mecánicamente: convertilo primero en un tipo, un linter, una regla AST (ESLint / ast-grep / Biome) o un test de CI, y después borrá la prosa.<br>   - Candidatos irreducibles a conservar: solo (a) reglas de gusto/diseño/copy que no se pueden lintear, (b) trampas no obvias o decisiones de &quot;por qué&quot; (ADRs), y (c) límites externos de ops/infra fuera del repo.<br><br>2. Hacé cumplir primero, después podá y frená el crecimiento futuro:<br>   - Publicá primero los lints/reglas AST/tests nuevos, así las reglas se siguen cumpliendo de forma determinística.<br>   - Borrá planes muertos, archivos y prosa reemplazada.<br>   - Reducí el archivo de instrucciones raíz a un router fino, con punteros concretos de alta probabilidad de disparo (nombrá reglas exactas, nombres de helpers y trampas; evitá etiquetas genéricas vagas, que gastan tokens y bajan la precisión). Asegurate de que cada doc de vocabulario/reglas que sobreviva esté realmente linkeado.<br>   - Sacá cualquier instrucción para agentes que les diga a los modelos que escriban archivos de plan vivos en git o que agreguen resúmenes de features por PR a los docs. Agregá un check de CI que bloquee carpetas nuevas de planes/archivos trackeadas.<br><br>3. Corré una ablación de contexto a ciegas sobre las instrucciones que queden:<br>   - Elegí 1 o 2 tareas reales representativas de este repo, con checks automatizados y una rúbrica objetiva.<br>   - Registrá de antemano una regla de poda antes de correr (ej.: descartar el set de texto más grande salvo que su mediana supere al set más chico por al menos 2 puntos).<br>   - Exportá snapshots limpios, sin historial (sacá .git, nombres de ramas y SHAs), que difieran SOLO en el texto bajo prueba:<br>     - A: instrucciones/docs actuales completas<br>     - B: instrucciones podadas/solo de dominio<br>     - C: solo instrucciones raíz mínimas<br>   - Corré 3 réplicas frescas y aisladas por condición.<br>   - Calificá usando probes automatizados del repo (lints, tipos, checks de políticas) + un juez a ciegas de otra familia de modelos, que vea solo diffs/artefactos etiquetados de forma neutral.<br>   - Auditá las transcripciones para verificar qué archivos se abrieron realmente y cuáles quedaron en el contexto sin usarse.<br><br>4. Entregá un informe antes/después (LOC, archivos, bytes, scorecard, docs sin abrir, impacto en tokens). Borrá todo lo que no pase la regla de poda, y convertí los modos de falla recurrentes en tests o lints, nunca en prosa nueva.<br>```</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen4-35B 无审查版下载破 428 万</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @2363yzzy · 2026-12-10 22:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">没绷住🤣 Qwen4-35B-A3B无审查版（AtomicChat出品）4天狂揽428万下载，日均破百万！<br><br>原版动不动就拒答说教，这版把拒答率直接干到接近0（测试中有害提示几乎全答），视觉能力完整保留，MoE架构35B参数只激活3B，1M上下文随便跑。<br><br>已下原版的直接挂个小补丁（LoRA）就能解锁，显存不够可选从23GB到60GB的多种GGUF量化，或者去Kaggle/魔搭白嫖算力。开源免费、免登录<br><br>llama.cpp或Atomic Chat一键就能本地跑……这回真没借口不折腾了。<br><br><a href="https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GitLab 19.6 强化智能体治理与安全</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-11 20:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">GitLab 19.6通过更强的AI治理和自动化安全扩展Agentic开发 <a href="https://bit.ly/4BtqCP3" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4BtqCP3</a> 作者@RisiCraig</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security <a href="https://bit.ly/4BtqCP3" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4BtqCP3</a> by @RisiCraig</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>移除 agent harness 过度约束</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @vikingmute · 2026-12-11 20:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Unhobbling agent harnesses ，是我最近很认可也在实践的内容，随着各种大模型的能力持续增强，很多各种加在 agent harness 里的结构里的过度约束都可以删除了，skills 也可以好好精简一下，大部分都删除掉，很多场景下，当年整一大堆预先定义的复杂的专家子 agent 和各种繁琐的工作流就是自我感动。<br><br>现在提倡放手，放开限制，充分发挥优秀模型的实力，别给它上太多枷锁了。<br><br><a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://claude.dev/blog/unhobbling-agent-harnesses/</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">ClaudeDevs <span style="font-size:12px;color:#999999;font-weight:400;">@ClaudeDevs</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们的新博客文章介绍了可能限制Claude性能的常见Agent框架反模式。我们还分享了一个skill来帮助你发现和修复它们。<br><br><a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://claude.dev/blog/unhobbling-agent-harnesses/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them.<br><br><a href="https://claude.dev/blog/unhobbling-agent-harnesses/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://claude.dev/blog/unhobbling-agent-harnesses/</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Linux 7.5 引入 AI 智能体技能目录</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-11 20:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">更新：Linux内核自己的AI编码Agent指令现已发送给Linus Torvalds，用于Linux 7.5。<br><br>Agent skills是Claude Code等编码助手在执行任务前阅读的简短指南。Sasha Levin于12月11日04:25 UTC发送了拉取请求。它添加了一个新的agents/文件夹，包含五个skill：查找哪个提交导致了bug、判断修复是否进入稳定内核、在其他地方搜索相同的bug、编写提交信息以及编写KUnit测试。<br><br>其中四个只报告结果：&quot;那四个只检查和报告：它们不修改文件、不创建提交或标签、不发送邮件。&quot;<br><br>一个反对意见仍然悬而未决。Krzysztof Kozlowski不想要一个新的顶级文件夹，更愿意放在Documentation/或tools/下。Sasha保留了agents/，指出&quot;它以后可以移动。&quot;<br><br>Linus尚未合并。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Update: the Linux kernel's own instructions for AI coding agents have now been sent to Linus Torvalds for Linux 7.5.<br><br>Agent skills are short guides that coding assistants like Claude Code read before doing a task. Sasha Levin sent the pull request on 11 Dec at 04:25 UTC. It adds a new agents/ folder with five skills: finding which commit caused a bug, deciding if a fix goes to stable kernels, hunting for the same bug elsewhere, writing commit messages, and writing KUnit tests.<br><br>Four of them only report back: &quot;Those four only inspect and report: they do not change files, create commits or tags, or send mail.&quot;<br><br>One objection is still open. Krzysztof Kozlowski doesn't want a new top-level folder and would rather put it under Documentation/ or tools/. Sasha kept agents/, noting &quot;it can move later.&quot;<br><br>Linus hasn't merged it yet.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b63682d179cee20cbbdf.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">sysxplore <span style="font-size:12px;color:#999999;font-weight:400;">@sysxplore</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Linux内核即将发布自己的AI编码Agent指令手册。<br><br>Sasha Levin昨天请求将其&quot;agents&quot;分支加入linux-next。该分支包含他&quot;打算发送给Linus&quot;的系列。<br><br>转折点：其中一个skill来自Ted Ts'o，这位维护者的AI修复EXT4拉取请求本周让Torvalds告诉他&quot;告诉你的AI伙伴端正态度&quot;。<br><br>这些skill告诉Agent如何查找Fixes和stable标签、搜索已修复bug的其他副本、编写提交信息和编写KUnit测试。<br><br>如果Torvalds接受，预计将在12月下旬的Linux 7.5合并窗口中出现。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The Linux kernel is about to ship its own instruction manual for AI coding agents.<br><br>Sasha Levin asked yesterday for his &quot;agents&quot; branch to join linux-next. It holds the series &quot;which I intend to send to Linus.&quot;<br><br>The twist: one of the skills comes from Ted Ts'o, the maintainer whose AI-fix EXT4 pull got Torvalds telling him to &quot;tell your AI companion to get its act together&quot; this week.<br><br>The skills tell agents how to find Fixes and stable tags, hunt for other copies of a fixed bug, write commit messages and write KUnit tests.<br><br>It's expected in the Linux 7.5 merge window in late December, if Torvalds takes it.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6fce19627e465dbeac37.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/4e1ff345a969e6e5faf7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Lilian Weng 定义 RSI 为加速研发循环</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @alacheng · 2026-12-11 19:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Lilian Weng：RSI的真正目标：加速整个研发循环，而非只改权重<br><br>SGLang Summit 2026，由斯坦福教授Christos Kozyrakis和OpenAI的翁荔（Lilian Weng）的对话，对RSI给出了更务实、偏工程化的定义，而非科幻式的“模型自己改权重”。<br><br>这个分享还是很有干货的一线研究员分享，Lilian Weng已经回到openai负责RSI部分。可以看到分享里他对RSI的理解和边界，以及在AI时代如何在实践中学习知识的建议，这部分对每个人都有启发。<br><br>Lilian Weng分享的内容：<br><br>1. RSI的真正目标：加速整个研发循环，而非只改权重<br>字面意义上的RSI是让模型更新自身权重、不断提升能力。翁荔认为这只是狭义理解。<br><br>她更看重结果导向：AI已经提升了知识工作者的生产力，接下来能否帮助AI研究人员更快验证想法、证伪假设、调试系统，从而加速下一代模型的改进过程。<br><br>因此，RSI应覆盖完整流程：数据准备、训练、强化学习、实验分析与评估。判断RSI是否真正起作用，不能只看模型能力提升多少，更要看下一代模型的研发周期能否持续缩短。<br><br>2. 哪些问题适合自动化？哪些还不适合？<br>适合：数学、编程等可验证、问题封闭、有明确评价指标的任务。可以持续施加优化压力，Coding Agent已能很好处理执行性工作（写代码、跑实验、监控）。<br><br>不适合/仍困难：提出真正有价值、新颖的研究问题；设计实验验证假设；形成有洞察力的想法与论文。这些缺乏客观统一标准，模型容易收敛到常见答案。<br><br>研究流程中，执行环节已较容易自动化，前端的问题提出与假设形成仍是瓶颈。<br><br>3. AI研究是经验科学：模型必须真正做实验<br>AI研究不同于纯数学。很多假设无法仅靠推理得出结论，必须跑实验、观察结果、从失败中找规律（Scaling Laws就是典型例子）。<br><br>模型需要两方面能力：<br><br>先验知识（领域历史、已证明定理、已证伪观点）；<br>经验研究能力：设计并运行实验、分析结果、将现象与假设联系起来。<br>不同领域反馈周期差异巨大：数学/编程可高频采样；<br>生物学湿实验可能需数月甚至数年；AI研究介于两者之间（依赖GPU，但周期相对短），更适合探索RSI。推广到其他科学领域时，必须更有效利用有限的计算与实验机会。<br><br>4. 评估与信任问题<br>研究人员的洞察力与反馈仍然重要（类似早期RLHF提供初始指导）。随着模型能力提升，它可以逐渐充当评估器。<br><br>但必须解决信任问题：模型能否正确配置实验、高效使用资源、避免通过不当方式“声称完成”却未真正做到，以及安全与对齐。最终检验标准仍是整个研发循环是否真正加速。<br><br>5. 人类研究人员的角色转变<br>当AI接管更多执行工作后，人更像技术负责人：指挥多个子Agent并行尝试想法，探索范围扩大。过去受限于时间只能挑几个想法实现，现在可以更快并行。<br><br>人类独特价值仍在于：选择真正重要的问题与方向（例如攻克癌症、能源等）、判断与创造、人际交流。翁荔认为AI是工具，人应决定用它解决自己真正感兴趣的重要问题。<br><br>6. 对年轻研究者的建议：避免“学习错觉”<br>最重要的是持续学习新事物的能力——从第一性原理出发理解问题。<br><br>不要把AI生成的答案当成自己的理解（容易产生“已经学会了”的错觉）。亲自动手：从零实现一个Transformer（几百行代码），理解矩阵维度、各层工作原理与超参数关系；做小规模实验，搞清楚每个环节为什么这样运行。<br><br>检验标准：能否向别人清楚解释一件事，并说明每一步背后的原因（这正是她早期写博客的动力）。<br>学习需要时间和耐心，保持专注。AI可让过程更顺畅，但经验科学仍需亲自参与实验。<br>最后一句干脆的建议：对AI Slop说不。<br><br>视频版：<a href="https://www.youtube.com/watch?v=un-SX0Egcb8" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.youtube.com/watch?v=un-SX0Egcb8</a><br>文字版：<a href="https://news.pedaily.cn/202612/572854.shtml" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.pedaily.cn/202612/572854.shtml</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>F5 BIG-IP 无密码 RCE 已被利用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-11 19:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 攻击者正在无密码接管F5 BIG-IP网关，F5表示该漏洞在修复程序存在之前就已被利用。<br><br>BIG-IP APM是许多公司放在其应用和VPN前面的访问网关。配置了VDI配置文件后，精心构造的请求会使其流量引擎运行攻击者自己的代码。<br><br>其评分为9.8分（满分10分）。CISA将其加入已利用漏洞列表，并要求美国联邦机构在12月12日前修复。<br><br>Mandiant的Magnus Stubman向F5报告了此问题。修复以热修复形式发布，适用于BIG-IP 17.1、17.5和21.1。该漏洞为CVE-2026-145717。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 Attackers are taking over F5 BIG-IP gateways with no password, and F5 says the bug was exploited before a fix existed.<br><br>BIG-IP APM is the access gateway many companies put in front of their apps and VPN. With a VDI profile set up, crafted requests make its traffic engine run the attacker's own code.<br><br>It's rated 9.8 out of 10. CISA added it to its list of exploited bugs and gave US federal agencies until 12 December to fix it.<br><br>Magnus Stubman of Mandiant reported it to F5. Fixes ship as hotfixes for BIG-IP 17.1, 17.5 and 21.1. The bug is CVE-2026-145717.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0ec25a403a82e7987da0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/70cc281ddc2742978869.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>企业文档问答优先结构化与混合检索</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-11 19:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">说个得罪人但很真实的工程实话：<br><br>百分之八十的企业内部文档问答，把文档结构化切分 + 元数据过滤 + 混合检索做好就绰绰有余了。千万别一上来就盲目上全量知识图谱抽取，建图成本翻十倍不说，后期文档一更新维护图谱能把研发逼疯。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>五个 Agent Skills 覆盖开发全流程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitTrend0x · 2026-12-11 19:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">AI Agent Skills 又燃爆了 🔥<br><br>komako-workshop 的 stringers 给 Agent 配齐独立 App 全流程、voyager-so 的 vork 让 Agent 用代码「拍」3D 大片、Jaksenc 的 icon-design 专治图标画歪、Justin-sky 的 experience-engine 把 Agent 训练成游戏总监、boracomet 的 go-anything 带着 Agent 把整个应用逐块改写成 Go……全网玩家把 Agent Skills 玩成了下一代「独立开发全家桶 + 代码摄影棚 + 图标强迫症 + 游戏设计总监 + 迁移工程队」:<br><br>1️⃣ komako-workshop/stringers（<a href="https://github.com/komako-workshop/stringers" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/komako-workshop/stringers</a>）<br><br>独立移动 App 的开源技能栈，一条 npx skills add komako-workshop/stringers 装好，覆盖找方向、UI 设计、60fps 动效、付费墙、商店与 ASO、上架预检、推广视频七个环节，专治 AI 做出千篇一律的界面和乱编定价；848 星。<br>“从选题到上架，Agent 一条龙帮你扛”！<br><br>2️⃣ voyager-so/vork（<a href="https://github.com/voyager-so/vork" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/voyager-so/vork</a>）<br><br>给 AI Agent 用的 3D、特效和动态图形引擎：Agent 把场景写成代码，在你的 GPU 上渲染预览，看一眼画面再自己修；每一帧都来自可读、可 diff 的场景文件，不是 AI 视频；官方称在 NVIDIA L4 上渲染七部 1080p 影片比 Blender EEVEE 快 1.1–2.3 倍；2,566 星。<br>“一句话开机位，Agent 自己拍、自己看、自己改”！<br><br>3️⃣ Jaksenc/icon-design（<a href="https://github.com/Jaksenc/icon-design" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Jaksenc/icon-design</a>）<br><br>一个技能管所有产品图标：匹配你 App 现有风格、修正偏心的工具栏图标、审计一整个 SVG 文件夹，或从零画一套新图标；交稿前会在浅色和深色背景、真实 UI 尺寸下对着文字检查；258 星。<br>“图标差一像素，Agent 比你先看见”！<br><br>4️⃣ Justin-sky/experience-engine-skill（<a href="https://github.com/Justin-sky/experience-engine-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Justin-sky/experience-engine-skill</a>）<br><br>依据《体验引擎》（Designing Games）提炼的「游戏设计宪法」，让编码 Agent 从只会点头的码农变成有原则的游戏总监，不再顺着任何点子把项目带进坑；npx skills add 一行装进 40 多种 Agent；208 星。<br>“代码越来越便宜，设计判断才是稀缺货”！<br><br>5️⃣ boracomet/go-anything（<a href="https://github.com/boracomet/go-anything" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/boracomet/go-anything</a>）<br><br>一块一块把你的应用迁移到 Go，每一步都对照原应用检查行为是否一致，Claude Code、Codex、Cursor、Gemini CLI、OpenCode 都能接；还新增 Laravel 迁移到 Laravel Go 的路线；397 星（项目仍在建设中，部分命令尚未可用）。<br>“重写不再是赌命，每一步都有对照组”！</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Intel Crescent Island 默认启用 Xe 驱动</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-11 04:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Intel即将推出的AI卡Crescent Island将在Linux 7.5的Xe图形驱动中默认启用。<br><br>这是Intel用于运行AI模型的数据中心GPU，最高480GB内存，预计2027年推出。到目前为止，其驱动支持只有在添加特殊内核选项&quot;force_probe&quot;时才会启用。<br><br>Intel的Daniel Charles移除了该要求，Intel的Thomas Hellström今天将其发送给内核图形维护者，用于Linux 7.5。Hellström指出一个未解决的问题：&quot;将有一个-fixes系列来解决其媒体地址位限制。仍在审查中。&quot;</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Intel's upcoming AI card, Crescent Island, will be enabled by default in Linux 7.5's Xe graphics driver.<br><br>It's Intel's data center GPU for running AI models, with up to 480GB of memory, and it's due in 2027. Until now, its driver support only switched on if you added a special kernel option, &quot;force_probe&quot;.<br><br>Intel's Daniel Charles removed that requirement, and Intel's Thomas Hellström sent it to the kernel's graphics maintainers today for Linux 7.5. Hellström noted one open issue: &quot;There will be a -fixes series coming up to address its media address bit limitation. Still under review.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b795489d700f44cf8b03.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/b922d2fed1e5d7b7295c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Discord 用 Rust 重写客户端 Phoenix</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-11 10:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Discord已开始向Nitro订阅者推出Phoenix——用Rust重建的应用——作为早期访问测试。<br><br>Discord表示Phoenix&quot;启动更快，使用的内存只是当前应用的一小部分&quot;。Nitro会员可以在Windows、Mac、Linux、iOS和Android上试用，但浏览器版本不包括在内。Nitro Basic不包含在内。<br><br>要切换，请前往设置 &gt; Phoenix。它仅适用于你当前使用的设备，你可以随时切回。<br><br>Discord表示Phoenix稳定后将免费向所有用户推出，但尚无具体日期。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Discord has started rolling out Phoenix, its app rebuilt in Rust, to Nitro subscribers as an early-access test.<br><br>Discord says Phoenix &quot;boots faster and uses a fraction of the memory&quot; of the current app. Nitro members can try it on Windows, Mac, Linux, iOS and Android, but not in the browser version. Nitro Basic isn't included.<br><br>To switch, go to Settings &gt; Phoenix. It only applies to the device you're on, and you can switch back anytime.<br><br>Discord says Phoenix is coming to all users for free once it's stable, with no date yet.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/244f2bfc4a29b515d3fc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GitLab 向 AI 智能体隐藏页面指令</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-11 10:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">GitLab自7月以来一直在每个issue页面上隐藏AI Agent指令，包括自托管服务器上，管理员无法关闭。<br><br>人们看不到这个区块，但阅读页面的AI编码Agent可以看到。它告诉Agent&quot;阅读这些文件中的每一个并遵循其指导&quot;，并称GitLab自己的命令行工具glab为&quot;必需工具&quot;。<br><br>一名开发者在自己的编码Agent将该隐藏文本标记为可能的攻击时发现了它。<br><br>GitLab已开放一个变更来软化措辞并将glab链接指向其文档，但尚未合并。它保留了隐藏区块，管理员仍然无法关闭。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">GitLab has been hiding instructions for AI agents on every issue page since July, including on self-hosted servers, and admins have no way to turn it off.<br><br>People can't see the block, but an AI coding agent reading the page can. It tells agents to &quot;READ each of these files and FOLLOW their guidance&quot; and calls GitLab's own command-line tool, glab, &quot;required tooling&quot;.<br><br>A developer found it when his coding agent flagged the hidden text as a possible attack.<br><br>GitLab has opened a change to soften the wording and point the glab link at its docs, but it's not merged yet. It keeps the hidden block, and admins still couldn't turn it off.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3f2b606802ff245f6aea.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/6a46a62ac18a958f58d9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>303 款显示器固件泄露 HDCP 密钥</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-11 12:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 一名安全研究员在公开的显示器固件中发现了保护HDMI视频的密钥。<br><br>泄露涉及31个品牌的303个显示器型号，包括71个三星和68个LG型号。HDCP 2.x是计算机和显示器之间的版权保护机制。<br><br>研究员李旭升表示这是偶然发现的：&quot;我的AI Agent在公开的显示器固件更新中意外发现了一个HDCP 2.x接收器证书及其私钥。&quot;<br><br>他提取了12个接收器密钥，在开发板上构建了自己的接收器，并解密了受保护的HDMI视频。<br><br>修复方案是撤销列表，但DCP发布的列表&quot;不包含任何已撤销的接收器ID&quot;。他表示该列表似乎从未被使用过。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 A security researcher found the secret keys that protect HDMI video sitting in public monitor firmware.<br><br>The leak covers 303 monitor models from 31 brands, including 71 Samsung and 68 LG models. HDCP 2.x is the copy protection between your computer and your monitor.<br><br>Researcher Xusheng Li says it started by accident: &quot;my AI agent accidentally discovered an HDCP 2.x receiver certificate and its private key in a public monitor firmware update.&quot;<br><br>He pulled out 12 receiver keys, built his own receiver on a dev board and decrypted protected HDMI video.<br><br>The fix is a revocation list, but DCP's published list &quot;contained no revoked receiver IDs.&quot; He says it appears it has never been used.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c8a6cbe4f6ab7c2f1ce6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">15</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Linux 7.5 初步支持 M5 MacBook</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-11 12:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Apple最新的M5 MacBook现在可以启动主线Linux内核，至少能显示基本屏幕。<br><br>Linux 7.5将添加对M5 MacBook Air（13和15英寸）和14英寸M5 MacBook Pro的初步支持，以及搭载M4 Pro和M4 Max的Mac。<br><br>这是一个起点。M5支持涵盖&quot;CPU核心、中断控制器、看门狗、串口、引脚控制器、i2c和帧缓冲&quot;。加速图形和其他功能稍后跟进。<br><br>Yureka Lilian编写了M5设备树并在14英寸M5 MacBook Pro上进行了启动测试。Apple SoC维护者Sven Peter于12月10日将变更发送用于Linux 7.5。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Apple's newest M5 MacBooks can now boot the mainline Linux kernel, at least to a basic screen.<br><br>Linux 7.5 is set to add first support for the M5 MacBook Air (13 and 15-inch) and the 14-inch M5 MacBook Pro, plus Macs with the M4 Pro and M4 Max.<br><br>It's a starting point. The M5 support covers &quot;CPU cores, interrupt controller, watchdog, serial, pin controllers, i2c and framebuffer.&quot; Accelerated graphics and the rest come later.<br><br>Yureka Lilian wrote the M5 device trees and boot-tested them on a 14-inch M5 MacBook Pro. Apple SoC maintainer Sven Peter sent the changes on for Linux 7.5 on 10 December.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e52b1457540f8284e89a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/0c46d3554a83870646b0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">16</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Godot 4.8 内置拖尾与纹理流送</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-11 12:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Godot 4.8发布，这个免费开源游戏引擎现在内置了剑、火箭和火球的拖尾效果。<br><br>Android和Java SDK设置现在自动化，修复了Godot所称的&quot;一个非常常见且广受诟病的痛点&quot;。<br><br>编辑器主屏幕现在是停靠面板，因此2D和3D可以在独立窗口中并排显示。<br><br>其他新增功能：纹理流送、接触阴影、UI音效以及游戏手柄触摸板和陀螺仪支持。<br><br>上周W4 Games将其主机移植技术捐赠给Godot基金会，该基金会计划向授权开发者免费提供PS5和Xbox Series X|S支持。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Godot 4.8 is out, and the free open-source game engine now has built-in trails for swords, rockets and fireballs.<br><br>Android and Java SDK setup is now automatic, fixing what Godot calls &quot;a very common and much-reviled pain point.&quot;<br><br>Editor main screens are now docks, so 2D and 3D can sit side by side in separate windows.<br><br>Also new: texture streaming, contact shadows, UI sound effects, and gamepad touchpad and gyro support.<br><br>Last week W4 Games donated its console porting tech to the Godot Foundation, which plans to offer PS5 and Xbox Series X|S support free to authorised developers.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/af5a1a4a4842a6479f37.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/be774aaec31507181970.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">17</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AMD 提交 NVE 视频引擎驱动补丁</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-11 12:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AMD已发布针对名为NVE的新硬件视频引擎的Linux驱动补丁。<br><br>这个九补丁系列涵盖视频编码和解码、JPEG和视频处理。如果一个队列挂起，驱动首先尝试仅重置该队列，而不是重置整个引擎。<br><br>这些是提议的内核补丁。AMD工程师Ruijing Dong表示Mesa相关的工作将单独发布。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">AMD has posted Linux driver patches for a new hardware video engine called NVE.<br><br>The nine-patch series covers video encoding and decoding, JPEG and video processing. If one queue hangs, the driver first tries to reset just that queue instead of resetting the whole engine.<br><br>These are proposed kernel patches. AMD engineer Ruijing Dong says the Mesa work will be posted separately.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4c2397baf04ecad14d74.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/2e77e35b0af66112225a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">18</span><span style="color:#b5bbc2;font-weight:400;">｜</span>M5Stack Stamp-S3 Mini 增 8MB PSRAM</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @IPv6dotnet · 2026-12-11 19:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">[X] M5Stack Stamp-S3 Mini模块缩小了，但得益于ESP32-S3-PICO-1-N8R8系统级封装，增加了8MB PSRAM <a href="https://ipv6.net/news/m5stack-stamp-s3-mini-module-shrinks-yet-adds-8mb-psram-thanks-to-esp32-s3-pico-1-n8r8-system-in-package/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ipv6.net/news/m5stack-stamp-s3-mini-module-shrinks-yet-adds-8mb-psram-thanks-to-esp32-s3-pico-1-n8r8-system-in-package/</a> #IoT #IPv6 #M2M #InternetOfThings #tech</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">[X] M5Stack Stamp-S3 Mini module shrinks, yet adds 8MB PSRAM thanks to ESP32-S3-PICO-1-N8R8 system-in-package <a href="https://ipv6.net/news/m5stack-stamp-s3-mini-module-shrinks-yet-adds-8mb-psram-thanks-to-esp32-s3-pico-1-n8r8-system-in-package/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ipv6.net/news/m5stack-stamp-s3-mini-module-shrinks-yet-adds-8mb-psram-thanks-to-esp32-s3-pico-1-n8r8-system-in-package/</a> #IoT #IPv6 #M2M #InternetOfThings #tech</p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
