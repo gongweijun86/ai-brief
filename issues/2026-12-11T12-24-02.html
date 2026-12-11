@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月11日 20:24">
+<title>AI技术雷达 · 12月11日 20:24 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Chrome Gemini Skills 支持网页自动触发</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;mlx-whisper 配三条参数离线转写会议</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;mcp-grafana 让 Agent 直查 Prometheus</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Zword 将二进制逆向接入 MCP</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Chrome Gemini Skills 支持网页自动触发</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @DavidAlexlvw · 2026-12-11 19:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">浏览器内置 AI 正在从“手动复制粘贴提示词”进化成“看菜下碟的贴身自动化助手”！🚀<br><br>Google 刚刚更新了 Chrome 浏览器里的 Gemini Skills，一口气补齐了三大实用能力：<br><br>✅ 根据当前网页自动触发：打开不同网站或文档时，Chrome 会自动识别上下文并匹配最合适的专属技能（支持按单个技能关闭自动触发）<br><br>✅ 支持挂载参考文件：可以把团队写作规范、个人风格样本、饮食禁忌表直接打包进技能里随时引用<br><br>✅ 对话式生成技能：和 Gemini 聊几句就能自动生成可复用 Skill，缺条件还会主动追问<br><br>⚠️ 提醒：技能自动执行配合本地参考文件，浏览器权限与隐私边界需要自己留意按需开启👇<br><br><a href="https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>mlx-whisper 配三条参数离线转写会议</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XiaotiaoWang · 2026-12-11 09:55</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">用开源 mlx-whisper（Mac）或 faster-whisper（Windows），2 分钟就能把 1 小时中文会议录音离线转成带精准时间戳的逐字稿，顺手砍掉按分钟扣费的云端转写会员。<br><br>想让本地转写真正好用，别直接裸跑默认参数，照这 3 条配：<br><br>1、模型直接选 large-v3-turbo 量化版：16GB 内存笔记本就能流畅跑，中文专业术语和带口音普通话准确率已经非常能打，速度比原版快 4 倍；<br><br>2、开启 VAD 静音过滤（vad_filter=True）：自动跳过会议里的空白停顿和翻纸声，彻底治好 Whisper 遇到静音就疯狂复读“谢谢观看”的老毛病；<br><br>3、转完直接管道喂给本地模型，固定按“已拍板结论 / 责任人与截止日 / 待定分歧”三栏浓缩，涉密会议全程断网不上传任何云端服务器。<br><br>装好这套离线组合，两小时评审会散会 3 分钟内纪要就能直接发群里。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>RAGFlow 回答带引用定位来源段落</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kfukuda90 · 2026-12-11 18:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">公司知识库里最重要的功能，我投「这句话到底写在哪儿」一票。<br><br>RAGFlow 回答问题时能带上引用，点开就能看它用的是哪一段。<br><br>尤其新旧两版政策都在的时候，先看看它翻出来的是哪份文件，再把答案发给客户。<br><br><a href="https://github.com/infiniflow/ragflow" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/infiniflow/ragflow</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>mcp-grafana 让 Agent 直查 Prometheus</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fngly343149 · 2026-12-11 09:39</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">grafana/mcp-grafana ★3,752 · Go · 把 Grafana 挂成 MCP server<br>· docker run 起服务，agent 直接查 Prometheus 的 p50/p90/p95/p99 四个分位<br>· 默认 30s 超时，日志逐条记 tool 调用耗时，实测一次 query_prometheus 84ms<br>· 守护参数：基数缓存 10m 一刷，防止一次查询扫穿 TSDB<br>· 场景：告警响了让 agent 自己拉指标定位，人不用开面板翻 4 个图<br>· 场景二：查 30 分钟窗口的 p95，一句话出结论再加一句归因<br>· 代价：先把 Grafana 的 service account token 配好，权限给大了风险也大<br>判断：已有 Grafana 的团队值得挂，省掉的是告警后翻 4 个面板的 10 分钟；没监控体系的先别装，装了也没数据可查<br><a href="https://github.com/grafana/mcp-grafana" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/grafana/mcp-grafana</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f7723fc20828c006ebf6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Gemini Flow SVG Editor 拆分可编辑图层</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Gorden_Sun · 2026-12-11 11:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我宣布，我的图片PPT转可编辑PPTX技能，被Banana 3干死了。<br><br>在Gemini Flow里，使用SVG Editor工具，可以把复杂排版的PPT图片直接拆分成可编辑的层，文字可以编辑、改颜色、调大小，图片可以移动位置或者通过提示词重新生成。编辑完再下载图片即可。<br><br>转一张图只需要2分钟，Pro用户每天可以用15次，Ultra用户是60次。<br><br>入口位置：<a href="https://flow.google.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://flow.google.com/</a><br>左侧菜单点Tools，打开页面里点击第一个工具SVG Editor</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/de15fe2db536bbf9ed53.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Gorden Sun <span style="font-size:12px;color:#999999;font-weight:400;">@Gorden_Sun</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">AI PPT赛道终结者，史上最最最强 PPT Skill：图片PPT转可编辑PPTX文档<br><br>我打磨了2个周的新技能：使用GPT生成豪华的图片格式PPT，然后转换为完全可编辑的PPTX文件，效果几乎完美。<br><br>Github：<a href="https://github.com/GordenSun/GordenSuperPPTSkills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/GordenSun/GordenSuperPPTSkills</a><br><br>技能包里包含3个技能，可以分别使用<br>GordenImagePPTGen：生成「图片格式的 PPT」<br>GordenImage2PPTX：把「图片 PPT / 图片」还原成可编辑 pptx<br>GordenSuperPPTSkill：打包编排前两者，依次执行</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0b5b424ef741c5e60a32.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Lieflat 开源 Skill 检测并清理 AI 味</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yuyuchen22 · 2026-12-11 11:22</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">真是服气，居然有人为了把文章里那股 AI 味儿彻底清干净，硬啃下 520 万字语料，末了打磨出一款开源 Skill 工具！<br><br>这款工具取名 Lieflat Less AI Tone，作者把 1169 篇文本逐篇拆解分析，定下 100 多项衡量维度，专门盯着那些一眼就能识破的机器写作套路。<br><br>打个比方，通篇「不是A，而是B」的句式、段落排得过分齐整、空话套话扎堆、衔接转折生硬，这些它都能给你揪出来。<br><br>最贴心的一点是，它绝不上来就乱改！先递你一份检测报告，把问题摆明白，等你点头了才动手修改，还尽量保住原文的表达风格。<br><br>常靠 ChatGPT、Claude 写公众号文章、推文或者自媒体文案的，建议收藏起来！<br><br>传送门：<a href="https://github.com/larashero3-dotcom/lieflat-less-ai-tone" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/larashero3-dotcom/lieflat-less-ai-tone</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/734d9899b12c4fdb6fa5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Zword 将二进制逆向接入 MCP</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @egao_dene · 2026-12-10 21:33</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">刚翻到一个发布才 3 天的纯 Rust 开源工具 Zword（1.9K ★），直接把二进制逆向做成了 AI 编程工具的原生 MCP。<br>装上它，你可以直接让 Claude Code / Cursor 帮你干这些以前很折腾的事：看懂没源码的闭源软件 / 老旧程序：直接问它某个配置怎么解析、某个协议怎么发包，90ms 吐出干净带类型的 C 伪代码（0 个 DAT_ 乱码占位符）<br>对比新旧版本差异：调用 diff_binaries，一眼找出软件更新到底偷偷改了哪段逻辑、补丁修了什么漏洞排查陌生程序安全性：自动追踪敏感系统 API 调用链和精确字节位置，看清程序底层有没有暗箱操作单个无依赖二进制、只占 56 MB 内存（Ghidra 要 2.9 GB），实测 6.7 秒反编译完整个 Python 3.12（12,247 个函数），比 Ghidra 快 39 倍。<br>开源地址（Apache 2.0）：<a href="https://github.com/sai2fast/zword" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/sai2fast/zword</a><br>一行自动接入 Claude Code / Cursor / Claude Desktop：zword-mcp setup</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e4fc8de2df3ae24b85d6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>FDE 垂直行业交付形成实施溢价</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hejingzhouai · 2026-12-11 16:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近几天项目密集推进，忙得没空发推，今天抽空记一个这几天的真实感受：<br><br>FDE 这门生意，真正有价值的方向一定在垂直行业里。<br><br>很多团队刚开始做企业 AI 交付，容易什么单子都接：今天做餐饮，明天做制造，后天做电商。看着机会很多，其实每次都在从零交学费。因为不同行业的商业逻辑、脏数据形态和部门分工完全不同，你不熟，就只能顺着客户提的表面需求去试，做得很重，客单价也提不上去。<br><br>一旦你收窄范围，在一个垂直行业里扎下去，局面就完全不一样了。<br><br>首先是壁垒足够深。一个行业里的业务黑话、上下游单据流转、财务对账里的隐性规矩，只有真正在现场跑通全流程的人才知道边界在哪。把这些沉淀成标准字段和行业套件，别人很难抄走。<br><br>更重要的是实施溢价。当你在某个行业做出了标杆案例，后面同行业的老板找过来，你拿得出同行已经跑通的真实账本和落地方案，你的报价锚点就完全不同了。<br><br>因为没有任何一个老板愿意花钱买不确定性。所有人真正想买单的，其实都是 AI 的最佳实践，而不是 AI 摸索的过程。<br><br>你在第一家标杆客户那里把摸索的路走完了，后面交付的就是确定性，这才是垂直行业 FDE 高溢价的真正来源。</section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
