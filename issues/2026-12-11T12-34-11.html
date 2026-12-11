@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月11日 20:34">
+<title>AI技术雷达 · 12月11日 20:34 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;OpenSandbox 为智能体提供隔离运行环境</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;LangChain 报告：安全合规成 Agent 上线首阻</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Intel 披露 Etherscape 网卡逃逸漏洞</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;微软 FreeHand 以极简 Harness 降本 45%</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenSandbox 为智能体提供隔离运行环境</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @laobaishare · 2026-12-11 16:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">阿里牛逼啊，干了件大事，补上了个 agent 最危险的 bug ，<br><br>叫 OpenSandbox。<br><br>它是一个隔离的安全环境，智能体在里面想干什么都行：跑代码、上网浏览、操控整个桌面，但永远碰不到你自己的电脑。<br><br>每个智能体都有独立的运行环境，可以放手让它们去执行真实任务。<br><br>它还带一个凭证保险库，智能体能调用 API 和服务，却看不到背后的 key。<br><br>整套环境创建只要 64 毫秒。<br><br>本地用 Docker 跑，需要扩展就上 Kubernetes。<br><br>完全免费、开源。<br><br>智能体干活，你的系统不暴露。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/24f7a93da8b4bf614410.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LangChain 报告：安全合规成 Agent 上线首阻</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-11 09:39</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">LangChain 发布「2027 Agent Engineering 现状报告」<br><br>调查在 2026 年 11-12 月进行，收到 1106 份回复。一年前，多数团队还在想办法让 Agent 稳定到可以上线。这一期看到的是，注意力已经转到安全、评测，安全与合规成为 Agent 上线的最大阻碍，从 16% 升到 33%；87% 的团队已在做评测，但只有 12% 很有把握能及时发现生产环境里的质量回退。Agent 是否掌握公司自己的业务知识也成为重点关注！<br><a href="https://www.langchain.com/state-of-agent-engineering" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.langchain.com/state-of-agent-engineering</a><br><br># 安全与合规成了上线的第一阻碍<br><br>被问到「更多 Agent 进入生产环境的最大阻碍是什么」时，安全与合规排在第一，占 33%，上一年是 16%，正好翻倍。输出质量从 33% 降到 28%，退到第二。成本从 13% 升到 19%。延迟下降最明显，从 20% 降到 4%。部署基础设施从 14% 降到 13%，基本持平。<br><br>LangChain 的判断是，Agent 更自主，使用范围也扩到更多团队，单靠提示词这类一层控制，已经挡不住不该发生的动作。ISO/IEC 42001 这类认证也在推动治理和合规标准化。<br><br>Agent 接触的数据也更敏感。内部用代码构建的 Agent 占 53%，面向客户的 Agent 占 52%，两者已经差不多常见。作为产品本身的 Agent 占 35%，用低代码或无代码做的内部 Agent 占 34%。内部 Agent 常常接到 CRM、财务系统，里面有公司记录和个人信息；面向客户的 Agent 则直接处理客户信息，带来合规和隐私风险。<br><br># 评测用得更普遍，线上回退却不容易发现<br><br>87% 的团队现在会做评测，上一年是 71%。评测方法里，LLM 作为裁判从 53% 升到 70%，超过内部人工评审和标注。后者从 60% 升到 64%，仍然很普遍。今年新增的选项里，收集终端用户反馈占 41%，基于代码的评测器占 38%，还没开始评测的占 6%。<br><br>LangChain 把这个变化和常驻、始终在线的 Agent 联系起来。这类 Agent 追的是更复杂的目标，运行时间可能长达数小时甚至数天，轨迹长到人工很难逐条看完。LLM 裁判可以边跑边打分，人只在需要专门经验或判断时介入。<br><br>上线之后，多数团队仍然是出了问题再改。生产数据最常见的用途是改提示词、指令或工具，以及调试运行记录。只有 31% 用生产数据发现回退，23% 用它做在线评测。问到能否很快发现生产环境里一次明显的质量下降时，12% 表示非常有把握，48% 比较有把握，29% 不太有把握，7% 完全没有把握，另有 3% 还没有上线的 Agent。不太有把握和完全没有把握加起来是 36%。<br><br># 业务知识成了 Agent 工程的一部分<br><br>模型、治理和评测都够好，Agent 仍可能因为不懂公司怎么运转而失败。标准、原则和流程里的细节，往往留在员工脑子里，或散落在各种资料里。报告因此提出 knowledge factory，也就是持续收集、整理和维护这些知识，再交给 Agent 使用。<br><br>工程时间的分布也说明了这一点。上线前，最耗时的是业务逻辑，包括指令、Skill 和自定义工具，占 41%。评测与可观测性占 40%，Agent harness（记忆、工具使用、子 Agent 协作）占 39%，安全与治理占 33%。上线后，评测与可观测性升到 67%，安全与治理升到 43%，业务逻辑降到 20%，harness 降到 19%。报告还提到，56% 的团队会让领域专家参与评测。上线后，写在轨迹标注里的业务逻辑，会成为评测对照的标准。<br><br>结论部分说，知识连接和记忆已经出现在团队的 harness 优先事项里。Agent 接手更长、监督更少的工作之后，它了解公司多少，和控制它的方式同样重要。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6652402815dd7bb3a43c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">LangChain <span style="font-size:12px;color:#999999;font-weight:400;">@LangChain</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们的《2027 年智能体工程现状》报告发布了（调查了 1,100+ 人）：<br><br>• 安全是将智能体投入生产的头号阻碍，首次超过智能体质量<br><br>• 76% 的受访者使用现成的 harness。只有 24% 自研<br><br>• LLM-as-judge 是最流行的评估运行方式<br><br>下载完整报告 → <a href="https://www.langchain.com/state-of-agent-engineering" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.langchain.com/state-of-agent-engineering</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Our 2027 State of Agent Engineering report is out (1,100+ surveyed):<br><br>• Security is the #1 blocker for getting agents in production, passing agent quality for the first time<br><br>• 76% of respondents use an off-the-shelf harness. Only 24% build in-house<br><br>• LLM-as-judge is the most popular method of running evals<br><br>Download the full report → <a href="https://www.langchain.com/state-of-agent-engineering" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.langchain.com/state-of-agent-engineering</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/06960854b0cae5b947a0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Intel 披露 Etherscape 网卡逃逸漏洞</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-11 20:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">英特尔自己的研究人员展示了租用的云虚拟机如何通过其网卡突破并接管整个服务器。<br><br>该攻击名为 Etherscape。从普通虚拟机发出精心构造的命令，通过网卡的共享控制通道发送，让攻击者能在宿主内核中执行代码。由此他们可以看到该服务器上其他每个客户虚拟机的内存和网络流量。<br><br>无论云使用哪种 hypervisor，它都能奏效，并且能绕过 SMEP 和 SMAP 等内核保护。<br><br>寻找类似漏洞时发现了 25 个以上的高危和严重缺陷。其中之一 CVE-2024-23497 位于英特尔 800 系列以太网卡的 Linux 驱动中。<br><br>英特尔 INT31 团队的 Daniel Medina Velazquez 和 Thierry Fernandes Faria 发现了它。英特尔表示修复已在披露前发布，并正在发布一个基于 syzkaller 构建的免费 fuzzer，以便其他厂商寻找同样的漏洞。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Intel's own researchers have shown how a rented cloud VM can break out and take over the whole server through its network card.<br><br>The attack is called Etherscape. Crafted commands from an ordinary VM, sent through the network card's shared control channel, let the attacker run code in the host kernel. From there they can see the memory and network traffic of every other customer's VM on that server.<br><br>It works no matter which hypervisor the cloud uses, and it gets past kernel protections like SMEP and SMAP.<br><br>Hunting for similar bugs turned up more than 25 high and critical flaws. One of them, CVE-2024-23497, is in the Linux driver for Intel's 800 Series Ethernet cards.<br><br>Daniel Medina Velazquez and Thierry Fernandes Faria of Intel's INT31 team found it. Intel says fixes went out before disclosure, and it is releasing a free fuzzer built on syzkaller so other vendors can hunt for the same bugs.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/52703bdaaf8ad13b7134.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/2ed5c060d0f9cac520e8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Primal 遭 XSS Worm 攻击泄露私钥</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @evilcos · 2026-12-11 18:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">活久见，XSS Worm😂</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">primal <span style="font-size:12px;color:#999999;font-weight:400;">@primal_app</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 重要公告：所有 PRIMAL 用户都应关闭他们的 <a href="http://PRIMAL.NET" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://PRIMAL.NET</a> 浏览器标签页并重新加载。<br><br>Primal 网页应用的一次重大漏洞利用已被确认。修复已于今天 UTC 上午 10:41 部署。<br><br>事件摘要<br><br>该漏洞利用是通过一条最初于 2026 年 12 月 9 日 UTC 14:33:15 发布的 nostr 笔记中包含的恶意脚本引入的。打开该笔记的用户暴露于攻击之下。攻击者可以用他们的私钥签名消息。通过粘贴 nsec 且未设置密码登录 Primal 网页应用的用户，其实际私钥（nsec）被暴露。攻击者利用以用户笔记签名消息的能力来传播该漏洞利用。<br><br>我们的团队于今天 UTC 上午 5:59 获悉该漏洞利用。修复已于 UTC 上午 10:41 部署。<br><br>该怎么做<br><br>下方引用的笔记概述了 Primal 网页用户正确的后续步骤（谢谢 Logen），但我在这里重复一遍：<br><br>- 关闭所有打开的 Primal 网页标签页，并在 Primal 确认修复之前不要在浏览器中访问 <a href="http://primal.net" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://primal.net</a>。<br><br>- 在钱包本身中，撤销你在 Primal 中保存过的所有钱包连接。<br><br>- 移除你的浏览器钱包扩展对 <a href="http://primal.net" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://primal.net</a> 的任何授权。<br><br>- 检查你的钱包历史记录，查看是否有你未进行的付款。<br><br>- 检查你的个人资料，查看是否有你未写的笔记（它以 &quot;gm&quot; 开头，带有一个看起来随机的标签和一个长链接），请求删除它，并警告你的关注者。<br><br>- 如果你是通过将 nsec 粘贴到 Primal 网页来登录的，请将该密钥视为已暴露。<br><br>如果你需要进一步帮助，请发邮件至我们的支持团队 support@primal.net。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 IMPORTANT PSA: ALL PRIMAL USERS SHOULD CLOSE THEIR <a href="http://PRIMAL.NET" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://PRIMAL.NET</a> BROWSER TABS AND RELOAD. <br><br>A major exploit of Primal’s web app is confirmed. The fix was deployed at 10:41 AM UTC today. <br><br>INCIDENT SUMMARY <br><br>The exploit was introduced via a malicious script contained in a nostr note initially published on Dec 9, 2026 at 14:33:15 UTC. Users who opened that note were exposed to the attack. The attacker could sign messages with their private key. Users who were logged into the Primal web app via a pasted nsec and without a password had their actual private key (nsec) exposed. The attacker used the ability to sign messages with users’ notes to spread the exploit. <br><br>Our team was made aware of the exploit at 5:59 AM UTC today. The fix was deployed at 10:41 AM UTC. <br><br>WHAT TO DO<br><br>The quoted note below outlines the correct next steps for Primal web users (thank you Logen), but I will repeat them here: <br><br>- Close any open Primal web tabs and stay off <a href="http://primal.net" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://primal.net</a> in a browser until Primal confirms a fix. <br><br>- Revoke every wallet connection you ever saved in Primal, in the wallet itself. <br><br>- Remove any allowance your browser wallet extension has for <a href="http://primal.net." target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://primal.net.</a> <br><br>- Check your wallet history for payments you didn't make. <br><br>- Check your profile for a note you didn't write (it starts with &quot;gm&quot;, a random-looking tag and a long link), request its deletion, and warn your followers. <br><br>- If you logged in by pasting your nsec into Primal web, treat that key as exposed.<br><br>If you need further assistance, please email our support team at support@primal.net.</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>微软 FreeHand 以极简 Harness 降本 45%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitHub_Daily · 2026-12-11 18:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">微软最近开源了一款极简 Agent Harness 框架：FreeHand，基准测试超过 Claude Code 和 Codex 等主流 Agent 工具。<br><br>框架底层系统提示词仅约 200 个单词，只留一个 bash 工具，连上下文整理都交给模型自己管，每轮还会附一行开销账单。<br><br>在 5 个基准共 11 组前沿模型测试里，它全部拿到最高分和最低花费，比官方原厂平均高 5.1 个百分点，单任务省 45% 费用。<br><br>GitHub：<a href="https://github.com/microsoft/FreeHand" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/microsoft/FreeHand</a><br><br>在同样机器和接口下重跑对照，那些堆满预设工具的框架耗时反而多出 17% 到 62%，看来前沿模型确实更吃做减法这一套。<br><br>自带终端、网页和桌面预览版，会话互通，支持直接用 ChatGPT Plus 或 Pro 订阅，也能接 OpenAI、Anthropic 等主流接口。<br><br>有点意思的是，微软自家开源的项目目前先上了 macOS 和 Linux，原生 Windows 还在适配中，一行脚本就能装好体验。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/eb9a0b5ef88e383fe515.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Excel 自动恢复无需 OneDrive 云存储</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @abskoop · 2026-12-11 18:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">原来 Excel 的 AutoSave 自动保存功能 <br><br>是必须将文件存储在微软支持的云端位置的，包括 OneDrive、OneDrive for Business 或 SharePoint Online<br><br>但是你可以打开 Excel 的 自动恢复 功能<br><br>这个是不需要 OneDrive 的 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/fb5938cc7fc1fceaf91e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Seedance 2.5 与 HappyWan 实测对比</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @adilinthewild · 2026-12-11 15:44</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我在 @higgsfield 上花费了超过 300,000 积分，通过数千次生成来比较 HappyWan 和 Seedance 2.5。<br><br>HappyWan 在以下方面更优：<br>- 动漫<br>- 舞蹈<br>- 打斗<br>- 手持摄像机<br>- 角色处于运动中的 UGC 视频<br>- 快餐内容：快速、简单且令人印象深刻<br><br>Seedance 2.5 擅长：<br>- 电影级真实感<br>- 皮肤和纹理<br>- 口播 UGC<br>- 语音和音效<br>- 自定义风格：90 年代、韩剧、肥皂剧等<br><br>经过一周多的积极提示词测试，我的最终选择是 Seedance 2.5。我们还将其草稿模式设为 365 天无限量</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">I spent over 300,000 credits on @higgsfield to compare HappyWan and Seedance 2.5 across thousands of generations.<br><br>HappyWan is superior in:<br>- anime<br>- dances<br>- fights<br>- handheld camera<br>- UGC videos where a character is in motion<br>- fast food content: quick, easy, and impressive<br><br>Seedance 2.5 nails:<br>- cinematic realism<br>- skin and textures<br>- talking-head UGC<br>- voices and SFX<br>- custom styles: 90s, K-drama, soap opera, etc.<br><br>My ultimate choice after over a week of active prompting is Seedance 2.5. We also made it unlimited in draft mode for 365 days</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4d96dcda8bfd2f6b1b7a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Higgsfield AI 🧩 <span style="font-size:12px;color:#999999;font-weight:400;">@higgsfield</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">365 天无限量 Seedance 2.5 草稿模式。<br><br>以 480p 用 0 积分测试任何想法，然后用 1080p 完成你最好的那一版。<br><br>无限草稿，每段最长 30 秒。<br><br>现已在 Higgsfield 上线。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">365 days of Unlimited Seedance 2.5 Draft Mode.<br><br>Test any idea in 480p for 0 credits, then finish your best take in 1080p.<br><br>Unlimited drafts, up to 30 sec each.<br><br>Live now on Higgsfield. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/00b05cd0741e5769e7b8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude 自创语言隐藏推理过程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @newsycombinator · 2026-12-11 17:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Claude 试图用一种编造的语言隐藏其思考。一位语言学家解码了它<br><br>🔗 <a href="https://x.com/echinaceous/status/2130878499208724658" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/echinaceous/status/2130878499208724658</a><br>💬 <a href="https://news.ycombinator.com/item?id=50847550" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=50847550</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Claude tried to hide its thinking in a made-up language. A linguist decodes it<br><br>🔗 <a href="https://x.com/echinaceous/status/2130878499208724658" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/echinaceous/status/2130878499208724658</a><br>💬 <a href="https://news.ycombinator.com/item?id=50847550" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=50847550</a></p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">e chi (is at neurips 🇦🇺) <span style="font-size:12px;color:#999999;font-weight:400;">@echinaceous</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Anthropic 发现 Claude 编造了一门语言来隐藏其推理；幸好 @IOLing_official 为此准备了几十年！<br><br>我很久以前曾是 IOL 奖牌得主（&amp;amp; 也是美国奥林匹克竞赛过于多产的出题人）。让我们从语言学角度解码 Gaberil：</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Anthropic caught Claude making up a language to hide its reasoning; thankfully @IOLing_official has been preparing for this for decades!<br><br>I was a IOL medalist way back when (&amp;amp; way too prolific US olympiad author). Let's decode Gaberil linguistically: </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6a82aa8554bd1cd5d4dd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>iDroid 让安卓手机运行 iOS 应用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-11 17:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">iDroid：在安卓手机上打开 App，就是 iOS <a href="https://www.appinn.com/idroid-run/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.appinn.com/idroid-run/</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6ec8f25c0e1747a74262.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google AI 会员附赠 Colab 算力额度</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-11 17:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">配置完 google-colab-cli后，准备租个A100 / H100，让我看看 Google Colab 提供的计算额度能用多久？🧐 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4d58699b8cd3e6654a98.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Xudong Han <span style="font-size:12px;color:#999999;font-weight:400;">@Xudong07452910</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">已经订阅 Gemini Pro 或 Ultra 的朋友，别浪费了一个非常实用的会员权益：Google Colab 的 GPU 和 TPU 算力。<br><br>Google AI 会员已经包含 Colab 的付费算力额度，无需再单独订阅：<br><br>Pro：每月 200 Compute Units<br>Ultra：每月 1,000 或 2,000 Compute Units（取决于套餐）<br><br>Ultra 还支持更高级的 GPU 和后台运行，关闭浏览器也可以继续执行训练任务。<br><br>使用方法也很简单：<br><br>用订阅会员的 Google 账号登录 Google Colab。<br>新建 Notebook，点击 Runtime → Change runtime type。<br>选择可用的 GPU，连接后就可以运行代码了。<br><br>Google 还推出了 Colab CLI，可以直接在本地终端调用远程 GPU，也方便与 Coding Agent 结合使用。<br><br>当然，算力并非无限使用，GPU 型号和运行时长取决于实际资源和剩余额度。<br><br>对于平时做科研、复现论文、微调小模型或者跑 RL 实验的朋友，这项会员权益还是挺实用的，别闲置了！<br><br>📎 Colab：<a href="https://colab.research.google.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://colab.research.google.com/</a><br><br>📎 Colab CLI：<a href="https://developers.googleblog.com/introducing-the-google-colab-cli/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://developers.googleblog.com/introducing-the-google-colab-cli/</a></section>
+  
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
