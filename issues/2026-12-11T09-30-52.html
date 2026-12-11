@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月11日 17:30">
+<title>AI技术雷达 · 12月11日 17:30 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Warp 发布 Open Factory Spec 开放规范</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;magpie 路由优化 CPU 降 49%</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Qwen4-35B-A3B 量化后权重降至 14GB</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">12</span>&nbsp;&nbsp;PenguinHarness 统一调度 Agent 与内存</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">15</span>&nbsp;&nbsp;Istio 1.32 默认支持混合后量子加密</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Warp 发布 Open Factory Spec 开放规范</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @warpdotdev · 2026-12-11 02:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">今天，我们发布 Open Factory Spec（OFS），一个用于将软件工厂定义为代码的开放规范。<br><br>构建软件的系统理应获得与其产出的软件同等的严谨性。我们分享 Warp Factories 背后的规范作为基础。<a href="https://x.com/i/article/2131080833859825664" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2131080833859825664</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Today, we're publishing the Open Factory Spec (OFS), an open spec for defining software factories as code.<br><br>The systems that build software deserve the same rigor as the software they produce. We're sharing the spec behind Warp Factories as a foundation. <a href="https://x.com/i/article/2131080833859825664" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2131080833859825664</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>magpie 路由优化 CPU 降 49%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @magpie_router · 2026-12-11 15:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">magpie 这一个月的性能优化，实测对比：<br><br>同一台 M4 Pro，同一个 424 KB 的 Claude Code 请求<br>· 每个请求的 CPU：36.9 → 18.8 ms（−49%）<br>· 每个请求分配的内存：12 → 4.2 MB（−65%）<br>· 处理完请求后的内存占用：102 → 71 MB（−30%）<br>· 空闲内存占用：56 → 43 MB（−23%）<br><br>v0.1.3621（11 月 11 日）对比 v0.1.6185（今天），两轮取平均</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e4e77a4a3ebbeb142784.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kronos 将 K 线转 token 预测走势</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @0xluffy_eth · 2026-12-11 11:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">现在网上最危险的东西是这个。<br><br>有人训练了一个 AI，让它像 ChatGPT 读文本一样读 K 线。<br><br>而且还免费放出来了。<br><br>它叫 Kronos，已经超过 4 万颗星。<br><br>原理是把每根 K 线转成 token，然后预测下一根。<br><br>训练数据来自 45 家交易所，超过 120 亿根 K 线。<br><br>它不是魔法，也不保证任何结果，只是一个研究模型。<br><br>但你可以在自己的笔记本上跑起来。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d0df6726ad319c7bb207.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen4-35B-A3B 量化后权重降至 14GB</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @BaiZhongzh20198 · 2026-12-11 11:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">奥地利科学技术研究所推出了Qwen4-35B-A3B的高精度量化版本。<br>GPU权重占用从69GB压缩到14GB，五项基准测试的平均成绩却达到了原版的100.2%。<br>最低4GB显卡搭配内存也能运行，推荐使用16GB显卡。<br>支持图片识别、代码编程，还能接入DeepSeek Harness，在本地实现Agent工具调用。<br>以前想体验高性能大模型，得花钱买API或者买昂贵的显卡。<br>现在阿里负责造模型，国外研究人员负责降低硬件门槛，DeepSeek负责提供Agent工具。<br>模型下载：<a href="https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF?utm_source=chatgpt.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF?utm_source=chatgpt.com</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ipqc 开源 Claude 环境检测工具</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @bozhou_ai · 2026-12-11 17:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这个 <a href="https://ipqc.cc/claude" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ipqc.cc/claude</a> 是我做的，我看到下面有人说会收集数据去卖，所以我也要特意澄清一下<br><br>项目是完全开源的<br><a href="https://github.com/bozhouDev/ipqc" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/bozhouDev/ipqc</a><br><br>前后端干了什么都能直接看源码或 F12 抓包核验，不放心也可以直接拉代码自己本地跑。或者直接用我的 cli 工具来检测<br><a href="https://github.com/bozhouDev/ipqc-cli" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/bozhouDev/ipqc-cli</a><br><br>然后关于 claude 环境检测的理论知识来源于 @Pluvio9yte 的<a href="https://claudeasy.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://claudeasy.com</a><br><br>数据方面我连 Nginx 全站访问日志（access_log）都关掉了，不记访客访问记录。<br><br>后端唯一会临时留存的就三样：<br>1. 短期结果缓存（省上游黑名单/核验接口额度，单 IP 风险最长 72 小时、网段静态信息 14 天，到期自动物理清理）；<br><br>2. CLI 联动临时会话（用 /cli 对比浏览器和终端出口时生成，2 分钟过期物理清理）；<br><br>3. 用户主动点的误判/纠错反馈（只有你手动点提交才记一条匿名 IP + 分类，仅用来校准评分）。<br><br>无账号、无追踪 Cookie、不做用户画像、不拿用户查询去反哺 IP 库；浏览器里的 WebRTC、时区、字体、甚至粘贴进去的节点链接（密码/UUID）全部在浏览器本地处理，不发给服务端。<br><br>隐私边界和评分规则也都公开写在站内的 /privacy 和 /methodology 里，欢迎大家随便抓包审计，有误判或建议随时提</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">如比特 <span style="font-size:12px;color:#999999;font-weight:400;">@JustLikeBit</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">又冒出来一个 IP 体检站，有人用过么？？<br><br><a href="https://ipqc.cc" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ipqc.cc</a><br><br>我这 IP 纯净度 85 分，怎么切到 Claude 直接干到 58 分？😂<br><br>我中间套了层 AWS 日本都能查出来，还泄露了？<br><br>这种情况 Claude 会封号么？？不至于吧<br><br>有没有懂的帮指点一下🙏 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/dc613e10e5278dddcd9b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ec1006f9a404e413de76.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>中国实验室因密码学能力限制模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ftchina · 2026-12-11 17:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">中国实验室在密码学领域展现出意外实力后限制其 AI 模型 <a href="https://ft.trib.al/kFmkYGp" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ft.trib.al/kFmkYGp</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Chinese lab restricts AI model after unexpected strength in cryptography <a href="https://ft.trib.al/kFmkYGp" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ft.trib.al/kFmkYGp</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Codex 回归单列侧边栏布局</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @op7418 · 2026-12-11 17:15</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Codex 又改回了之前的单列侧边栏布局<br><br>大幅精简了视觉信息架构，看起来舒服多了。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4a31587a4ff583977036.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Ed Bayes <span style="font-size:12px;color:#999999;font-weight:400;">@edbayes</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🧼 今天发布的版本在 chatgpt/codex 网页端和桌面端带来了大量简化，包括：<br>- 简化的视觉设计和信息架构<br>- 最近记录现在包含页面和幻灯片等产物<br>- 完全可自定义的左侧边栏<br>- 大量对话清理——应该感觉更迅捷、更流畅<br>- 更多内存和性能改进<br><br>有任何反馈请告诉我们！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🧼 lots of simplifications in today's release across chatgpt/codex web and desktop including:<br>- simplified visual design and IA<br>- recents now includes artifacts like pages and slides<br>- fully customizable left sidebar<br>- lots of convo cleanup - should feel snappier and smoother<br>- more memory and perf improvements<br><br>let us know if you have any feedback!</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8f9b5138ca132c132436.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>惜忆 Markdown 编辑器支持本地预览</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-11 17:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>〖开发者自荐〗惜忆 Markdown 编辑器：本地文件编辑与实时预览<br><a href="https://meta.appinn.net/t/topic/98381" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/98381</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>YuE2 开源 4.6B 音乐生成模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Gorden_Sun · 2026-12-11 17:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">新的开源音乐模型：YuE2-RS-FTW-4.6B<br><br>听演示音频，效果比MiniMax Music3还好些，但是还是有电音的情况（即使Suno也有一点点）<br><br>模型权重会随v2版本发布。<br>模型：<a href="https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Gorden Sun <span style="font-size:12px;color:#999999;font-weight:400;">@Gorden_Sun</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">仅次于Suno V5.5的音乐模型就这么悄默声的开源了。<br><br>Minimax开源MiniMax-Music3，效果非常非常非常好的AI音乐模型。最长可以生成5分钟长度的歌曲，而且可控性非常强，能通过提示词编排歌曲结构、人声、节奏、歌词等各个方面细节。<br><br>Minimax先开源了视频模型H3，再开源音频模型Music3，把家底都给开源出来了。<br><br>下方视频是我生成的音乐。<br><br>模型：<a href="https://huggingface.co/MiniMaxAI/MiniMax-Music3" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/MiniMaxAI/MiniMax-Music3</a><br>在线体验：<a href="https://huggingface.co/spaces/MiniMaxAI/MiniMax-Music3" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/spaces/MiniMaxAI/MiniMax-Music3</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5e2007cb6ba75700eda3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>FINOS CALM 用代码定义 Agent 架构</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-11 17:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">智能体 AI 时代的架构即代码：来自 FINOS CALM 的经验 <a href="https://bit.ly/4BiVG3O" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4BiVG3O</a> 作者 Akshar Prabhu Desai，审阅 @RafalGancarz</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM <a href="https://bit.ly/4BiVG3O" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4BiVG3O</a> by Akshar Prabhu Desai, reviewed by @RafalGancarz</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen4-35B-A3B 性能超 GLM-5.3-Flash</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @cholf5 · 2026-12-11 17:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">原来 Qwen4-35B-A3B 已经是比 GLM-5.3-Flash 还要强的模型了！！我有点想本地部署了，也想尝尝 Token 自由的感觉。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f278b5dda6e72f925c45.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PenguinHarness 统一调度 Agent 与内存</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @code_hiyouga · 2026-12-10 14:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">欢迎来到 vibe optimization 时代！<br><br>很高兴分享 PenguinHarness 的重大更新，这是我们持续演进的 Harness OS。<br><br>随着智能体应用在你的机器上不断增多，三个问题随之而来：(1) 如何管理分散的 harness，(2) 如何优化表现不佳的智能体，(3) 如何自定义你自己的 harness？<br><br>这就是为什么我们为 harness 构建了一个统一的 OS 层，在同一框架内调度和演进编码智能体与营销智能体。传统 OS 调度 CPU 和 RAM，而 Harness OS 调度 LLM token 和智能体内存，让你所有的应用共享上下文并复用宝贵的经验。<br><br>PenguinHarness 还让任何人都能构建自己的 Personal OS：用 vibe coding 将任何想法变成 OS 内的自定义迷你应用，将多个应用组合成高级工作流，一键发布到应用商店。<br><br>更重要的是，遵循 LlamaFactory 的理念，我们集成了 20+ 开箱即用的 RSI 算法。零配置、不到 $2，一条提示词即可启动智能体自我进化，开启 vibe optimization 时代。<br><br>作为首个开源的自进化 Harness OS，PenguinHarness 已获得 3,000+ stars ⭐️。我很快还会开始一个系列，介绍其背后的设计理念和工程细节。关注项目、试用并分享你的反馈。<br><br>🌐 下载：<a href="https://penguin.ooo/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://penguin.ooo/</a><br>📦 GitHub：<a href="https://github.com/Prism-Shadow/penguin-harness" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Prism-Shadow/penguin-harness</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Welcome to the era of vibe optimization!<br><br>Excited to share a big update to PenguinHarness, our continuously evolving Harness OS.<br><br>As agent apps multiply on your machine, three questions arise: (1) how to manage scattered harnesses, (2) how to optimize an underperforming agent, and (3) how to customize your own harness?<br><br>That is why we built a unified OS layer for harnesses, scheduling and evolving coding agents and marketing agents alike within one framework. Where a traditional OS schedules CPU and RAM, Harness OS schedules LLM tokens and agent memory so that all your apps share context and reuse valuable experience.<br><br>PenguinHarness also lets anyone build their own Personal OS: use vibe coding to turn any idea into a custom mini-app inside the OS, combine multiple apps into advanced workflows, and ship them to the app store in one click.<br><br>More importantly, following the LlamaFactory philosophy, we integrate 20+ out-of-the-box RSI algorithms. With zero setup and under $2, a single prompt kicks off agent self-evolution, ushering in the era of vibe optimization.<br><br>As the first open-source self-evolving Harness OS, PenguinHarness has already earned 3,000+ stars ⭐️. I will also be starting a series soon on the design philosophy and engineering details behind it. Follow the project, try it out, and share your feedback.<br><br>🌐 Download: <a href="https://penguin.ooo/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://penguin.ooo/</a><br>📦 GitHub: <a href="https://github.com/Prism-Shadow/penguin-harness" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Prism-Shadow/penguin-harness</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bc305f0e5e6ef55a8cf7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Vertex 路由按字节分流降低缓存命中</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @spacewander_lzx · 2026-12-11 16:55</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><a href="https://github.com/flore2003/vertex-claude-cache-repro" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/flore2003/vertex-claude-cache-repro</a> 貌似 vertex 的 router 在分流时按 raw byte 分流，导致anthropic model prefix cache命中率下降。其他anthropic provider和vertex上的其他模型亲测没有这个问题。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 像素风游戏八原则与提示词</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @op7418 · 2026-12-11 16:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">如果最近在用 AI 做像素类游戏的话，推荐看看，写得很好。<br><br>还有很多非常值得研究的参考</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Ming Yin <span style="font-size:12px;color:#999999;font-weight:400;">@kalasoo</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">我们一直在琢磨，怎么用 AI 做出真正好看的像素风游戏。<br><br>读了很多优秀像素画师写的东西，又在自己的游戏里一条条试过，最后把学到的都整理了下来：八个原则，每条都附上可以直接交给 Agent 的 Prompt。希望对你有用。<br><br>#像素风 #AI #游戏开发 <a href="https://x.com/i/article/2131301507782066176" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2131301507782066176</a></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">15</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Istio 1.32 默认支持混合后量子加密</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @IstioMesh · 2026-12-11 16:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">后量子密码学不再是一个未来的问题。<br><br>Istio 1.32+ 默认支持混合 PQC。遵循 NSA 的建议，我们制定了一个三步路线图，帮助你在整个服务网格中防御“先收集、后解密”攻击。<br><br><a href="https://istio.io/latest/blog/2026/pqc-update/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://istio.io/latest/blog/2026/pqc-update/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Post-quantum cryptography is no longer a future problem.<br><br>Istio 1.32+ supports hybrid PQC by default. Following the NSA's advisory, we've laid out a 3-step roadmap to help you defend against &quot;harvest now, decrypt later&quot; attacks across your mesh.<br><br><a href="https://istio.io/latest/blog/2026/pqc-update/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://istio.io/latest/blog/2026/pqc-update/</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">16</span><span style="color:#b5bbc2;font-weight:400;">｜</span>poo 清理多工作树冗余构建与缓存</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @geekbb · 2026-12-11 16:41</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">专门清理多工作树并行开发和 AI 代理跑任务攒下的冗余构建、缓存与旧模拟器，腾出硬盘空间还不误删未提交代码。<br><br><a href="https://github.com/morajabi/poo" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/morajabi/poo</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f3ec85e2e64313413b0e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">17</span><span style="color:#b5bbc2;font-weight:400;">｜</span>2026 编程语言使用与存续图谱</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @milan_milanovic · 2026-12-10 15:34</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">未来我们会看到新的编程语言吗？<br><br>2026 年使用最多的三种编程语言分别已有 30、52 和 35 年历史（JavaScript、SQL 和 Python）。这张图向你展示了那些存续下来和消失的 69 岁语言。<br><br>如何阅读这张图：<br><br>𝟭. 𝗢𝗹𝗱 𝗹𝗮𝗻𝗴𝘂𝗮𝗴𝗲𝘀 𝗿𝘂𝗻 𝘁𝗵𝗲 𝗶𝗻𝗱𝘂𝘀𝘁𝗿𝘆<br><br>JavaScript（1995）被 62% 的受访开发者使用，SQL（1974）为 58.4%，Python（1991）为 58%。Bash（1989）以 51.3% 紧随其后。<br><br>在前 5 名中，只有 TypeScript（2012）是 2000 年后创建的。<br><br>𝟮. 𝗧𝗵𝗲 𝟭𝟵𝟴𝟬𝘀 𝘄𝗲𝗿𝗲 𝘁𝗵𝗲 𝗯𝘂𝘀𝗶𝗲𝘀𝘁 𝗱𝗲𝗰𝗮𝗱𝗲<br><br>在这十年间，共创建了 23 种语言，远超其他任何年代。2000 年后，创建的语言数量降至 4 种，2010 年代为 6 种，2020 年代至今仅 1 种。87 种语言中有 76 种创建于 2000 年之前。<br><br>𝟯. 𝗙𝗼𝗿𝘁𝗿𝗮𝗻 𝗮𝗻𝗱 𝗖𝗢𝗕𝗢𝗟 𝘀𝘁𝗶𝗹𝗹 𝗴𝗲𝘁 𝘀𝘁𝗮𝗻𝗱𝗮𝗿𝗱𝘀<br><br>Fortran（始于 1957 年）于 2023 年 11 月获得了新的 ISO 标准，COBOL 也在 2023 年获得了新标准。然而今天，约 1.1% 的开发者使用 COBOL，1.7% 使用 FORTRAN（根据 Stack Overflow 2026 调查）。<br><br>𝟰. 𝟯𝟱 𝗹𝗶𝗻𝗲𝘀 𝘀𝘁𝗼𝗽 𝗯𝗲𝗳𝗼𝗿𝗲 𝟮𝟬𝟮𝟬<br><br>87 条线中有 52 条延伸到 2020 年或更晚，而其余 35 条止于其最后一个标准或主要版本。ALGOL 止于 1973 年，BASIC 止于 1991 年，PL/I 止于 1992 年，VBScript 止于 2009 年。这并不意味着一种语言已经死亡。<br><br>Scheme 的线止于其 2013 年标准 R7RS，Forth 的线止于 Forth-2012。<br><br>𝟱. 𝗜𝗻𝗳𝗹𝘂𝗲𝗻𝗰𝗲 𝗼𝘂𝘁𝗹𝗶𝘃𝗲𝘀 𝘂𝘀𝗮𝗴𝗲<br><br>图中拥有最多后继语言的是 ALGOL。它有 8 个，其中包括 Pascal、Simula、BASIC 和 Scheme。ALGOL 不在 2026 年调查中，但 C 通过 CPL、BCPL 和 B 从它衍生而来。<br><br>C 自身有 7 个子语言，包括 C++、Objective-C、Go 和 Zig。<br><br>在当今 AI 编写大部分代码的世界里，编程语言已不如过去那么重要。唯一重要的是为任务选择合适的语言。<br><br>回到你：你从这张图上的哪种语言起步，它还在你的技术栈中吗？</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Will we see any new programming languages in the future?<br><br>The three most used programming languages in 2026 are 30, 52, and 35 years old (JavaScript, SQL, and Python). This chart shows you 69-year-old languages that lasted and disappeared.<br><br>How to read the chart:<br><br>𝟭. 𝗢𝗹𝗱 𝗹𝗮𝗻𝗴𝘂𝗮𝗴𝗲𝘀 𝗿𝘂𝗻 𝘁𝗵𝗲 𝗶𝗻𝗱𝘂𝘀𝘁𝗿𝘆<br><br>JavaScript (1995) is used by 62% of the developers surveyed, SQL (1974) by 58.4%, and Python (1991) by 58%. Bash (1989) follows at 51.3%.<br><br>In the top 5, only TypeScript (2012) was created after 2000.<br><br>𝟮. 𝗧𝗵𝗲 𝟭𝟵𝟴𝟬𝘀 𝘄𝗲𝗿𝗲 𝘁𝗵𝗲 𝗯𝘂𝘀𝗶𝗲𝘀𝘁 𝗱𝗲𝗰𝗮𝗱𝗲<br><br>During this decade, 23 languages were created, much more than in any other. After 2000, the number of languages created drops to 4, 6 in the 2010s, and 1 so far in the 2020s. 76 of the 87 were created before 2000.<br><br>𝟯. 𝗙𝗼𝗿𝘁𝗿𝗮𝗻 𝗮𝗻𝗱 𝗖𝗢𝗕𝗢𝗟 𝘀𝘁𝗶𝗹𝗹 𝗴𝗲𝘁 𝘀𝘁𝗮𝗻𝗱𝗮𝗿𝗱𝘀<br><br>Fortran (from 1957), got a new ISO standard in November 2023, and COBOL got one in 2023 too. Yet today, around 1.1% of developers use COBOL and 1.7% use FORTRAN (per the Stack Overflow 2026 survey).<br><br>𝟰. 𝟯𝟱 𝗹𝗶𝗻𝗲𝘀 𝘀𝘁𝗼𝗽 𝗯𝗲𝗳𝗼𝗿𝗲 𝟮𝟬𝟮𝟬<br><br>52 of the 87 lines reach 2020 or later, while the other 35 stop at their last standard or main release. ALGOL in 1973, BASIC in 1991, PL/I in 1992, and VBScript in 2009. This doesn't mean a language is dead.<br><br>Scheme's line ends at its 2013 standard, R7RS, and Forth's at Forth-2012.<br><br>𝟱. 𝗜𝗻𝗳𝗹𝘂𝗲𝗻𝗰𝗲 𝗼𝘂𝘁𝗹𝗶𝘃𝗲𝘀 𝘂𝘀𝗮𝗴𝗲<br><br>The language with the most descendants on the chart is ALGOL. It has 8, among them Pascal, Simula, BASIC and Scheme. ALGOL is not in the 2026 survey, but C descends from it through CPL, BCPL, and B.<br><br>C has 7 children of its own, including C++, Objective-C, Go, and Zig.<br><br>In today's world, where AI writes most of the code, programming languages aren't as important as they used to be. The only thing that matters is selecting the right language for the job.<br><br>Back to you: which language on this chart did you start with, and is it still on your stack?</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4441cb1e9763d5e78a86.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">18</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Grok Bot 上线 Apple Watch</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @mattyp · 2026-12-11 05:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">你现在可以直接在 Apple Watch 上与 @bot 聊天</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">You can now chat with @bot, right on your Apple Watch</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Grok Bot <span style="font-size:12px;color:#999999;font-weight:400;">@bot</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Grok Bot 现已登陆 Apple Watch。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Grok Bot is now on Apple Watch. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b3f6ce015ab88eba6a98.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
