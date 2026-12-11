@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月11日 23:16">
+<title>AI技术雷达 · 12月11日 23:16 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;LangBot 将 Agent 工作流接入多聊天平台</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;编程智能体 Harness 的七个核心部件</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;ActionUNet 提升 VLA 模型鲁棒性</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">14</span>&nbsp;&nbsp;Unitree 开源机器人技能框架</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LangBot 将 Agent 工作流接入多聊天平台</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shengfan97 · 2026-12-11 18:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今天开源榜第一名是langbot，已经2.25万star，光今天又涨了八百多，刚更到4.12.1版。<br><br>它干的事特别接地气，就是把ai agent和可视化工作流一键塞进微信、企微、飞书、钉钉、telegram、discord和slack这些日常聊天软件里，内置知识库、mcp和插件市场，deepseek、claude、gemini、dify、n8n甚至本地ollama全都能直接接。<br><br>做独立站客服、社群答疑或者给自己搭个手机随时派活的私人助理，以前挨个平台调机器人接口能把人折腾疯，现在套一层开源中台全打通，省出来的全是维护精力。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/505dbf2b17d8a6aab9c0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>编程智能体 Harness 的七个核心部件</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @savvy_luvvvv · 2026-12-11 17:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我读过最好的 harness 工程论文之一<br><br>Wavestone AI Lab 把 11 个编程智能体的源码逐行读完，Claude Code、Codex、Gemini CLI、OpenHands、Aider 都在里面，加起来约 400 万行，结论是：好用的那几个，里面都是同样的 7 个部件<br><br>智能体 = 模型 + harness<br><br>&gt; 循环 - 从一个朴素的 while 循环，到可以完整重放的运行<br>&gt; LLM 层 - 从一个提示模板，到 29 个 provider 配置<br>&gt; 工具 - 从只有 bash，到 43 个按需加载的类型化工具<br>&gt; 记忆 - 从原始对话历史，到跨会话保留的笔记<br>&gt; 安全 - 从一个步数上限，到规则、审查模型加沙箱<br>&gt; 编排 - Aider 完全不用子智能体，其余各家都会 fork<br>&gt; 扩展 - 11 家里 9 家带 skills，8 家带 MCP，6 家带 ACP<br><br>11 家里没有一家用向量检索找代码<br><br>论文最后还给了 18 条设计建议，外加一个 90 行就把 7 个部件全写齐的最小 harness<br><br>头条永远是模型的，活能不能干完，是 harness 说了算</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ed440a1618062b403059.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">rari🈀 <span style="font-size:12px;color:#999999;font-weight:400;">@0xwhrrari</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2093441687989186560" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2093441687989186560</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2093441687989186560" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2093441687989186560</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LoopDrive 以 21M 参数实现循环感知</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HaoZhao_AIRSUN · 2026-12-11 19:54</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚗 如果自动驾驶需要的是更多思考，而不是更多参数呢？<br><br>隆重介绍 LoopDrive，仅有 21M 参数：<br><br>• 在 NAVSIM-v1 上达到 93.8 PDMS<br>• 在 NAVSIM-v2 上达到 48.6 EPDMS<br>• 在 HUGSIM（零样本闭环）上达到 37.3<br>• 相比 DrivoR，参数减少 48%，计算量减少 16.5%<br><br>但最有意思的发现并不是模型压缩。<br><br>🧠 循环感知有效。<br>🧠 循环轨迹生成有效。<br>❌ 循环轨迹评分有害。<br><br>这暗示了一个更深层的架构原则：迭代式精炼与判别式判断可能需要根本不同形式的神经计算。<br><br>也许 Transformer 的未来不是更深的堆叠，而是学习重复什么、如何重复，以及何时停止。<br><br>📄 <a href="https://arxiv.org/abs/2612.06316" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.06316</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚗 What if autonomous driving needs more thinking, not more parameters?<br><br>Introducing LoopDrive, with just 21M parameters:<br><br>• 93.8 PDMS on NAVSIM-v1<br>• 48.6 EPDMS on NAVSIM-v2<br>• 37.3 on HUGSIM (zero-shot closed-loop)<br>• 48% fewer parameters &amp; 16.5% less compute than DrivoR<br><br>But the most interesting finding is NOT model compression.<br><br>🧠 Looping perception works.<br>🧠 Looping trajectory generation works.<br>❌ Looping trajectory scoring hurts.<br><br>This suggests a deeper architectural principle: iterative refinement and discriminative judgment may require fundamentally different forms of neural computation.<br><br>Perhaps the future of Transformers is not deeper stacks, but learning what to repeat, how to repeat, and when to stop.<br><br>📄 <a href="https://arxiv.org/abs/2612.06316" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.06316</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ed92cf1a7e91c1674a93.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>NATIX 将真实行车重建为仿真测试</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @NATIXNetwork · 2026-12-11 19:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">NATIX 将这段真实驾驶重建为模拟器测试 🔁<br><br>每一辆车、每一位骑行者和行人都保留其真实走过的路径，并保存为标准 OpenDRIVE 和 OpenSCENARIO 文件。<br><br>测试自动驾驶软件的汽车制造商和供应商得到的是真实发生的情况，而不是手写场景。 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">NATIX rebuilt this real drive as a simulator test 🔁<br><br>Every car, cyclist and pedestrian keeps the path it really took, saved as standard OpenDRIVE and OpenSCENARIO files.<br><br>Carmakers and suppliers testing self-driving software get what really happened, not hand-written scenarios. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6eb03c79a2995116390e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>闲鱼清理违规 AI 商品与服务</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fxtrader · 2026-12-11 22:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">闲鱼社区今日发布关于规范AI相关商品及服务的治理公告，针对包括境外大模型相关商品及服务、境内外大模型API密钥及中转服务、境内外大模型Token相关商品、AI模型越狱/破解、去除AI生成合成内容标识相关商品及服务、AI深度伪造/滥用工具。<br><br>闲鱼要求发布者对照上述范围检查已发布的商品及服务，及时删除不符合要求的商品，不得继续发布或交易上述违规商品及服务。平台核实后，将依据相关法律法规和闲鱼平台相关规则处理违规商品或信息，包括删除违规商品、删除违规信息等；视违规情节，平台可对相关账号采取限制发布、冻结账号等措施。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0d2286f0c17a18cf0312.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/4d8f6e65fd4823ac7421.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/40b66e52b103a639f055.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/dadc8ae55aee6c074c41.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/cefe8b9a268626db755b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/0fc20effae9d20ea541d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ecd9bf4f7c8111b5321a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Meta 从四名受试者脑活动解码视频</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @JeanRemiKing · 2026-12-11 16:18</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">同时对 4 名参与者进行大脑解码：<br><br><a href="https://aidemos.atmeta.com/brain-perception-decoder/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://aidemos.atmeta.com/brain-perception-decoder/</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Brain decoding of the 4 participants, all at once:<br><br><a href="https://aidemos.atmeta.com/brain-perception-decoder/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://aidemos.atmeta.com/brain-perception-decoder/</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c78c87631b1c63971c8b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Jean-Rémi King <span style="font-size:12px;color:#999999;font-weight:400;">@JeanRemiKing</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">又一天，又一次发布！🚀 第 2/2 部分来了！<br><br>🧠 ➜ 🎬 隆重介绍 Brain Perception Decoder！<br><br>大脑活动能告诉我们关于我们所看、所听和所理解的内容的哪些信息？<br><br>我们的模型从 4 名志愿者在大尺寸 MRI 扫描仪中观看 60 小时电影时的大脑活动中，重建长视频、声音和语言。<br><br>▶️ 演示：<a href="https://aidemos.atmeta.com/brain-perception-decoder/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://aidemos.atmeta.com/brain-perception-decoder/</a><br>📄 论文：<a href="https://github.com/facebookresearch/brain-perception-decoder/blob/main/paper/brain_perception_decoder.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/facebookresearch/brain-perception-decoder/blob/main/paper/brain_perception_decoder.pdf</a><br>🧵推文串：👇</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Another day, another release! 🚀 Part 2/2 is here!<br><br>🧠 ➜ 🎬 Introducing Brain Perception Decoder!<br><br>What can brain activity tell us about what we see, hear, and understand?<br><br>Our model reconstructs long-form videos, sounds, and language from the brain activity of 4 volunteers watching 60h of movies in a large MRI scanner.<br><br>▶️ Demo: <a href="https://aidemos.atmeta.com/brain-perception-decoder/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://aidemos.atmeta.com/brain-perception-decoder/</a><br>📄 Paper: <a href="https://github.com/facebookresearch/brain-perception-decoder/blob/main/paper/brain_perception_decoder.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/facebookresearch/brain-perception-decoder/blob/main/paper/brain_perception_decoder.pdf</a><br>🧵Thread:👇</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6bd29919f4755c23a6c8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>大熊猫国家公园法庭审理 650 余案</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ChinaDaily · 2026-12-11 22:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">中国有一个以大熊猫命名的法庭——尽管熊猫很少出现在庭审案件中。该法庭分布在四川大熊猫国家公园的 20 个县，已审理超过 650 起盗猎、非法捕捞和无证采矿案件，甚至设立了 22 个流动法庭。其逻辑很简单：熊猫是“伞护种”，这意味着每一项保护其栖息地的法律，也同时保护着与它共享栖息地的每一棵树、每一只小熊猫和每一条河流。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">China has a court named after the giant panda — even though pandas seldom appear on the docket. Spreading across 20 counties in Sichuan's Giant Panda National Park, the tribunal has heard over 650 cases of poaching, illegal fishing and unlicensed mining, and has even set up 22 mobile courtrooms. The logic is simple: pandas are an &quot;umbrella species&quot;, meaning every law that protects their habitat, also protects every tree, red panda and rivers that share it.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/29f3ce9b8697dd8cbbbb.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AG600 完成 -35°C 发动机结冰测试</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XHNews · 2026-12-11 22:26</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">中国 AG600 大型两栖飞机在东北黑龙江 -35°C 的环境下进行了发动机结冰测试。这些测试有助于验证其发动机能否在结冰条件下可靠运行并满足适航要求。#AG600 #Aviation #China #Engineering #Aircraft </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">China's AG600 large amphibious aircraft underwent engine icing tests at -35°C in northeast China's Heilongjiang. The tests help verify whether its engine can run reliably in icing conditions and meet airworthiness requirements.#AG600 #Aviation #China #Engineering #Aircraft </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b3a47c956ae2460c034e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ActionUNet 提升 VLA 模型鲁棒性</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-12-11 22:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">机器人策略可以从同时学习粗粒度运动和精细调整中获益。<br><br>中国科学院大学 LAMP 团队推出 ActionUNet，据机器之心报道已被 NeurIPS 2026 接收。需要了解的三件事：<br><br>1. 一个轻量级时间 U-Net 跨时间尺度融合动作特征。条件 SIREN 解码器将这些特征转换为连续动作，使用 Matérn 加权混合来减少不连续性。微调时冻结预训练主干，同时更新动作专家和新增模块。<br><br>2. 在 π0.5 和每个任务 50 个干净示范下，跨 12 个 RoboTwin 2.0 任务，困难设置下的平均成功率从 29.8% 提升到 39.6%。在 LIBERO-Plus 上，从 65.8% 提升到 71.9%。分别提升了 9.8 和 6.1 个百分点。<br><br>3. 三个真实双臂任务在干扰物密集的设置下从 57.3% 提升到 68.7%。一项单独的 RTX 4090 计时测试显示，每次策略调用平均增加 6.46% 的延迟。该模块需要训练，且证据覆盖了这些已测试的扰动和任务。<br><br>ActionUNet：通过高效多尺度微调提升 VLA 模型的鲁棒性<br><br>论文：<a href="https://arxiv.org/abs/2609.34982" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2609.34982</a>  <br>代码：<a href="https://github.com/Di-Zhu123/ActionUNet" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Di-Zhu123/ActionUNet</a>  <br>我们的报道：<a href="https://www.jiqizhixin.com/articles/2026-11-23" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-11-23</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Robot policies can benefit from learning coarse motion and precise adjustments together.<br><br>The University of Chinese Academy of Sciences' LAMP team introduces ActionUNet, reported by Jiqizhixin as accepted to NeurIPS 2026. Three things to know:<br><br>1. A lightweight temporal U-Net fuses action features across time scales. A conditional SIREN decoder turns those features into continuous actions, using Matérn-weighted blending to reduce discontinuities. Fine-tuning freezes the pretrained backbone while updating the action expert and added module.<br><br>2. With π0.5 and 50 clean demonstrations per task across 12 RoboTwin 2.0 tasks, average hard-setting success rises from 29.8% to 39.6%. On LIBERO-Plus, it rises from 65.8% to 71.9%. Those are gains of 9.8 and 6.1 percentage points, respectively.<br><br>3. Three real dual-arm tasks improve from 57.3% to 68.7% in distractor-heavy settings. A separate RTX 4090 timing test adds 6.46% mean latency per policy call. The module requires training, and the evidence covers these tested perturbations and tasks.<br><br>ActionUNet: Improving Robustness of VLA Models with Efficient Multi-scale Fine-tuning<br><br>Paper: <a href="https://arxiv.org/abs/2609.34982" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2609.34982</a>  <br>Code: <a href="https://github.com/Di-Zhu123/ActionUNet" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Di-Zhu123/ActionUNet</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-11-23" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-11-23</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4fb2d11c2f3b057707a0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenTelemetry 日志中的 INP 归因</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @DZoneInc · 2026-12-11 22:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">一次缓慢的点击告诉你出了问题。是输入延迟、事件处理，还是等待下一次绘制？探索 INP 归因如何出现在 #OpenTelemetry 日志中，以及什么能让它更容易查询 <a href="https://dzone.com/articles/opentelemetry-inp-attribution" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dzone.com/articles/opentelemetry-inp-attribution</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A slow click tells you something’s wrong. Was it input delay, event processing, or the wait for the next paint? Explore how INP attribution shows up in #OpenTelemetry logs and what would make it easier to query <a href="https://dzone.com/articles/opentelemetry-inp-attribution" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dzone.com/articles/opentelemetry-inp-attribution</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5c2037c8db032d46ad67.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Muse Ember 1.1 快速生成数据看板</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shenbokui · 2026-12-11 05:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🧵muse ember 的速度如何帮助你生活？<br><br>5 分钟后站会。CSV 里有 3,030 个订单<br><br>在 muse code 中对 muse ember 1.1 输入一个提示：一个构建脚本、一个带有可用区域筛选器的仪表板，以及它在交付前对照原始数据核验过的 KPI<br><br>55 秒。大约一美分<br><br>试试：muse --model muse-ember-1.1</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🧵how can muse ember’s speed help with your life? <br><br>standup in 5 minutes. 3,030 orders in a CSV<br><br>one prompt to muse ember 1.1 in muse code: a build script, a dashboard with a working region filter, and KPIs it checked against the raw data before handing over<br><br>55 seconds. about a cent<br><br>try it: muse --model muse-ember-1.1</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/32358cf27a3fdf5b7da0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Alexandr Wang <span style="font-size:12px;color:#999999;font-weight:400;">@alexandr_wang</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">用 muse ember 1.1 体验 2000 tok / sec<br><br>快家伙 ⚡️</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">use muse ember 1.1 to see 2000 tok / sec<br><br>fast guy ⚡️</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenAI Perf Factory 优化 ChatGPT 速度</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @bibryam · 2026-12-11 21:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">OpenAI 的 Perf Factory 如何让 ChatGPT 保持快速<br><a href="https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">How OpenAI’s Perf Factory keeps ChatGPT fast<br><a href="https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast/</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b5b8d80b7dda3bfc63a4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Meta Muse AI 助理免费版实测</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-11 21:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Meta Muse AI 個人助理教學：免費版實測，從整理郵件、製作試算表到追蹤專案 <a href="https://www.playpcesor.com/2026/12/meta-muse-ai-assistant-10-use-cases.html" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.playpcesor.com/2026/12/meta-muse-ai-assistant-10-use-cases.html</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7778860224e218e52154.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Unitree 开源机器人技能框架</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @UnitreeRobotics · 2026-12-11 18:34</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Unitree RobotSkills：完全开源，持续更新 🥳<br>Unitree RobotSkills 是宇树开源的机器人技能框架，支持包括 R1-A7-D 在内的机器人，在开放、复杂的真实世界环境中完全自主完成多种任务并实现自我提升。现在，只需编写一个技能，就能让机器人完成新任务，加速机器人进入物理世界。更多技能将持续更新，欢迎大家共同完善。<br><a href="https://github.com/unitreerobotics/unitree_robotskills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/unitreerobotics/unitree_robotskills</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Unitree RobotSkills: Fully Open-Sourced, Continuously Updated 🥳<br>Unitree RobotSkills, Unitree’s open-source robot skill framework, supports robots including the R1-A7-D to fully autonomously complete a variety of tasks in open, complex real-world environments and achieve self-improvement. Now, simply write a skill to enable the robot to complete a new task, accelerating robots’ progression into the physical world. More skills will be updated continuously, and welcome everyone to improve it together.<br><a href="https://github.com/unitreerobotics/unitree_robotskills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/unitreerobotics/unitree_robotskills</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2c2d3bd13cc81f7ec22c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
