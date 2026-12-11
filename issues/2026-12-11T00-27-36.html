@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月11日 08:27">
+<title>AI技术雷达 · 12月11日 08:27 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;pstack 用斜杠命令治理 AI 垃圾代码</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Claude Approvals 按风险决定 PR 审批人</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Datadog ADEEP 用真实任务评测 Agent</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>pstack 用斜杠命令治理 AI 垃圾代码</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @chasen_liao · 2026-12-10 13:26</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">很多人装了土豆姐 @poteto 的 pstack 插件，每次回复都带有几十个英文黑话直接劝退。。。<br><br>我今天用最不绕弯子、最直白的话，把里面最常碰到的这些个英文是个啥玩意儿一次性给你讲明白（主要是我也被折磨几天了🤣）<br><br>先记住土豆姐这整套东西就干一件事，治 AI 爱写垃圾代码的毛病，然后我们说几个她最爱用的黑话梗词<br><br>1. slop / unslop / deslop<br>slop 原意是喂猪的泔水，现在专门指 AI 写出来的那种又臭又长、全是防御套话的垃圾代码和官腔。unslop 就是把文档和回复里的 AI 味洗掉，deslop 是提交前把代码里的冗余废话清干净<br><br>2. ketchup<br>字面是番茄酱，其实就是谐音 catch up（跟进进度）。你挂机让 Agent 跑了半小时回来不想爬楼，敲一下 /ketchup，它直接用大白话和小图告诉你刚才干了啥、哪几个卡点正等着你拍板<br><br>3. comment-sicko<br>注释变态狂（sicko 是偏执狂的意思）。你在敲 /no-comments 的时候会召唤出这个子 Agent，它专门抓那种「把代码翻译成英文」的废话注释和临时凑合的补丁代码，看见就删<br><br>4. bro<br>字面就是「兄弟，说人话」。如果 AI 上一条回复满嘴技术黑话你看得头大，敲个 /bro，它会把刚才那段话用完全不带术语的大白话重讲一遍<br><br>再说你去配 pstack-models.md 模型路由时会看到的四个词<br><br>1. hillclimb（爬山）<br>你盯死一个量化指标，比如吞吐量或者跑分，让 AI 循环「猜原因 → 改代码 → 实测前后对比」，真快了才 commit，没快就当场回滚，像爬山一样一步步逼近目标<br><br>2. arena（竞技场赛马）<br>里面有 runners（参赛选手）和 cross-judge pool（交叉裁判团）。同一个需求同时派几个模型各自写一版，再拉一拨裁判模型交叉挑刺打分，最后把各家写得最好的部分捏合到一起<br><br>3. swarm（蜂群小工）<br>比如你要检查仓库里 20 个子包，敲 /swarm 它直接派 20 个并发 worker 一人领一个包去跑，最后只往你的主对话里交一份汇总报告，不会把你的主上下文塞爆<br><br>4. interrogate（审讯官）<br>你改完代码有了一个 diff，敲 /interrogate 就会拉几个不同厂家的模型过来当红队挑刺。光嘴上说可能有 bug 不算数，必须真把代码跑崩拿到证据才留下来<br><br>平时写代码最常顺手敲的几个斜杠命令<br><br>/poteto-mode 是总开关，里面藏了 22 个标准剧本（Playbooks），你不用背剧本名字，直接敲这个词加你的需求，它自己判断该走修 bug、调性能还是写新功能<br><br>/how 和 /why 是接手老项目神器。/how 顺着调用链给你讲这坨代码现在怎么跑；/why 不瞎猜代码，专门去翻以前的 git commit 和 PR 吵架记录，告诉你当年作者为什么非要写成这样<br><br>/architect 是在跨模块写代码前先定规矩，把数据结构、类型签名和函数怎么调先定死，不让 AI 上来就瞎写逻辑<br><br>/blast-radius 叫爆炸半径。有些改动看着就两行，用它查一下这改动会不会把上下游别的模块炸掉，而且必须跑通代码证明安全<br><br>/babysit 和 /shipping 是管 PR 的。/babysit 是保姆模式，替你盯着 PR 解冲突、回 review 评论、修挂掉的 CI；/shipping 是把一整串全绿的 PR 从底向上安全合并掉<br><br>最后是经常见到的那几条原则（Principles）<br><br>laziness-protocol（懒惰协议），能删代码解决就别加代码，能 50 行写明白绝不包成 200 行<br>subtract-before-you-add（先减后加），加新功能前先把旁边的死代码和废弃逻辑删干净<br>foundational-thinking（基石思维），写逻辑前先把数据结构和类型定对<br>boundary-discipline（边界纪律），只在 CLI、API、配置入口这些大门处做数据校验，门里面的内部逻辑全写成干净的纯函数<br>fix-root-causes（只修根因），顺着报错找到系统第一次出错的源头去修，不在下游加一堆判空把 bug 糊弄过去<br>prove-it-works（跑通才算数），绝不接受 AI 汇报一句「编译通过了」，必须真把功能跑起来看到实际输出才算完活<br><br>其实里面 36 个命令和 24 条原则完全不用挨个背，平时跑复杂活直接挂 /pstack:poteto-mode 它在后台会自己按步骤调<br><br>不过有一点得注意，arena、swarm、interrogate 这些多模型并发模式跑起来烧 token 极快，日常改个小配置或者单文件小修小补直接改就行，这个可以写到全局的 agents.md 里面</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Approvals 按风险决定 PR 审批人</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-10 09:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Claude Dev 工程博客复盘 Anthropic 代码评审：PR 约每 45 天翻一倍，Claude Approvals 按风险决定谁来审批，落地变更超 7 倍，回滚率下降约三分之二<br><br>Mohamed Hegazy 在 Claude Dev 工程博客写了 Claude Code 团队代码评审的下一章。10 月他们讲过怎么做代码评审，这篇讲怎么判断哪些变更需要人来看。范围包括 Claude Code CLI，以及 Claude 的网页、桌面和移动端。<br><br>10 月第一篇：<a href="https://claude.dev/blog/solving-code-review-at-anthropic/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://claude.dev/blog/solving-code-review-at-anthropic/</a><br>12月第二篇：<a href="https://claude.dev/blog/our-prs-doubled-every-45-days/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://claude.dev/blog/our-prs-doubled-every-45-days/</a><br><br># PR 涨得比评审快<br><br>今年早些时候，PR 开出来的速度超过了清掉的速度。23 周里，每周合并的变更增长超过 12 倍。Claude Code 和 Claude 各端应用的 PR，大约每 45 天翻一倍。<br><br>有的团队在 Slack 开了互相盖章的频道，贴上 PR 请别人放行。有的团队坚持逐条评审，积压拖到几周。一项覆盖 655 家公司的哈佛研究发现，编码 Agent 让 PR 变多，从提交到批准的时间也变长了，其中 79% 已经采用 AI 代码评审。作者的经验是，只加一个 AI 评审员不够。只要每条变更仍要人批准，流程还是卡在人身上。<br><br># 用 Claude Approvals 调节谁来批准<br><br>他们做成了 Claude Approvals，现在是 beta。它是一套确定性系统，对每条变更跑一组检查，再决定由谁批准，可以是人、代码评审，或其他信号。粒度可以细到规定某个文件允许做哪一类改动。它还会判断 PR 的意图或形态有没有变得足够大，大到需要重新批准。人批准后留下修改意见，后续改动若仍在意见之内、没有增加风险或范围，就不必再看一遍。<br><br>安全与否，他们不看评审意见，因为意见主观，也不完整。他们翻了过去 12 个月对用户有影响的结果：事故、GitHub 上热起来的公开问题、全部回滚、修复回归的后续变更，以及 Claude Code CLI 金丝雀没能推到稳定版的情况。到 9 月底，Code Review 在这套评测里能抓住接近 80% 的真实事故。评审员也被调成少给意见，重点放在重要问题上，后面几轮只看新改动。<br><br># 哪些变更还需要人看<br><br>第一次他们做了一棵多因素决策树，看风险文件、改动本身和改动大小。召回还可以，精确度不行，太多安全改动被标成问题。效果最好的办法更简单：先描述产品是什么、风险在哪里、哪里修起来成本高，再让分类器请模型判断要不要额外的人来看。分类器用历史数据调过，并留出一部分做检验。<br><br>较低风险、信号全绿的变更，由一个人看过再合并，通常就是当初让 Claude 做这条变更的人。其余代码仍要两个人。计费、用户数据、安全、登录、凭证和合规路径始终需要人，绝大多数变更碰不到这些。有些改动显得危险，原因在设计。Claude Code CLI 把大部分组件放在启动路径上，启动时崩溃又很难恢复，于是他们把启动收成最小一组必需组件。<br><br>到 11 月初，96% 的变更合并时参与的人不超过一个，大约三分之一在策略允许时完全没有人工评审。这里统计的是提交这条变更的人，加上批准最终提交的人。允许零个人工批准之后，仍有人主动等别人评审，信任需要时间。<br><br># 外环盯住质量<br><br>每天看可靠性、事故、bug 和回滚，再用这些结果调整分类器。每 1000 条变更里的回滚，从 6 月的 4.9 降到 10 月的 1.6。6 月到 10 月，回滚率下降约三分之二，落地的变更超过 7 倍。过去三个月，Claude 对话 API 可用性从 99.76% 到 99.988%，Claude Code API 从 99.82% 到 99.985%。<br><br>一套跨产品的风险分类要么太严、要么太松，所以现在有默认策略，团队可以按文件夹或产品覆盖。批准之后还有 PR Steward，现在是 beta：处理合并冲突和失败的测试，自己不批准也不合并；main 被弄坏时，等修好再更新其余分支。<br><br><a href="http://claude.ai" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://claude.ai</a> 网页端的中位数时间，大约三个月前到 11 月初：等待批准从 5 小时到 2 小时，从落地到生产从 11 小时到 4 小时，从第一次推送到生产从 21 小时到 8 小时。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9dc1bf3de95a1c1f5f16.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">ClaudeDevs <span style="font-size:12px;color:#999999;font-weight:400;">@ClaudeDevs</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">从六月到十月，我们在 Claude Code 和我们的各个应用上合并的变更数量增长到了 7 倍，同时我们的回滚率下降了三分之二。<br><br>我们撰写了一篇文章，讲述我们如何决定哪些 PR 仍然需要人工审查，以及我们如何用一年的真实事故和回滚记录来检验这一点。<br><br><a href="https://claude.dev/blog/our-prs-doubled-every-45-days/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://claude.dev/blog/our-prs-doubled-every-45-days/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">From June to October we merged 7x as many changes across Claude Code and our apps, while our revert rate fell by two thirds.<br><br>We wrote up how we decide which PRs still need a human review, and how we test that against a year of real incidents and reverts.<br><br><a href="https://claude.dev/blog/our-prs-doubled-every-45-days/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://claude.dev/blog/our-prs-doubled-every-45-days/</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Datadog ADEEP 用真实任务评测 Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Tao100086 · 2026-12-10 11:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Datadog 工程师 Bill 在 Agentic AI Foundation 分享（From Vibes To Data: Evaluating Agents on Your Real Work）开场提到Datadog 前端 Monorepo 团队删光了仓库里所有 CLAUDE.md 和 AGENTS.md，结果智能体表现反而上升、成本下降。<br><br>其实很多团队都熟悉：内部涌现了大量 MCP、Skill、插件和引导文档，但没人能拿数据回答，哪个模型或 MCP 更好？新加的 Skill 对Agent的工作到底是提分还是拖后腿？<br><br>SWE-bench、Terminal-Bench 这类公开榜单也解决不了问题。大公司有大量专有框架、内部平台和工程规范，全不在模型训练数据里，仓库内部采用度也参差不齐；Agent 就算写出“能跑通”的 PR，只要不符合内部规范，工程师照样得花大把时间返工。<br><br>于是 Datadog 搭了一套基于真实云端开发环境（Workspaces）与真实任务的评测平台 ADEEP，用“确定性检查 + LLM-as-a-Judge 细粒度打分”每晚跑全量回归、建基线和标准差，把 Agent 工程从“凭感觉”变成“用数据说话”。<br><br>用这套平台，给出了几个很实在的数据结论：<br><br>- 默认模型从 Opus 切到 Sonnet：依据 ADEEP 数据，将 Claude Code 和内部 Skill 市场的默认模型全切换为 Sonnet，每月节省约 65 万美元（在许多推理复杂度不高、更吃内部上下文质量的任务上，只要上下文给对，Sonnet 表现不输甚至经常超过 Opus）。<br><br>- 前端仓清空引导文档：全删后表现反升、成本下降；之后团队改成“按需逐条加回，每加一点都用评测验证”。<br><br>- 减少工具调用 Token 的工具实测分化：几个月前实测 Caveman、RTK 反而增加了总 Token 消耗（Bill 也补充现在可能已有改进）；同类工具 Headroom 则实打实省下约 25% Token，且推广到一线工程师后的生产数据与评测结果高度一致。<br><br>- 避坑第三方模型路由：测试了某专为 Claude Code 优化的第三方路由方案，结果反而推高成本、拉低得分，果断放弃。<br><br>这个测评是一个很有意思的思路，有兴趣的友友可以看一下。<br><br>原视频链接：<br><a href="https://www.youtube.com/watch?v=6UURsah7IfE" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.youtube.com/watch?v=6UURsah7IfE</a><br>B站中英文双语：<br><a href="https://www.bilibili.com/video/BV1qTCezUE5W/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.bilibili.com/video/BV1qTCezUE5W/</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Hugging Face 推出 Agent 后训练课程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @alacheng · 2026-12-10 18:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">huggingface的Sergio Paniego @SergioPaniego 老师开一的一门很棒的Agent后训练入门课程，对后训练感兴趣的一定要学学他的课程。<br><br>-课程免费，重实践。<br>-会基于Qwen3.5-2B后训练一个小模型，全部课程实践只需要的GPU算力20多美金（在在 HF Jobs算力平台上）<br>-会学到如何进行评估模型，SFT，RL GRPO等<br>-课程7个单元，现在课程内容已经公布了2个单元<br>-课程是基于之前的直播内容</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>muse-xkit 免登录读取 X 推文</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @DLDX028 · 2026-12-10 17:52</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">牛了个大福！muse读 X、扒号、搜推文再也不用走grok额度了，这个项目完全免费<br><br>今天刚开源的 24KB 纯 Python 工具「muse-xkit」，0 登录、0 Cookie、0 API Key、零第三方库依赖：<br><br>实测 0.7 秒读帖、1.3 秒扒号、4.3 秒免登录搜 X 👇<br><br>以前：让 AI 读 X 或扒竞品账号，走grok额度搜多了天天担心额度不够用😵<br>现在：1 个 24KB 脚本塞进技能目录，自带 9 条免费通道自动回退，哪条挂了自动切下一条 ✅<br><br>我刚才在电脑上实测 5 条命令全绿跑通：<br>1. read 读帖全文（0.7 秒）：长文、引用帖、赞藏转评数据全抓齐<br>2. scrape 扒号时间线（1.3 秒）：输入账号名直接抓最新推文，做竞品监控和日报素材超稳<br>3. comments 抓评论（2.0 秒）：自动分页拉评论区，复盘爆款和挖用户痛点直接喂给 AI<br>4. search 免登录搜 X（4.3 秒）：中英文关键词都能搜，直接吐真实推文和链接<br>5. status 一键体检：9 条通道谁活着、谁挂了、耗时几秒一眼看穿，不让 AI 瞎编<br><br>纯只读 MIT 开源，不登录任何账号、不碰发帖点赞，彻底零封号风险<br><br>直接复制下面这句发给你的 muse，10 秒自动装好测通：<br><br>帮我安装这个项目<a href="https://github.com/Jonnyhlkw/muse-xkit" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Jonnyhlkw/muse-xkit</a>  并完成验收测试</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/73cc9fa4af8c0bd10da6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/9296def66d938ed30ec7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/bb7278a7f16b549a1997.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/02f5fcd389faa18090c5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
