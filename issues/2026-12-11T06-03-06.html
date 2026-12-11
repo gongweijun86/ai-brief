@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月11日 14:03">
+<title>AI技术雷达 · 12月11日 14:03 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Eval Engineering 101 公开 Agent 评测实测方法</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Basalt 0.7.3 让 12GB 显存跑 350 亿参数模型</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Warp 公开 Agent 自进化软件工厂闭环方案</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;OpenSEO 开源 12 个 Agent SEO 技能</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Eval Engineering 101 公开 Agent 评测实测方法</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kewangx · 2026-12-11 09:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">绝了！这篇《Eval Engineering 101》直接把 AI 编程圈最被忽视的「评测工程」讲得通透到极致！<br><br>没人敢合并零测试的代码，可绝大多数开发者改 AGENTS.md、换 Skill、升模型全靠感觉盲猜。作者不仅提炼出 Uber、Anthropic、微软和 Vercel 四大厂的评测铁律，还拿 TDD 修 Bug 跑了一轮完整实测——结果非常反常识：三句话的长规则和短短五个词的短规则在四个模型上同样拿到 5 战 5 胜，而换到新一代模型后甚至不写规则也满分，直接证明昨天救命的提示词明天可能只是白烧 Token。连结果检查、轨迹检查思路和三款现成工具都一并讲清了。<br><br>全网都在教你怎么把规则文件越塞越厚，真正用软件工程思维教你怎么测出「哪条指令真有效、哪条该删、哪些该交给 Hook 硬拦截」的入门圣经实在太稀缺了，做 AI 编程和 Agent 开发的闭眼收藏。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Daniel Moka⚡ <span style="font-size:12px;color:#999999;font-weight:400;">@dmokafa</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">每个人都在谈论 Evals，但没人告诉你如何创建它们。<br><br>这里是你用 Evals 测试和改进 AI agent 的终极指南：<a href="https://x.com/i/article/2130938173106642944" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2130938173106642944</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Everybody talks about Evals, but nobody tells you how to create them.<br><br>Here is your ultimate guide to test and improve your AI agents with Evals: <a href="https://x.com/i/article/2130938173106642944" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2130938173106642944</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 公开 FDE 11 门官方课程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @wquguru · 2026-12-11 10:19</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic 公开了 FDE 官方课程，整条路径 11 门课，约 9.5 小时，完整版本👇<br><br>一、基础<br>· 模型能做什么、做不到什么 🫱🔗 <a href="https://academy.claude.com/courses/ai-capabilities-and-limitations" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.claude.com/courses/ai-capabilities-and-limitations</a><br>· 写给开发者的 AI Fluency 🫱🔗 <a href="https://academy.claude.com/courses/ai-fluency-for-builders" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.claude.com/courses/ai-fluency-for-builders</a><br>· 平台与模型基础 🔒 仅合作伙伴<br>· 怎么挑 Claude 模型 🫱🔗 <a href="https://academy.claude.com/tutorials/choosing-the-right-claude-model" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.claude.com/tutorials/choosing-the-right-claude-model</a><br><br>二、动手实践<br>· Claude Platform 101 🫱🔗 <a href="https://academy.claude.com/courses/claude-platform-101" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.claude.com/courses/claude-platform-101</a><br>· Claude Code 101 🫱🔗 <a href="https://academy.claude.com/courses/claude-code-101" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.claude.com/courses/claude-code-101</a><br>· Claude Code 实战 🫱🔗 <a href="https://academy.claude.com/courses/claude-code-in-action" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.claude.com/courses/claude-code-in-action</a><br>· MCP 入门 🫱🔗 <a href="https://academy.claude.com/courses/introduction-to-model-context-protocol" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.claude.com/courses/introduction-to-model-context-protocol</a><br>· Agent Skills 入门 🫱🔗 <a href="https://academy.claude.com/courses/introduction-to-agent-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.claude.com/courses/introduction-to-agent-skills</a><br><br>三、完成交付<br>· Anthropic FDE 团队 5 个阶段 13 步，从挑场景到上线后维护 🫱🔗 <a href="https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents</a><br>· 评估入门，FDE 交付最难的一步 🫱🔗 <a href="https://academy.claude.com/courses/introduction-to-evals" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.claude.com/courses/introduction-to-evals</a><br>· 企业部署 Claude 的五个决定 🫱🔗 <a href="https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.claude.com/courses/deploying-claude-enterprise-with-confidence</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Basalt 0.7.3 让 12GB 显存跑 350 亿参数模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HeLi8866 · 2026-12-11 13:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">😱离大谱！350 亿参数的大模型，12GB 显存就能跑，16GB 显存实测更是飙到了 252 Token/s！！<br><br>GitHub 上的开源推理引擎 Basalt 刚刚发布 0.7.3 版本，目前已经斩获 5.7K Star！<br><br>它甚至提供了面向 8GB、12GB 和 16GB 显存的 Qwen4-35B-A3B 社区量化包。<br><br>核心亮点👇：<br><br>・利用低比特量化压缩模型权重 <br>・将显存装不下的专家模块放进系统内存 <br>・根据推理需求动态调度专家模块 <br>・通过 DFlash 2 推测解码进一步提升生成速度<br><br>更离谱的是，这套方案的长上下文推理速度依然相当能打。<br><br>项目公布的 RTX 5080 16GB 测试数据：<br><br>→ 短上下文解码速度：252 Token/s → 12.6 万 Token 长上下文：205～209 Token/s<br><br>在特定配置下，一张消费级显卡就能跑出堪比云端模型的生成速度！<br><br>而且原生兼容 OpenAI 和 Anthropic API，可以接入现有 AI 应用，让模型、代码和敏感数据都留在自己的电脑里。<br><br>MIT 协议开源，支持 Windows 和 Linux。<br><br>唯一比较蛋疼的是，目前仅支持英伟达 Blackwell 架构，RTX 50 系列和 DGX Spark 等设备可以使用，40 系及更早的显卡暂时无缘。<br><br>以前本地部署大模型，动不动就得堆显存。<br><br>现在这帮开源大佬，正在靠推理引擎和量化技术疯狂压榨消费级显卡的性能上限！<br><br>模型权重： <a href="https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Warp 公开 Agent 自进化软件工厂闭环方案</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kewangx · 2026-12-11 09:33</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">卧槽！Warp 团队这篇《如何搭建一座会自我进化的 AI 软件工厂》，直接把「让 Agent 自动修自己」的工程蓝图写到了能照抄落地的程度！<br><br>最惊艳的不是让 Agent 写业务代码，而是跑通了「量化基线 + 质检评分 Agent + 定时自进化 Agent」的完整闭环：每次任务结束自动按效率和测试质量打 0 到 1 分，凑够至少 10 条不及格记录防过拟合，自进化 Agent 就批量扫描轨迹，精准揪出那些 Agent 默默绕路却从不汇报的隐形内耗——比如沙盒少装了 Linux 依赖导致疯狂试错——然后直接提一个修改 Docker 环境的 PR，借 CODEOWNERS 自动派给维护者，最后拿单 PR 成本和评分曲线验证改进是否真的有效。<br><br>全网都在吹黑盒式自动记忆，根本说不清到底变聪明了还是在退化，这种把评分 Rubric 模板、防过拟合阈值和自动提 PR 改基建全盘公开的生产级方案太稀缺了，工程负责人和 AI 研发团队闭眼收藏。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Ben Holmes <span style="font-size:12px;color:#999999;font-weight:400;">@BHolmesDev</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">如果我们想信任 agent 编写更多软件，而不进行逐行代码审查，我们需要弄清楚如何衡量、测试和改进它们。<br><br>我们为此构建了一个自我引导系统，我们想展示如何你也可以构建一个：<a href="https://x.com/i/article/2130716910773731328" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2130716910773731328</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">If we want to trust agents to write more software, without line-by-line code review, we need to figure out how to measure, test, and improve them.<br><br>We've built a self-guiding system for this, and we want to show how you can build one too: <a href="https://x.com/i/article/2130716910773731328" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2130716910773731328</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenSEO 开源 12 个 Agent SEO 技能</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @JamesX_ai · 2026-12-11 12:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">做 SEO 的先停停，别急着续 Semrush 和 Ahrefs：GitHub 上 30,307 星的开源平替 OpenSEO，App、MCP server、12 个 SEO 技能整套放出来了，MIT 协议。<br><br>官方 12 月 4 日那条介绍帖 13.9 万曝光，收藏 1,868，是点赞的 2 倍多。<br><br>它能接进 Claude、Codex、ChatGPT、Cursor，让 agent 直接查你的 SEO 数据。<br><br>里面最有用的 4 块：<br>1. 6 条主流程：关键词研究、排名追踪、竞品洞察、外链、网站审计、AI 可见度<br>2. MCP server，官方说有 85 个 SEO 工具<br>3. 12 个技能：seo-audit、keyword-clustering、competitor-analysis、link-prospecting、local-seo、ai-visibility-audit 等<br>4. 自托管用 Docker 或 Cloudflare，自带 DataForSEO key 按用量付；托管版 $10/月起，一次关键词搜索约 $0.05<br><br>做 growth 可以这么用：<br>让 agent 先跑 competitor-analysis 拆对手的排名词和内容，再用 keyword-clustering 按搜索意图把词分到你要写的页面。<br>做 GEO 的，用 ai-visibility-audit 看品牌在 AI 回答里有没有被提到、引用的是哪些站。<br><br>链接：<a href="https://github.com/every-app/open-seo" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/every-app/open-seo</a><br><br>12 个技能一次跑不完，先收藏，下次排 SEO 选题时翻出来。关注 @JamesX_ai，每天一个做增长能直接上手的开源资源，我核过再发。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/64a3eee6820c41446cc0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/9da75c4d41f70e9b3f21.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/16f5374880f39cf45a4d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>鸿蒙微内核借 LKL 复用 Linux 驱动</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @WildVariable01 · 2026-12-11 10:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">华为纯血鸿蒙到底研究了个什么？<br><br>Linux开发者Xinran发现：<br><br>华为的自研微内核是绝对真实的。解包出来的 kernel.elf确实只有3.21 MB，它极其精简，架构极其优秀，是纯粹的自研微内核，负责核心的安全和调度。<br><br>关于那个 Linux6.6驱动库。微内核因为自身太精简，无法直接驱动成千上万种硬件。华为为了解决这个难题，采用了业界非常前沿的 LKL （Linux Kernel Library） 思路，把Linux6.6庞大的驱动框架封装成了用户态的<a href="http://libdh-linux.so" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://libdh-linux.so</a>。<br><br>这其实是一种极其聪明的工程取舍。这不仅保住了微内核的轻量和稳定（驱动崩溃不会拖垮整个系统），又复用了 Linux成熟的硬件生态，不需要把几万个驱动从头写一遍。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/160ac8add87a5cea137e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/5ab4279f2338b94b74ac.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
