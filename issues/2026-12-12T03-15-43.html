@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月12日 11:15">
+<title>AI技术雷达 · 12月12日 11:15 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;DigUp 用 EmbeddingGemma 2 实现本地多模态语义搜索</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;CubePlex 云端 Harness 支持 30 秒发版不中断 Agent</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Claude 状态页改用请求成功率计算可用性</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;magpie 在 Windows 上降低内存占用</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DigUp 用 EmbeddingGemma 2 实现本地多模态语义搜索</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @vincemask · 2026-12-12 10:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Mac 用户又多了一个值得安装的开源神器：DigUp。<br><br>基于 Google DeepMind 的 EmbeddingGemma 2，将本地文件搜索升级为多模态语义搜索，有潜力成为 Spotlight 的替代方案。<br><br>以前找文件需要记住文件名，现在只需要描述你想找的内容：<br><br>•「之前保存的 Agent 架构图」→ 定位图片<br>•「关于退款的合同条款」→ 定位 PDF 页码<br>•「介绍 MCP 的视频片段」→ 定位视频时间点<br>•「WebSocket 断线重连的实现」→ 定位源码及代码行<br><br>支持多模态语义检索、关键词混合检索、增量索引、跨语言搜索，充分利用 Apple Silicon 的本地推理能力。<br><br>对于 AI Coding 用户，还可以将 CLI 封装为 Agent Skill，让 Claude Code、Codex 具备跨项目的代码语义检索能力。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6217ddbf40e862e40267.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>CubePlex 云端 Harness 支持 30 秒发版不中断 Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xfgong · 2026-12-12 10:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">云端 Harness 比桌面 Harness 实现起来更复杂，特别是考虑到服务连续性的情况。 比如后端服务升级的时候，怎么保证长时间运行的 Agents 行动不断，前端的流式输出不断，完全不影响用户的实际体验？<br><br>下面介绍 CubePlex 怎么做到 30s 完成发版，老对话在后台继续跑不中断，而且零状态迁移风险的： 👇</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude 状态页改用请求成功率计算可用性</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @aChow_hz · 2026-12-12 10:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">用过各家 AI 接口的开发者，大概率都吐槽过同一件事：手头请求已经在狂报 529 过载了，点开官方状态页一看，上面照样挂着一片绿油油的 99.99% 可用。<br><br>Anthropic 今天把 Claude 状态页（<a href="http://status.claude.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://status.claude.com</a>）的算法改了。<br>以前是按官方有没有人工发事故公告来算在线率，现在直接改成按每 5 分钟窗口里“实际成功的请求占比”来算，而且把每个 API 模型档位、<a href="http://claude.ai" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://claude.ai</a> 和 Claude Code 全拆开单独报数。<br><br>最实在的变化在口径上：以后服务器端报错，包括大家最头疼的 529 过载，全都会直接扣进在线率里，不再靠人工慢半拍发公告兜着。<br><br>客户端 4xx 报错依然不算在故障里，这里面包括 429 限流；老的按事故统计版本也还在页面上保留着，客户现有的 SLA 赔付条款不会跟着变。<br><br>状态页本来就该替开发者说真话，让 529 实打实掉在曲线上，比发一百句“我们正在调查轻微抖动”体面多了。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">ClaudeDevs <span style="font-size:12px;color:#999999;font-weight:400;">@ClaudeDevs</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们正在推出一种在 Claude 状态页面上共享数据的新方式。它现在基于成功请求的占比，而不是我们发布的事件。你可以在 <a href="https://status.claude.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://status.claude.com/</a> 上查看 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We're rolling out a new way of sharing the data on the Claude status page. It's now based on the share of requests that succeed, rather than the incidents we post. You can see it on <a href="https://status.claude.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://status.claude.com/</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e4d1fe1954d2227676b4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>软件工厂应先完善循环再自动化</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @szw666888 · 2026-12-12 08:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这轮“软件工厂”热潮里，土豆姐大概是把问题看得最透的那批人！<br><br>前天直播，土豆姐 @poteto 问：“你的软件工厂到底产出了啥？啥也没有。”昨天她发了张二维码，整座工厂忙活一圈，最后只产出一个土豆。今天 Matt @mattyp    把那场直播重新剪了一版发出来，我又看了一遍，她其实一直在说同一件事：工厂不是不能搭，是顺序反了。<br><br>Matt Palmer 和 Lauren Tan（poteto）这场 92 分钟的对谈，我对照字幕整理了一遍。讲的是 software factory，但我觉得最值得企业记住的，是他们反复强调的顺序：先把循环做好，再谈自动化。<br><br>用大白话过一遍几个要点：<br><br>1、factory 到底是什么。Lauren 把 agent 的工作拆成几种循环。低信任循环里，agent 写出不好的代码，人去审查、去点，再让它改，多数人卡在这里。高信任循环里，agent 能写出好代码，也能自己验证。所谓 factory，就是在高信任循环上加一个自动触发。Matt 的总结是：factory 就是一个 trigger 加一个 loop。<br><br>2、不要自动化一个坏循环。Lauren 说，如果循环本身产出的代码不好，只把写代码这一步自动化，结果是你要去审一千个很差的 PR，还浪费了大量 token。她拿 T 恤工厂打比方：先保证做出来的衣服质量好，再谈产能。<br><br>3、规模化验证。他们团队发布 Grok Bot 客户端之前，会让 bot 在虚拟机里启动将要上线的生产构建，到处点、测新功能，看会不会崩，通过了才发布。Lauren 还讲了 property-based testing：不管输入什么，都检查输出是否合理；UI 上可以用 Antithesis 的 Bombadil 随机点击、乱输入、试快捷键。Matt 说，给 agent 的目标要能测量，比如不要说“快一百倍”，而是说“把延迟降到十分之一”。<br><br>4、poteto pyramid v2。从上到下是代码库结构、静态分析、验证、写成文字的 rules 和 skills、人工审查，越往下越贵。她说 rules、skills、AGENTS.md 很贵：每次对话都会被注入，占掉上下文；而且要知道一条规则到底有没有用，就得跑评测，换了模型还要重跑。能用代码、脚本、类型检查、CI 机械执行的，就从文字规则里挪出去。<br><br>5、Ship at 85%。Matt 说，做到 85% 就可以拿给别人看。Lauren 引用了“如果第一次发布时你不觉得尴尬，说明你等太久了”，以及“做不能规模化的事”。产品还没做出来、还没有用户反馈时，factory 是分心的事。她建议先自己手动收集反馈，等有了 traction，再考虑自动化。<br><br>我的看法：<br><br>第一，“先把循环做好，再自动化”，放到企业 Agent 里同样成立。一个流程如果靠人盯着才能保证结果对，就不要先接上定时任务或事件触发去批量跑。先把判断对错的标准做成系统能自己执行的检查。<br><br>第二，规模化验证和我一直讲的评测是同一个方向：看真实结果，而不是看 agent 怎么解释。他们的例子是在生产构建上真的点一遍，看功能能不能用、会不会崩。企业里对应的是去查订单、工单、数据库最后有没有变成应该的样子。<br><br>第三，业务规则也适合用这张金字塔来排。能写成校验、权限控制、流程拦截的规则，就不要只写在提示词里。提示词里的规则可能被漏读，换模型后也可能失效；写进系统的规则每次都会执行。<br><br>第四，Ship at 85% 我理解为早点拿出来给人用、尽早收集反馈，不是降低上线标准。企业里会改动生产数据的 Agent，上线前仍然要按真实系统状态验收；高风险操作也要停下来等人确认。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">matt palmer <span style="font-size:12px;color:#999999;font-weight:400;">@mattyp</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">与 @poteto 关于软件工厂的讨论<br><br>0:00 介绍<br>2:54 工程的未来<br>10:42 品味（抱歉）<br>18:53 什么是软件工厂？<br>32:24 规模化验证<br>39:25 poteto 金字塔 v2<br>53:54 DevEx<br>58:38 Ira Glass<br>1:05:56 Buyhards<br>1:13:03 以 85% 完成度发布<br>1:20:59 问答 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A discussion on software factories with @poteto<br><br>0:00 Intro<br>2:54 The future of engineering<br>10:42 Taste (sorry)<br>18:53 What is a software factory?<br>32:24 Verification at scale<br>39:25 The poteto pyramid v2 <br>53:54 DevEx<br>58:38 Ira Glass<br>1:05:56 Buyhards<br>1:13:03 Ship at 85%<br>1:20:59 Q&amp;amp;A </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/fc801c86d74eb81ec321.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>magpie 在 Windows 上降低内存占用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @magpie_router · 2026-12-12 09:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">magpie 在 Windows 上也测了一遍：<br><br>同一台 AMD Ryzen AI Max+ 395，Windows 11，同一个 424 KB 的 Claude Code 请求<br>· 空闲内存占用：36.6 → 24.3 MB（−34%）<br>· 处理完请求后的内存占用：58.6 → 41 MB（−30%）<br>· 每个请求分配的内存：4.3 → 2.3 MB（−47%）<br>· 每个请求的 CPU：21.2 → 21.7 ms，基本持平，接下来接着压<br><br>v0.1.3621（11 月 11 日）对比 v0.1.6269（今天），三轮取平均<br><br><a href="https://x.com/magpie_router/status/2131292326756864387" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/magpie_router/status/2131292326756864387</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e11bc82a5f81b4d32271.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Magpie <span style="font-size:12px;color:#999999;font-weight:400;">@magpie_router</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">magpie 这一个月的性能优化，实测对比：<br><br>同一台 M4 Pro，同一个 424 KB 的 Claude Code 请求<br>· 每个请求的 CPU：36.9 → 18.8 ms（−49%）<br>· 每个请求分配的内存：12 → 4.2 MB（−65%）<br>· 处理完请求后的内存占用：102 → 71 MB（−30%）<br>· 空闲内存占用：56 → 43 MB（−23%）<br><br>v0.1.3621（11 月 11 日）对比 v0.1.6185（今天），两轮取平均</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e4e77a4a3ebbeb142784.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Pi Agent 1.10 配置优化降低上下文开销</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaomovps · 2026-12-12 10:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Pi Agent 升到 1.10.0 后，这 5 个官方配置一定要立刻调🔥<br><br>前面我分享了一下我 Pi Agent 的插件配置，现在 Pi 官方已经更新到 1.10.0 的版本了，其实配置文件里面有很多老的配置都需要做处理和优化<br><br>我自己也花了一点时间去看了一下最新的文档，再结合 AI 把我自己的 Pi Agent 做了一下优化，今天分享出来：<br><br>1、用 modelThinkingLevels 分模型定档，别全局锁死 high<br><br>全局 defaultThinkingLevel 建议先降到 medium，再在 modelThinkingLevels 里按 provider/modelId 单独定档<br><br>比如把 Codex 主力留给 high，MiniMax M4、Gemini 4 Neon 这类容易在思考里狂飙 Token 的模型锁在 medium，省额度还不掉手速<br><br>2、用 enabledModels 给 Ctrl+P 瘦身，顺手查一下旧默认模型<br><br>接了 OpenRouter、Radius 或几个订阅之后，模型列表动辄三四百个，在 settings.json 配好 enabledModels，直接支持 provider/model:thinking 写法，按 Ctrl+P 一键轮切你最常用的 4 到 5 个主力模型和对应档位<br><br>老用户顺手核对一下 defaultModel，像早期的 openai-codex/gpt-6-sol 现在已经报错不支持了，记得换成 gpt-6.2-sol<br><br>3、打开 1.9.0 重写后的原生 +codemode，给重叠插件做减法<br><br>在 defaultTools 里加上 +codemode 就能开启，1.9.0 把它的描述砍到了以前的三分之一，inlineBudget 默认就是 0，上百个 MCP 工具全藏在 api() 按需查询背后，不塞满首轮上下文<br><br>它本身就能在沙盒里批处理工具并过滤超长输出，开了之后，功能重叠的第三方上下文压缩插件可以直接卸掉，少交每轮固定框架税<br><br>4、把 notices 缓存和推理告警全打开<br><br>settings.json 里默认关着的 notices 建议打开 cacheMisses、reasoningDrops 和 compactionCosts，一旦 Prompt Cache 失效重算、推理块被丢弃或者触发压缩，窗口里会直接亮提示<br><br>装了 pi-footer 的话，顺手把 contextConditionalColors 设为 true，加上 cache-hit-rate 和 output-speed，状态栏一眼盯死缓存命中率<br><br>5、吃满 1.9.1 隐形升级，顺手关掉启动刷屏<br><br>1.9.1 刚修掉长对话含中文缩放重绘卡顿的问题，还把当前模型名写进了系统提示词（直接解决 Qwen4-35B-A3B 一半轮次跳思考的坑），Radius 默认模型也切到了 deepseek-v4.1-flash<br><br>日常配置顺手补上 quietStartup 设为 header、collapseChangelog 设为 true，再给 settings.json 和 mcp.json 加上官方 $schema，改错键名编辑器直接报错<br><br>最近 Pi 官方更新的其实比较频繁了，主要是模型上新和对应匹配的模式都增加了，而且添加了很多细节方面的优化<br><br>我整体使用下来感觉都非常棒，而且每一次新模型上新，官方都会第一时间接入，这是我最喜欢的<br><br>它也是我最喜欢的测试模型的 Agent，没有之一</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/093e46ad65c7c07fca92.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/0ed6a54a299272bd37a4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">小墨同学 <span style="font-size:12px;color:#999999;font-weight:400;">@xiaomovps</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">又给自己的 Pi Agent 做了次大扫除，最后只留下这 3 个插件🔥<br><br>前两天我一直在聊给 Agent 工具箱做减法，最近顺手把自己主力用的 Pi Agent 也彻底整理了一遍<br><br>以前折腾的时候装过一堆扩展，像早期看缓存和状态用的 pi-lens、pi-cache-graph，还有之前为了连谷歌会员装的反重力 ACP 插件（pi-antigravity-acp-provider）<br><br>但是这两天 Pi 1.9.0 已经原生支持谷歌个人订阅授权了，我就顺手把反重力的 ACP 插件直接处理掉了，原则很简单，只要官方原生把能力补齐了，过渡插件立刻删，绝不多套一层增加出问题的概率<br><br>另外我还在 settings.json 里顺手屏蔽了二十多个平时根本用不上的 Skills，避免每次启动白塞一堆无关说明占上下文<br><br>一轮精简下来，现在我主力 Pi 里真正留着的就只剩这 3 个插件，凑巧还全是同一个作者 nicobailon 维护的：<br><br>1、pi-web-access｜补齐联网搜索、抓网页和看文档<br><br>Pi 本体默认只留 4 个基础本地工具，日常写代码或者调研最缺的就是顺手的联网能力<br><br>这个包把联网搜索、抓网页正文、拉 GitHub 仓库、读 PDF 甚至理解 YouTube 和本地视频全收进了一套插件里，底层还能自己配 Parallel、Tavily、Firecrawl 这些常见引擎，留这一个就够了，不用再装一堆功能撞车的搜索 MCP<br><br>安装：pi install npm:pi-web-access<br>地址：<a href="https://github.com/nicobailon/pi-web-access" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/nicobailon/pi-web-access</a><br><br>2、pi-powerline-footer｜盯紧上下文、缓存命中和花费的底栏<br><br>跑长任务最怕不知道上下文快爆了、缓存有没有命中，或者不知不觉烧了多少钱<br><br>我自己把这个底栏改得很素，关掉多余的欢迎语，切成了清爽的 ascii 样式，底下只留最关心的几项：当前模型、思考档位、目录和 Git 分支改动、上下文占用百分比、缓存读取量以及当前花费，干活时扫一眼心里就有底<br><br>安装：pi install npm:pi-powerline-footer<br>地址：<a href="https://github.com/nicobailon/pi-powerline-footer" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/nicobailon/pi-powerline-footer</a><br><br>3、pi-subagents｜重活需要隔离上下文时再拉子代理<br><br>Pi 核心一直很克制，没有把重型多 Agent 框架硬塞进默认配置里，平时写小改动我也不怎么开子代理<br><br>但是真碰上需要把深度调研、代码审查或者独立模块拆出去跑，又不想把主会话上下文搞脏的时候，这个包补上的单子代理委派和多步骤工作流就很顺手，平时按需调用，不常驻抢戏<br><br>安装：pi install npm:pi-subagents<br>地址：<a href="https://github.com/nicobailon/pi-subagents" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/nicobailon/pi-subagents</a><br><br>玩了这么久 Pi，我现在越来越觉得，好用的配置从来不是装满几十个插件，而是每隔一阵就看看哪些已经被官方原生替代、哪些几周都没触发过，果断清掉<br><br>新手如果刚上手 Pi，照着这 3 个按需装其实就完全够用，甚至连第三个子代理都可以先不装，先把联网和底栏监控跑顺了再慢慢加</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6981f99e50442d88fffa.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d03f989dfd9bd07886ce.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
