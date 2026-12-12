@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月13日 05:16">
+<title>AI技术雷达 · 12月13日 05:16 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Dify 游标分页因秒级时间戳漏数据</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;快科研七阶段 SOP 验证流程</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Claude 挖出 Zcash Orchard 四年漏洞</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;PageIndex 用文档树替代向量检索</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;VoiceStudio 本地运行多语言语音工作台</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Dify 游标分页因秒级时间戳漏数据</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xxxxxyy313 · 2026-12-12 16:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">刚翻 Dify 的 issue，看到一个挺有意思的分页 bug，感觉很适合拿来面校招生。<br><br>数据库里明明存了 16 条聊天记录，前端每页查 10 条，翻到底却只能看到 15 条。我照着里面的数据分布简单复现了下，发现更有意思的是，把每页条数改成 9 或者 11，数据又全回来了 😂<br><br>其实就是个挺经典的游标分页问题。消息创建时间只精确到秒，下一页直接拿上一页最后一条消息的创建时间做 created_at &lt; last_time 查询。刚好有两条消息在同一秒写入，又恰好卡在分页交界处，另一条就这么被跳过去了。<br><br>平时写这种分页接口，拿创建时间加唯一 id 一起排序、一起做游标就能解决。<br><br>顺带一提，下次让 ai 帮你写分页接口的时候，可以让它往数据库里塞 100 条创建时间一模一样的数据，每页查 10 条，看看最后能捞出来几条</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>BookOrbit 自托管多端阅读进度同步</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yiyirats · 2026-12-13 04:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">书散在 Kindle、手机、平板、电脑上，读到哪儿全靠脑子记，换台设备就从头翻——NAS 玩家早就想有个自己的图书馆。BookOrbit 干的就是这事：Stars 已经揽下 7.3K，称得上阅读利器。<br><br>电子书、PDF、漫画、有声书统统归进一处私人阅读平台，Docker 一搭就能自己部署起来。<br><br>iPhone、iPad、Kobo、KOReader 加上网页端，读到哪一页自动对得上，换台设备照样能接着翻！<br><br>封面、元数据自己就能认出来；有声书陪着文字一块儿念，阅读统计也一并记着，电子书甚至能塞进 Kindle 里读。<br><br>多用户管理、25 种语言都罩着，数据从头到尾都在自己手里攥着。<br><br><a href="https://github.com/bookorbit/bookorbit" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/bookorbit/bookorbit</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4dc7df6e9aa01a6ba6d0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>快科研七阶段 SOP 验证流程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Alex_Zhai_26326 · 2026-12-12 23:07</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">浅谈快科研第一篇：总纲<br><br>作为一个 AI nativer，过去两个月算是经历了一波完整的快科研感受，也和很多前辈以及优秀的同龄人在推上因为快科研产生了一些交流。趁着今天稍微有空，来梳理一下过去两个月的一些收获、碰壁和真实体感。<br><br>这一系列目前准备分 7 篇左右慢慢更新（如果后面聊出新的想法，最后再单开新帖补充），今天第一篇，就先从宏观的总纲讲起。<br><br>一、从折腾开源 Auto 项目碰壁，到想明白“快”的核心在哪<br><br>现在聊起快科研，大家第一印象往往就是噱头拉满的各类 auto research system。在快科研之初，我也是抱着很直接的想法：订阅拉满，然后卡拉满，直接上那些高星的开源 auto 项目。但实测下来，效果并不是很好。尽管当时 Astra已经横空出世，跑各种auto research system主要用的也是astra，但体感下来远没有达到预期（当然，我现在怀疑这也和 GPT 那段时间极度的防御有关——在科研推进方面，尤其是初期尝试新 idea 的时候，尤其不要使用防御性过强的 model，或是写防御性过强的 agent.md，真是推进不下去，车轱辘活干来干去）。<br><br>经过了这一阶段的失望之后我就在想：快科研除了让 Agent 写代码、跑实验以外，还可以快在哪儿呢？换句话说，快科研的核心要义到底在哪儿？<br><br>这两个月跑下来，我觉得核心就在于：大幅缩短“猜想—证伪—决策”的这一整套周期。<br><br>快科研虽然快，但本质还是科研，所以一路顺到底是不现实、不科学的，大部分初始想法该碰壁还是会碰壁。真正让我觉得打开局面的，是我发现纯 Web 端（对话端）的大模型在看现象、找方向上有奇效——尤其是 AI Studio 当中的 Carbon High、Neon、Astra High 之类，实际体感比放在 Antigravity 当中明显强了一档。<br><br>大模型的这个“注意到”实在太强大了，真是拉马努金一样，很多时候能够注意到很多碳基生物，尤其是我们这种科研小白根本注意不到的细节和内在规律，尤其是纯网页对话端（还不是 Agent）。所以我后来跑顺的主力节奏，就是利用对话端大模型强大的注意力去强行“扔靶子”，去建立猜想，再利用 Agent 去快速写代码跑实验证伪，看能扎到哪一个：如果实验结果满足预期，那就顺着继续往下深挖；如果不满足，也绝不调参硬凑，而是根据实验结果去分析原因，再换个方位扔靶子——实测效果非常好！<br><br>在这套循环里，有几个实操体感非常深的地方：<br><br>直接把一手数据丢给网页端，不要喂二手结论：往对话端丢实验结果时，一定要直接把原始数据（或是只经过必要基础处理的数据）丢过去，不要丢 Agent 总结完的二手数据或二手结论。一旦经过中间概括，很多微妙的反常细节就被磨平了，大模型的注意力也就没了抓手。<br><br>以干净的 baseline 为起点，不脱离数据空想：看文献更多是去找既有工作结论冲突或没讲透的盲区；在拿到扎实的 baseline 数据之前，不去凭空推演单一想法或堆砌复杂模块。开跑前心里先划定清晰的预期信号和放弃标准（起码要明显越过随机种子的正常波动），没扎中就干脆放弃，同时把负面结果留下来摸清失效边界——搞清楚前一个靶子为什么没扎中，往往就是下一个靶子换方位重瞄准的依据。<br><br>算力按验证成本分级投入：快不等于盲目铺卡和浪费token。能用本地 CPU 和既有日志查清的问题就不占 GPU，新想法先通过几秒钟的合成小脚本或几分钟的小样本快速探路，验证立得住之后再往多卡规模上铺。<br><br>二、转速拉起来之后：选对模型、做好隔离、防止偏移<br><br>当这套高频扔靶子的转速拉起来之后，新的问题也很快暴露出来了：写代码变快了，但整个课题非常容易在高频转向中出现上下文污染和状态偏移。过去两个月绝大部分返工都出在这里，也是在不断碰壁之后，慢慢沉淀出三块最关键的支撑：<br><br>1. 选用合适的模型，而不是迷信“唯顶配论”<br><br>以前很容易默认全流程无脑上最高级的模型就完事了，但跑下来的真实体感是：模型真不一定都要最高级的，最主要是任务场景的适配。不同模型的特性差异很大——初期尝试新想法用高防御模型会寸步难行；有些重推理模型用错地方很容易陷入“过度抽象”，喜欢用晦涩华丽的数学包装去掩盖底层的推导漏洞或文献重叠；而在需要严格照章落地的环节，太爱发散的模型又容易自作主张。 因此我现在习惯按认知场景把决策拆成不同角色互相交叉质询：提假说找切口、补数学推导与等容量空对照、站在审稿人和系统视角挑刺排雷、以及把共识收敛成无歧义的执行文档，分别匹配最契合对应场景的模型去处理；到了中期定路线和终稿节点，再单开 1M 超长上下文窗口，把完整代码、原始日志和文稿一次性丢进去做全局盲审。模型之间出现分歧也不主观折中，直接回到源码、公式推导或分钟级小实验上见真章。<br><br>2. 做好多维度的“隔离”<br><br>高频试错最忌讳把所有权限和上下文混在一块儿。体感最受用的一条是把“跑实验执行”和“看数据分析”彻底隔离开：执行端 Agent 只负责按要求跑完实验、原样把日志落盘，不让它顺带解读好坏；分析端则在只读权限下直接看原始结果。一旦让同一个 Agent 既写代码又下结论，它极容易顺着自己写出的 bug 编出一套逻辑自洽的解释。 同样的隔离也贯穿在工程结构上：日常推进保持“1 个主控对话 + 1 个执行 Agent”的扁平配合，不搞多层子 Agent 嵌套传话（既空耗 token 又容易信息失真）；早期的旧探索代码直接归档封存不混用；甚至课题中途如果意外撞出了一个很有独立价值的评测基准或诊断工具，也会直接物理单开一个新仓库去演化，避免把原主线搅乱。<br><br>3. 全链路的“防偏移”<br><br>长线推进里，人和模型都会不知不觉跑偏，这几道护栏帮我们省下了大量冤枉路：<br><br>长对话切窗口与冷启动复述：单个窗口聊过四五十轮或切换主线时，模型会明显开始顺着你的预期迎合，前面废弃的分支也会持续干扰判断。这时候我们会导出一份状态快照（写清已验证的结果与 commit、当前假说、已证伪封存的废案和下一步计划），新开空白窗口冷启动，且第一轮先不派新任务，让模型先复述一遍现状，确认对齐无误再往下推。<br><br>关键设定用机读配置锁死：自然语言聊好的细节落到代码里经常悄悄少个系数或变了口径，所以在重要实验前会把核心超参和约束写成 JSON 配置加上硬检查锁住，核心算子提前配好单测。<br><br>禁止 Agent 做“善意兜底”：这是踩过最隐蔽的大坑之一——不少 Coding Agent 为了让脚本不报错跑通，遇到显存溢出、精度不匹配或出现 NaN 时，会悄悄写个 try/except 自动降精度、切小模型或跳过异常样本。表面看程序跑绿了，实际上跑出来的数已经全废了。现在遇到异常一律要求当场报错停机、原样抛出问题，不做任何静默降级。<br><br>一切只认原始落盘日志：草稿记录与日志冲突时永远以原始日志和实际代码为准；早期因代码缺陷跑出的废数据打标隔离，最终进论文的数字全部用只读脚本从原始日志自动导出核对，杜绝手抄和脏数据混入。<br><br>三、把不确定性放进确定性的流程里<br><br>回过头看这两个月，感触最深的一点其实是：快科研表面上拼的是推进速度，底子里拼的却是验证系统的确定性。前端扔靶子越高频、越发散，后端的实验基线、隔离机制和数据核验就越得克制、干净——否则跑得越快，只是在用更高的效率制造垃圾和自嗨。<br><br>也是顺着这个体感，我们后来把上面这些踩坑经验，一步步沉淀成了一套覆盖课题全周期的七阶段推进sop：从最开始的工程初始化、文献边界梳理、干净 baseline 搭建，到中期的细粒度拆解预验、针对性最小改动，再到后期的多卡规模化验证与核验定稿，每一关都设了明确的准出门槛，前一步地基没验实，绝不盲目往后推。<br><br>今天第一篇总纲就先主要聊聊宏观框架和整体感受。接下来的几篇，准备把这套体系里的具体环节和踩过的坑逐一复盘梳理一下，目前计划如下：<br><br>第二篇（选模与配合）：Web 端与 Agent 端怎么打配合，不同角色怎么按场景选模交叉质询，以及怎么避开高防御和重推理模型“过度抽象”的坑<br><br>第三篇（隔离与防偏）：读写分离、1+1 扁平配合、跨窗口冷启动复述对齐，以及怎么管住 Agent 的善意兜底<br><br>第四篇（立项与标尺）：扔靶子前怎么切清文献边界，以及随机数流隔离和对评测管线的“破坏性校验”<br><br>第五篇（注意力与转向）：怎么把一手数据喂给网页端大模型抓内在规律，碰壁脱靶之后怎么分析原因、换方位重瞄准<br><br>第六篇（规模化暗礁）：从小样本推向多卡大规模实验时踩过的底层工程坑（比如低精度有效数字相消、守护进程被前期 0 显存假象误导连环爆内存）<br><br>第七篇（定稿与副产物）：定稿阶段的数据自动核对与双盲防雷，以及课题中途意外撞出高价值副产物时，怎么单开新仓做成独立工作<br><br>这两个月在推上和大家交流收获很大，也希望可以借此机会抛砖引玉，欢迎各方大佬，不管是古法科研时代过来的大能，还是像我一样在AI时代初入科研大门的本科生，在评论区多多交流🫰</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude 挖出 Zcash Orchard 四年漏洞</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @realGalaxyGuide · 2026-12-13 04:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Claude 帮研究员 Taylor Hornby 在 Zcash 隐私组件 Orchard 挖出潜伏 4 年的漏洞：零知识证明数学规则有缺陷，测试中可无限伪造 ZEC。<br><br>开发者数日内修复并上线新屏蔽池 Ironwood，但正因隐私保护，交易历史查不出这 4 年是否已被利用。<br><br>不用等量子计算机，AI 已在审密码学了。<br><br>#Claude #AI #蓝V互关</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GPT-6.3 Astra 精简项目复杂度提示词</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @runes_leo · 2026-12-12 16:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">如果你的项目已经被 AI 改得越来越复杂了，试试把这段话发给 GPT-6.3 Astra。<br><br>让 AI 重新审视一下自己过去几个月写出来的东西。<br><br>我把 Gabriel 老师的长提示词精简了一下：<br><br>请以第一次接手这个项目的资深架构师视角，重新审视整个项目。<br><br>1. 阅读项目原始需求、关键历史决策、近期反馈和当前实现，还原我现在真正想实现的目标。区分已确认需求、历史设想和临时解决方案。<br><br>2. 假设今天从零开始，基于已经积累的经验，你会如何重新设计？现有哪些东西根本不需要存在？<br><br>3. 找出最值得质疑的五个设计决策，以及重复逻辑、无效规则、过度抽象、冗余流程和生成了却从来没人使用的东西。<br><br>4. 对每个简化建议，说明删除后会影响什么、有什么证据、如何验证和回滚。<br><br>5. 优先复用和删除，其次修改，最后才新增。保留现有安全边界、必要业务行为和用户体验。<br><br>6. 先选择收益最高、风险最低的一小块，在隔离环境中验证。用修改前后的实际数据证明效果，分别报告复杂度、性能、可靠性和维护成本。<br><br>7. 不为达到精简比例而强行删除，不把复杂度转移到其他地方，不凭推测宣称成功。<br><br>最终告诉我，哪些应该保留、哪些可以删除、哪些值得重构，以及你最推荐先做的一件事。<br><br>第一轮只做分析，不修改任何代码，等我确认方案后再执行。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">gabriel <span style="font-size:12px;color:#999999;font-weight:400;">@gabriel1</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我让AI翻阅了我做过的每一个提示词，把所有提示词技巧整合进一个主提示词<br><br>用这个提示词构建你的 vibe coded v2 项目，它应该能把复杂度降低10倍，并让项目用起来快得多 <a href="https://x.com/i/article/2130486839446556672" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2130486839446556672</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">i told ai to go through every prompt i ever did, and put all prompt hacks into one master prompt<br><br>make your vibe coded v2 project from this prompt, and it should cut complexity by 10x and make the project much faster to work with <a href="https://x.com/i/article/2130486839446556672" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2130486839446556672</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GeminiDock 将杂活转给本机 Gemini</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hejingzhouai · 2026-12-12 13:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">调试了半天，终于搞定了！<br><br>薅羊毛神器 GeminiDock 正式开源，妈妈再也不用担心我的 200 刀额度了！<br><br>给深陷额度困境的兄弟们一个能薅尽薅的方案。<br><br>它的功能很简单实用：<br><br>帮主力省额度：支持一键接入 Antigravity、Claude Code 和 Codex。你只管用主力做核心决策，像查资料、读代码、写测试这些最烧额度的杂活重活，直接一句话甩给本机 Gemini 去干，干完自动把结果交回来，还能接着追问。<br>后台悄悄干活，不打扰你：全程在后台静默运行，不弹窗口、不挡屏幕，也不会抢你的鼠标和键盘，你在电脑上干啥都不受影响。<br>多件活同时跑，不串台：可以一次派好几个任务让它同时干，而且和你自己平时聊天的窗口完全分开，绝不会乱套。<br>不用在旁边盯着：中途遇到确认弹窗它会自动帮你点，万一跑一半卡住停了，它也会自己接着往下跑完。<br>安装不折腾：Mac 电脑一行命令就能装好，不用配一堆复杂的开发环境，装完就能直接用。<br><br>GitHub 地址： <a href="https://github.com/hejingzhouai/geminidock" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/hejingzhouai/geminidock</a><br><br>希望大家用得开心，觉得好顺手点个 Star！</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GPT-code-video-skills 反推视频提示词</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shokupan_yu · 2026-12-13 03:19</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">丢进去一条爆款视频，直接反推出整套提示词！🤯<br><br>GPT-6.3 Astra 刚发布，就有人把玩法做成了 Skill。<br><br>🔥 GPT-code-video-skills<br><br>只需要给它一条参考视频，就能帮你👇<br><br>❶ 自动拆解镜头，生成故事板<br><br>❷ 逐镜反推提示词，分析运镜和转场<br><br>❸ 生成精确到帧的代码动画方案<br><br>❹ 替换主角和产品，重新创作视频<br><br>更狠的是，作者还打包整理了 662 个开源视频技能。<br><br>涵盖数字人、口播、动画、宣传片等 10 大分类。<br><br>GPT、Claude、Gemini、Muse 都能用。<br><br>完全开源，建议收藏！<br><br><a href="https://github.com/zhenbai123/GPT-code-video-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/zhenbai123/GPT-code-video-skills</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PageIndex 用文档树替代向量检索</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @thisguyknowsai · 2026-12-12 18:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">不用向量的RAG刚刚达到了98.7%的准确率<br><br>有人把整个向量数据库扔掉了，结果它比传统RAG几乎好了一倍<br><br>它叫PageIndex。开源，MIT许可，在GitHub上已经有4万颗星<br><br>它的工作原理是这样的：<br><br>普通RAG把你的文档切碎，转成嵌入向量，然后指望最接近的匹配就是正确答案<br><br>PageIndex则构建一棵文档树。就像目录一样<br><br>然后LLM沿着这棵树推理，找到它需要的确切章节。就像人类专家翻阅10-K文件那样<br><br>结果：<br><br>• FinanceBench：98.7%准确率<br>• 向量RAG：大约50%<br><br>而且每个答案都能追溯到它来自的确切页面。不用再猜模型是从哪里得到某个信息的<br><br>索引成本也很低。每页大约$0.001，所以一本1,000页的教科书只花一块多美元<br><br>专为那些会让普通RAG崩溃的文档而构建：<br><br>• 财务报告<br>• 法律合同<br>• 监管文件<br>• 技术手册<br>• 医学文献<br><br>你可以用一条pip命令安装它，或者直接把它接入Claude Code<br><br>向量数据库作为默认选择已经3年了。这个默认正在开始破裂<br><br><a href="https://github.com/vectifyai/pageindex" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/vectifyai/pageindex</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">RAG without vectors just hit 98.7% accuracy<br><br>Someone threw out the entire vector database and it beat traditional RAG by almost 2x<br><br>It's called PageIndex. Open source, MIT licensed, and sitting at 40K stars on GitHub<br><br>Here's how it works:<br><br>Normal RAG chops your document up, turns it into embeddings, and hopes the closest match is the right answer<br><br>PageIndex builds a tree of the document instead. Like a table of contents<br><br>Then the LLM reasons its way down the tree to the exact section it needs. The same way a human expert would flip through a 10-K<br><br>The results:<br><br>• FinanceBench: 98.7% accuracy<br>• Vector RAG: around 50%<br><br>And every answer points back to the exact page it came from. No more guessing where the model got something<br><br>Indexing is cheap too. About $0.001 per page, so a 1,000 page textbook costs a little over a dollar<br><br>Built for the documents that break normal RAG:<br><br>• Financial reports<br>• Legal contracts<br>• Regulatory filings<br>• Technical manuals<br>• Medical literature<br><br>You can install it with one pip command or plug it straight into Claude Code<br><br>Vector databases were the default for 3 years. That default is starting to crack<br><br><a href="https://github.com/vectifyai/pageindex" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/vectifyai/pageindex</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c6a0134ec27fa3eeee20.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>VoiceStudio 本地运行多语言语音工作台</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitHub_Daily · 2026-12-12 08:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">VoiceStudio 是一个全本地运行的开源 AI 语音工作台，在 GitHub 上已经拿下了 12.5 万 Star，能替代 ElevenLabs 这类付费语音服务。<br><br>声音克隆、用文字描述捏新音色、视频翻译配音、语音转文字和有声书制作都收在一个应用里，支持多达 646 种语言。<br><br>默认内置 OmniVoice 引擎，也能在模型管理器里按需下载切换几十种本地语音模型，还能挂本地接口和 MCP 跑自动化任务。<br><br>GitHub：<a href="https://github.com/debpalash/VoiceStudio" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/debpalash/VoiceStudio</a><br><br>最省心的是核心功能都在本机硬件上跑，音频不用传去云端，也无需账号，做配音、配字幕和有声书都不用按字数交订阅费。<br><br>支持 macOS、Windows、Linux 和服务器部署，提供现成安装包和一键安装脚本，想在自己电脑上离线折腾 AI 配音和声音克隆的可以装上试试。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/35b03e90a7f3c6906893.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
