@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月13日 05:32">
+<title>AI技术雷达 · 12月13日 05:32 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Claude Code 仓库结构化四件套</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;2TB 硬盘离线备份知识与本地 AI</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Rust 浏览器 Obscura 专为 AI Agent 打造</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;MediaTek mt_wifi 驱动可绕过 WPA3</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;英伟达用股权投资绑定算力云客户</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Code 仓库结构化四件套</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @SolhawkGo · 2026-12-13 03:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🤯大多数人搞反了：让 Claude Code 真正好用的关键，不是把提示词写得更漂亮，而是把仓库结构整理清楚！<br><br>这套方法叫「Claude Code 项目的解剖结构」，一共 4 个部分。仓库乱，Claude 就像个聊天机器人；仓库清晰，它才像住进你代码库里的工程师。<br><br>核心结构：<br><br>→ 为什么：系统做什么<br>→ 地图：东西放在哪里<br>→ 规则：什么允许、什么禁止<br>→ 工作流：工作如何完成<br><br>1️⃣ CLAUDE.md = 仓库记忆，越短越好<br><br>它是 Claude 的行动指南，不用写成很厚的文档，只放三件事：<br><br>→ 目的：系统为什么存在<br>→ 仓库地图：项目怎么组织<br>→ 规则 + 命令：Claude 该如何运作<br><br>CLAUDE.md 一长，模型就开始忽略关键信号。清晰比篇幅重要。<br><br>2️⃣ .claude/skills/ = 可复用的专家模式<br><br>别在提示词里反复重复指令，把常见工作流做成技能，例如：<br><br>→ 代码审查清单<br>→ 重构手册<br>→ 调试流程<br>→ 发布流程<br><br>Claude 能瞬间切到专业模式。效果：跨会话、跨团队成员的输出更一致。<br><br>3️⃣ .claude/hooks/ = 护栏<br><br>模型会忘，钩子不会。必须始终自动执行的动作交给钩子，例如：<br><br>→ 编辑后跑格式化工具<br>→ 核心代码变更后触发测试<br>→ 阻止访问敏感目录（认证、计费、迁移）<br><br>这样 AI 工作流才变成可靠的工程系统。<br><br>4️⃣ docs/ = 渐进式上下文<br><br>别把提示词塞满，让 Claude 自己查文档：<br><br>→ 架构概览<br>→ ADR（工程决策记录）<br>→ 运维操作手册<br><br>Claude 不用把所有内容记在脑子里，只要知道真相在哪里。<br><br>5️⃣ 给关键模块加本地 CLAUDE.md<br><br>系统里总有些地方藏着复杂之处，在这些区域放本地上下文文件，比如：<br><br>src/auth/CLAUDE.md<br>src/persistence/CLAUDE.md<br>infra/CLAUDE.md<br><br>Claude 在危险区域工作时能准确理解风险，错误会大幅减少。<br><br>真正的转变在这儿：提示词是暂时的，结构是长久的。<br><br>一旦仓库为 AI 而设计，Claude 就不再像个聊天机器人，而是开始像一个扎根项目的工程师 🚀<br><br>做 Claude Code 开发的兄弟，这套结构值得直接收藏！<br><br><a href="https://x.com/solhawkgo/status/2131522302139597259" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/solhawkgo/status/2131522302139597259</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5c8a00ac00f1fea90f07.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Solhawk <span style="font-size:12px;color:#999999;font-weight:400;">@SolhawkGo</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">这简直太疯狂了……<br><br>谷歌前首席执行官埃里克·施密特刚刚透露了未来2年最大的赚钱机会之一：<br><br>“如果你想赚大钱，方法很简单。创办一家智能体AI公司。打造一个能解决实际问题的智能体。<br><br>如果你的智能体表现优于竞争对手，你就可以把它做成一家正规公司，并拥有100%的股权。”<br><br>趁它还没被刷走，先收藏这条帖子。<br><br>以下是相关资源，每一项都免费：<br><br>Claude Code 入门<br>官方新手指南<br><a href="http://code.claude.com/docs/en/overvi" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://code.claude.com/docs/en/overvi</a><br><br>Claude Code 最佳实践<br>了解 Anthropic 自家工程师如何使用它<br><a href="http://code.claude.com/docs/en/best-p" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://code.claude.com/docs/en/best-p</a><br><br>打造真正能用的智能体<br>来自 Anthropic 研究的经验教训<br><a href="http://anthropic.com/research/build" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/build</a><br><br>为长期运行的智能体打造运行环境<br>防止智能体随着时间推移出现故障<br><a href="http://anthropic.com/research/effec" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/effec</a><br><br>Claude Agent SDK<br>使用相同的底层技术创建智能体<br><a href="https://github.com/anthropics/claude-code" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/anthropics/claude-code</a><br><br>Claude Code 技能<br>为你的AI智能体构建可复用的功能<br><a href="http://code.claude.com/docs/en/skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://code.claude.com/docs/en/skills</a><br><br>Claude Code 中的钩子<br>为你的AI智能体设定必须遵守的规则<br><a href="http://code.claude.com/docs/en/hooks" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://code.claude.com/docs/en/hooks</a><br><br>自定义子智能体<br>创建协同工作的专业智能体<br><a href="http://code.claude.com/docs/en/sub-ag" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://code.claude.com/docs/en/sub-ag</a><br><br>记忆<br>教 Claude 记住你的项目背景<br><a href="http://code.claude.com/docs/en/memory" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://code.claude.com/docs/en/memory</a><br><br>Claude Code 实战<br>一门实用的免费实操课程<br><a href="http://anthropic.skilljar.com/claude-code-in" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.skilljar.com/claude-code-in</a><br><br>Claude Code 精选资源<br>工具和资源的完整合集<br><a href="https://github.com/hesreallyhim/a" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/hesreallyhim/a</a><br><br>Claude Code GitHub Action<br>部署智能体来处理拉取请求和问题<br><a href="https://github.com/anthropics/claude-code" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/anthropics/claude-code</a>…<br><br>Anthropic：使用 Claude 掌握AI基础<br><a href="http://imp.i384100.net/9Vyr33" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://imp.i384100.net/9Vyr33</a><br><br>Anthropic：使用AI和Claude实现自动化<br><a href="http://imp.i384100.net/E0RWXK" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://imp.i384100.net/E0RWXK</a><br><br>Anthropic：与AI和Claude协作<br><a href="http://imp.i384100.net/JkRaN2" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://imp.i384100.net/JkRaN2</a><br><br>Anthropic：使用 Claude API 进行开发<br><a href="http://imp.i384100.net/n4WzQV" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://imp.i384100.net/n4WzQV</a><br><br>Anthropic：模型上下文协议，高级篇<br><a href="http://imp.i384100.net/3km3Nr" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://imp.i384100.net/3km3Nr</a><br><br>Anthropic：如何教授AI使用方法<br><a href="http://imp.i384100.net/R02X9X" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://imp.i384100.net/R02X9X</a><br><br>Anthropic：人人适用的实用AI（专项课程）<br><a href="http://imp.i384100.net/AgBqn1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://imp.i384100.net/AgBqn1</a><br><br>用于营销的 Claude AI<br><a href="http://imp.i384100.net/enkbGz" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://imp.i384100.net/enkbGz</a><br><br>从零开始学 Claude<br><a href="http://imp.i384100.net/AgRGD7" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://imp.i384100.net/AgRGD7</a><br><br>Claude Code：使用AI智能体进行软件工程开发<br><a href="http://imp.i384100.net/OeGoDn" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://imp.i384100.net/OeGoDn</a><br><br>与AI和Claude协作<br><a href="http://imp.i384100.net/JkRaN2" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://imp.i384100.net/JkRaN2</a><br><br>使用 Claude 掌握AI基础<br><a href="http://imp.i384100.net/9Vyr33" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://imp.i384100.net/9Vyr33</a><br><br>精通 Claude AI：提示词、API、RAG 和 MCP（专项课程）<br><a href="http://imp.i384100.net/X42Kqg" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://imp.i384100.net/X42Kqg</a><br><br>使用 Claude Code 构建AI应用和智能体<br><a href="http://imp.i384100.net/jR61k5" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://imp.i384100.net/jR61k5</a><br><br>精通 Claude Code：从安装到实际项目<br><a href="http://imp.i384100.net/QY2Wg3" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://imp.i384100.net/QY2Wg3</a><br><br>Claude Code 实战<br><a href="http://imp.i384100.net/5k1x3N" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://imp.i384100.net/5k1x3N</a><br><br>总费用：0美元。<br><br>当大多数人还在刷社交媒体、错过AI智能体革命时，一小群人将忙着打造并推出自己的智能体。<br><br>今天就行动起来的人，可能会成为未来最大型AI企业的所有者。<br><br>收藏这份资源清单，从第一个链接开始吧。<br><br>请关注我</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c00fa49d33c1d967c73c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>2TB 硬盘离线备份知识与本地 AI</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @TigerTide1024 · 2026-12-12 06:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">假定明天全球断网断电，你的手机和电脑 10 分钟内就会变成一块砖。<br><br>但其实用不到 2 TB 的移动硬盘（实测 1.6 TB 左右），就能把人类核心百科、私人医生、大学课程和十几个本地 AI 模型全装进口袋，完全脱离云端运行。<br><br>受 Martin Varsavsky 刚分享的“末日生存硬盘”启发，结合中文环境和真实断网场景，整理了一套普通人周末就能照着搭好的离线文明备份教程：<br><br>第一步：搭好离线知识底座（Kiwix，约 800 GB）<br>核心工具是开源离线阅读器 Kiwix，它能直接读取压缩好的 .zim 网站镜像包。优先拉取：<br>- 中/英文完整带图维基百科 + 维基词典<br>- Stack Overflow 全站离线包（离线查代码和排错）<br>- iFixit 拆解维修指南（修家电、修工具的救命库）<br>- 古腾堡计划（6 万+ 经典公版书）<br>- 可汗学院、MIT 公开课与 OpenStax 大学开源教材<br><br>第二步：补齐“离线医疗包”和实用生存库<br>把医疗和硬核实操单独建目录：<br>- 医学类：MDWiki 医学百科、三语维基医学、CDC/NHS 用药与急救指南、战地医学手册，中文用户建议补一份《默沙东诊疗手册》离线版<br>- 生存与工程类：美军野外生存手册、<a href="http://Ready.gov" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://Ready.gov</a> 应急指南、净水、光伏发电、电工布线、业余无线电与兽医手册，再加上居住地周边的可食用/有毒植物图鉴<br><br>第三步：部署本地离线 AI 大脑（约 200 GB）<br>这是整套方案和传统硬盘最大的代差。没有搜索引擎时，翻几百 GB 百科太慢，用 Ollama 或 LM Studio 跑开源量化模型，相当于随身带了一支跨学科顾问团：<br>- 通用与中文主力：Qwen 3、DeepSeek、Llama 3.3、Gemma 4、Mistral（按电脑内存选 8B–32B 量化版）<br>- 医疗多模态：Google 的 MedGemma，支持看图，断网时拍外伤、皮疹或检查单都能辅助初诊<br>- 离线语音：Whisper（语音转文字）+ Piper（本地语音合成）<br><br>第四步：离线地图与精神食粮（约 180 GB）<br>- 地图（约 97 GB）：下载 OpenStreetMap 全球及本国高精度地形图，连同 Organic Maps 或 OsmAnd 的手机离线安装包（APK）一起存进去，没信号也能精准导航<br>- 娱乐（约 85 GB+）：存几千本电子书、有声书和全家喜欢的电影剧集，极端孤立期稳住心态和维持孩子学习，价值不亚于食物<br><br>第五步：留 15 GB 放“离线自举工具箱”<br>把 Ubuntu 系统镜像、Kiwix / Ollama / LM Studio 的三端离线安装包、常见硬件驱动和 PDF 阅读器全打包进去，确保哪怕只有一台空电脑，也能从零把整套环境拉起来。<br><br>最后说 3 个实测最容易踩的坑：<br>1. 别只用 SSD 冷备：固态硬盘长期完全断电存在数据衰减风险，稳妥做法是机械硬盘（HDD）冷备 + SSD 日常读写，每半年通电校验一次，平时放进防静电袋和密封金属盒防潮防干扰。<br>2. 一定要拔网线演练一次：很多软件装完才发现需要联网拉依赖，彻底断网跑通“开机 -&gt; 查维基 -&gt; 问 AI -&gt; 看地图”才算真正完工。<br>3. 补齐供电和纸质底线：终端选低功耗轻薄本，配 100W–200W 折叠太阳能板 + 磷酸铁锂户外电源；同时把最救命的 20 页止血、净水配比和撤离路线打印成防水纸质版，防备所有电子设备同时失效。<br><br>哪怕这辈子都用不上，花一个周末把人类最核心的知识与 AI 离线装进一块硬盘，也是数字时代性价比最高的一份保险。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Rust 浏览器 Obscura 专为 AI Agent 打造</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xulijian1994 · 2026-12-12 13:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">坏了，Chrome 这次遇到的对手，瞄准的是未来数以亿计的 AI Agent！！！<br><br>GitHub 上一个狂揽近 4 万 Star 的开源项目 Obscura，用 Rust 从头造了一个专门给 AI Agent 使用的浏览器<br><br>官方测试数据相当恐怖：<br><br>→ 内存占用低至 30 MB<br>→ 网页加载速度接近 Chrome 的 10 倍<br>→ 自动拦截超过 3500 个追踪域名<br>→ 无需 Chromium，支持原生网页渲染<br>→ 兼容 Playwright、Puppeteer 和 MCP<br>→ 支持截图、录屏、PDF 导出<br>→ 完全免费，Apache 2.0 开源<br><br>甚至连 Cloudflare 的 Agent 专用浏览器 Kitesurf，最初的原型都是基于它开发的<br><br>一个人一天能打开多少个网页，一个 AI Agent 一天又能打开多少个网页<br><br>未来互联网最大的浏览器使用群体，很有可能根本就不是人类<br><br>如果 Chrome 不针对 AI Agent 做出足够大的架构革新，被取代只是时间问题<br><br><a href="https://github.com/h4ckf0r0day/obscura" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/h4ckf0r0day/obscura</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>__fastcall 调用 __thiscall 函数技巧</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GuidedHacking · 2026-04-23 01:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🎓 使用 __fastcall 技巧调用 __thiscall 函数更简单。<br><br>在调用 __thiscall 函数时避免使用内联汇编。本教程涵盖寄存器理论以及通过 ECX 使用 __fastcall 传递 this 指针的技术。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🎓 Calling __thiscall functions is easier with the __fastcall trick.<br><br>Avoid inline assembly when calling __thiscall functions. This tutorial covers the theory of registers and the technique for passing the this pointer through ECX using __fastcall.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kube-Argus 单二进制 Kubernetes 仪表盘</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @K8sArchitect · 2026-12-13 03:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Kube-Argus 是一个单二进制 Kubernetes 仪表盘，用于实时集群健康、Pod 日志、指标、成本检查以及限时 exec 访问，无需单独的数据库<br><br>➤ <a href="https://ku.bz/22kpwpp49" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ku.bz/22kpwpp49</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Kube-Argus is a single-binary Kubernetes dashboard for live cluster health, pod logs, metrics, cost checks, and time-limited exec access without a separate database<br><br>➤ <a href="https://ku.bz/22kpwpp49" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ku.bz/22kpwpp49</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bd2a88dc92fd92c60179.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MediaTek mt_wifi 驱动可绕过 WPA3</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @newsycombinator · 2026-12-13 02:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">一名研究人员发现，联发科的 mt_wifi 驱动在测试的 GL.iNet 路由器上可导致 WPA2/WPA3 身份验证绕过和 WPA3 会话密钥恢复。<br><br>🔗 <a href="https://www.openwall.com/lists/oss-security/2026/12/12/5" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.openwall.com/lists/oss-security/2026/12/12/5</a><br>💬 <a href="https://news.ycombinator.com/item?id=50867581" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=50867581</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A researcher found MediaTek’s mt_wifi driver can allow WPA2/WPA3 authentication bypass and WPA3 session key recovery on tested GL.iNet routers.<br><br>🔗 <a href="https://www.openwall.com/lists/oss-security/2026/12/12/5" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.openwall.com/lists/oss-security/2026/12/12/5</a><br>💬 <a href="https://news.ycombinator.com/item?id=50867581" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=50867581</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI-Pentester 编排渗透测试全流程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2026-12-13 02:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AI-Pentester — 自动化渗透测试框架，在侦察、扫描、利用和后利用阶段编排 Nmap、Nikto 和 SQLMap，并提供 CVSS 评分和合规映射报告。<a href="https://ktp.sh/eS1syLdtiN" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/eS1syLdtiN</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">AI-Pentester — Automated penetration testing framework that orchestrates Nmap, Nikto and SQLMap across recon, scanning, exploitation and post-exploitation phases with CVSS scoring and compliance-mapped reports. <a href="https://ktp.sh/eS1syLdtiN" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/eS1syLdtiN</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d75dbfe77c2345cd8c34.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>深圳机器人供应链密度优势</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kyleichan · 2026-12-12 19:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我数不清有多少次因为这件事被叫做“汉奸”。<br><br>在此说明一下：我是美国人。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">I can’t even count the number of times I got called a “traitor to China” (汉奸) for this.<br><br>Just so everyone’s clear: I’m American.</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Kyle Chan <span style="font-size:12px;color:#999999;font-weight:400;">@kyleichan</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我刚刚在国会美国众议院外交事务委员会就机器人技术作证。<br><br>以下是我的开场陈述：<br><br>我刚从深圳回来，那里是中国机器人产业的核心地带。<br><br>我参观了机器人谷，那里聚集了数百家中国机器人公司。<br><br>在那里你可以找到几乎所有种类机器人组件的专业制造商，从执行器和精密减速器到传感器模块和灵巧手——全部聚集在彼此 30 分钟车程的范围内。<br><br>正中心坐落着一座新建的 massive 100 万平方米、16 层的制造中心，旨在服务整个地区的公司。<br><br>鉴于深圳周边供应商的密集程度，中国机器人制造商可以在上午设计一个新组件，下午就能拿回一个可工作的原型。<br><br>正是这种机器人生态系统的独特广度和深度，赋予了中国今天在规模和创新方面的优势。<br><br>与大型语言模型的竞赛中美国拥有决定性领先地位不同，机器人技术是一个能发挥中国在制造业、硬件供应链和工业应用方面优势的领域。他们已将机器人技术列为国家战略优先事项，并全力争取成为该领域的全球领导者。<br><br>中国正在迅速扩大生产和部署规模。去年，中国安装的工业机器人数量超过了世界其他地区的总和，其中超过一半由中国公司制造。仅今年上半年，中国就出货了超过 23,000 台人形机器人，占全球产量的 95% 以上。中国机器人产业规模超过 440 亿美元，该国现已成为工业机器人的净出口国。<br><br>中国在机器人创新和性能方面正取得巨大进步。去年中国举办首届机器人半程马拉松时，大多数机器人几乎无法到达终点线。而今年，中国人形机器人在半程马拉松和 100 米短跑中打破了世界纪录——而且是自主运行的。<br><br>中国并非从零开始建设其机器人产业。相反，他们利用了其在相关行业的主导地位，如电动汽车、无人机和消费电子产品，这些行业共享许多相同的核心组件，如电动机、电池、电力电子、精密齿轮、传感器和运动控制系统。至少有 14 家中国电动汽车制造商现已扩展到机器人领域。在许多情况下，他们是在地方政府的鼓励下这样做的。<br><br>中国正在加紧解决机器人技术中最大的瓶颈：数据。<br><br>与可以在海量互联网数据上训练的大型语言模型不同，机器人技术的训练数据稀缺，必须进行收集，最好是通过真实世界部署来收集。但企业在该技术尚未成熟时不愿大规模部署机器人。<br><br>这是一个典型的先有鸡还是先有蛋的问题，中国正试图利用产业政策来启动数据收集的反馈循环。<br><br>中国地方政府正在帮助在全国各地建设机器人训练中心，这些中心就像训练健身房，用于大规模收集机器人数据。在每个训练中心，数十台或更多机器人由人类操作，一遍又一遍地完成相同的任务，有时在真实环境中进行。数据被仔细收集并打包成数据集，用于训练未来机器人技术的人工智能模型。迄今为止，中国已建成 70 多个这样的机器人训练中心，另有 46 个正在规划或建设中。<br><br>中国还在推动国有企业购买和部署机器人。例如，中国国家电网宣布计划采购 8,500 台机器人，包括 500 台人形机器人，用于电网巡检和维护。中国正试图利用一切可用手段，包括公共采购，来加速数据飞轮。<br><br>美国需要在机器人技术领域跑得更快。<br><br>我们需要利用我们在通用人工智能模型、深度资本市场和世界级盟友供应链方面的优势。我们需要激励部署，让美国公司更容易在工厂车间测试新的机器人系统。我们需要支持与盟友和合作伙伴更广泛的供应链整合，这些盟友和合作伙伴制造我们构建先进机器人所需的许多高精度组件和半导体。我们需要使用产业政策工具逐步减少对中国的依赖，不是通过破坏性的全面切断，而是通过一系列措施稳步将产业转向国内和盟友供应商。<br><br>机器人技术很可能是人工智能重塑世界的最强大方式之一。中国正在竭尽全力成为世界领导者。美国不能落后。<br><br>谢谢。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">I just testified before the US House Foreign Affairs Committee in Congress on robotics.<br><br>Here's my opening statement:<br><br>I just returned from a trip to Shenzhen, the heart of China’s robotics industry.<br><br>I visited Robot Valley, which is home to hundreds of Chinese robotics companies.<br><br>There you can find specialized manufacturers of nearly every kind of robotics component, from actuators and precision gear reducers to sensor modules and humanoid hands—all clustered within a 30-minute drive of one another.<br><br>At the very center sits a massive new 1 million square-meter, 16-story manufacturing center built to serve companies across the region.<br><br>Given the density of suppliers around Shenzhen, Chinese robot makers can design a new component in the morning and get a working prototype back in the afternoon.<br><br>It is the unique breadth and depth of this robotics ecosystem that gives China a leg up today in both scale and innovation.<br><br>Unlike the race in large language models where the U.S. has a decisive lead, robotics is an area that plays to China’s strengths in manufacturing, hardware supply chains, and industrial applications. They have made robotics a national strategic priority and are going all-out to become a global leader in this space.<br><br>China is rapidly scaling up both production and deployment. Last year, China installed more industrial robots than the rest of the world combined, and more than half of these were made by Chinese companies. In the first half of this year alone, China shipped over 23,000 humanoid robots, making up over 95 percent of global production. The size of China’s robotics industry exceeds $44 billion, and the country is now a net exporter of industrial robots.<br><br>China is making tremendous progress in robotics innovation and performance. When China launched its first robot half-marathon last year, most of the robots could barely reach the finish line. Now this year, Chinese humanoid robots have broken world records in the half-marathon and the 100-meter dash—while operating autonomously.<br><br>China didn’t have to build its robotics industry from scratch. Instead, they’ve leveraged their dominance in related industries, such as electric vehicles, drones, and consumer electronics, which share many of the same core components, such as electric motors, batteries, power electronics, precision gears, sensors, and motion control systems. At least 14 Chinese EV makers have now expanded into robotics. In many cases, they’re being encouraged to do so by local governments.<br><br>China is rushing to tackle the biggest bottleneck in robotics: data.<br><br>Unlike large language models that can be trained on massive amounts of Internet data, training data for robotics is scarce and has to be collected, ideally through real-world deployment. But companies are reluctant to deploy robots at scale when they feel the technology isn’t ready yet.<br><br>It’s a classic chicken-and-egg problem, and China is trying to use industrial policy to jump-start the data collection feedback loop.<br><br>Chinese local governments are helping to build robot training centers across the country, which act like training gyms for collecting robotics data at scale. At each training center, dozens or more robots are operated by humans, completing the same tasks over and over again, sometimes in realistic environments. The data is carefully collected and packaged into datasets to train future AI models for robotics. To date, China has built more than 70 of these robot training centers and another 46 are planned or under construction.<br><br>China is also pushing its state firms to buy and deploy robots. For example, China’s State Grid announced plans to purchase 8,500 robots, including 500 humanoid robots, for power grid inspection and maintenance. China is trying to use every lever at its disposal, including public procurement, to accelerate the data flywheel.<br><br>The United States needs to run faster in robotics.<br><br>We need to leverage our strengths in general AI models, deep capital markets, and world-class allied supply chains. We need to incentivize deployment and make it easier for American companies to test out new robotics systems on the factory floor. We need to support broader supply chain integration with our allies and partners who make many of the high-precision components and semiconductors we need to build advanced robotics. And we need to use industrial policy tools to gradually reduce our reliance on China, not through a disruptive blanket cut-off, but through a series of measures that steadily shifts the industry toward domestic and allied suppliers.<br><br>Robotics is likely to be one of the most powerful ways that AI will reshape the world. China is doing everything they can to become a world leader. America cannot afford to fall behind.<br><br>Thank you.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/174ebfd431222d579c06.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>英伟达用股权投资绑定算力云客户</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @mafang71 · 2026-12-13 02:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">英伟达现在做的不是单纯卖芯片，而是拿钱入股客户、给机房融资担保、再承诺兜底采购。上行期帮中小算力云借钱买卡，锁住长期订单，自己的股权收益也跟着放大；下行期则是芯片订单、持股减值、担保赔付三头同时砸过来。最新季报显示，公司已有1140亿美元股权投资、320亿美元算力云采购承诺和最高1180亿美元担保敞口，并预警部分算力云伙伴面临融资延期与电力瓶颈。风险管理的底线是：别把自己的客户变成自己的风险。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LogitSpace 拆解大模型训练全流程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @LogitSpace · 2026-12-05 16:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">大多数人每天都在使用 LLM，却不知道它们是如何制造的。LogitSpace 完整梳理了整个流程：分词器、Transformer、预训练、微调，然后是强化学习，将基础模型转变为助手。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Most people use LLMs every day without knowing how they're made. LogitSpace walks through the whole process: tokenizers, transformers, pretraining, fine-tuning, then the reinforcement learning that turns a base model into an assistant.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Isola 在 K8s 沙箱隔离 AI 代码</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kubesploit · 2026-12-13 02:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Isola 在自托管的 Kubernetes 沙箱中运行不受信任或 AI 生成的代码，具备 gVisor 隔离、受控网络、文件访问、命令 API 和可复用的文件系统快照<br><br>➤ <a href="https://ku.bz/Ctk7Vc3w0" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ku.bz/Ctk7Vc3w0</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Isola runs untrusted or AI-generated code in self-hosted Kubernetes sandboxes with gVisor isolation, controlled networking, file access, command APIs, and reusable filesystem snapshots<br><br>➤ <a href="https://ku.bz/Ctk7Vc3w0" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ku.bz/Ctk7Vc3w0</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Docker 2026 书单聚焦 AI 代理</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Docker · 2026-12-13 02:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Docker 书籍今年从容器化应用转向了约束 AI 代理。<br><br>Docker Captain @MohammadAliEN 汇总了 2026 年最佳 Docker 书籍，包括来自其他 Captain 的 Docker Sandboxes 和 Docker Agent 主题书籍。<br><br>寻找你的下一本读物：<a href="https://containersecurity.dev/blog/docker-read-list-2026" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://containersecurity.dev/blog/docker-read-list-2026</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Docker books went from containerizing applications to containing AI agents this year.<br><br>Docker Captain @MohammadAliEN rounds up the best Docker books of 2026, including Docker Sandboxes and Docker Agent titles from fellow Captains.<br><br>Find your next read: <a href="https://containersecurity.dev/blog/docker-read-list-2026" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://containersecurity.dev/blog/docker-read-list-2026</a></p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
