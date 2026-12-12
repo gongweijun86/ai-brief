@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月12日 20:04">
+<title>AI技术雷达 · 12月12日 20:04 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;PaddleOCR-VL-1.8 开源：0.9B 压过旗舰，但默认关了矫正</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;SolidCraft 用 AI Agent 操作参数化 CAD 建模</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;微软七位负责人谈 2027 年 Agent 信任与软件</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;企业数仓接 AI 查数的七条工程改法</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PaddleOCR-VL-1.8 开源：0.9B 压过旗舰，但默认关了矫正</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ResetTor · 2026-12-12 13:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">PaddleOCR-VL-1.8 开源：0.9B 压过旗舰，但默认关了矫正<br><br>刚刷到这个 PaddleOCR-VL-1.8 扫书演示，其实模型 12 月 3 日就发了。翻完官方模型卡，0.9B 配 Apache 2.0 确实能打，不过原帖没展开的三处前提得先看清。<br><br>先看改动：0.9B 识别主干沿用 1.5/1.6 架构，只重洗数据换了权重；真正动刀的是前置版面模型 PP-DocLayoutV4，单次前向就能同时输出四点框、阅读顺序以及旋转、错切、透视形变参数，专门对付实拍和弯曲扫描件。<br><br>相比海外模型，它对国内团队最实用的还是本土长尾和成本。OmniDocBench v1.6 跑出 97.44，压过报告对比的 Gemini 4 Argon、GPT-6 Astra 和 Claude Opus 5.5；自测中文生僻字（1-CER）从 47.92 拉到 98.91，还覆盖藏、蒙、维、彝等 8 种少数民族文字（自建 CMLOCRBench 0.868）。跨页续表靠轻量树模型加规则处理，MPDocBench 87.80、51.28 ms/页，比 4B 的 MinerU-Popo 快约 24 倍。<br><br>国内部署也省心：Apache 2.0 可商用，权重和 Docker 镜像都在 ModelScope 与百度云国内源，不用翻墙就能私有化；HF 上已有 23 个量化版，消费级显卡跑得动，敏感文档做 RAG 也不用出内网。<br><br>真要上生产，先避开三处坑：<br>1. 歪页矫正默认关闭，需要传 use_layout_deform=True 才能对齐榜单；图表和印章识别默认也关，跨页重组还得另调 restructure_pages。<br>2. A100 每秒 4.34 页是 160 并发、预渲染图加 vLLM 0.19.0 测出来的，不含 PDF 渲染；直接调 Transformers 只认单区域，整页解析得走 PaddleOCR 管线。<br>3. 防脑补测试 CHAOS-Bench 上它虽然排专用 OCR 第一，幻觉率仍有 63.32%；第三方 ParseBench-2 综分 74.54（1B 以下第二），合同、票据场景别直接裸信。<br><br>经常处理扫描件、表格和古籍入库的团队，值得拉下来试一把，记得先把矫正开关打开。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>SolidCraft 用 AI Agent 操作参数化 CAD 建模</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @0xGky · 2026-12-12 17:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">AI 的手已经伸到 CAD 了，3D 建模怕是要保不住！😳<br><br>GitHub 上冒出个 1.3 万 Star 的开源项目，把 CAD 建模直接交到 AI Agent 手里。<br><br>它叫 SolidCraft。最夸张的是，AI 不光能生成一张 3D 图，还能真上手操作参数化建模软件！<br><br>→ 自动画草图、定尺寸<br>→ 拉伸、倒角、挖孔、组合实体<br>→ 改一个参数，模型自动重建<br>→ 量尺寸、查结构<br>→ 导出 STEP、STL<br>→ 靠 MCP 接进 Claude Code 之类<br><br>项目里还从零做了个树莓派外壳，螺丝柱、接口开孔、散热槽一样没少。<br><br>桌面端、浏览器、命令行都能用，还完全开源。<br><br>搁以前，要建个精准的 3D 模型，得一样样手动点 CAD 工具。<br><br>现在，AI 已经插手整个建模流程了。<a href="https://github.com/tangency-labs/solidcraft" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/tangency-labs/solidcraft</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Code 技能库覆盖社媒研究与短剧制作</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitTrend0x · 2026-12-12 19:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Claude Code / Agent Skills 的 SKILL 文件库又燃爆了 🔥<br><br>ScrapeCreators 把社媒研究做成一整套技能、eternityspring 的 shuohao-skills 把 AI 短剧从拆角色到切分镜全包了、deanpeters 把产品经理的活装进 Claude、danyuchn 拿航空业的简化英语给 Agent 写指令、conorbronsdon 的 avoid-ai-writing 专治 AI 腔……全网玩家把 SKILL 文件玩成了下一代「社媒情报官 + 短剧编剧组 + 产品经理搭子 + 航空级指令润色师 + 去 AI 味编辑」:<br><br>1️⃣ ScrapeCreators/social-media-research-skills（<a href="https://github.com/ScrapeCreators/social-media-research-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/ScrapeCreators/social-media-research-skills</a>）<br><br>给 Agent 的社媒研究技能：找爆款帖、挖评论、拆竞品、查广告库，覆盖 TikTok、Instagram、YouTube、Reddit、X、LinkedIn 等，一行 npx skills add 安装。（9,327 星）<br>“社媒情报战，交给一整套现成工作流”！<br><br>2️⃣ eternityspring/shuohao-skills（<a href="https://github.com/eternityspring/shuohao-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/eternityspring/shuohao-skills</a>）<br><br>AI 短剧制作技能集：拆角色、排大纲、出场景与道具设定、写剧本、切分镜，Claude Code 和 Codex 都能跑。（7,651 星）<br>“一部短剧的前期，一套 SKILL 文件打完”！<br><br>3️⃣ deanpeters/Product-Manager-Skills（<a href="https://github.com/deanpeters/Product-Manager-Skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/deanpeters/Product-Manager-Skills</a>）<br><br>现成的产品经理技能库：写 PRD、画干系人地图等，下载起步包上传到 Claude 的技能设置就能用，也支持 Claude Code 和 Codex。（8,339 星）<br>“不用再每次重新解释你的工作方法”！<br><br>4️⃣ danyuchn/asd-ste100-skill（<a href="https://github.com/danyuchn/asd-ste100-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/danyuchn/asd-ste100-skill</a>）<br><br>把航空航天业的 ASD-STE100 简化技术英语搬来当技能，专门把含糊的英文改写成不会被 Agent 读歪的指令、报错和工具描述。（7,381 星）<br>“飞机维修手册的严谨，拿来给 Agent 当说明书”！<br><br>5️⃣ conorbronsdon/avoid-ai-writing（<a href="https://github.com/conorbronsdon/avoid-ai-writing" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/conorbronsdon/avoid-ai-writing</a>）<br><br>审查并改写内容，去掉 AI 写作痕迹：有改写、只检测、原地修改、结构审查四种模式，支持 Claude Code、Codex、Hermes 等。（6,673 星）<br>“让你的文字不再一眼被认出是 AI 写的”！</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>阿里云 HappyWan 单次生成 45 秒连贯视频</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @alibaba_cloud · 2026-12-11 17:54</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">三、二、万……开拍！<br><br>赛博朋克遇上武侠，HappyWan 一次不间断 AI 生成：<br>· 单次生成 45 秒：节奏连贯，无需拼接<br>· 全模态参考：最多 70 个输入（50 个草图/图像）<br>· 大规模多主体一致性<br><br>在阿里云上体验 HappyWan！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Three, two, Wan… Action!<br><br>Cyberpunk meets wuxia in one unbroken AI take with HappyWan:<br>· Single-Pass 45s Generation: Cohesive pacing, no stitching<br>· Omni-Reference: Up to 70 inputs (50 sketches/images)<br>· Multi-Subject Consistency at scale<br><br>Try HappyWan on Alibaba Cloud!</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Product-Manager-Skills 为编码 Agent 补产品思维</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Dadiefz · 2026-12-12 18:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">兄弟们，独立开发者拿 AI 写代码最容易翻车的，其实根本不是代码跑不通，而是上来就闷头写、做完发现没人用——GitHub 上 8,200 多星的 Product-Manager-Skills 就是专门给 Agent 补「产品脑子」的 🤯<br><br>专门面向 Claude Code 和 AI 编程 Agent 打造的产品管理框架 Skill 合集<br><br>以前一个人靠 AI 做产品是这样的：脑子一热让 AI 直接开写代码 → 功能越加越乱没有主线 → 做完上线才发现核心用户痛点根本没对齐 😵<br><br>现在给 Agent 装上这套产品经理 Skill，是这样的：动手写第一行代码前先帮你按成熟 PM 框架做需求拆解、用户故事和优先级排序 → 逼着把 MVP 边界划清楚 → 再把结构化 PRD 直接交给编码 Agent 落地<br><br>核心爽点就 3 个 👇<br><br>1️⃣ 专治独立开发者盲目开干：把一线产品经理常用的发现、排期和验证框架全封装成 Agent 指令<br><br>2️⃣ 写代码前先砍掉 80% 废需求：省下来的不只是开发时间，还有成堆白烧的 Token<br><br>3️⃣ 开源免费直接装：不管是全栈程序员还是非技术创业者，都能秒配一个 24 小时在线的 AI 产品搭档 🚀<br><br>打算周末靠 AI 搓独立产品变现的兄弟，写代码前先装上这套 Skill 把方向盘稳住 😋<br><br><a href="https://github.com/deanpeters/Product-Manager-Skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/deanpeters/Product-Manager-Skills</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>微软七位负责人谈 2027 年 Agent 信任与软件</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-12 09:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">微软提出 2027 年七个大问题：七位负责人谈 Agent 信任、工作日、科学发现、软件、医疗、理解速度和网络犯罪<br><br><a href="https://news.microsoft.com/source/features/ai/7-big-questions-for-2027/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.microsoft.com/source/features/ai/7-big-questions-for-2027/</a><br><br>1. 怎样才能安全地信任 Agent ？<br><br>身份与网络访问企业副总裁 Nadim Abdo 把 Agent 称作企业里新的内部人员。让它们有用的数据和应用访问，也带来内部风险。信任要随每次任务和输入重新判断。做法是用确定的控制、独立证据和隔离边界，围住并不确定的智能。<br><br>安全系统要一直做四件事：看清每一个 Agent，包括未集中部署的本地 Agent，并给它独立于发起人的身份；从零权限开始，只给已批准任务所需、且只在任务期间有效的权限；保护它接触的内容，访问控制放在模型之外；风险变化时按比例调整，例如保留读取、拦住写入，重大动作先经人批准，风险够高就隔离。四项同时进行，都依赖持续观察。<br><br>2. AI 会怎样改变工作日的形态？<br><br>首席科学家 Jaime Teevan 说，AI 擅长处理已经写下来的工作，却不知道人还在形成的想法和判断标准。Microsoft 365 遥测显示，人们开始安排的 Cowork 任务里，将近一半发生在工作日工作时间之外。最忙的人平均每 102 秒收到一次提醒。<br><br>一项覆盖超过 50 万名 GitHub 开发者的研究显示，采用全套 AI 编码工具后，软件生成量大约增加 240%，实际发布只增加约 30%。她主张让 AI 围绕人的注意力组织协作，把少数需要人判断的问题攒起来，等人准备好再问。<br><br>3. AI 和量子计算会怎样改变科学发现？<br><br>Microsoft Discovery &amp; Quantum 产品创新企业副总裁 Aseem Datar 认为，Agent 式发现能做以前做不到的事。AI Agent 可以跨学科推理、提出假设、做仿真并设计实验，科学家负责判断和方向。量子计算有望更准确地模拟经典计算机难以表示的化学反应、材料和生物系统。发现循环由 Agent、先进计算与量子计算、科学家，以及连接物理实验的自动化和机器人组成。<br><br>4. AI 会怎样继续改变软件开发？<br><br>GitHub 首席运营官 Kyle Daigle 提出三点。第一，验证才是真正提速的办法。2026 年开发者向 GitHub 推送代码将近 180 亿次，超过 2024 和 2025 年的总和。Codename MDASH 用 AI 分流和七名研究人员，把数千个潜在问题收成 99 份带修复建议的报告。第二，构建的价值会从写代码转向判断，他不认为开发变便宜就会减少开发者。第三，更多人会为小需求做软件。未来属于能让软件真正可用、赢得信任并持续产生价值的人。<br><br>5. 什么是医疗超级智能，它会怎样改变医疗？<br><br>微软 AI 健康企业副总裁、医生 Dominic King 所说的医疗超级智能，把深厚医学知识、复杂推理和对一个人长期变化的理解合在一起。世界卫生组织称，全球仍有超过 40 亿人得不到基本卫生服务。Science 上的研究里，Microsoft AI Diagnostic Orchestrator（MAI-DxO）按临床思路逐步问诊，诊断准确率明显高于研究中的医生，并考虑了检查成本。他也写明，基准成绩还不等于患者结局。微软与 Mayo Clinic 合作，并在 Beth Israel Deaconess Medical Center 做真实临床环境的前瞻评估。这仍是目标。<br><br>6. 当研究快过人的理解时，会发生什么？<br><br>微软研究院企业副总裁 Doug Burger 认为，2026 年是过渡年，由前沿模型、多 Agent 系统、检索、工具使用和推理组成的系统已经能够做探索。限制因素会从解题有多快，转到人理解和信任解法有多快。微软研究院已用 AI 求解复杂约束（OptiMind）、建模电网（GridFM），以及引导多轮目标（CollabLLM）。他越来越多的时间花在理解 Agent 做了什么。<br><br>7. AI 正在怎样改变打击网络犯罪、欺诈和骗局？<br><br>数字犯罪部门总经理 Steven Masada 说，罪犯仍靠欺骗和欺诈，AI 让这些手法更容易规模化。EvilTokens 用 AI 写钓鱼内容、分析被攻破的邮箱，并推荐欺诈机会。上线几个月内，它关联到全球超过 1 万个组织中超过 1.2 万个被攻破的收件箱，并被包装成按月付费的犯罪订阅服务。应对办法是守住账户防护，独立核实改收款信息或转账的请求，用 AI 加快调查，并共享情报。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/92c0d746cf4701a4d0e8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Kyle Daigle <span style="font-size:12px;color:#999999;font-weight:400;">@kdaigle</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">2026 年改变了我们。代码生成变得更容易。开发者和智能体在一夜之间构建、测试和部署更多的 PR。困难的部分仍然是证明它有效、知道什么值得构建，以及给更多人提供工具去构建只有他们才能看到的东西。<br><br>现在是 2027 年预测季，我来加入了。更多我的想法在这里 👇<a href="https://news.microsoft.com/source/features/ai/7-big-questions-for-2027/#software" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.microsoft.com/source/features/ai/7-big-questions-for-2027/#software</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">2026 changed us. Code is easier to generate. Developers and agents are building, testing, and deploying more PRs overnight. The hard part still is proving it works, knowing what’s worth building, and giving more people the tools to build what only they can see. <br><br>It’s 2027 prediction season, and I’m jumping in. More of my thoughts here 👇<a href="https://news.microsoft.com/source/features/ai/7-big-questions-for-2027/#software" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.microsoft.com/source/features/ai/7-big-questions-for-2027/#software</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent 工具网关需按字段白名单裁剪入参</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-12 19:22</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今天看一个 Agent 耗时分析报表发现很有意思的现象：模型调一个“查询客户基础资料”接口，接口把包含八十个冗余字段的完整大宽表 JSON 全吐给了模型。<br><br>其实模型只需要“客户等级”和“是否欠费”两个字段，多出来的七十八个字段白白烧掉三千 Token 推理时间。工具网关必须做出参字段白名单裁剪。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>企业数仓接 AI 查数的七条工程改法</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @szw666888 · 2026-12-11 20:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">大厂的数据团队，彻底跟 AI 掀桌子了！<br><br>一位财富 2000 强的数据 VP 最近头疼坏了，底下的数据工程师死活不肯把企业数仓接给 AI Agent。管理层以为他们在护地盘、故意卡脖子，但原作者看了一眼他们底层那些表，直接站到了数据团队这边。<br><br>原因太真实了。太多大公司现在都在干同一件蠢事：花钱买个漂亮的“对话查数”套壳工具，大手一挥给它开一个能读十年历史老表的权限，然后让业务部门随便问。<br><br>结果不到一周就全炸了：两个 VP 拿着 AI 算出的两套完全不同的营收数进会议室，云上算力账单直接翻了三倍，数据工程师天天光顾着给 AI 瞎写的 SQL 擦屁股。等董事会看到错数，背锅的还是数据团队，换谁都得把接口锁死。<br><br>想让 AI 查数不翻车，原帖列了 7 条必须先补上的工程改法：<br><br>1、给语义层，别给裸表。别让 Text-to-SQL 直接对着四千张没文档的表和 rev_adj_v3_final 这种鬼字段硬猜。把毛利率、ARR、流失率写进带版本的语义层代码里，谁问算出来的都是同一个口径。<br>2、权限焊死在数仓引擎里。千万别指望在系统提示词里求模型“别展示薪资和欧盟客户数据”。行级和列级权限直接卡在引擎层，让大区 VP 物理上就查不到管区以外的数据。<br><br>3、喂宽表，带时间戳。让模型跨一堆乱七八糟的原始表猜外键，指标必编。直接暴露整理好的宽表视图，写清楚字段含义和最后更新时间，上游跑慢了模型自己能看见。<br><br>4、SQL 执行前先过解析器和成本估算。全表扫描、笛卡尔积、超预算查询，在集群起节点之前就直接拦掉。<br><br>5、拿 100 个高管常问的真实问题做基准测试，直接挂进 dbt 的 CI 里。每次改数仓代码自动跑一遍，别等 CFO 开会时才发现指标静默飘了。<br><br>6、每个数字必须带血缘。AI 吐出来的数字和图表，一律附带原始 SQL、查了哪几张表、加了什么过滤条件。分析师十秒内点不开验不了的数，直接不准进季度复盘。<br><br>7、给 AI 单独划只读算力池，设死并发和预算上限。就算某个 Agent 跑死循环了，也绝不能把夜间 ETL 拖死，更不能耽误月底财务关账。<br><br>讲真，现在一堆人吹 Text-to-SQL 已经彻底解决了，基本都是拿三张干净的测试表跑出来的 Demo。真扔进十年的企业老数仓里，数据工程师才是最后那道保命的防线。<br><br>你们公司现在敢直接把生产数仓接给 AI 查数吗？</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Mark Ajzenstadt <span style="font-size:12px;color:#999999;font-weight:400;">@mardehaym</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">与一位财富 2000 强企业的数据与分析副总裁交谈过。她现在最头疼的问题是她的数据工程团队拒绝将公司的 AI copilot 和智能体连接到企业数据仓库。<br><br>领导层认为这是地盘之争。看看那些表的结构，我不怪数据团队。<br><br>要让企业数据对 AI 安全，你需要修复消费层，让数据工程师不再疲于应对幻觉仪表盘，而是交付一个受治理的接口：<br><br>→ 经过认证的语义层，而非原始表访问。不要再让 text-to-SQL 智能体指向 4,000 张没有文档的 Snowflake 或 Databricks 表，列名像 rev_adj_v3_final 这样。暴露一个版本化的语义层，让毛利率、ARR 和流失率在代码中定义一次，这样每个智能体计算出的数字都完全一致。<br><br>→ 引擎原生的行级和列级安全。永远不要依赖系统提示来告诉智能体不要显示薪酬或欧盟客户记录。直接在仓库层强制执行访问策略，这样区域副总裁的提示在物理上就无法查询其辖区之外的行。<br><br>→ 窄口径的黄金层数据集市，带有明确的连接路径和新鲜度标签。当智能体在杂乱的 bronze 和 silver 表中猜测外键时，它们会产生指标幻觉。发布反规范化的、AI 就绪的视图，附带机器可读的描述和最后更新时间戳，这样模型在回答之前就知道管道是否已过期。<br><br>→ 确定性 SQL 试运行和计算护栏。在智能体和集群之间放置一个查询解析器和成本估算器。在任何一个仓库节点启动之前，自动阻止全表扫描、意外的笛卡尔连接和超过硬性信用额度的查询。<br><br>→ 接入 CI 的黄金问题评估。维护一个包含 100 个真实高管问题的基准，附带经过验证的 SQL 和预期输出。在每个 dbt pull request 上对智能体运行该测试套件，这样你就能在 CFO 看到之前捕获静默的指标漂移。<br><br>→ 每个输出上强制 SQL 血缘。智能体返回的每个数字或图表都附带确切的查询、涉及的表和过滤逻辑。如果分析师无法在十秒内点击验证某个指标是如何得出的，它就永远不会进入 QBR。<br><br>→ 专用的只读计算池，带有硬性信用上限。将所有 AI 生成的查询路由到一个隔离的、自动暂停的仓库，并设置严格的并发限制。一个卡住的智能体循环永远不会饿死夜间 ETL 作业或延迟月度财务结算。<br><br>我交谈过的大多数财富 2000 强企业做的恰恰相反。他们买了一个闪亮的“与你的数据聊天”包装器，给它一个跨十年遗留表的广泛读取角色，然后告诉业务部门放开了用。一周之内，两位副总裁带着不同的收入数字走进同一个管道审查会，云计算账单翻了三倍，数据工程师花太多时间在理清 AI 生成的 SQL 上。<br><br>数据团队当然会阻止它。<br><br>当董事会看到错误的数字时，他们才是被责怪的人。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Spoke to a VP of Data &amp; Analytics at a Fortune 2000. Her #1 headache right now is her data engineering team refusing to connect the company's AI copilots and agents to the enterprise warehouse.<br><br>Leadership thinks it's a turf war. Looking at how those tables are structured, I don't blame the data team.<br><br>You make enterprise data safe for AI by fixing the consumption layer so data engineers stop firefighting hallucinated dashboards and start shipping a governed interface:<br><br>→ A certified semantic layer, never raw table access. Stop pointing text-to-SQL agents at 4,000 undocumented Snowflake or Databricks tables with columns like rev_adj_v3_final. Expose a versioned semantic layer where gross margin, ARR, and churn are defined once in code so every agent calculates the exact same number.<br><br>→ Native row- and column-level security in the engine. Never rely on a system prompt to tell an agent not to show compensation or EU customer records. Enforce access policies directly at the warehouse layer so a regional VP's prompt physically cannot query rows outside their territory.<br><br>→ Narrow, gold-tier marts with explicit join paths and freshness tags. Agents hallucinate metrics when they guess foreign keys across messy bronze and silver tables. Publish denormalized, AI-ready views with machine-readable descriptions and last-updated timestamps so the model knows when a pipeline is stale before it answers.<br><br>→ Deterministic SQL dry-runs and compute guardrails. Put a query parser and cost estimator between the agent and the cluster. Automatically block full-table scans, accidental Cartesian joins, and queries over a hard credit limit before a single warehouse node spins up.<br><br>→ Golden-question evals wired into CI. Maintain a benchmark of 100 real executive questions with verified SQL and expected outputs. Run the agent against that suite on every dbt pull request so you catch silent metric drift before the CFO sees it.<br><br>→ Mandatory SQL lineage on every output. Every number or chart an agent returns ships with the exact query, tables touched, and filter logic attached. If an analyst cannot click through and verify how a metric was derived in ten seconds, it never makes it into a QBR.<br><br>→ Dedicated read-only compute pools with hard credit caps. Route all AI-generated queries to an isolated, auto-suspending warehouse with strict concurrency limits. A stuck agent loop can never starve the nightly ETL jobs or delay the monthly financial close.<br><br>Most Fortune 2000s I speak to do the opposite. They buy a shiny &quot;chat with your data&quot; wrapper, hand it a broad read role across ten years of legacy tables, and tell the business to go wild. Within a week, two VPs walk into the same pipeline review with different revenue numbers, cloud compute bills triple, and data engineers spend too much time untangling AI-generated SQL.<br><br>Of course the data team blocks it.<br><br>They're the ones who get blamed when the board sees the wrong number.</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Muse 技能自动重试抢甲骨文免费 ARM 实例</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HadiATG666 · 2026-12-11 22:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">甲骨文永久免费服务器，让 Muse 替你 24 小时自动抢🤯<br><br>Oracle Always Free 的 ARM 实例，0 元就能长期白嫖。热门区域几乎永远没货，手动刷很难抢<br><br>直接把这个仓库丢给 Muse 让他帮你抢：<br><br>它帮你部署脚本自动重试 → 有货立刻创建 → 抢到立马通知 ✅<br><br>三步就能开跑：<br><br>1️⃣ 把仓库链接丢给 Muse  <br><a href="https://github.com/gokuscraper/free-oracle-arm-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/gokuscraper/free-oracle-arm-skill</a><br><br>2️⃣ 对它说：「安装这个 skill，帮我抢甲骨文免费 ARM 机」<br><br>3️⃣ 按它提示配好 OCI API，然后让脚本在后台跑起来<br><br>之后它会每 60 秒自动去抢，有货就创建，抢到推送通知。<br><br>手里有甲骨文账号的直接冲🔥</section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
