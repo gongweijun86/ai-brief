@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月13日 11:23">
+<title>AI技术雷达 · 12月13日 11:23 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;LayerFS 2.0 支持跨机共享智能体历史</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Anthropic 多智能体研究运行时拆解</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Ponytail 5 让 AI 少写 53% 代码</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Hindsight 构建分层智能体记忆系统</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;长上下文下模型规则遵循度显著下降</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LayerFS 2.0 支持跨机共享智能体历史</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yifanxu_ephai · 2026-12-12 19:26</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🚀 LayerFS 2.0 来了。<br><br>在 1.0 里，我们分享了六个关于智能体文件系统的想法，其中一些还只是承诺。2.0 把它们变成了现实。✨<br><br>🌐 真正的去中心化智能体：借助 PostgreSQL Store，不同电脑上的智能体可以在同一个项目里工作，共享同一份历史。每个智能体的每一次工具调用都会成为一个 Commit，同一个 Branch 上的智能体能立刻看到彼此的 Commit。⚔️ 冲突在工具调用时、也就是 Commit 的那一刻就会被发现；对于那些永远不该冲突的文件，last-writer-wins 规则（.lww）让最新的修改生效。<br><br>💻 随处运行：1.0 只支持 Docker 🐳。2.0 新增了 Apple container 🍎 和 Lima 虚拟机，还能在 macOS 和 Linux 🐧 上原生运行 Workspace，完全不需要虚拟机。同样的 mount → run → commit → unmount，到哪里都一样。<br><br>🛟 可靠又精简：SQLite Store 可以备份到 MinIO 或 Cloudflare R2 ☁️，电脑丢了，恢复一下就好。2.0 还会压缩存储 🗜️：保留全部有效历史，回收任何 Branch 都用不到的空间。<br><br>⚡ 短暂的 Workspace，📚 持久共享的历史。开源，MIT 许可。把一句提示交给你的编程智能体就能安装 🤖：<a href="https://github.com/Ephemeral-AI-Lab/layerfs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Ephemeral-AI-Lab/layerfs</a><br><br></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/13b28e40ce2ddfa9a976.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Yifan Xu <span style="font-size:12px;color:#999999;font-weight:400;">@yifanxu_ephai</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚀 LayerFS 2.0 正式发布！！！ <a href="https://github.com/Ephemeral-AI-Lab/layerfs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Ephemeral-AI-Lab/layerfs</a><br><br>在 1.0 中，我们分享了关于 agent 文件系统的六个想法。有些还只是承诺。2.0 让它们成为现实。✨<br><br>🌐 去中心化 agent，真正实现：借助 PostgreSQL Store，不同计算机上的 agent 可以在同一个项目中工作，并共享同一份历史。每个 agent 的每次工具调用都会变成一个 Commit，同一 Branch 上的 agent 能立即看到彼此的 Commit。⚔️ 冲突在工具调用时、就在 Commit 处被捕获，而 last-writer-wins 规则（.lww）覆盖那些本就不应冲突的文件。<br><br>💻 随处运行：1.0 只有 Docker 🐳。2.0 新增了 Apple container 🍎 和 Lima VM，并在 macOS 和 Linux 🐧 上原生运行 Workspace，完全不需要 VM。同样的 mount → run → commit → unmount，处处一致。<br><br>🛟 持久且精简：SQLite Store 可备份到 MinIO 或 Cloudflare R2 ☁️，所以丢失一台笔记本电脑只需一次恢复。而且 2.0 会压缩 🗜️：它保留所有活跃历史，并回收任何 Branch 都无法触及的字节。<br><br>⚡ 临时 Workspace。📚 持久共享历史。开源，MIT。🧪 这是预发布版本；把你的 coding agent 交到一个 prompt 上即可安装<br><br>GitHub： <a href="https://github.com/Ephemeral-AI-Lab/layerfs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Ephemeral-AI-Lab/layerfs</a><br>Website: <a href="https://layerfs.ai/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://layerfs.ai/</a><br><br>@sakurain_ai @tomorinQTAQ @songguotilamisu @molamaker11 @GymlinZhu  @jiangkoumo_ @dingdongChic4</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚀 LayerFS 2.0 is officially released!!!  <a href="https://github.com/Ephemeral-AI-Lab/layerfs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Ephemeral-AI-Lab/layerfs</a><br><br>In 1.0 we shared six ideas for agent filesystems. Some were only promises. 2.0 makes them real. ✨<br><br>🌐 Decentralized agents, for real: with a PostgreSQL Store, agents on different computers work in one project and share one history. Every tool call from every agent becomes a Commit, and agents on the same Branch see each other's Commits at once. ⚔️ Conflicts are caught at tool-call time, right at Commit, and a last-writer-wins rule (.lww) covers the files that should never conflict.<br><br>💻 Run anywhere: 1.0 had only Docker 🐳. 2.0 adds Apple container 🍎 and Lima VMs, and runs Workspaces natively on macOS and Linux 🐧, with no VM at all. Same mount → run → commit → unmount, everywhere.<br><br>🛟 Durable and lean: SQLite Stores back up to MinIO or Cloudflare R2 ☁️, so a lost laptop is just a restore. And 2.0 compacts 🗜️: it keeps all live history and reclaims the bytes no Branch can reach.<br><br>⚡ Ephemeral Workspaces. 📚 Durable shared history. Open source, MIT. 🧪 This is a pre-release; install it by handing your coding agent one prompt <br><br>GitHub:  <a href="https://github.com/Ephemeral-AI-Lab/layerfs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Ephemeral-AI-Lab/layerfs</a><br>Website: <a href="https://layerfs.ai/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://layerfs.ai/</a><br><br>@sakurain_ai @tomorinQTAQ @songguotilamisu @molamaker11 @GymlinZhu  @jiangkoumo_ @dingdongChic4</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d2acb01d2a0cd78aedbd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 多智能体研究运行时拆解</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @damkina7 · 2026-12-12 21:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">这篇多 agent 论文简直是纯纯的黄金<br><br>anthropic 的工程师刚刚公开了他们研究 agent 背后的确切生产手册，而它和更聪明的模型毫无关系。<br><br>核心论点很残酷：<br>单个 agent 试图在一个上下文窗口内完成规划、搜索、阅读和综合，在广泛研究上总会溢出并失去线索。<br><br>模型并没有变聪明。是拓扑结构变了。<br><br>prompt engineering → context engineering → harness engineering → multi-agent orchestration。<br><br>多 agent 运行时的 5 个组件：<br><br>组件 1 → 编排器<br>机制：查询分解。它读取初始问题，将其拆分为 3-5 个独立角度，并为每个角度生成一个专用 worker。<br><br>组件 2 → 子 agent<br>机制：隔离的上下文窗口。每个 worker 获得一个角度并并行运行搜索，而绝不会污染另一个 worker 的状态。<br><br>组件 3 → 上下文压缩<br>机制：严格的边界封装。一次本会撑爆主上下文的深度探索被封装在 worker 内部，只向上游返回一份紧凑的 15 行摘要。<br><br>组件 4 → 综合器<br>机制：交叉核对的聚合。它合并传入的摘要，解决重叠，并汇编成一个连贯的最终答案。<br><br>组件 5 → 硬边界<br>机制：排除共享状态。绝不要将此拓扑用于编码或重构，因为并行 worker 会在相同文件上发生冲突。它专为广泛研究而构建。<br><br>广泛研究上的实际转变：<br>→ 单个 Opus agent：一个拥挤的窗口，上下文溢出，基线准确率<br>→ 多 agent 运行时：隔离的 worker 窗口，评估分数提高 90.2%，token 消耗 15 倍<br><br>如何在生产中落实：<br>1. 在运行任何搜索之前，将广泛研究查询拆分为 3-5 个正交角度<br>2. 将每个子 agent 隔离在它自己的上下文窗口中，并将其返回载荷限制在 15 行<br>3. 对于具有共享可变状态的编码任务，保留单 agent 线性执行<br><br>一句话总结：<br>一个大模型是单打独斗的天才；一个编排器是带领团队且零上下文溢出的天才。<br><br>在下方阅读完整论文拆解 ↓</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">this multi-agent paper is pure f*cking gold<br><br>anthropic engineers just dropped the exact production playbook behind their research agent, and it has nothing to do with a smarter model.<br><br>the core thesis is brutal:<br>a single agent trying to plan, search, read, and synthesize inside one context window will always overflow and lose the thread on wide research.<br><br>the model didn't get smarter. the topology did.<br><br>prompt engineering → context engineering → harness engineering → multi-agent orchestration.<br><br>the 5 components of the multi-agent runtime:<br><br>component 1 → orchestrator<br>mechanism: query decomposition. it reads the initial question, splits it into 3-5 independent angles, and spawns a dedicated worker per angle.<br><br>component 2 → subagents<br>mechanism: isolated context windows. each worker gets one angle and runs searches in parallel without ever polluting another worker's state.<br><br>component 3 → context compression<br>mechanism: strict boundary trapping. a deep dive that would blow up the main context stays trapped inside the worker, returning only a tight 15-line summary upstream.<br><br>component 4 → synthesizer<br>mechanism: cross-checked aggregation. it merges incoming summaries, resolves overlaps, and compiles one coherent final answer.<br><br>component 5 → the hard boundary<br>mechanism: shared-state exclusion. never use this topology for coding or refactors where parallel workers collide on the same files. it is built strictly for wide research.<br><br>the physical turnaround on wide research:<br>→ single Opus agent: one crowded window, context overflow, baseline accuracy<br>→ multi-agent runtime: isolated worker windows, 90.2% higher eval score, 15x token burn<br><br>how to enforce it in production:<br>1. split wide research queries into 3-5 orthogonal angles before running any search<br>2. isolate every subagent in its own context window and cap its return payload to 15 lines<br>3. reserve single-agent linear execution for coding tasks with shared mutable state<br><br>the takeaway in one sentence:<br>one big model is a genius working alone; an orchestrator is a genius running a team with zero context overflow.<br><br>read the full paper teardown below ↓</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4601dfb18f36dd343090.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">damkin <span style="font-size:12px;color:#999999;font-weight:400;">@damkina7</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2115779443717193728" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2115779443717193728</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2115779443717193728" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2115779443717193728</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Ponytail 5 让 AI 少写 53% 代码</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @NikolaiHri60143 · 2026-12-12 21:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今天（12 月 12 日）继续霸榜 GitHub Trending、总星标干到 209.5k 的神级插件 —— Ponytail，刚刚放出了从零重写的 v5 大版本。<br><br>它的核心理念只有一句话，却戳中了所有用 AI 写代码的人的肺管子：<br>“让你的 AI 像办公室里最懒的资深老程序员一样思考——最好的代码，就是你根本没写出来的代码。”<br><br>平时你让 AI 加个日期选择框，它恨不得给你装 3 个第三方库、写一套抽象层加几百行封装；装上 Ponytail 之后，它直接给你甩一行原生 `&lt;input type=&quot;date&quot;&gt;` 搞定收工。<br><br>看一眼 Ponytail 5 在 Claude Code（Opus 5.5，39 个真实项目任务）上的实测对比：<br>- 代码量直接暴降 53%<br>- 开发耗时减少 41%<br>- Token 消耗立省 45%，总费用省 26%<br>- 更离谱的是：高风险逻辑自带测试的比例，居然从 68% 暴涨到了 98%！<br><br>它不是靠把 AI 嘴堵上省字数，而是逼 AI 写代码前先走一遍“7 级极简阶梯”：<br>需要写吗？（不需要直接砍）→ 项目里已有现成的？（直接复用）→ 标准库/浏览器原生能做？（别造轮子）→ 最后才写最小必要代码——但明确铁律：绝不削减校验、错误处理和安全逻辑。<br><br>零成本白嫖安装（MIT 开源，全主流 Agent 通用）：<br>- Claude Code：依次发 `/plugin marketplace add DietrichGebert/ponytail` 和 `/plugin install ponytail@ponytail`<br>- Codex：`codex plugin marketplace add DietrichGebert/ponytail` + `codex plugin add ponytail@ponytail`<br>- Gemini CLI：`gemini extensions install <a href="https://github.com/DietrichGebert/ponytail`" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/DietrichGebert/ponytail`</a><br><br>⚠️ 顺手排个安全雷：<br>作者专门标红提醒，只从官方 GitHub 或 npm（`@dietrichgebert/ponytail`）装，项目永远不包含 `.exe` 或 `.dll` 文件，网上一堆带安装包后缀的仿冒仓库全是木马！<br><br>GitHub：<a href="https://github.com/DietrichGebert/ponytail" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/DietrichGebert/ponytail</a><br><br>用 AI 写代码时，你最受不了它动不动给你过度设计写几百行废话吗？👇</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Hindsight 构建分层智能体记忆系统</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ailiangzi · 2026-12-13 06:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这是当前开源 Agent 记忆领域的标杆项目！它是是目前最成熟、研究扎实、生产级的开源 Agent Memory 系统之一，如果你在做需要真正“越用越聪明”的 Agent，Hindsight 值得认真评估，甚至直接作为首选方案。<br><br>它不是简单的“对话历史 RAG”或向量数据库包装器，而是专门为长期学习型 Agent 设计的记忆层。口号是 “Agent Memory That Learns”（让 Agent 学习，而不只是记住）。<br><br>核心操作只有三个：<br><br>- retain：存储（提取事实、实体、时间）<br>- recall：多策略检索<br>- reflect：基于记忆进行带人格/规则的推理与回答<br><br>架构亮点（为什么它比普通记忆系统强）<br><br>- 四层记忆结构：<br>    - World facts（客观事实）<br>    - Experience facts（Agent 自身经历）<br>    - Observations（从多事实中沉淀的信念，带证据链）<br>    - Mental Models / Pages（可更新的活文档/心智模型）<br><br>- TEMPR 多策略并行检索：语义向量 + BM25 关键词 + 实体图遍历 + 时间窗口，四路并行再融合重排序。这是它在 LongMemEval 等基准上大幅领先的主要原因。<br><br>- Consolidation（后台巩固）：自动去重、合并、更新信念，并保留历史。<br><br>- Decision Models（可选）：用小模型（hs-decide-1-flash 等）做细粒度判断，减少对主 LLM 的调用，降低成本。<br><br>- 完全基于 PostgreSQL + pgvector，支持嵌入式模式（无需单独起服务）、Docker、Helm、Kubernetes，也支持 Oracle。<br><br>有对应 arXiv 论文《Hindsight is 20/20》，并在 ACL 有演示。基准结果被 Virginia Tech 和 The Washington Post 独立复现过。<br><br>在公开对比中，它的基准表现突出，大幅领先对手：<br><br>- LongMemEval-S：94.6%（次优约 74%）<br>- LoCoMo：约 92%<br>- PersonaMem、LifeBench、BEAM（10M tokens）等也明显领先多数对手<br><br><a href="https://github.com/hindsightai/hindsight" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/hindsightai/hindsight</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>长上下文下模型规则遵循度显著下降</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-13 11:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">模型厂商把上下文窗口卷到了百万甚至两百万 Token，很多开发就偷懒不做检索过滤，直接把几十份历史文件全塞进去。<br><br>实测下来，上下文塞满十几万 Token 杂乱噪声后，模型对核心规则的遵循度会断崖式下降（Context Rot）。算力再宽裕，精准裁剪依然是刚需。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>liliBar 为 Mac 挂机 Agent 防休眠</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ai_suxiaole · 2026-12-13 11:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">MacBook 跑 Agent 开发，最头疼的就是离开工位或合盖后系统自动休眠，任务直接断掉。<br><br>翻到一个很轻量的 macOS 开源工具 liliBar，直接常驻菜单栏，把防休眠和实时性能监控合在了一起：<br><br>防休眠按需管：可分别控制插电和电池供电时的屏幕/系统休眠，还支持 0–12 小时定时自动关闭，不用担心挂完 Agent 忘关常亮<br><br>几乎不占资源：面板收起时极低频刷新，空闲 CPU 占用约 0.03%，菜单栏图标按整数档位缓存，不做无谓重绘<br><br>顺手看机器负载：菜单栏直接显示 CPU 占用圆环（悬停看精确百分比），点开面板能看 CPU/内存历史曲线、实时网速，还能选装后台助手查看 SoC 芯片功耗（CPU + GPU + ANE 合计，App 本身不持有特权）<br><br>纯本地、零依赖：所有数据只在本地处理，不联网上传；支持 macOS 12+，可以直接下 V1.0 的 DMG 安装，也能自己 ./build.sh 源码构建<br><br>平时拿 Mac 挂 Codex、Claude Code 跑长任务的，可以收藏备用。<br><br>GitHub：<a href="https://github.com/Edison377-ai/lilibar" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Edison377-ai/lilibar</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ACE Music V1 Flash 本地生成音乐</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Gorden_Sun · 2026-12-13 11:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">ACE Music V1 Flash：本地可运行的音乐模型<br><br>8G显存即可运行，可以一边生成一边播放，在5090上，1分钟可以生成3分钟时长的歌曲。效果也不错。<br><br>模型：<a href="https://huggingface.co/ACE-Music/ACE-Music-V1-Flash" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/ACE-Music/ACE-Music-V1-Flash</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 发现加密算法弱点威胁比特币</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ChineseWSJ · 2026-12-13 11:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">#本周热读 比特币跌破41,000美元，此前有消息披露，AI在加密算法中发现了弱点，其中可能包括用于保护加密货币的算法。一支由数学与软件极客组成的大军正争分夺秒加固比特币等数字货币的防线，力求赶在“野蛮人”之前补上缺口。 <a href="https://cn.wsj.com/articles/WP-WSJS-0004119415" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://cn.wsj.com/articles/WP-WSJS-0004119415</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MOClean 合规调用 Antigravity 诊断</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @lipeng0820 · 2026-12-13 10:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎮 Gemini 重置之神启动！正好MOClean 最新版也可以直接合规调用 Antigravity 了<br><br>调用遵照谷歌官方agy acp的规范，没有改动任何OAuth，所以不会触发封号。<br><br>这样即使不调用 API也可以使用Gemini 4 Neon 进行AI辅助诊断了！<br><br>新版本可以点击左下角版本号获取更新，或者登录 <a href="https://moe.lee.sd" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://moe.lee.sd</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/aa2484dc5d9467486afb.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google Play 为 Claude 订阅提供退款兜底</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @cxjwin · 2026-12-13 10:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">新手订阅 Claude 注意了！！！<br><br>发现 Google Play 给 Claude 新号订阅提供了一个比较友好的兜底机制。<br><br>首次订阅 Claude，如果触发 KYC，验证没通过，导致订阅未成功激活，Google Play 会在 3 天后自动取消订阅并全额退款。<br><br>已经连续两个号收到这样的邮件了。<br><br>对于担心刚充完钱就被封号，钱还退不回来的新手，可以优先考虑 Google Play。<br><br>注意，仅限订阅未完成确认的情况，激活后再被封号不在此列。<br><br>附 Google 官方邮件截图。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bdb7fdaa3d3dc0e824a8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>吴恩达指聊天机器人不利学习</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-13 10:41</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">吴恩达老师：我们需要更好的 AI 学习方式，聊天机器人为完成任务而训练，练习高 48% 的学生闭卷考试低 17%<br><br>来自 @DeepLearningAI The Batch 最新来信。吴恩达老师的判断是，主流 AI 聊天机器人很会给答案、替人把事情做完，却不擅长帮人获得并记住知识。机器智能在进步，他也希望有同等力度的投入，用来提升人的智能。<br><br><a href="https://www.deeplearning.ai/the-batch/we-need-better-ways-to-use-ai-to-learn" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.deeplearning.ai/the-batch/we-need-better-ways-to-use-ai-to-learn</a><br><br># 练习做得更好，闭卷考试反而更低<br><br>宾夕法尼亚大学的一项研究里，数学学生可以使用 GPT-4 聊天界面时，练习题成绩比没有使用的学生高 48%。吴恩达老师认为，AI 做数学很强。可到了不能使用聊天机器人的闭卷考试，这些学生比对照组低 17%。<br><br>更意外的是，用了聊天机器人的学生并没有意识到自己学得更少。他们对自己学了多少、考得怎样的判断，和没有用 AI 的学生在统计上没有差别。<br><br>他认为，17% 的学习损失已经很糟。更担心的是，这种损失会在学生 12 到 16 年的求学过程中累积，而且没有理由认为毕业后就会停止。如果处理不好，社会层面可能出现严重的学习损失。<br><br># 把思考交给 AI，理解会变少<br><br>他把这个机制说成：把思考外包给 AI，自己的思考能力会随之退化，学到的也更少。<br><br>马里兰大学的研究发现，使用 coding Agent 的学生对自己的代码理解更少。Anthropic 的研究显示，用 AI 完成任务的开发者，在刚做完后的测验里成绩掉了两个字母等级。巴西一项初中生试验发现，失去 AI 之后，学生原先的优势没有了，成绩还低于从来没有用过 AI 工具的学生。<br><br># 在聊天机器人上加学习模式不够<br><br>他认为，加在现有大模型上的「学习模式」效果不好，因为产品底层仍然倾向于直接给出答案。理论上，人可以用聊天机器人学习，就像刷 TikTok 理论上也能碰到数学视频并学会数学，但这不符合实际使用情况。根源在于，聊天机器人被设计成与人互动、替人做事，这方面它们很擅长，设计目标并不是帮人学习。<br><br>他对机器智能的进展感到兴奋，认为缺的是对人类智能的同等投入。他说自己正在做专门帮助人们学习的 AI，接下来几个月会分享更多。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7e884559dfd2becc62d8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">DeepLearning.AI <span style="font-size:12px;color:#999999;font-weight:400;">@DeepLearningAI</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">本周，Andrew Ng 论证说聊天机器人是不适合学习的工具。<br><br>在宾夕法尼亚大学的一项研究中，可以使用 GPT-4 的学生在练习题上表现好得多，但在闭卷考试中得分低了 17%。大多数人没有意识到自己学到的东西更少。<br><br>来自马里兰、Anthropic 以及巴西一项中学试验的研究指向同一方向：当 AI 代替思考时，人们会卸下真正构建理解所需的努力。<br><br>Andrew 的论点是，在现有聊天机器人上添加学习模式并不能解决这个问题，因为这些系统仍然是为了给出答案并代替我们执行任务而构建的。机器智能的进步需要对人类智能进行同等投入。他还宣布他目前正在研发旨在帮助人们学习的 AI。<br><br>📬 在我们每周的 AI 通讯 The Batch 中阅读 Andrew 的完整来信：<a href="https://www.deeplearning.ai/the-batch/we-need-better-ways-to-use-ai-to-learn" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.deeplearning.ai/the-batch/we-need-better-ways-to-use-ai-to-learn</a><br><br>#DeepLearningAI #AIinEducation #Learning</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">This week, Andrew Ng argues that chatbots are poor tools for learning.<br><br>In a University of Pennsylvania study, students with GPT-4 access did much better on practice problems but scored 17% lower on a closed-book exam. Most didn’t realize they had learned less.<br><br>Studies from Maryland, Anthropic, and a Brazilian middle school trial point the same way: When AI does the thinking, people offload the effort that actually builds understanding.<br><br>Andrew’s argument is that study modes added to existing chatbots won’t solve this, because those systems are still built to give answers and perform tasks on our behalf. Progress in machine intelligence needs an equal investment in human intelligence. He also announces that he’s currently working on AI designed to help people learn.<br><br>📬 Read Andrew’s full letter in The Batch, our weekly AI newsletter: <a href="https://www.deeplearning.ai/the-batch/we-need-better-ways-to-use-ai-to-learn" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.deeplearning.ai/the-batch/we-need-better-ways-to-use-ai-to-learn</a><br><br>#DeepLearningAI #AIinEducation #Learning</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6f9057569c3441a74aee.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>sideslip 演示 Windows 代理 DLL 加载器</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2026-12-13 10:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">sideslip — Windows x64 代理 DLL shellcode 加载器，演示 DLL 侧代理、加密覆盖载荷、模块踩踏、间接系统调用和返回地址伪造，用于规避研究。 <a href="https://ktp.sh/HXzFHaXoUO" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/HXzFHaXoUO</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">sideslip — Windows x64 proxy DLL shellcode loader demonstrating DLL sideproxying, encrypted overlay payloads, module stomping, indirect syscalls, and return-address spoofing for evasion research. <a href="https://ktp.sh/HXzFHaXoUO" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/HXzFHaXoUO</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/375e55ce7d7117d12d4a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenAI 用算术张量几何攻数论猜想</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Gorden_Sun · 2026-12-13 10:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">OpenAI又发布了一系列数学论文，其中包括：广义黎曼猜想、abc猜想、Schanuel猜想，其中一些Claude之前已经证明过了，OpenAI是独立证明的。<br><br>OpenAI将原本用于分析“计算机算法速度”（如矩阵乘法效率）的张量几何工具，拓展成了研究纯粹数论的“算术张量几何”，为解决数论问题提供了一条全新的证明路径。<br><br>GitHub：<a href="https://github.com/openai/math/blob/main/history.md#december-12-2026" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/openai/math/blob/main/history.md#december-12-2026</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>SSH 安全优先密钥认证与 IP 白名单</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @cholf5 · 2026-12-13 10:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我还是第一次听说“端口敲击”，老是发明一些花里胡哨但是又没什么用的新概念。想要SSH安全，就三板斧：关闭密码认证 + IP白名单 + fail2ban。<br><br>核心对比：<br><br>1. IP白名单（防火墙/安全组限制来源IP） 是最彻底的一层：非白名单IP的包根本到不了sshd，日志也几乎干净。如果出口IP相对固定（公司网络、固定家宽、跳板机），这是最推荐的做法。<br>2. fail2ban 作为补充很有用，能自动封禁持续尝试的IP，减少日志噪音和资源占用。但它是事后反应式的，且对分布式慢速扫描效果有限。<br>3. 端口敲击 本质是“隐藏服务 + 临时开端口”。它能让普通扫描看不到SSH端口，但序列可被嗅探/重放，属于安全通过隐匿（security by obscurity），配置复杂、容易把自己锁在外面，且依赖额外守护进程。多数安全讨论认为它适合作为动态IP场景下的辅助手段，而不是主力。<br><br>真正优先顺序通常是：<br><br>1. 强制SSH密钥登录（关闭密码认证）——这能直接让密码暴力破解失效。<br>2. 防火墙/安全组做IP限制（能做就做）。<br>3. fail2ban（或类似工具）清理残留尝试。<br>4. 端口敲击、改端口等只作为锦上添花或特殊场景补充。<br><br>如果你经常换IP（手机、出差、家里动态IP），白名单会比较麻烦，这时更常见的方案是用WireGuard/Tailscale等VPN，或者跳板机、Cloudflare Tunnel、Apache Guacamole这类不直接暴露SSH端口的方式。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Mahir Güzelsözlü <span style="font-size:12px;color:#999999;font-weight:400;">@Mahirsozlu</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">对于那些希望 SSH 端口保持对外开放但又保持隐秘、并想为此尝试些不同方法的人，有一个有趣的方法：port knocking。<br><br>你的 SSH 端口默认对互联网关闭，但如果你按特定顺序敲击其他端口的门，SSH 就会为你打开。<br><br>例如，你设定了 5643、7634、9826 三个端口。当你依次触发这些端口时，系统会即时为你打开 22 号（或你设定的任何端口）SSH 端口。也就是说，端口号和顺序充当了找到并打开隐藏 SSH 端口的密码，而 SSH 只会即时对你的 IP 打开。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">SSH portum dışarıya açık kalsın ama gizli olsun diyenler ve bunun için değişik şeyler denemek isteyenlere ilginç bir yöntem: port knocking.<br><br>SSH portunuz internete varsayılan olarak kapalı kalır, fakat belli bir sıralama ile başka portların kapısını çalarsanız SSH size açılır.<br><br>Örneğin 5643, 7634, 9826 şeklinde üç port belirlediniz. Sırasıyla bu portları tetiklediğinizde sistem 22 no'lu (veya hangisi ayarladıysanız) SSH portunu anlık olarak size açar. Yani port numaraları ve sıralaması gizli SSH portunu bulup açmak için bir şifre işlevi görür ve SSH sadece sizin IP'nize anlık açılmış olur.</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">15</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Computer Use 坐标点击在内网易失效</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-13 10:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">演示视频里用 Computer Use 视觉识别自动点网页填表看着很酷，真搬进政企客户内网环境分分钟崩溃：<br><br>老旧浏览器控件、分辨率缩放不一致、突然弹出的系统补丁提醒框，全都能让屏幕坐标点击瞬间偏移。能走底层 API 或标准 DOM 协议的，绝不交给纯截图点屏幕。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">16</span><span style="color:#b5bbc2;font-weight:400;">｜</span>退款 Agent 的人审设计与撤销机制</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @pvergadia · 2026-12-13 10:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">30 天成为 Forward Deployed Engineer（FDE），第 12 天：为退款 agent 设计审批和撤销。<br><br>“由人类批准”：你真的需要它吗？你什么时候需要人类批准？<br><br>如何开始你的 AI 系统设计面试回答 👇 <a href="https://x.com/i/article/2128414444891799553" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2128414444891799553</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Forward Deployed Engineer (FDE) in 30 Days, Day 12: Design approvals and undo for a refund agent.<br><br>&quot;A human approves it&quot;:  Do you even need it? When do you need human approval? <br><br>How to start your AI system design interview answer 👇 <a href="https://x.com/i/article/2128414444891799553" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2128414444891799553</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">17</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Astra 单任务成本优化 6 倍</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @oran_ge · 2026-12-13 10:15</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Astra 单任务消耗优化了 6 倍，套餐额度增加了 3 倍，一来一回，便宜了 18 倍<br>Tibo 说这个优化是 Astra 自己做的<br><br>RSI 自我迭代当然可以迭代推理效率<br><br>总体而言，Token 的价格即将崩盘</section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
