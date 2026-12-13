@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月13日 14:30">
+<title>AI技术雷达 · 12月13日 14:30 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Graph Engineering 用确定性状态机编排复杂任务</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Sculta 为 AI Agent 打造极简 3D 建模引擎</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;DeepSeek Harness 0.3 接入国产办公生态</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Agent 评测 12 阶段清单覆盖 CI 回归门禁</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Graph Engineering 用确定性状态机编排复杂任务</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-13 12:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">画了张 Graph Engineering 架构图，帮大家祛个魅：做图编排（StateGraph）根本不是为了搞一堆“多 Agent 互相聊天”，而是把复杂任务的控制流外置成确定性状态机。<br><br>开放探索留在单个 Node 内部的 Loop 里，跨节点的并行汇总（fan-out/reduce）、验证门禁和 Checkpoint 断点恢复交给 Graph 兜底，线上才真正可控。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/345f5ba43cbb9198bce9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Sculta 为 AI Agent 打造极简 3D 建模引擎</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HeLi8866 · 2026-12-13 14:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🤯炸裂！有人专门给 AI Agent 造了一个极简版 Blender，体积缩小了 530 倍，连独立显卡都不需要！<br><br>这个开源项目叫 Sculta，短短几天就在 GitHub 上狂揽 18K Star🌟！<br><br>整个引擎采用纯 Rust 编写，原生版本仅约 1.7MB，WASM 版本甚至不到 1MB。<br><br>砍掉 AI Agent 用不上的图形界面和复杂功能，只保留真正需要的 3D 建模核心能力。<br><br>公布的测试数据：<br><br>・启动与模型导出速度提升约 77～89 倍 <br>・平均 Token 消耗降至 Blender 的约 29%<br>・峰值内存占用仅 6～14MB<br>・无需 GPU 即可生成渲染预览 <br>・支持 STEP、GLB、STL、OBJ 等格式导出<br><br>原生支持 CLI、MCP 和 Agent Skills，可以直接接入 Grok Bot、Claude Code、Codex、Antigravity 等智能体。<br><br>普通笔记本就能运行，GPL-3.0 协议开源。<br><br>以前是让 AI 学会使用人类的软件，现在已经开始有人专门为 AI 重新设计软件了！<br><br>搞 AI 建模、CAD 和 3D 打印的兄弟，这个必须收藏！ </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b643f496ae3b7b1d5661.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>企业 RAG 需对齐外链引用权限防越权</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-13 10:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">做企业级知识库问答遇到过一个极隐蔽的越权隐患：<br><br>普通员工有权看一份公开项目周报，但周报里嵌入了一张财务共享明细表链接；同步器只校验了主文档权限，顺手把外链表格内容也抓进了向量库，结果员工一问就把敏感数据带出来了。企业 RAG 必须做全链路引用权限对齐。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DeepSeek Harness 0.3 接入国产办公生态</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @tubufanX · 2026-12-13 01:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">DeepSeek 连夜憋了个大版本更新，直接把 Harness 从 0.2 推到了 0.3.0 首个候选版，实用度直接拉了一个档次。<br><br>最戳国内用户的是办公生态终于补全了：官方原生接入飞书、钉钉、企业微信、腾讯文档、腾讯会议、Notion、Linear 一长串工具，账号授权统一管理，MCP 工具按需加载，不用再自己折腾第三方插件，国内办公流直接无缝打通。<br><br>代码党也有专属福利：新增了专门的代码审阅页面，PR 集中处理，页面里就能喊智能体一起改代码审合并；<br><br>还支持从 Codex、Claude Code 导入 MCP 服务器，等于把竞品的工具生态直接接进自家框架里。<br><br>顺带还补了一堆刚需功能：Web 远程连接扫码就能用，历史对话能从 DeepSeek 官网直接导进来，QQ、Telegram、飞书群聊里 @机器人就能发任务，连 365 天本地用量账本都给你做好了，花了多少 Token 一目了然。<br><br>从 8 月公测到现在四个月，从初代预览版直接冲到 0.3 大版本，开源框架的迭代速度一点不比模型慢。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Mac mini M4 可替代入门 NAS 作低功耗主机</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @XiaotiaoWang · 2026-12-13 06:19</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">拿国补后三千多块的丐版 Mac mini M4 当 24 小时家庭主机挂本地服务，算清电费、噪音和替代入门 NAS 这三笔账，比想象中划算得多：<br><br>1、全年电费不到 40 块钱：M4 待机功耗稳在 4W–7W 左右，按每度电 0.6 元、全年 8760 小时不关机算，一年电费大约 25 到 37 元，比传统 x86 台式机省出好几百。<br><br>2、放卧室书桌几乎零存在感：日常挂 Docker 服务、同步盘和轻量脚本时风扇基本听不见，不像多盘位机械盘 NAS 半夜炒豆子一样响。<br><br>3、直接省掉一台入门级 2 盘位 NAS 的钱：本机跑容器加外接硬盘盒就能承接全家文件归档、自动化脚本和离线工具，算力还比同价位成品 NAS 强出一大截。<br><br>唯一短板是内部没有机械盘位，需要多盘大容量冷存储时还得外挂硬盘柜，但作为低功耗全天候算力中枢，性价比很难挑刺。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent 评测 12 阶段清单覆盖 CI 回归门禁</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @szw666888 · 2026-12-13 10:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">2027年，真能帮 AI 工程师保住饭碗的硬本事，大概就是 Agent 评测了！<br><br>Suraj Sharma @suraj_sharma14 昨晚发了一条 Agent 评测的 12 阶段实操清单，到现在已经 6.4 万浏览、1700 多次收藏。<br>他开头说得很直白：学会 Agent 评测，以后就不会失业。先说为什么这份清单值得存。<br>现在大多数团队做评测，还停在“看几条最终回复觉得顺眼就上线”的阶段。<br>这份清单把评测拆成了 12 个能上手练的硬动作，核心就盯四件事：别光看最终答案，要拆开查过程；别只测风平浪静，要故意把接口弄崩；别迷信大模型裁判，要拿业务专家校准；最扎心的一句是，拦不住发布的评测，只是一份昂贵的报告。<br><br>替懒得啃原文的朋友把 12 个阶段省个流，建议先收藏：<br><br>1、建黄金数据集和基线：从生产日志里抽 500 道真题，脱敏去重，先跑出可复现的基线分。靠感觉挑题，后面分数全不作数。<br>2、按执行轨迹逐步打分：哪怕最终答案对了，只要工具调用顺序错了（比如先调搜索工具、后调数据库工具），照样算失败。<br>3、校准大模型裁判：让 3 个前沿模型分别打分，意见打架的题交给人看，再回头改评分标准，防模型偏爱“写得长、语气自信的幻觉”。<br>4、模拟故障接口测容错：造一个随机报 500 和超时的假接口，看 Agent 会不会重试、拉长等待间隔、失败后能不能降级。<br>5、测多轮记忆和硬限制：设计 20 轮长对话，第 2 轮定一条必须遵守的限制，看跑到第 18 轮它还守不守得住。<br>6、把回归拦截接进 CI：黄金集上工具调用准确率一掉超 2%，直接拦住不准合并。<br>7、用攻击 Agent 测安全：专门写个攻击Agent，用畸形工具返回和藏在上下文里的恶意内容反复撞生产 Agent，把安全做成能自动跑的评测。<br>8、搭分歧面板对齐专家：把模型裁判和领域专家判反的题单独拎出来，拿这些题反过来修改判提示词。<br>9、算清成本和效果的账：拿 5 组模型和提示词横向对比，在稳住 95% 准确率的前提下，挑 Token 花费最低的那组。<br>10、切 5% 真实流量线上评：后台给真实执行过程打分，一发现变差立刻告警。离线分数只是替代指标，真实用户流量才算数。<br>11、按领域用真实执行验收：比如代码 Agent 别光看生成的代码，要放进沙箱真跑一遍它写的单测。<br>12、公开一份评测作品：挑一个热门开源 Agent 框架，拿可复现的评测套件把隐藏的失败方式挖出来。<br><br>我的看法：讲真，这 12 步里最扎心的就四条：第 2 条查执行过程、第 5 条测第 18 轮还记不记得第 2 轮的限制、第 6 条接进 CI 拦合并、第 11 条进沙箱真跑验收。真上过生产的人一看就知道，每一条都是踩完坑才攒出来的硬经验。不过也别被 12 个阶段吓住，小团队千万别想着一口气全搭齐。<br>先把第 1、2、6 步跑通，哪怕只有几十条真实生产错题，只要能接进 CI 把明显退化拦在上线前，就已经把大多数还在凭感觉发版的团队甩在后面了。你们现在测 Agent，已经接进 CI 拦发布了，还是发版前人工点几轮看个大概？</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Suraj Sharma <span style="font-size:12px;color:#999999;font-weight:400;">@suraj_sharma14</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">如果你学会 Agent Evals，你就再也不会失业了。<br><br>我会这样做。<br><br>阶段 1：黄金数据集与基线指标<br><br>- 学习：数据整理、边缘案例挖掘、污染检测、精确匹配 vs 语义相似度、pass@k、分层采样。<br><br>- 实践：从生产日志中构建一个 500 题的黄金数据集，过滤掉 PII 和重复项，并建立一个确定性的基线分数。<br><br>- 为什么：如果你的测试集有偏差、被污染，或者只是基于“感觉”，你就无法评估一个 agent。垃圾数据进意味着垃圾指标出。<br><br>阶段 2：轨迹与步骤级评分<br><br>- 学习：DAG（有向无环图）比较、工具调用序列验证、状态变更跟踪、中间推理评分。<br><br>- 实践：编写一个 eval harness，如果 agent 在调用数据库工具之前先调用了搜索工具，即使最终答案正确，也让该次运行失败。<br><br>- 为什么：一个正确的最终答案掩盖了 6 个错误步骤，就是一场等待发生的生产事故。轨迹是问责的单位。<br><br>阶段 3：LLM-as-a-Judge 校准<br><br>- 学习：评分标准设计、位置偏差缓解、冗长偏差、思维链评判、多评委共识、自一致性。<br><br>- 实践：构建一个评判流水线，使用 3 个不同的前沿模型来给输出打分，将分歧标记出来供人工审查，并改进评分标准。<br><br>- 为什么：幼稚的 LLM 评委偏爱更长、听起来自信的幻觉。校准将它们转变为人类专家的可靠、数学化的代理。<br><br>阶段 4：工具使用与 API Mocking Evals<br><br>- 学习：JSON schema 验证、参数提取、mock 服务器编排、速率限制模拟、错误恢复测试。<br><br>- 实践：构建一个随机返回 500 错误和超时的 mock API，根据 agent 的重试逻辑、退避和优雅降级来给它打分。<br><br>- 为什么：Agent 靠它们的工具生存和死亡。Evals 必须测试它们如何处理残缺的手和敌对环境，而不仅仅是顺利路径。<br><br>阶段 5：多轮与有状态记忆 Evals<br><br>- 学习：上下文漂移测量、随时间的大海捞针、情景回忆准确性、状态检查点验证、会话压缩。<br><br>- 实践：设计一个 20 轮的对话 eval，其中 agent 必须回忆起第 2 轮中提到的一个严格约束，并在第 18 轮中完美地应用它。<br><br>- 为什么：单轮 evals 是给聊天机器人用的。Agent 必须在漫长、复杂的工作流中维护状态、管理记忆并避免上下文漂移。<br><br>阶段 6：CI/CD 回归门禁<br><br>- 学习：GitHub Actions、eval 缓存、确定性种子、统计显著性检验、PR 阻断阈值、影子测试。<br><br>- 实践：将一个 eval 套件接入你的 CI 流水线，如果工具调用准确性在黄金数据集上下降超过 2%，就自动阻止合并。<br><br>- 为什么：不为部署把关的 evals 只是昂贵的报告。自动化防止无声的回归到达生产环境。<br><br>阶段 7：对抗性红队测试与模糊测试<br><br>- 学习：间接提示注入、载荷拆分、上下文溢出攻击、自动化越狱生成（PyRIT、Garak）、工具投毒防御。<br><br>- 实践：构建一个对抗性 agent，用格式错误的工具输出和恶意隐藏上下文系统性地对你的生产 agent 进行模糊测试。<br><br>- 为什么：安全是一个 eval 问题。如果你无法自动化攻击并测量爆炸半径，你就无法自动化防御。<br><br>阶段 8：人在回路（HITL）对齐<br><br>- 学习：评分者间信度（Cohen's Kappa）、主动学习循环、分歧挖掘、评分标准改进、专家校准。<br><br>- 实践：构建一个仪表板，展示 LLM 评委和人类专家意见不一致的确切提示，用它们来重写评委的系统提示。<br><br>- 为什么：目标不是取代人类；而是将自动化评委在数学上与你们公司特定的领域专家对齐。<br><br>阶段 9：FinOps 与帕累托曲线 Evals<br><br>- 学习：每成功任务成本、token 预算分析、延迟 vs 准确性权衡、模型路由效率、MFU 跟踪。<br><br>- 实践：生成一条帕累托曲线，比较 5 种不同的模型/提示组合，选择以最低 token 成本达到 95% 准确性的那一个。<br><br>- 为什么：最聪明的 agent 如果让公司破产就毫无用处。Evals 必须在质量之外衡量单位经济和路由效率。<br><br>阶段 10：在线 Evals 与生产遥测<br><br>- 学习：影子流量路由、隐式用户反馈（点踩、编辑、重试）、A/B 测试、漂移检测、金丝雀部署。<br><br>- 实践：构建一个流水线，将 5% 的实时流量路由到新的 agent 版本，静默地对轨迹打分，并在出现负向偏差时发出警报。<br><br>- 为什么：离线 evals 是一种代理。基于真实用户数据的在线 evals 是产品市场契合度的终极真相来源。<br><br>阶段 11：领域特定与自定义评分标准<br><br>- 学习：代码 agent 的 AST 解析、数据 agent 的 SQL 执行验证、法律引用溯源、医学事实核查、确定性执行。<br><br>- 实践：为编码 agent 构建一个自定义 eval，它不仅读取代码，还在沙箱中执行生成的单元测试以验证正确性。<br><br>- 为什么：通用基准（MMLU、HumanEval）已经饱和，对企业 ROI 毫无意义。自定义评分标准证明实际的商业价值。<br><br>阶段 12：公开 Eval 作品集与拆解<br><br>- 学习：方法论发布、数据集污染审计、可复现的 harness、基准排行榜、开源 eval 套件。<br><br>- 实践：发布一个流行开源 agent 框架的完整拆解，用可复现的 eval 套件暴露其隐藏的失败模式。<br><br>- 为什么：Eval 工程师因其科学严谨性而被聘用。一个公开的坏模型作品集证明你知道如何找到真相。<br><br>大多数人停留在用感觉给最终答案打分。<br><br>构建者交付确定性的回归门禁。<br><br>（收藏它）</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">If you learn Agent Evals, you will never be unemployed again.<br><br>I'd do this.<br><br>STAGE 1: GOLDEN DATASETS &amp; BASELINE METRICS<br><br>- Learn: Data curation, edge-case mining, contamination detection, exact match vs semantic similarity, pass@k, stratified sampling.<br><br>- Practice: Build a 500-question golden dataset from production logs, filtering out PII and duplicates and establish a deterministic baseline score.<br><br>- Why: You cannot evaluate an agent if your test set is biased, contaminated or just based on &quot;vibes.&quot; Garbage data in means garbage metrics out.<br><br>STAGE 2: TRAJECTORY &amp; STEP-LEVEL GRADING<br><br>- Learn: DAG (Directed Acyclic Graph) comparison, tool-call sequence validation, state mutation tracking, intermediate reasoning scoring.<br><br>- Practice: Write an eval harness that fails a run if the agent calls the search tool before the database tool, even if the final answer is correct.<br><br>- Why: A right final answer hiding 6 wrong steps is a production outage waiting to happen. The trajectory is the unit of accountability.<br><br>STAGE 3: LLM-AS-A-JUDGE CALIBRATION<br><br>- Learn: Rubric design, positional bias mitigation, verbosity bias, chain-of-thought judging, multi-judge consensus, self-consistency.<br><br>- Practice: Build a judging pipeline using 3 different frontier models to grade outputs, flagging disagreements for human review and refining the rubric.<br><br>- Why: Naive LLM judges prefer longer, confident-sounding hallucinations. Calibration turns them into reliable, mathematical proxies for human experts.<br><br>STAGE 4: TOOL-USE &amp; API MOCKING EVALS<br><br>- Learn: JSON schema validation, parameter extraction, mock server orchestration, rate-limit simulation, error-recovery testing.<br><br>- Practice: Build a mock API that randomly returns 500 errors and timeouts, grading the agent on its retry logic, backoff and graceful degradation.<br><br>- Why: Agents live and die by their tools. Evals must test how they handle broken hands and hostile environments not just happy paths.<br><br>STAGE 5: MULTI-TURN &amp; STATEFUL MEMORY EVALS<br><br>- Learn: Context drift measurement, needle-in-a-haystack over time, episodic recall accuracy, state checkpoint verification, session compression.<br><br>- Practice: Design a 20-turn conversation eval where the agent must recall a strict constraint mentioned in turn 2 and apply it flawlessly in turn 18.<br><br>- Why: Single-turn evals are for chatbots. Agents must maintain state, manage memory, and avoid context drift across long, complex workflows.<br><br>STAGE 6: CI/CD REGRESSION GATES<br><br>- Learn: GitHub Actions, eval caching, deterministic seeding, statistical significance testing, PR-blocking thresholds, shadow testing.<br><br>- Practice: Wire an eval suite into your CI pipeline that automatically blocks the merge if tool-call accuracy drops by more than 2% on the golden dataset.<br><br>- Why: Evals that don't gate deploys are just expensive reports. Automation prevents silent regressions from reaching production.<br><br>STAGE 7: ADVERSARIAL RED-TEAMING &amp; FUZZING<br><br>- Learn: Indirect prompt injection, payload splitting, context overflow attacks, automated jailbreak generation (PyRIT, Garak), tool-poisoning defense.<br><br>- Practice: Build an adversarial agent that systematically fuzzes your production agent with malformed tool outputs and malicious hidden context.<br><br>- Why: Security is an eval problem. If you cannot automate the attack and measure the blast radius, you cannot automate the defense.<br><br>STAGE 8: HUMAN-IN-THE-LOOP (HITL) ALIGNMENT<br><br>- Learn: Inter-rater reliability (Cohen's Kappa), active learning loops, disagreement mining, rubric refinement, expert calibration.<br><br>- Practice: Build a dashboard surfacing the exact prompts where the LLM-judge and human expert disagree, using them to rewrite the judge's system prompt.<br><br>- Why: The goal isn't to replace humans; it's to mathematically align the automated judge with your company's specific domain experts.<br><br>STAGE 9: FINOPS &amp; PARETO CURVE EVALS<br><br>- Learn: Cost-per-successful-task, token budgeting analysis, latency vs accuracy tradeoffs, model routing efficiency, MFU tracking.<br><br>- Practice: Generate a Pareto curve comparing 5 different model/prompt combinations, selecting the one that achieves 95% accuracy at the lowest token cost.<br><br>- Why: The smartest agent is useless if it bankrupts the company. Evals must measure unit economics and routing efficiency alongside quality.<br><br>STAGE 10: ONLINE EVALS &amp; PRODUCTION TELEMETRY<br><br>- Learn: Shadow traffic routing, implicit user feedback (thumbs down, edits, retries), A/B testing, drift detection, canary deployments.<br><br>- Practice: Build a pipeline that routes 5% of live traffic to a new agent version, silently grading trajectories and alerting on negative deviations.<br><br>- Why: Offline evals are a proxy. Online evals on real user data are the ultimate source of truth for product-market fit.<br><br>STAGE 11: DOMAIN-SPECIFIC &amp; CUSTOM RUBRICS<br><br>- Learn: AST parsing for code agents, SQL execution validation for data agents, legal citation grounding, medical fact-checking, deterministic execution.<br><br>- Practice: Build a custom eval for a coding agent that doesn't just read the code, but executes the generated unit tests in a sandbox to verify correctness.<br><br>- Why: Generic benchmarks (MMLU, HumanEval) are saturated and meaningless for enterprise ROI. Custom rubrics prove actual business value.<br><br>STAGE 12: PUBLIC EVAL PORTFOLIOS &amp; TEARDOWNS<br><br>- Learn: Methodology publishing, dataset contamination audits, reproducible harnesses, benchmark leaderboards, open-source eval suites.<br><br>- Practice: Publish a complete teardown of a popular open-source agent framework, exposing its hidden failure modes with a reproducible eval suite.<br><br>- Why: Eval engineers are hired for their scientific rigor. A public portfolio of broken models proves you know how to find the truth.<br><br>Most people stay stuck grading final answers with vibes.<br><br>Builders ship deterministic regression gates.<br><br>(Bookmark it)</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Astra 以一晚生成断桥残雪完整三维工程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Nutllwhy · 2026-12-13 10:34</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">震惊瘫坐4.0：<br>让6.3Astra做了个西湖断桥残雪，太夸张了这个建模的细节程度，完全是3A大作……<br><br>这个任务跑了9个小时，有完整的Blender三维工程+4K成片，消耗额度可能有70%+（中途重置了），主要是提示词里有一句话“在通过子 Agent 的测试之前，不要停止”<br><br>我一觉醒来发现重置完还用掉了我40%额度，以为是dot没用重置卡，发现这个任务还在跑，才意识到冤枉了dot<br><br>提示词还是放评论区</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a215b671b508c47590c1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Astra 六小时生成水墨武侠 Roguelike 游戏</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dynamicwangs · 2026-12-13 08:22</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">6.3 Astra 的游戏开发能力，真的惊艳到我了。<br><br>我用它做了一款原创水墨武侠 Roguelike 游戏《墨刃》。<br><br>从角色建模、战斗动作，到水墨渲染、剑气拖尾、竹林落叶，甚至每一剑挥出时墨迹的浓淡与飞白。<br><br>我最惊喜的是，它竟然能把中国传统水墨的写意感，融入如此流畅的实时战斗中。<br><br>当 AI 开始理解东方美学，游戏创作的想象空间究竟还有多大？<br><br>6 小时，1.63 亿 Tokens。Astra 不仅帮我打磨了一款游戏，<br>连你现在看到的宣传片都是它剪的。60 秒实机画面，感受一下。<br><br>感兴趣的话之后会开源。<br><br>#Astra #AI #GameDev #IndieGame</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/be7b3e0397be218a1af6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
