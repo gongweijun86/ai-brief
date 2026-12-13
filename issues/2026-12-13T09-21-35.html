@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月13日 17:21">
+<title>AI技术雷达 · 12月13日 17:21 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Nemotron-Cascade 按领域级联强化学习</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;设计 Skills 仓库从网站提取风格重建页面</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;TikTok Pangea 用 MCP 让 Agent 管广告投放</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Unsloth 在 4080S 上微调 Qwen3-1.7B</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Nemotron-Cascade 按领域级联强化学习</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @alacheng · 2026-12-13 17:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">周末读了读NeurlIPS 2026 best paper ，Nemotron-Cascade通过级联式强化学习构建通用推理模型<br><br>看第一遍感觉就像RL的课程学习，只是课程学习是按难易程度进行学习，而Nemotron-Cascade是按领域串行进行学习<br><br>Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Model<br><br>核心问题：<br>传统做法（如DeepSeek-R1、Qwen3）是把数学、代码、指令遵循、对齐等异质任务的prompt混在一起做联合RL。这带来两大异质性痛点：<br>-响应长度差异大（数学可能几千token，SWE任务几万token），batch内方差大，显存和吞吐浪费。<br>-验证延迟差异巨大（规则/执行验证 vs 人类偏好或复杂测试），导致基础设施复杂、训练变慢、课程设计和超参选择困难。<br><br>论文提出Cascade RL（级联式、按领域顺序的强化学习）：一个领域接一个领域串行做RL，而非混合训练。<br>训练流水线（从Qwen3-8B/14B-Base出发）<br>多阶段SFT → RLHF → Instruction-Following RL → Math RL → Code RL → SWE RL。<br><br>RLHF放在最前面（而非最后），作为推理质量的前置优化器。<br><br>论文：<a href="https://arxiv.org/abs/2512.13607" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2512.13607</a><br>中文解读：<a href="https://mp.weixin.qq.com/s/g5SLYMOWYm1UXYDKaT0zDA" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://mp.weixin.qq.com/s/g5SLYMOWYm1UXYDKaT0zDA</a> （可以读读启发部分，这部分打破了一些RL训练的一些先前观点，如“只是在基础模型上限上做探索”）</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Astra 6.3 用 Blender 生成古筝计划片段</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @bai_kang14431 · 2026-12-12 15:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">三体-古筝计划：Astra 6.3 一句话生成 <br>花费：30%周额度 3个小时 <br>提示词：使用blender 复刻三体里面的古筝计划的片段 要求高清晰度高仿真 ，以照片级真实的质量复刻 充分利用子Agent持续优化结构、环境、细节、尺度感、光影和摄影机运动，直到达到尽可能接近顶级科幻电影的视觉水准。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9c643f6ab03cd81a03de.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>设计 Skills 仓库从网站提取风格重建页面</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @awe0_io · 2026-12-13 17:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">以后看到喜欢的网站，不用再绞尽脑汁向 Codex 描述它的设计风格了。<br><br>我发现了一套包含 15 个设计 Skills 的开源仓库。<br><br>输入网站、图片或者视频，就能让 AI 提取配色、字体、布局和组件风格，并用真实代码重建设计。<br><br>还能生成产品宣传片、设备样机和 DESIGN.md。<br><br><a href="https://github.com/ibelick/skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/ibelick/skills</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 视频创作 Skill 开源含提示词结构</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @YangOnchain · 2026-12-12 18:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">做 AI 视频 4 个月，踩过的坑都整理成了一个 skill，今天开源。<br><br>文章里讲了：想法怎么变成提示词、一条 30 秒提示词的完整结构、拍好几条怎么让人不换脸、房间不乱跳。<br><br>还能写闽南语、潮汕话台词。仓库和用法都在里面 👇 <a href="https://x.com/i/article/2131479293498990592" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2131479293498990592</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>TikTok Pangea 用 MCP 让 Agent 管广告投放</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shengfan97 · 2026-12-13 16:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">出海搞应用投放的真该看看tiktok官方刚放出来的pangea实战案例，人家直接把tiktok for business的mcp接进了ai agent里管广告。<br><br>他们手里管着跨多国多时区的100多条在投计划，把投放规则写进提示词后，一次对话就能跨8个国家拉起24条合规广告系列，还能盯着每个市场的本地转化高峰盘中动态加预算，关键写操作留一道人工确认。<br><br>官方跑完对比周期数据非常狠：购买量直接暴涨26.7倍，单次获客成本cpa降了48.6%，转化率拉高5.84个百分点，将近九成新广告系列全靠mcp自动建出来，以前跨时区熬夜盯盘调预算的苦活，现在真能交给agent带着规则自动跑了。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/846662e475a5338f0b8e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Astra 6.3 代码生成 4K 程序化航拍视频</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @cfenghub · 2026-12-13 08:41</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">你敢信吗？视频模型已死<br>这段堪比《地球脉动》的4K 60帧航拍视频，是在一台笔记本 R780M 核显上用纯代码跑出来的！<br><br>技术栈GPT-6.3 Astra + Python + ModernGL + GLSL<br>纯程序化 3D 渲染管线（没有任何外部资产，肯定有人不信，仓库在评论区自己去看）<br><br>&gt; 从雪山融水急流、热带碎浪海岸、浅滩礁石焦散到暮光晚霞河谷，8个镜头的无人机航拍大片，质感跟实拍一模一样！  <br><br>&gt; 全片 2400 帧原生 4K 仓库代码自带 GPU 水力侵蚀、IFFT 物理海浪、228 万棵程序化树木、还写了防核显过载的占空比限流和光流自动质检。<br><br>镜头怎么飞、水波怎么折射全在代码掌控中，不抽卡、不黑盒，每一帧光影和水波都经得起 4K 逐帧放大，这样的产品，你认为还需要跑视频模型吗？ </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4770dc04e391e74d1c80.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Unsloth 在 4080S 上微调 Qwen3-1.7B</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ymtuanlive · 2026-12-13 16:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">普通游戏显卡到底能不能在自己电脑上免费训练大模型？我们直接拿 Unsloth 在一台 4080S 上实测跑了一轮 Qwen3-1.7B 微调，20 步训练只花了 122 秒，显存峰值才 1.71GB！<br><br>把今天 15:00 出库长文里最值钱的一组实测数字拆出来给你看👇<br><br>1、真机跑出来的硬数据<br>加载 Qwen3-1.7B 模型只用 26.9 秒；20 步完整训练耗时 122.18 秒，loss 从 5.17 一路压到 2.10，显存峰值死死压在 1.71GB，连一张普通的 8GB 显卡都绰绰有余。<br><br>2、更狠的潜力在哪<br>我们这轮先拿 1.7B 小模型跑通整条流程验证零报错；按 Unsloth 官方文档给出的卸载与量化方案，8GB 显存起步配合大内存甚至能把门槛打到 35B 级模型，全套开源工具链零 API 费用。<br><br>以前总觉得「微调大模型」得租 A100 集群，现在一张家用显卡就能先把专属小模型跑通。完整的安装命令、踩坑记录和日志都在今天发的 Unsloth 长文里，直接去主页翻。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d6aab3bf33a267bc3079.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
