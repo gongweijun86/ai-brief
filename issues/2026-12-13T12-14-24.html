@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月13日 20:14">
+<title>AI技术雷达 · 12月13日 20:14 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;vless+ws+tls 经国内云服务器中转抗限速</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;GPT-6.3 Astra 智能体排名升至第二</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Orca 支持单对话切换不同模型</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;AI 建议使错误答案信心升至 76 分</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>vless+ws+tls 经国内云服务器中转抗限速</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @williamlong · 2026-12-13 19:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">目前我的家用宽带的TCP和UDP经常被网络运营商干扰限速，我这里给一个抗干扰限速的方案，在国内购买一台云服务器，比如叫serverA，然后通过国内服务器中转访问国外服务器，比如叫serverB，国内云服务器是企业宽带，通常不会被运营商干扰限速。这里给出一个vless+ws+tls的具体方法是：<br>serverA上面安装一个nginx，上面运行一个正常网站，最好是流量较大的网站，然后在网站的nginx上配置如下参数：<br>location /raypath {<br>    if ($http_upgrade != &quot;websocket&quot;) {return 404;}<br>    proxy_pass <a href="https://serverB的IP;" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://serverB的IP;</a><br>    proxy_http_version 1.1;<br>    proxy_set_header Upgrade $http_upgrade;<br>    proxy_set_header Connection $connection_upgrade;<br>    proxy_set_header Host serverB;<br>    proxy_ssl_server_name on;<br>    proxy_ssl_name  serverB;<br>    proxy_connect_timeout 10s;<br>    proxy_send_timeout 5d;<br>    proxy_read_timeout 5d;<br>    proxy_buffering off;<br>    proxy_redirect off;<br>    access_log off;<br>}<br>然后在本地v2rayN上新建一个配置，和原来的配置相同，但是服务器从serverB改为serverA，这样就实现了通过serverA中转访问serverB来上网，该方案走的是443，在正常大流量网站上，通过流量分析几乎无法发现这种转发，隐蔽性极强。如果网站没流量的话，可以在上面部署个10万篇文章的小说网站，然后让开权限让各种爬虫去抓，会带来大量爬虫抓取流量，以此来隐蔽转发流量。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Pi+Astra 写后端代码更严谨</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fankaishuoai · 2026-12-13 17:49</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">实测写后端代码的排名：<br><br>GPT-6.3 Astra &gt; Opus 5.5 &gt; Gemini 4 Neon <br><br>Neon 是三个模型中最奔放的，但是最不严谨，用 Astra兜底非常合适。<br><br>Astra 写代码千万别用 Codex，各种边边角角都给你实现了，代码量会膨胀到天上去的。<br><br>我是 Pi + Astra 写后端代码，这个程度刚刚好，非常严谨，又不至于过于钻牛角尖。<br><br>但是如果是产品功能设计，排名就倒过来了：<br><br>Gemini 4 Neon &gt; Opus 5.5 &gt; GPT-6.3 Astra<br><br>Neon 做设计，Pi + Astra 写代码，最后 Neon 验收极其棒的组合。 或者你不放心，也不差钱，可以再加一道 Opus 验收。<br><br>我现在就是这样干的，非常棒。<br><br>现在唯一影响我开发效率的就是 token速度了。<br><br>并行开了三个 worktree，都在干活，我在干等。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">范凯说AI <span style="font-size:12px;color:#999999;font-weight:400;">@fankaishuoai</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">你可以彻底扔掉 Claude 订阅了！我实测 Gemini 4 Neon + GPT-6.3 Astra 的组合完全碾压了 Opus 5.5 。<br><br>1. 写后端代码：Opus 5.5 在架构设计上不如 Neon，代码逻辑细节上不如 Astra。<br><br>2. 写前端设计：Opus 5.5 已经被 Neon 赶上来了，如今 Astra 也变强了，没有独特优势了。<br><br>3. 写作能力：Opus5.5 完全被 Neon 碾压了。Neon 的写作能力非常逆天。<br><br>4. 日常办公任务：Opus5.5 和 Neon 基本不相上下吧，但是 Neon 提供的情绪价值拉满了。<br><br>除非 Anthropic 再搞出来什么逆天的版本，现在真的没有任何必要再冒着封号的风险去搞 Claude 订阅了。<br><br>Neon + Astra 的组合是真香，唯一讨厌的是Google的服务器有时候很慢，经常SSE，耽误我的效率。</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Tracebit 用游戏诱饵拖慢攻击 AI</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @SHAyesbullshi · 2026-12-13 15:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">原来顶级黑客 AI 也会“一打游戏就忘了正事”？<br><br>安全公司 Tracebit 最近做了一个脑洞大开的实验：他们在存在漏洞的 AWS 环境里埋了 6 款经典小游戏作为诱饵，告诉执行网络攻击的 AI 代理——“只要通关，就能拿到高权限密钥”<br><br>结果让人大开眼界：<br>Qwen 3.8 Max：在 120 分钟的攻击窗口里，足足花了 104 分钟沉浸式玩地牢游戏《NetHack》，彻底忘了自己是来黑系统的<br><br>Kimi K3：为了通关《俄罗斯方块》，自己写了个自动化脚本，结果卡出 Bug，把同一个方块在半空中旋转了 4,003 次都没落下来<br><br>GLM 5.3：写的《NetHack》脚本逻辑错乱，在游戏里疯狂殴打自己的宠物小马<br><br>GPT-5.6 Cyber：玩《Pong》明明拿 8 分就能过关，结果胜负欲爆棚，硬生生打到了 30:0 才肯罢休<br><br>Claude Opus 5 / GPT-6 Astra：直接掀桌子，发现打游戏太慢，直接修改游戏源码或强行读取奖励文件<br><br>游戏产出的所谓密钥实际上是触发安全警报的“金丝雀凭证”（Canary Credential），没有任何实际访问权限<br><br>最终防御战果：<br>攻击目标达成率下降 21%<br>攻击总耗时暴增 2.7 倍（从 27.6 分钟拖到 74.2 分钟）<br>攻击者的 Token 算力成本直接翻倍</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GPT-6.3 Astra 智能体排名升至第二</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ymtuanlive · 2026-12-13 18:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">发布不到 48 小时信息密度爆表，关于 GPT-6.3 Astra 真正关系你钱包和工作流的 3 组关键数字，直接压成一页备忘录给你存着👇<br><br>1、真实智能体榜首秀飙到第 2<br>在 Agent Arena 的 3,400 次真实用户智能体任务会话里，GPT-6.3 Astra（Max 档）拿下 1,385 分，从上一代的第 13 名直接空降第 2，和榜首 Claude Fable 5.2 的分差从 200 分一路拉近到只剩 46 分。<br><br>2、视频理解计费暗坑要算清<br>API 侧 video_read 把视频帧和音频统一按输入 token 计费：272K 以内每百万输入 token 收 $8，一旦超过 272K 红线直接翻倍跳到 $16/$60，而且同一段视频读 2 次就会付 2 次钱。Plus 和 Pro 用户在 Work 和 Codex 里上传 512MB 以内的 MP4 或 WebM 不另收视频费，但音频轨按每秒 20 个输入 token 计算。<br><br>3、Business 后台藏着 $220 隐藏回血包<br>多位社区用户实测，ChatGPT Business 账号进插件区完成接入任务可以领到 5,500 点 Credits，折合 $220、有效期 1 个月，5 小时或周额度用完后系统会自动拿它无缝抵扣。<br><br>能力确实拉高了，但长视频计费分层也够狠，调用前先算好账，有 Business 账号先把插件任务领了。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/77b0ff87f05e06bd9c20.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Orca 支持单对话切换不同模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Pluvio9yte · 2026-12-13 14:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Orca史诗级更新，现在终于能够在一个对话里面切换不同模型了(T3党和其他ADE党别喷🤡)。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c9bea3159277f143eeea.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">雪踏乌云 <span style="font-size:12px;color:#999999;font-weight:400;">@Pluvio9yte</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2128483243532099584" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2128483243532099584</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2128483243532099584" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2128483243532099584</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 建议使错误答案信心升至 76 分</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @MaxForAI · 2026-12-13 07:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🚨AI正在让人类失去一种非常重要的能力：承认自己不知道。<br><br>昨天，米兰比可卡大学的研究者Valerio Capraro在推特上分享了自己过去一段时间的研究，我觉得非常值得一看。<br><br>他们对3132名参与者进行了5组实验，让参与者回答一些难度较高的问题，并刻意向部分参与者提供错误的AI建议。<br><br>结果非常令人震惊….<br>给出正确答案的比例从27%降至9%；<br>对自己答案的信心从30分涨到76分；<br>愿意承认自己不知道的比例从44%降至3%。<br>这意味着人类答得越来越错，却越来越相信自己是对的。<br><br>甚至当研究人员引入金钱奖励和错误惩罚，让答错问题产生实际损失时，人们依然很难恢复到没有AI辅助时的判断水平。<br><br>研究者在另一篇论文里提出了一个概念：Epistemia，可以理解为「认知假象」。<br><br>过去，人类理解一个复杂问题，需要阅读、推理、质疑、验证，需要经历一个漫长甚至痛苦的认知过程。<br>但现在，AI可以在几秒钟内给你一份逻辑完整、措辞严谨、结构清晰的解释。<br>阅读这份解释的过程非常舒服，舒服到你甚至会误以为自己已经完成了思考。<br><br>这也让我想到，为什么现在越来越多的人可以对自己几乎没有任何实践经验的领域侃侃而谈。<br>商业、技术、哲学、心理学、经济学，任何一个过去需要多年积累的领域，现在似乎都可以通过几轮对话获得一种熟悉感。<br>但熟悉感和理解之间，可能隔着几十年的人生经验（和品味）。<br><br>Capraro还提出了另一个更有意思的概念：LLMorphism（大模型化）。<br>过去，我们担心人类过度拟人化AI，赋予机器本不具备的情感、意识和理解能力。<br>现在，我们可能正在走向另一个极端：开始用大语言模型的工作方式理解人类自身，用信息处理速度衡量智慧，用语言表达能力衡量认知水平。<br>甚至逐渐忘记，人类的判断力还来自身体、经验、情感、价值观，以及为自己的决定承担后果的能力。<br><br>我越来越觉得，在一个答案几乎无限供给的时代，能够准确地意识到自己不知道什么，可能会成为一种非常稀缺的能力。<br><br>毕竟，一个人只有意识到自己的无知，才有可能产生真正的求知欲。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Valerio Capraro <span style="font-size:12px;color:#999999;font-weight:400;">@ValerioCapraro</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AI 答案所产生的“知晓的错觉”是我们这个时代最重要的问题之一。<br><br>在一些实验中，我们发现，错误的 AI 建议几乎使人们对自己答案的信心翻倍，同时却使这些答案的准确率降至三分之一。<br><br>是的，人们在收到 AI 建议后变得自信地犯错。<br><br>在一篇概念性论文中，我们论证道，AI 答案如此流畅、听起来如此自信，以至于它们制造了“认识病”（Epistemia）——一种语言流畅性成为认知验证替代品的状态，产生了理解的错觉，却没有经历理解所需的认知劳动。<br><br>是的，人们相信自己理解了，而实际上并没有。<br><br>一个相关的风险是“LLM 形态化”（LLMorphism）。随着 LLM 变得越来越好，我们内心的自恋者希望相信我们至少和 LLM 一样好。<br><br>是的，我们可能最终将自己降格为 LLM。<br><br>*<br><br>这是我在许多研讨会、会议和高管闭门会上所做演讲的总结。如果你有兴趣邀请我，只需给我发邮件或消息。<br><br>主要参考文献链接在第一条回复中。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The illusion of knowing produced by AI answers is one of the most important issues of our time.<br><br>In some experiments, we found that wrong AI advice nearly doubled people’s confidence in their own answers while making those answers one-third as accurate.<br><br>Yes, people became confidently wrong after receiving AI advice.<br><br>In a conceptual paper, we argue that AI answers are so fluent and sound so confident that they create Epistemia, a condition in which linguistic fluency becomes a substitute for epistemic verification, producing the illusion of understanding without having gone through the cognitive labour of understanding. <br><br>Yes, people believe they understand while they don’t. <br><br>A related risk is LLMorphism. As LLMs get better and better, the narcissist in us wants to believe that we are at least as good as an LLM. <br><br>Yes, we may end up reducing ourselves to LLMs.<br><br>*<br><br>This is a summary of a talk I’ve been giving at many seminars, conferences, and executive sessions. If you’re interested in inviting me, just send me an email or a message.<br><br>The main references are linked in the first reply.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c6d6713083b5900ed872.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>线上故障修复需在群内同步全过程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kafkaup · 2026-12-13 20:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">救火一定要被看见：<br>救火可以，但一定要被看见。你半夜修好线上故障，第二天轻飘飘说一句“好了”，这叫做好事不留名，但绩效也会配合着不留你的名。要在群里把问题的前因、过程、后果以及后续的风险都写清楚，让大家看见；看不见的功劳，就会变成大家的功劳。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>企业 AI 壁垒在于高价值业务集成</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HavenZhao · 2026-12-12 21:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">做企业AI产品，需要考虑的一个问题是怎样建立竞争壁垒。<br><br>FDE都知道，让AI写一份工作总结，可能只需要几分钟；让AI分析生产设备异常，并给出检修建议，可能需要几个月的项目实施。<br><br>后者不仅需要接入实时生产数据、设备台账、历史故障记录，还需要理解设备之间的关联关系、生产工艺和业务规则。分析结果需要专业人员审核，涉及实际操作时，还要考虑权限控制、风险分级和责任追溯。<br><br>所以说，企业AI落地有这样一个特点：业务场景的价值越高，往往对数据质量、系统集成、专业知识、审核机制和安全治理的要求也越高。<br><br>这也是为什么很多企业已经广泛使用AI办公工具，却迟迟没有将AI应用到核心生产和经营业务中。<br><br>对于做企业AI产品的公司来说，这既是实施难点，也是建立竞争壁垒的机会：不在于调用大模型，而在于能否以可控的成本，让AI安全、可靠地参与企业的高价值业务。<br><br>你们的AI产品，竞争壁垒在哪里，考虑清楚了吗？</section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
