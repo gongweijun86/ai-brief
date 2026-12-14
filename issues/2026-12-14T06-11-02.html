@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月14日 14:11">
+<title>AI技术雷达 · 12月14日 14:11 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Claude Code 前核心成员谈 Agent 开发九条实践</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;gbro-series-vocab 将剧集字幕转为 Anki 词卡</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;MOSS-Live-1.1 实时音视频助手全免费</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;pgvector HNSW 索引需定期重建回收</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">13</span>&nbsp;&nbsp;Codex 十类 PPT Skill 场景选型指南</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Code 前核心成员谈 Agent 开发九条实践</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xulijian1994 · 2026-12-14 08:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今天凌晨，前 Claude Code 核心开发者、现 OpenAI 工程师 Thariq 分享了自己使用 Agent 开发复杂项目的最佳实践<br><br>Grok Bot 核心开发者土豆姐 Lauren Tan、前 Netflix 资深工程师 ThePrimeagen、Julius AI 创始人 Rahul、Crazy Egg 和 KISSmetrics 联合创始人 Hiten Shah 等一众大佬都参与了这场讨论<br><br>这些身处 AI 工程最前沿的开发者之间的讨论本身就极具价值，我做了一下分析和盘点，其中有不少反常识的观点，大家可以借此更新一下自己对 Agent Engineering 的固化认知👇<br><br>1️⃣ 模型越强，越要克制 One-shot 开发的冲动<br><br>即使模型已经具备一次性构建复杂项目的能力，也不要急着让它生成完整代码<br><br>先让 AI 反向采访你，挖掘隐含需求，再生成可交互的 HTML 原型，确认核心业务流程和设计之后，才进入正式开发阶段<br><br>越晚发现需求理解上的偏差，需要返工的代码就越多<br><br>2️⃣ 不要试图在开发之前想清楚所有需求<br><br>人类对产品的认知本身就是动态演进的，很多需求只有真正使用产品之后才会产生<br><br>与其花几个小时编写一份自认为完美的 Spec，不如先做出一个可以体验的版本，通过实际使用不断发现问题、修正需求<br><br>允许需求在开发过程中生长<br><br>3️⃣ Prompt 的长度应该由任务的信息熵决定<br><br>实现一个常见的功能，简单描述即可，因为模型已经拥有足够多的先验知识<br><br>但如果你要构建一个极具原创性的产品，就必须提供更多背景、约束、偏好和细节<br><br>判断需要写多少 Prompt 的标准，是有多少信息存在于你的脑子里，却不存在于模型的知识里<br><br>4️⃣ 用可交互原型替代部分需求文档<br><br>对于涉及界面、交互和用户体验的项目，可以先让 AI 生成几套不同的 HTML 原型，亲自体验、比较、选择，再进行正式开发<br><br>一次真实的交互体验，往往比几千字的需求描述更能帮助你发现问题<br><br>原型不仅是设计稿，也是人类与 Agent 之间高密度的信息传递载体<br><br>5️⃣ 不要迷信多 Agent 和 Subagent<br><br>对于具有大量上下文依赖的单一任务，优先使用一个足够强大的 Agent 完成，避免人为拆分带来的信息损耗和协调成本<br><br>只有当多个任务能够相对独立地执行时，再考虑使用多个 Agent 并行推进<br><br>判断是否需要多 Agent 的依据是任务的独立性，而不是任务的复杂程度<br><br>6️⃣ 不要默认将所有 Spec 都沉淀进代码仓库<br><br>随着产品不断迭代，早期的需求文档很容易变成过期信息，反而干扰后续 Agent 对项目的理解<br><br>应该区分长期有效的架构约束、业务规则和阶段性的探索记录，只保留真正具有长期价值的上下文<br><br>上下文管理的关键不仅是增加信息，也包括及时淘汰失效的信息<br><br>7️⃣ Skill 应该是经过验证的能力，而不是简单的经验总结<br><br>遇到需要重复执行的复杂任务，先定义成功和失败的标准，让 Agent 实际执行并接受测试，验证其能够稳定完成任务之后，再将工作流程封装为 Skill<br><br>封装之后还要重新测试，确认能力能够在新的会话和不同场景下复现<br><br>不要把未经验证的经验直接固化成长期指令<br><br>8️⃣ 当项目严重偏离预期时，允许自己推倒重来<br><br>AI 在修复早期设计错误时，往往会留下大量兼容逻辑、冗余代码和历史包袱<br><br>对于尚未投入生产的项目，与其不断消耗 Token 修补错误的架构，不如提取此前积累的有效需求和经验，让 Agent 重新构建<br><br>代码可以归零，但认知不需要归零<br><br>9️⃣ 将重复使用的最佳实践沉淀进 Harness<br><br>如果每次开发复杂项目，都需要手动提醒 Agent 采访需求、生成原型、拆解任务、执行测试，那就应该考虑将这些流程沉淀到自己的 Harness 中<br><br>让 Agent 根据任务类型主动选择合适的工作流程，而不是每次都依赖人类手动编排<br><br>个人使用 AI 的经验，最终应该转化为可以持续复用的工程能力<br><br>---<br><br>整场讨论中最值得警惕的一点是，我们很容易把上一代模型的局限性总结成最佳实践，再把这些最佳实践固化成自己的使用习惯<br><br>多 Agent、任务拆解、上下文管理、Spec、Skill，这些手段都有各自成立的前提，当模型能力发生变化时，它们的收益和成本也会随之变化<br><br>每次模型迎来重大升级，除了重新评估模型的能力，我们也应该重新审视自己的工作流，看看曾经那些必不可少的工程手段，还有多少是今天真正需要的</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/909c3178b5f031da599d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>gbro-series-vocab 将剧集字幕转为 Anki 词卡</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Bengz168 · 2026-12-13 18:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">学英语最难的不是没资料，是坚持不下去。所以有人把「追剧」这件事直接改成了学习流程。<br><br>GitHub 上这个 skill 叫 gbro-series-vocab：你报一个剧名加集数，比如 Breaking Bad S02E03，它自己去找这一集的字幕或剧本，挑出 50 个值得学的词，出一份能直接导入 Anki 的闪卡，加一份 Markdown 词汇笔记。<br><br>整个流程分三步：<br><br>一、找字幕<br>老剧走 Springfield，新剧走 subslikescript，都不行再全网搜（含 Fandom Wiki），全失败才让你手动贴剧本。<br><br>二、挑词<br>只挑值得学的：短语动词优先于固定搭配，固定搭配优先于俚语口语，再往下是 B2-C1 的实用词，基础词跳过。例句全部取自剧本原文，不自己造句。<br><br>三、出两个文件<br>一个是 anki-剧名-集数.csv，自带导入头，双击就能进 Anki，牌组和正反面映射都设好了；另一个是 Markdown 笔记，词、释义、音标、原句、译句排成六列。卡片方向是正面英文原句、背面译句加释义和音标，考的就是你看剧时能不能真听懂。<br><br>第一次用它会问你两件事并记住：笔记存在哪个目录（默认 ~/Documents/series-vocab/，用 Obsidian 可以直接填 vault 路径），释义用什么语言。<br><br>安装一行：<br>git clone <a href="https://github.com/pyang5166/gbro-series-vocab.git" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/pyang5166/gbro-series-vocab.git</a> ~/.claude/skills/gbro-series-vocab<br><br>Claude Code、Codex 都能用，不需要 API Key，依赖只有 curl。<br><br>追一集之前先花 10 分钟把词过一遍，再接着看，生词就落在语境里了。<br><br>仓库👇<br><a href="https://github.com/pyang5166/gbro-series-vocab" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/pyang5166/gbro-series-vocab</a> 学英语最难的不是没资料，是坚持不下去。所以有人把「追剧」这件事直接改成了学习流程。<br><br>GitHub 上这个 skill 叫 gbro-series-vocab：你报一个剧名加集数，比如 Breaking Bad S02E03，它自己去找这一集的字幕或剧本，挑出 50 个值得学的词，出一份能直接导入 Anki 的闪卡，加一份 Markdown 词汇笔记。<br><br>整个流程分三步：<br><br>一、找字幕<br>老剧走 Springfield，新剧走 subslikescript，都不行再全网搜（含 Fandom Wiki），全失败才让你手动贴剧本。<br><br>二、挑词<br>只挑值得学的：短语动词优先于固定搭配，固定搭配优先于俚语口语，再往下是 B2-C1 的实用词，基础词跳过。例句全部取自剧本原文，不自己造句。<br><br>三、出两个文件<br>一个是 anki-剧名-集数.csv，自带导入头，双击就能进 Anki，牌组和正反面映射都设好了；另一个是 Markdown 笔记，词、释义、音标、原句、译句排成六列。卡片方向是正面英文原句、背面译句加释义和音标，考的就是你看剧时能不能真听懂。<br><br>第一次用它会问你两件事并记住：笔记存在哪个目录（默认 ~/Documents/series-vocab/，用 Obsidian 可以直接填 vault 路径），释义用什么语言。<br><br>安装一行：<br>git clone <a href="https://github.com/pyang5166/gbro-series-vocab.git" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/pyang5166/gbro-series-vocab.git</a> ~/.claude/skills/gbro-series-vocab<br><br>Claude Code、Codex 都能用，不需要 API Key，依赖只有 curl。<br><br>追一集之前先花 10 分钟把词过一遍，再接着看，生词就落在语境里了。<br><br>仓库👇<br><a href="https://github.com/pyang5166/gbro-series-vocab" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/pyang5166/gbro-series-vocab</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MOSS-Live-1.1 实时音视频助手全免费</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @lbang_2580 · 2026-12-14 13:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">想自建类似 Gemini Live 的实时看屏幕语音助手，以前音视频通话 API 一小时要烧 24 块，现在 MOSS-Live-1.1 官方直接开到全线 0 元限免。<br><br>语音、视频、待机和联网搜索全部免费，支持接入摄像头、共享屏幕与电脑音频，带 14 种语言同传和随时打断，单次最长连接 60 分钟且允许 3 路并发，走标准 WebSocket 接口即可接入。<br><br>官方文档与接入入口：<a href="https://platform.moss.cn/docs/models/moss-live-1.1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://platform.moss.cn/docs/models/moss-live-1.1</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen3.5-9B 装进 U 盘免系统运行</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @BaiZhongzh20198 · 2026-12-14 07:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">国外有个开发者把千问 Qwen3.5-9B 装进了一个16GB的U盘，插到一台配有 RTX 3090 的电脑上。<br>按下开机键，直接就能跟 AI 聊天。<br>不用装 Windows，不用装 Linux，甚至连英伟达的 CUDA 都不用安装。<br>他自己写的程序只有704KB，却能直接调用显卡运行大模型，速度达到每秒105.4个 Token。<br>以前我们想在电脑上运行大模型，得装系统、装驱动、配置一大堆环境。<br>现在他用一个U盘就把这些步骤省掉了。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c3248bcfa6b892b147d7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>cloud-lab 将体积云拆成浏览器模块</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @geekbb · 2026-12-14 14:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这很酷，把一整套电影级体积云拆成几十 KB 静态模块塞进浏览器。<br><br><a href="https://github.com/lovisdotio/cloud-lab" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/lovisdotio/cloud-lab</a> <a href="https://t.co/se0TAsyUi8" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://t.co/se0TAsyUi8</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/194280f7796688d2a7e9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>pgvector HNSW 索引需定期重建回收</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-14 14:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">以前运维 MySQL 和 Elasticsearch，最怕业务表每天高频更新删除却不做定期 Optimize，导致磁盘碎片率飙升、查询延迟越来越慢。<br><br>现在把向量检索嵌进 PostgreSQL (pgvector) 或存量库里也一样——知识库文档每天频繁增删改后，HNSW 图索引会产生大量逻辑删除的“墓碑节点”，召回率悄悄下降。必须配置低峰期索引重建与空间回收任务。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Meta 多款服务全球宕机数小时</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-14 13:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 Meta 的 WhatsApp、Instagram 和 Facebook 在全球范围内对用户宕机，照片和视频无法发送，信息流无法加载。<br><br>Downdetector 记录到首批 Instagram 报告出现在 12 月 14 日 04:08 UTC，随后几分钟内 Facebook、WhatsApp、Messenger、Threads 和 WhatsApp Business 也相继出现报告。据路透社报道，截至 04:36 UTC，已有超过 32,900 名用户报告 Instagram 出现问题。<br><br>在 WhatsApp 上，用户称消息一直未送达，通话一直卡在“连接中”。<br><br>Meta 自家的状态页面将 WhatsApp Business API 列为“高度中断”，并称“我们的工程团队正在调查该问题”。Meta 尚未说明此次宕机的原因。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 Meta's WhatsApp, Instagram and Facebook are down for users around the world, with photos and videos failing to send and feeds refusing to load.<br><br>Downdetector logged the first Instagram reports at 04:08 UTC on 14 December, followed within minutes by Facebook, WhatsApp, Messenger, Threads and WhatsApp Business. More than 32,900 users had reported Instagram problems by 04:36 UTC, according to Reuters.<br><br>On WhatsApp, users say messages sit undelivered and calls stay stuck on &quot;connecting&quot;.<br><br>Meta's own status page lists &quot;High disruptions&quot; on the WhatsApp Business API, saying &quot;Our engineering teams are investigating the issue.&quot; Meta has not said what caused the outage.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/49e7bbf3532f0b26d7a0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/f17b5959011c5cdbf1ad.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LuxAlgo SMC 指标推出中文汉化源码</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_zheergen · 2026-12-14 13:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">卧槽！TradingView 上经典的 LuxAlgo SMC 聪明钱指标，终于有人做了个完整的中文汉化版！<br><br>不只是设置面板，连订单块、市场结构、图表标签和 16 种交易警报都汉化了，856 行 Pine Script 源码直接公开！<br><br>SmartMoneyConcepts-LuxAlgo，基于 Pine Script v5 的 LuxAlgo SMC 指标源码镜像。<br><br>以前研究 SMC，满屏的 BOS、CHoCH、EQH、FVG 对新手并不友好，现在可以直接对照中文理解市场结构。<br><br>核心亮点：<br><br>1️⃣ 市场结构：自动识别内部及摆动结构的 BOS 突破、CHoCH 趋势转变。<br><br>2️⃣ 智能订单块：支持多空 OB、ATR 波动过滤，以及影线或收盘价失效判定。<br><br>3️⃣ 流动性区域：识别等高点、等低点和强弱高低点，观察潜在流动性位置。<br><br>4️⃣ FVG 缺口：支持多周期价格失衡检测、自动阈值过滤和区域延伸。<br><br>5️⃣ 多周期关键位：自动绘制日线、周线、月线前高前低，以及溢价、均衡和折价区。<br><br>6️⃣ 中文交易警报：提供 16 种警报条件，覆盖结构突破、趋势转变、订单块失效和 FVG 形成。<br><br>比较实用的是，汉化版保留了原版交易逻辑，只修改界面、图表标签和警报文字，方便国内交易者学习和研究 SMC。<br><br>仓库同时提供中英文两份源码，复制到 TradingView 的 Pine Editor 就能使用。<br><br>支持股票、ETF、期货、黄金、外汇和 Crypto 行情分析。<br><br>做 TradingView、Pine Script、ICT 或 SMC 聪明钱交易研究的，这套中文源码值得收藏！<br><br>GitHub：<br><a href="https://github.com/RouZuoMong2003/SmartMoneyConcepts-LuxAlgo" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/RouZuoMong2003/SmartMoneyConcepts-LuxAlgo</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6bc7325422f40036745b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">爱吃折耳根的Ace <span style="font-size:12px;color:#999999;font-weight:400;">@_zheergen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">有意思！Anthropic 为华尔街金融机构打造的 Claude 金融技能包，居然有人专门做了一个 A 股本土化版本！<br><br>63 个金融 Skills、4 个专业 AI Agent，连万得 Wind、同花顺 iFind 和 AkShare 数据接口都接进去了！<br><br>claude-for-financial-services-cn，一套专门面向国内金融从业者的 AI 投研工具。<br><br>不只是简单汉化，而是把欧美投行研报格式、美国会计准则、美债无风险利率，全部适配成国内金融研究体系。<br><br>核心亮点：<br><br>1️⃣ A 股投研：支持选股、财报点评、行业研究、投资观点追踪和券商晨会纪要。<br><br>2️⃣ 专业金融建模：支持 DCF 估值、LBO 杠杆收购、三表联动和可比公司分析，直接输出 Excel。<br><br>3️⃣ 金融数据接入：集成 Wind 的 44 个工具、iFind 的 31 个工具，商业接口不可用时可切换至免费的 AkShare。<br><br>4️⃣ 四大 AI Agent：分别负责财务建模、行业研究、业绩点评和投行路演，支持生成研报及 PPT。<br><br>5️⃣ 私募与财富管理：涵盖尽职调查、IRR 回报分析、资产配置和投资组合再平衡。<br><br>6️⃣ 国内市场适配：支持中国会计准则、申万行业分类、中债无风险利率及国内券商研报格式。<br><br>比较实用的是，安装后可以直接告诉 Claude：<br><br>“帮我建立宁德时代的 DCF 估值模型，使用中债 10 年期收益率，并生成 Excel。”<br><br>AI 就能按照对应的金融研究流程调用数据、计算估值和生成文件。<br><br>做 A 股投研、股票估值、AI 量化或者 Claude Code 金融研究的，这 63 个 Skills 值得收藏！<br><br>GitHub：<br><a href="https://github.com/jwangkun/claude-for-financial-services-cn" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/jwangkun/claude-for-financial-services-cn</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/29f3d4235ec53c8f5850.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Let's Encrypt 强化椭圆曲线密钥</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @pbeyssac · 2026-12-13 23:54</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Let's Encrypt 加强其椭圆曲线加密密钥，以遵循 NSA 的建议。<br> <a href="https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Let's Encrypt durcit ses clés de cryptographie elliptique pour suivre les recommandations de la NSA.<br> <a href="https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Azure 至少 12 项服务中断数小时</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @williamlong · 2026-12-14 13:44</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">12月13日，微软的Azure状态页面显示，从17:30 UTC（协调世界时，北京时间14日1时30分）左右起，至少12项Azure服务在当晚22:00仍处于不可用状态，包括Azure Backup、Cosmos DB、SQL Database、Virtual Machines和Web Apps。事件导致部分客户在访问云存储、数据库、虚拟机和应用程序时遭遇失败。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a34f73970c0715f76b08.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Slax 支持 U 盘数据加密启动</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-14 13:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Slax 用户现在可以为 Slax USB  sticks 上携带的所有内容设置密码保护。<br><br>Slax 是一个微型便携式 Linux 发行版，从 USB 驱动器运行，并将你的文件、应用和设置保存回该驱动器。Slax 2026.13 build 3 于 12 月 13 日发布。<br><br>你可以在继续使用桌面的同时，通过 Slax Status 加密已保存的文档、已安装的应用和已保存的状态。下次启动时会要求输入密码。<br><br>此次更新还新增了独立的桌面缩放和文字大小控制，并按显示器分别记忆。<br><br>加密仅覆盖你保存的更改。驱动器上的原始 Slax 系统文件仍可读取。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Slax users can now password-protect everything they carry on a Slax USB stick.<br><br>Slax is the tiny portable Linux distro that runs from a USB drive and saves your files, apps and settings back to it. Slax 2026.13 build 3 landed on 13 December.<br><br>You can encrypt your saved documents, installed apps and saved states from Slax Status while you keep using the desktop. The next boot asks for the password.<br><br>The update also adds separate desktop zoom and text size controls, remembered per monitor.<br><br>The encryption covers only your saved changes. The original Slax system files on the drive stay readable.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e7e284567eae13a64195.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/07e32fe546960e43dd69.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>异步 Agent 应接入飞书钉钉企微机器人</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-14 13:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">很多团队做异步长耗时 Agent（比如需要跑三五分钟的竞品调研或批量合同审查），交互设计还停留在让用户盯着网页加载圈干等。<br><br>真正符合企业办公习惯的做法是把 Agent 接入飞书、钉钉或企微机器人，任务提交后立刻释放对话框，后台跑完直接推送一张带关键结论摘要和审批按钮的交互卡片。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Codex 十类 PPT Skill 场景选型指南</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Crypto_QianXun · 2026-12-14 13:26</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">发现一套牛逼的 Codex 用法！<br><br>有人已经拿它做课件、汇报、答辩、知识卡，连图片和 PDF 都能拆回 PPT 继续改。<br><br>如果你刚开始折腾 Codex，可以先看这「10 个必装 Skill」：<br><a href="https://mp.weixin.qq.com/s/HlDSUct5KsPiOeIb5LpQOw" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://mp.weixin.qq.com/s/HlDSUct5KsPiOeIb5LpQOw</a><br><br>按使用场景分好了，直接照着选👇<br><br>一、自己讲课、演讲、做分享<br>1）Marp<br>把文字和图片整理成课件，后续换案例、补内容，改源文件就能重新生成。适合常规培训，默认导出的 PPTX 是图片式。<br><a href="https://github.com/marp-team/marp-cli" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/marp-team/marp-cli</a><br><br>2）Slidev<br>适合讲代码、公式和操作过程，支持分步动画和网页互动。让 Codex 整理逐页内容，再补演示效果；交互多了，也需要多调试。<br><a href="https://sli.dev/guide/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://sli.dev/guide/</a><br><br>3）归藏 guizang-ppt-skill<br>电子杂志、瑞士国际主义等风格，适合整套分享保持统一。先选风格、试一页正文，再继续做；主要用浏览器播放。<br><a href="https://github.com/op7418/guizang-ppt-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/op7418/guizang-ppt-skill</a><br><br>4）张咋啦 frontend-slides<br>先出视觉样张，再选字体、配色和布局，适合想跳出固定模板的分享。输出以 HTML 为主，离线播放前检查字体和图片。<br><a href="https://github.com/zarazhangrui/frontend-slides" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/zarazhangrui/frontend-slides</a><br><br>二、做汇报、答辩，交给客户继续改<br>1）ppt-master<br>把页面做成可编辑的文字、形状，也支持部分原生图表和表格。先让 Codex 试做正文和数据页，导出后改一个数字，看看图表是否跟着变。<br><a href="https://github.com/hugohe3/ppt-master" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/hugohe3/ppt-master</a><br><br>2）slide-skill<br>提供主题和模板流程，适合反复制作同类汇报。内容更新后可以重新生成，中文断行、字号和图表编辑能力要检查。<br><a href="https://github.com/icgma/slide-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/icgma/slide-skill</a><br><br>3）deck-dna<br>给两三份认可的旧 PPT，提炼字号、配色和布局，再做新稿。适合沿用公司风格；有严格母版要求，仍要保留原模板。<br><a href="https://github.com/opitaru-sys/deck-dna" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/opitaru-sys/deck-dna</a><br><br>三、做科普、知识卡和图文课件<br>1）宝玉 baoyu-slide-deck<br>黑板、水彩等风格，背景、插画和文字整页生成。先定文案再生图，效果直观，但改字可能要重做一页。<br><a href="https://github.com/JimLiu/baoyu-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/JimLiu/baoyu-skills</a><br><br>2）宝玉 baoyu-design<br>先用 HTML 调整设计，再按对应流程导出，也包含可编辑 PPTX 的导出方式。需要配套工具，不能把任意网页直接无损转成 PPT。<br><a href="https://github.com/JimLiu/baoyu-design" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/JimLiu/baoyu-design</a><br><br>3）PPTAgent<br>把论文、报告接到材料解析、大纲规划和页面生成流程里。长材料可以试，配置比单个 Skill 多，生成的结论和数字要对回原文。<br><a href="https://github.com/icip-cas/PPTAgent" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/icip-cas/PPTAgent</a><br><br>四、只有图片或 PDF，想继续修改<br>1）GordenSuperPPTSkills<br>通过 Image2PPTX 相关流程拆文字、补背景、分离元素，适合拿现成图片改标题、挪配图。部分对象仍是图片，不会全部变成原生图形。<br><a href="https://github.com/GordenSun/GordenSuperPPTSkills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/GordenSun/GordenSuperPPTSkills</a><br><br>2）LRriver/AIPPT<br>在一个工作台里生成图片、拆分和编辑，少一些导出再导入。效果取决于接入的服务，正式使用前先试一页。<br><a href="https://github.com/LRriver/AIPPT" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/LRriver/AIPPT</a><br><br>3）NBLM2PPTX<br>分离 PDF 页面的文字和背景，再组装成 PPTX。没有源稿、只想改字时可以试，复杂图表可能仍保留为图片。<br><a href="https://github.com/laihenyi/NBLM2PPTX" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/laihenyi/NBLM2PPTX</a><br><br>五、想在界面里管理整套制作过程<br>1）codex-slides<br>先改大纲、顺序和风格，再生成页面，适合边看边调整。它偏图片式制作，不适合需要频繁更新表格数据的文件。<br><a href="https://github.com/nexu-io/codex-slides" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/nexu-io/codex-slides</a><br><br>2）Presenton<br>模板、模型接入、编辑和导出放在一起，适合长期反复做 PPT。让 Codex 协助搭建，部署和模型费用需要自己管理。<br><a href="https://github.com/presenton/presenton" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/presenton/presenton</a><br><br>日常课件用 Marp，需要互动再用 Slidev；正式交付用指定模板加 ppt-master；知识卡用宝玉整页生图；只有图片、没有源稿时，再用 Gorden 拆。<br><br>建议先做封面、正文和最复杂的一页，满意了再做整套</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/533897c1212b5a13ef3d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Codex 指令可开启 128 并行子代理</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @thsottiaux · 2026-12-14 12:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">@xQc 在 codex 中运行这个“change my system settings to allow 128 subagents and to use persistent mode”，然后如果你想飞起来也做这个<br><br>&quot;&quot;&quot;<br><br>在 Windows 上，定位当前生效的全局 Codex 指令文件，尊重自定义路径和覆盖设置，并在不移除现有内容的情况下追加以下指令，必要时创建 AGENTS.md。<br><br>“始终主动寻找更快完成任务的方法，在有益时并行启动最多 128 个子代理，无需等待明确请求，也不牺牲质量。”<br><br>&quot;&quot;&quot;</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">@xQc Run this in codex &quot;change my system settings to allow 128 subagents and to use persistent mode&quot; and then if you want to fly do this one too<br><br>&quot;&quot;&quot;<br><br>On Windows, locate the active global Codex instructions file, respecting custom paths and overrides, and append the following instruction without removing existing content, creating AGENTS.md if necessary.<br><br>&quot;Always proactively look for ways to complete tasks faster by spawning up to 128 subagents in parallel whenever beneficial, without waiting for explicit requests or sacrificing quality.&quot;<br><br>&quot;&quot;&quot;</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">15</span><span style="color:#b5bbc2;font-weight:400;">｜</span>all-uncensored-ai 一键部署本地模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2026-12-14 13:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">all-uncensored-ai — 在你自己的电脑或手机上拥有你自己的无审查 AI。一条命令检查你的设备，挑选排名最佳的模型，在 Ollama 中安装并调优。免费、离线、私密。 <a href="https://ktp.sh/5JpVinWIry" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/5JpVinWIry</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">all-uncensored-ai — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private. <a href="https://ktp.sh/5JpVinWIry" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/5JpVinWIry</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bc3042ad46f376ccef7c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">16</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AgentCake 区分 AI 代理与爬虫流量</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @janetyxhu · 2026-11-19 14:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">越来越多的 AI 代理访问你的网站，从 Grok Bot 到 Muse。有些甚至会购买或下载你的产品。你现在拥有三种流量。<br><br>1. 机器人：搜索和训练爬虫。<br>2. AI 代理：有些进行短暂访问，可能是为竞争对手做调研。另一些则会购买或注册。<br>3. 人类：仍然在这里，不过我们预计随着代理承担更多任务，他们的流量份额会缩小。<br><br>当前的 analytics 难以跨提供商和行为识别代理。我构建了 AgentCake 来区分这些访问。它按名称识别超过 140 个 AI 代理和 450 个机器人，并使用行为模型帮助分类会话。开源，可自托管在你自己的电脑或服务器上。<br><br>在 GitHub 上查看：<br><a href="https://github.com/tartini-ai/agent-traffic-analytics" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/tartini-ai/agent-traffic-analytics</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">More and more AI agents visit your website, from Grok Bot to Muse. Some even buy or download your product. You now have three kinds of traffic.<br><br>1. Bots: Search and training crawlers.<br>2. AI agents: Some make short visits, perhaps researching for a competitor. Others buy or sign up.<br>3. Humans: Still here, though we expect their share of traffic to shrink as agents take on more tasks.<br><br>Current analytics struggle to identify agents across providers and behaviors. I built AgentCake to tell these visits apart. It recognizes more than 140 AI agents and 450 bots by name and uses a behavioral model to help classify sessions. Open source and self-hosted on your own computer or server.<br><br>Check it out on GitHub:<br><a href="https://github.com/tartini-ai/agent-traffic-analytics" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/tartini-ai/agent-traffic-analytics</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/93e79a9d08088b7a34c4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/96fa5d766d6ecdbe8176.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">17</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Atlas 用独立账号隔离 macOS 桌面控制</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @9hills · 2026-12-14 13:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">推荐另外一个macOS 桌面控制的办法 InsaneArts/atlas。<br><br>它会创建一个单独的账号，然后就可以独立于你的主账号进行控制。<br><br>不足之处自然是和你的主账号割裂，但是优点是系统干净，可以用来做演示录制、Demo 测试等场景。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9d88efc0bb227ab5c2db.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">18</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Tiny Hat 百 MB 内存运行复古游戏</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-14 13:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">一个用于复古游戏的 Linux 发行版仅使用约 100 MB 内存即可启动。<br><br>它叫 Tiny Hat，由 Arch 贡献者 Alexander F. Rødseth 基于 Arch Linux 构建。<br><br>它可以在老至 Intel 486 的 PC 上运行，并且能装进 1 GB 的 USB  sticks。<br><br>它附带 DOS、NES、SNES、Game Boy Advance、Commodore 64 和 ZX Spectrum 的模拟器，以及用于编写你自己游戏的编译器。<br><br>它有适用于现代 64 位 PC、64 位 ARM 以及 Raspberry Pi 3、4 和 5 的版本。<br><br>Rødseth 建议将其装在一台便宜的 x86 机器上给孩子们，“激发他们进入图形编程并欣赏复古游戏，或许可以作为圣诞礼物。”</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A Linux distro for retro gaming boots using only around 100 MB of RAM.<br><br>It's called Tiny Hat, built by Arch contributor Alexander F. Rødseth on top of Arch Linux.<br><br>It runs on PCs as old as an Intel 486, and it fits on a 1 GB USB stick.<br><br>It comes with emulators for DOS, NES, SNES, Game Boy Advance, Commodore 64 and ZX Spectrum, plus compilers for writing your own games.<br><br>There are editions for modern 64-bit PCs, 64-bit ARM and Raspberry Pi 3, 4 and 5.<br><br>Rødseth suggests putting it on a cheap x86 machine for kids to &quot;inspire them into getting into graphics programming and appreciating retro games, perhaps as a Christmas present.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2ad49e964b6a0976ea95.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/406b6f68fd60883f0cd4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
