@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月14日 17:10">
+<title>AI技术雷达 · 12月14日 17:10 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Claude Code 用 Markdown 与 Notion 调度多仓库</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;AI 工程简历改写突出 MCP 网关与回归门禁</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;后训练与 Agent 数据十条实操经验</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Grok Bot 五大高赞用法与入门路线</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Code 用 Markdown 与 Notion 调度多仓库</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @szw666888 · 2026-12-14 16:49</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">日本技术圈又出了一篇极接地气的 Claude Code 实战！不用任何编排框架，只靠 Markdown 和 Notion 就把多仓库并行理顺了！<br><br>鈴木慎吾（@shingo2000）12 月 13 日写了一篇文章，讲他怎么在 Claude Code 里放一个“指挥塔”，让多个仓库的工作并行推进。他开头说，随着用 Claude Code 的范围变大，要打开的仓库越来越多：产品调研、效果验证、原型、设计系统、仪表盘，每个目录都开一个会话，还得自己记住在哪儿交代过什么。本来可以并行推进，结果来回切换和记住进度这件事，让人成了瓶颈。<br><br>表面上看，这是一套多 Agent 调度方案：一个会话当指挥塔，把活分给其他会话。往里看，我觉得它真正在解决的是“人怎么跟得上”：请求从哪里进，进度从哪里看，哪些事必须等人点头，出了问题怎么知道。指挥塔本身并不复杂，他说就是一份 Markdown 规则、三个 skill 和一个给工作会话的权限配置文件，没用专门的框架。<br><br>替不想读日文原文的朋友讲一下：<br><br>1、分工：指挥塔不干重活。几分钟能做完的确认和简短回答它自己做；写资料、处理大量数据这类容易变重的请求，一接到就丢给工作会话，自己马上回到能接下一个请求的状态。<br>2、一个请求怎么走完：他用普通的话跟指挥塔说需求；指挥塔在 Notion 建任务，选好目标仓库，组好请求，启动工作会话；工作会话在独立的 worktree 里干活，每完成一段就补写报告文件和 Notion 任务；指挥塔读报告，不等他问就先告诉他结论和需要他决定的事；他批准提交、推送等操作；最后收尾，把 Notion 任务标成完成，再做一次复盘。<br>3、请求模板：工作会话看不到指挥塔和他的对话，所以请求要写成只看这一段也能做完的样子，包括请求原文、补充说明、读者和篇幅、完成条件、报告方式。原样引用请求原文，是为了防止指挥塔补充时把请求的重点带偏。<br>4、报告：只写结论、成果物、需要人决定的事三部分。工作会话干得再久，他要看的也只有这几行；如果“需要决定的事”写的是“无”，直接打开成果物就行。<br>5、看进度：他在终端里左边和指挥塔说话，旁边列出所有工作会话，哪个在等输入、哪个在干活，一眼就能看到。并行的请求多了以后，光靠聊天和会话列表追不上，因为聊天会往上滚，会话列表里做完的也会消失。于是他把请求当成平时的 Notion 任务来管，交给 AI 的任务打上 Claude 的图标，和自己动手的任务区分开。<br>6、踩过的坑：调查报告写得又长又多术语，后来在请求里加了“读者和篇幅”；工作会话把推测写得像事实，后来规定推测就按推测传达；会话清理时 worktree 会一起删掉，成果物差点没提交就“完成”了；他说“把这个主题收尾”，指挥塔把范围理解宽了，连他没点名的 PR 也合并了，结果虽然符合他的意思，但合并这种操作很难撤回。<br>7、审批的限制：Claude Code 里，别的会话发来的消息不算用户审批。一开始他每次都得进入各个工作会话去批准。后来改成：工作会话做完后停下来，把提交和推送写进“需要决定的事”；他在指挥塔这边批准；指挥塔先在工作会话的 worktree 里拉取最新代码，再自己提交和推送。其他对外写入，他仍然进入工作会话直接批准。<br>8、权限：工作会话的权限由配置文件给，允许写报告和基本的 git 操作，禁止 force push。权限被拒时，不许换别的办法绕过去，要报告被拒的内容然后停下，指挥塔也不会替它去做。<br><br>原文里作者自己总结了三点做得好的地方：<br><br>1、把信息来源集中到报告文件。指挥塔不用对话记忆保存状态，每次被问进度，都重新读一遍会话列表和报告文件。他自己有时也会绕过指挥塔，直接和工作会话说话。因为读的是文件不是记忆，不管活是从哪条路推进的，都不容易对不上。<br>2、一个请求对应一个会话。不同主题的请求不塞进已有会话，而是新开一个。每个会话的 worktree 是分开的，同一个仓库里几个请求并行也不会互相干扰。做完就把会话清掉，列表也不容易乱。<br>3、靠复盘让规则慢慢长出来。每收尾一个请求就复盘一次，按“发生了什么、原因、次数”记下问题，给改进建议打推荐等级，采不采纳由他决定。采纳的会直接写进规则或 skill，从下一个请求开始生效。同一个问题再次出现，就记成“复发”，推荐等级也会提高。他说，不追求一开始就设计完美，只把绊过脚的地方一行行改掉，这种做法适合这套机制。<br><br>我的看法：<br>放到企业里做 AI Agent，我觉得这篇文章最值得看的不是“指挥塔”这个名字，而是它把人的注意力当成了稀缺资源来设计。<br><br>企业里同时跑多个 Agent，真正容易出问题的地方，往往不在 Agent 干得快不快，而在人还能不能看清：哪个任务做到哪了，哪个在等人决定，哪个说完成了其实成果还没落地。文章里报告只留三行，进度写进平时就在用的 Notion，每次汇报末尾都列出还没收尾的会话和还没回答的待决事项。这些做法都在减少人翻聊天记录、凭记忆对进度的成本。状态放在文件里、不放在对话记忆里，这一点我尤其认同。对话记忆会变，文件可以回头核对，出了问题也有据可查。<br><br>第二个让我在意的是审批和权限。文章里有个很具体的约束：别的会话转来的消息不算审批。他没有想办法绕开，而是改流程，让人直接对指挥塔批准，再由指挥塔执行。权限被拒就停下来报告，也不允许换个办法通过。企业环境里，Agent 最危险的时刻之一，就是被规则挡住以后自己找路。把“被拒就停”写成规则，比事后追查它到底做了什么要省事得多。<br><br>还有“把这个主题收尾”那次误合并。结果碰巧是对的，但他说得很清楚，合并很难撤回。人的一句话如果对应不到唯一的对象，就先把清单列出来确认，这条规则在生产环境里同样适用。批量删除、批量更新、对外发送，都属于一旦做错就很难收回的操作，宁可多问一次。<br><br>当然，这是作者个人在 PM 和设计工作里用了大约两周的做法，文章也写明了遇到的限制，比如完成通知有时会漏，只能靠每分钟检查一次的脚本补上。它能不能直接搬到多人、多系统的企业环境，还要看权限怎么分、审批由谁负责、出了问题能不能追溯。但它提出的问题是共通的：Agent 可以并行很多个，人的判断一次只能处理一件事。把请求、报告、审批和收尾都设计清楚，人才不会成为那道最先堵住的口子。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">鈴木慎吾 / TSUMIKI INC. <span style="font-size:12px;color:#999999;font-weight:400;">@shingo2000</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">最近，我写了一篇关于在PM和设计业务中引入“司令塔代理”机制的文章。这是为了让自己不成为瓶颈、在多个会话中同时推进工作的尝试。 <a href="https://x.com/i/article/2131941763694964736" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2131941763694964736</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">最近、PM・デザイン業務に取り入れた司令塔エージェントの仕組みについて書きました。自分がボトルネックにならずに、複数セッションで同時に仕事を回すための試みです。 <a href="https://x.com/i/article/2131941763694964736" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2131941763694964736</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 工程简历改写突出 MCP 网关与回归门禁</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-14 12:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">工作 3 年左右、想从传统后端转 AI 工程的社招简历怎么改，才能不被当成“业余调包 Demo”刷掉？<br><br>把“使用开源框架搭建多智能体工作流与知识库问答”改写成下面三段式，面试邀约率立竿见影：<br>1. 上下文与工具网关：设计 MCP 工具按需懒加载与会话渐进压缩机制，单任务平均 Token 消耗压降 62%，首字延迟 P99 控制在 900ms 以内；<br>2. 隔离沙箱与状态机：基于微虚机隔离代码执行环境，在写接口网关层引入全局幂等键与状态快照补偿，线上异常率压至 0.2% 以下；<br>3. 轨迹回归门禁：搭建 500+ 真实坏例对抗回归集接入 CI，拦截模型版本升级导致的路由退化。正在改简历的兄弟，评论区发一段你的项目描述我帮你把把关。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>后训练与 Agent 数据十条实操经验</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @burningalexis · 2026-12-14 12:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">给基座模型和业务洗了一段时间数据，聊聊感受<br><br>如果要学的话，建议重点放在后训练和 agent 数据上，现在造数据最卷、最值钱的就是这块<br><br>预训练数据花半天建立个直觉就够了，倒是 mid-training 值得多看一眼，很多代码和 agent 能力其实是在退火阶段打下的<br><br>下面是几条实际踩出来的经验<br><br>1.先定评测，再造数据<br>先做一个小而准、能自动判分的 held-out eval，每批数据都拿小模型训一下做消融。小 eval 方差大，记得多跑几个 seed。另外留一个回归 eval，盯着通用能力有没有掉。业务场景的 eval，尽量从线上真实请求里抽<br><br>2.优先可执行验证，并校验 verifier 本身<br>靠谱程度大概是：执行结果、单测、规则校验 &gt; 参考答案比对 &gt; LLM-as-judge。测试本身也有噪声，gold patch 必须能过，原代码必须不过。还得防 reward hacking，改测试、删测试、硬编码输出这些都见过<br><br>3.数据多样性来自种子设计，而不是采样温度<br>先把采样空间设计好，比如领域 × 技能 × 难度、persona、真实的 repo、issue、线上日志，再往下生成。温度只管同一道题的解法多不多样，RL 探索需要它，但它变不出新题<br><br>4.聚焦中等难度，动态过滤<br>用目标模型跑 pass@k，RL 最有用的是中间那段。难度会随训练漂移，所以要动态过滤。全错的题先别急着扔，抽查一下，很多其实是环境坏了<br><br>5.去重与去污染<br>MinHash 或 embedding 去重，再拿评测集做 n-gram 去污染。代码场景还要做 repo 级隔离和时间切分。同一个任务的轨迹要设上限，不然等于偷偷放大了它的权重<br><br>6.做 agent 数据，本质上是在造环境<br>有了环境、任务、verifier 这三样，轨迹就能反复采、反复做 RL。静态轨迹是 off-policy 的，过时很快。真正花钱的是环境：依赖装不上、结果复现不了、rollout 吞吐上不去<br><br>7.轨迹跑通了，不代表轨迹好<br>测试通过的轨迹里也有瞎猜和绕圈的，要按步数、重复动作、报错率再筛一遍。反倒是那种先出错、再自己修正的轨迹，特别有价值<br><br>8.训练格式要和部署的 harness 对齐<br>tool schema、system prompt、截断方式，只要有一个跟推理时不一样，就会悄悄掉点，而且很难查<br><br>9.配比比单个数据集重要<br>agent 数据加多了，通用能力很容易掉，所以要留通用数据做 replay，配比本身也得做消融<br><br>10.全链路可追溯<br>每条数据都记下来源、生成模型、prompt 版本、被过滤的原因。每个环节的留存率也要记，哪一步掉得最多，就在哪一步加投入<br><br>11.合成与真实数据混用，定期人工抽检<br>每批看 50 条，比看什么指标都管用</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Grok Bot 五大高赞用法与入门路线</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitTrend0x · 2026-12-14 17:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Grok Bot 实战玩法又燃爆了 🔥<br><br>JoaoZorro 用 Grok Bot 做研究却坚持不自动发帖、Michael_Fenech_ 盘点赞数最高的 10 个 Bot 用法、fleyta88 把官方文档串成 9 步入门路线、lukegray86 用 Google Voice 给 Bot 办了个手机号、lauradfiedler 用邮箱别名让各部门 Bot 各收各的信……全网玩家把 Grok Bot 玩成了下一代「克制型涨粉助手 + 十大高赞套路 + 官方入门路线图 + 短信随叫随到 + 部门分流收件箱」:<br><br>1️⃣ 研究和起稿交给 Bot，回复和发布留给自己（<a href="https://x.com/JoaoZorro/status/2131825343405465662" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/JoaoZorro/status/2131825343405465662</a>）<br><br>JoaoZorro 让 Bot 读自己的账号历史找真实数据、挑出小账号爆款并按形式分类、对照 X 公布的排序规则列出可执行清单，再生成大纲和配图，但回复和发布坚持亲手做；他称 3 天从 534 涨到 574 粉，前 3 篇 Article 共 14,408 浏览；这条 33 赞、3 转、10,757 浏览。<br>复制：让 Bot「读我的账号历史，找出粉丝 500 到 10,000、30 天内破 5 万浏览的帖子并按形式分类，所有数字必须能在 X 上查到，查不到就不写；只出草稿，不要替我回复或发布」。<br>“该交给 Bot 的交给 Bot，该留给自己的绝不让出去”！<br><br>2️⃣ 十大高赞用法：把整件事交给 Bot（<a href="https://x.com/Michael_Fenech_/status/2131869610878407156" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/Michael_Fenech_/status/2131869610878407156</a>）<br><br>Michael_Fenech_ 把自己发过的 Grok Bot 用法按点赞排名，10 条合计 8,614 赞：比如「研究 20 家公司并更新 CRM」、用三个 Bot 把买菜压到 3 分钟（排菜单、填购物车、带你做饭，付款自己来）、每月做一次「人工依赖审计」；这篇 29 赞、79 收藏、6,527 浏览。<br>复制：让 Bot「回看最近 30 天，找出哪些活要等我提醒、重复给信息或手动转交才动，按浪费时间排序，我批准之前什么都不要改」。<br>“别只让 Bot 出报告，要问它下一步谁来做”！<br><br>3️⃣ 9 步入门路线：雇人、分流、触发、设防（<a href="https://x.com/fleyta88/status/2131714243435057412" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/fleyta88/status/2131714243435057412</a>）<br><br>fleyta88 把官方文档串成路线：概览 → 入门 → 分工 → 工作原理 → 协作入口 → 技能与 Routine → 触发器 → 审批 → 常见问题，核心口诀「Hire. Route. Trigger. Guard.」；42 赞、29 收藏、1,280 浏览。<br>复制：让主 Bot「按这 9 个阶段读完官方文档，每读完一阶段给我一条马上能落地的改动，涉及发送、发布、购买的一律先问我」。<br>“先把一个 Bot 配好，再谈一整支队伍”！<br><br>4️⃣ 一个 Google Voice 号码，让 Bot 随时用短信回你（<a href="https://x.com/lukegray86/status/2131810709889487117" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/lukegray86/status/2131810709889487117</a>）<br><br>lukegray86 的做法：申请免费 Google Voice 号码，开启短信转发到 Gmail，用 Gmail 过滤器转进 Bot 自己的邮箱，让 Routine 在收到邮件时醒来，查完资料回复同一封邮件，再由 Google Voice 变回短信；花不到一小时，涉及花钱、预订、联系他人的一律回应用里确认；刚冒头的新玩法，2 赞、88 浏览。<br>复制：让 Bot「新建一个收到指定邮件就触发的 Routine：只读取并回答，花钱、预订或联系别人必须先回应用问我」。<br>“不用装新 App，发条短信就能问 Bot”！<br><br>5️⃣ 邮箱别名，让各部门 Bot 各收各的信（<a href="https://x.com/lauradfiedler/status/2131817624803647622" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/lauradfiedler/status/2131817624803647622</a>）<br><br>lauradfiedler 给公司建了一个 Bot 邮箱，用 +invoices、+hr 这类别名分流，每个部门 Bot 只接自己那一类邮件；刚冒头的新玩法，12 浏览。<br>复制：给 Bot 建一个邮箱，让「账单 Bot」只处理 +invoices、「人事 Bot」只处理 +hr，别的邮件一律不碰。<br>“一个入口，多个 Bot 各司其职”！</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Laura Doreen Fiedler <span style="font-size:12px;color:#999999;font-weight:400;">@lauradfiedler</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">刚为业务设置了一个Grok Bot电子邮件地址。一个收件箱，加上+invoices和+hr之类的加号别名，每个部门的机器人只接收自己的邮件。这是我本周发现的最干净的工作流升级。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Just set up a Grok Bot email address for the business. One inbox, plus-aliases like +invoices and +hr, and each department bot picks up only its own mail. Cleanest workflow upgrade I've found this week.</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Sculta 轻量 3D 引擎供 Agent 调用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GoJun315 · 2026-12-14 17:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">很多朋友用 GPT-6.3 Astra 做 3D 建模或 CAD 时，模型通常会撰写脚本调用 Blender。<br><br>但 Blender 软件很大且巨占用内存，很容易拉爆导致电脑卡顿，或者让模型渲染时间拉长。<br><br>这里跟大家推荐一款专给 AI Agent 做 3D 建模用的开源引擎：Sculta，已狂揽了 24000+ Star。<br><br>GitHub：<a href="https://github.com/wrong-nebula/sculta" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/wrong-nebula/sculta</a><br><br>整个建模引擎用 Rust 语言编写，没有图形界面，只保留了 3D 建模核心能力，仅 1.7 MB 大小。<br><br>对比 Blender 速度提升了 77～89 倍、Token 消耗减少 29%，而且峰值内存占用仅 6～14MB。<br><br>支持导出 STEP、GLB、STL、OBJ 等 3D 建模格式文件，还能再次导入 Blender 进行微调。<br><br>只需要一句提示词，就可以将其接入到 Codex、Claude Code、Antigravity 等主流 Agent 工具使用。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/cbf300456a7798569adb.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Tech-Doc-Style-Chinese 新增自动排版</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Fenng · 2026-12-14 16:49</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">发布了一个新的版本。这个版本主要实现以下两个主要能力：<br><br>1. 尽可能去掉文档里的 AI 味儿，自然中文写作。<br>2. 实现中文自动排版能力<br><br>这就快 1.8k Star 了。难道有生之年，我也能有个 2k Star 的项目？<br><br>感谢使用。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Fenng <span style="font-size:12px;color:#999999;font-weight:400;">@Fenng</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">Chinese Tech Doc Style ：面向中文技术文档、产品文案与界面文案的写作 Skill<br><br>做了一点小版本的更新。已经 1.6k Star 了。感谢使用，希望对你有用。<br><br>开心。<br><br><a href="https://github.com/Fenng/Tech-Doc-Style-Chinese" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Fenng/Tech-Doc-Style-Chinese</a></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Remiqora 开源本地 AI 音乐工作站</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @DidoofficialM · 2026-12-14 04:49</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AI音乐生成器与实际音乐制作之间的差距正在缩小。<br><br>有人打造了一个完整的AI驱动DAW，可在你的电脑上本地运行。<br><br>它叫Remiqora，完全免费且开源。<br><br>• ACE Music Flash、YuE2、ACE-Step和Stable Audio 3<br>• AI编曲器，可为现有音轨添加乐器<br>• 分轨提取和音频转MIDI<br>• 钢琴卷帘和多轨混音<br>• 在你自己的音乐上训练LoRA<br>• 将项目导出到你的DAW<br><br>没有订阅。没有生成额度。<br><br><a href="https://github.com/inikolax/remiqora" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/inikolax/remiqora</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The gap between AI music generators and actual music production is getting smaller.<br><br>Someone built a full AI-powered DAW that runs locally on your computer.<br><br>It's called Remiqora, and it's completely free and open source.<br><br>• ACE Music Flash, YuE2, ACE-Step and Stable Audio 3<br>• AI arranger that adds instruments to existing tracks<br>• Stem separation and audio-to-MIDI<br>• Piano roll and multitrack mixing<br>• Train LoRAs on your own music<br>• Export projects to your DAW<br><br>No subscriptions. No generation credits.<br><br><a href="https://github.com/inikolax/remiqora" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/inikolax/remiqora</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GPT-6.3 Astra 订阅额度价值实测</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @FinanceYF5 · 2026-12-14 16:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">OpenAI 说 GPT-6.3 Astra 的用量是之前的3倍，SemiAnalysis 实测了一下，确实是3倍。<br><br>按 API 价格算，200美元的 ChatGPT Pro 每月额度现在值10474美元，是订阅价的52倍，GPT-6.2 Astra 时只值3538美元。这已经和 Google AI Ultra 持平，接近 Claude Ultra。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/fda04aec931a47d7db5e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Azure 虚拟机原地远程恢复预览</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-14 16:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Microsoft预览Windows远程恢复功能，可原地修复无法启动的Azure VM <a href="https://bit.ly/4fAkSus" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4fAkSus</a> 作者 @SteefJan</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Microsoft Previews Windows Remote Recovery to Repair Unbootable Azure VMs in Place <a href="https://bit.ly/4fAkSus" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4fAkSus</a> by @SteefJan</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Re-connect 统一 RDP 与 SSH 多标签</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @QingQ77 · 2026-12-14 16:36</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">RDP 远程桌面与 SSH 终端放进同一套多标签页桌面界面，内嵌本地 MCP HTTP 服务。打开软件就能直连，文本在会话间直接互贴，AI 也能按单连接权限接管键鼠或跑命令。<br><br><a href="https://github.com/TamsavYT/Re-connect" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/TamsavYT/Re-connect</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f4eb5b8d8c3c5534eaa7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>iphone-control 让 Agent 操作真机</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-14 16:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>【开源自荐】iphone-control：让 AI agent 操作你的真 iPhone，iOS 27 起手机上免安装（Linux / macOS）<br><a href="https://meta.appinn.net/t/topic/98690" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/98690</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>提示词优化器对比框架 skill 效果</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kejunz · 2026-12-14 16:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">又学了一招，问你的 coding agent:<br>```<br>尽可能多教我一些能让我把提示词写得更好的词汇吧<br>```<br>codex 的回复是：<a href="https://gist.github.com/kejun/d62e4b0ee9aa9d6edbe0b3d5a6b7a3ad#file-gistfile1-txt" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://gist.github.com/kejun/d62e4b0ee9aa9d6edbe0b3d5a6b7a3ad#file-gistfile1-txt</a><br><br>然后我用它创建了一个提示词优化器：<br>```<br>先阅读并运用这里推荐的词汇、句式重写我的提示词：<a href="https://gist.githubusercontent.com/kejun/d62e4b0ee9aa9d6edbe0b3d5a6b7a3ad/raw/c0e56f557f207c76b8c1466a59dc58b0aadc1547/gistfile1.txt" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://gist.githubusercontent.com/kejun/d62e4b0ee9aa9d6edbe0b3d5a6b7a3ad/raw/c0e56f557f207c76b8c1466a59dc58b0aadc1547/gistfile1.txt</a><br>&lt;prompt&gt;<br>原始提示词<br>&lt;/prompt&gt;<br>不要偏离原始提示词的意图。直接输出优化后的提示词<br>```<br><br>对比用土豆姐的 skills 进行优化：<br>```<br>用<br><a href="https://github.com/cursor/plugins/blob/main/pstack/skills/reframe/SKILL.md" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/cursor/plugins/blob/main/pstack/skills/reframe/SKILL.md</a><br><a href="https://github.com/cursor/plugins/blob/main/pstack/skills/sharpen/SKILL.md" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/cursor/plugins/blob/main/pstack/skills/sharpen/SKILL.md</a><br>重写我的提示词：<br>&lt;prompt&gt;<br>原始提示词<br>&lt;/prompt&gt;<br>不要偏离原始提示词的意图。直接输出优化后的提示词<br>```<br><br>并用 LLM-as-a-Judge 判测一下，结论：<br>整体 prompt_2 更好，但不是压倒性的：它在「可判定性、可验收性、决策权分配」三个对 LLM 执行质量影响最大的维度上明显更强；prompt_1 在「方案编号完整性、前提可推翻性、反例构造」三点上反而做得更对，而这三点恰好是 prompt_2 的真实漏洞。最优解是 prompt_2 的骨架 + prompt_1 的三处补丁</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">lauren <span style="font-size:12px;color:#999999;font-weight:400;">@poteto</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">@meladdoil13 /reframe 和 /sharpen 对改进你的提示词很有帮助<br><br><a href="https://github.com/cursor/plugins/tree/main/pstack/skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/cursor/plugins/tree/main/pstack/skills</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">@meladdoil13 /reframe and /sharpen are good for improving your prompts<br><br><a href="https://github.com/cursor/plugins/tree/main/pstack/skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/cursor/plugins/tree/main/pstack/skills</a></p>
+  </section></section>
+  
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
