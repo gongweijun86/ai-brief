@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月14日 11:12">
+<title>AI技术雷达 · 12月14日 11:12 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;AI Agent三级路由降低Token成本与延迟</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Serval让AI Agent高效驱动达芬奇剪辑</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Anthropic用Claude加速罕见病与新药研发</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;PopJSON为Agent优化Swift JSONL解析</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">11</span>&nbsp;&nbsp;quant-trading-math拆解量化交易数学公式</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI Agent三级路由降低Token成本与延迟</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-14 10:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">画了张《企业级 AI Agent 成本与延迟双控路由架构图》，解决很多团队“一上线 Token 账单就爆表、平均响应慢到被业务方投诉”的死结👇<br><br>1. 第一层：毫秒级语义缓存拦截<br>高频标准制度、常见报错排查与固定产品参数查询，直接命中业务层缓存零模型推理开销返回。<br><br>2. 第二层：轻量路由分流 80% 常规任务<br>用低成本小模型或规则分类器做意图难度评估，单步查单、填表与摘要需求直接路由给高性价比轻量模型，关闭深度思考。<br><br>3. 第三层：高推理预算旗舰模型兜底<br>只有跨系统多步归因、复杂合同比对才放行给高推理预算旗舰模型，并卡死单会话最大循环步数熔断。<br><br>实测跑下来，整体算力账单能直接砍掉大半，用户体感延迟反而更快。你们团队目前是所有请求无脑打同一个旗舰模型，还是已经做了大小模型分级路由？</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9086f0e4eb9c40bab0ab.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Serval让AI Agent高效驱动达芬奇剪辑</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @eyesonme_98 · 2026-12-13 19:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我做剪辑时，总觉得用 AI agent 驱动 DaVinci Resolve 又慢又容易踩坑：每次都要重新握手、处理一堆脚本怪癖、还得自己盯着结果。<br><br>于是写了 Serval —— 一个很小的 Rust CLI + 常驻守护进程 + Agent Skill。<br><br>一次 inspect 就能看清整个时间线<br>一次 do 批量执行 65 种操作（剪辑、变速、转场、CDL、conform…）<br>支持 --dry-run 和 --snapshot，写之前先预览、先备份<br>守护进程一直连着 Resolve，调用很快<br>自带 SKILL.md，Claude Code / Codex / Cursor 等能直接用<br>开源了，MIT 协议。欢迎试用、反馈，也欢迎贡献。<br><br>#DaVinciResolve #开源 #AIAgent #ClaudeCode #Rust #视频剪辑</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0af77cabb00626ae89f6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>TiBridge提供多数据库可视化迁移同步</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @QingQ77 · 2026-12-14 11:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">为 MySQL、Oracle、SQL Server、PostgreSQL 与 TiDB 之间提供可视化、可断点续传的表级结构迁移、全量/增量同步及数据校验修复能力。<br><br><a href="https://github.com/motease/tibridge-ce" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/motease/tibridge-ce</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/07aa34031b228d223450.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic用Claude加速罕见病与新药研发</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @MrPingChecks · 2026-12-14 11:08</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">过去几年，AI 怎么抢人饭碗，大家已经看得够多了。<br><br>怎么拿它救人的命，Anthropic CEO 说，直到最近才刚刚有点眉目。<br><br>在刚播出的 CBS《60 Minutes》里，Dario Amodei 解释了为什么会是这个顺序。治病本来就是他当年做 AI 的初衷，只是聊天机器人、能接手白领工作的 AI 在模型能力增长曲线上出现得更早；就在一年前，大模型还基本帮不上生物学研究的忙。<br><br>过去一年多，Anthropic 组建了一支 50 到 100 人的生物医学团队，还建了自己的生物实验室。<br><br>跨过能力门槛后，模型不用做实验，直接通读人类和进化祖先的基因组就能找出线索，最近就在细菌里发现了“穹窿蛋白”版本，以及基因编辑、修复的潜在新机制。<br><br>罕见遗传病是另一个方向。某处突变全球可能只有 200 个病人，开发疗法有时未必很难，但药企更愿意把研发费摊给 100 万人的大病。既然核心成本是专家人力，Anthropic 正尝试让 Claude 顶上去，看能不能低成本遍历罕见病找疗法。<br><br>目前最接近落地的有两项进展：一是把原本耗时几个月的临床试验报告压到几天，加快新药获批；二是让 Claude 去翻文献和患者经历，做“老药新用”的假设。<br><br>访谈里，主持人原本想接着聊医疗以外的事，Amodei 却把话拉了回来，强调这不止是救癌症，还有重度抑郁、产后抑郁，以及普通人到了 40 多岁要面对的日常生理困扰。<br><br>他对治病的执着，源于一段切身经历。还在读研时，他的父亲去世了，死于一种放到今天已经能治好的病。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/47b8ab09ff2da15b9266.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>两条命令配置Ubuntu自动安全更新</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-14 11:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">新服务器入门指南[1]：两条命令，让 Ubuntu / Debian 自动更新，从此告别每日登录服务器 <a href="https://www.appinn.com/ubuntu-debian-automatic-security-updates/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.appinn.com/ubuntu-debian-automatic-security-updates/</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ad5145c6ca2f9d7c586b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>美议员推一毫秒测试追踪AI芯片走私</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ChineseWSJ · 2026-12-14 11:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">如何严防英伟达AI芯片流入中国？美国国会唯一拥有物理学博士学位的议员力推“一毫秒测试”。但局限在于：这套系统只有在硬件失踪后才会发出异常提示。“这阻止不了走私，”有分析师说，不过它能为调查人员及早提供线索。<a href="https://cn.wsj.com/articles/%E9%98%B2%E6%AD%A2%E8%8B%B1%E4%BC%9F%E8%BE%BEai%E8%8A%AF%E7%89%87%E6%B5%81%E5%85%A5%E4%B8%AD%E5%9B%BD-%E7%BE%8E%E5%9B%BD%E8%AE%AE%E5%91%98%E6%8F%90%E5%87%BA-%E4%B8%80%E6%AF%AB%E7%A7%92%E6%B5%8B%E8%AF%95-1fa9756f" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://cn.wsj.com/articles/%E9%98%B2%E6%AD%A2%E8%8B%B1%E4%BC%9F%E8%BE%BEai%E8%8A%AF%E7%89%87%E6%B5%81%E5%85%A5%E4%B8%AD%E5%9B%BD-%E7%BE%8E%E5%9B%BD%E8%AE%AE%E5%91%98%E6%8F%90%E5%87%BA-%E4%B8%80%E6%AF%AB%E7%A7%92%E6%B5%8B%E8%AF%95-1fa9756f</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Linus建议开发者假期忽略AI提交的Bug报告</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-14 10:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">“反正机器之后会乐意无穷无尽地重复它。”<br><br>典型的Linus。🤣😅</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">&quot;The machines will happily repeat it endlessly later anyway.&quot;<br><br>Peak Linus. 🤣😅</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">sysxplore <span style="font-size:12px;color:#999999;font-weight:400;">@sysxplore</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Linus Torvalds刚刚告诉内核开发者们在假期期间忽略AI提交的bug报告。<br><br>“这个假期就无视那些LLM噪音吧——直接删掉就行，”他在Linux 7.4-rc7的公告中写道。<br><br>他怀疑本周“绝大多数”小修复都是针对“各种AI工具指出的”问题。<br><br>“不必因为忽略它而感到内疚。反正机器之后会乐意无穷无尽地重复它。”<br><br>他还给美国人带了一句话：“假期可不是‘圣诞节前后两天’。是两周，拜托！”</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Linus Torvalds just told kernel developers to ignore AI bug reports over the holidays.<br><br>&quot;Just ignore that LLM noise for the season - just delete it,&quot; he wrote in the Linux 7.4-rc7 announcement.<br><br>He suspects &quot;the vast majority&quot; of this week's small fixes were for things &quot;pointed out by various AI tooling&quot;.<br><br>&quot;No need to feel guilty about ignoring it. The machines will happily repeat it endlessly later anyway.&quot;<br><br>He also had a message for Americans: &quot;the holidays is not &quot;two days around Christmas day&quot;. It's two weeks, for chrissake!&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e8affd54f003f7ad6b7f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/bd0db692a1a52ba4d4e1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>REA v7.1扩展逆向分析与固件格式支持</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @tonbistudio · 2026-12-14 03:26</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">逆向工程任何东西！<br><br>最近的更新不仅扩展了这个仓库能做什么，还扩展了你的agent如何报告结果<br><br>我录了一个简短的视频，总结了v7.0和7.1的更新，还演示了对一个vscode扩展进行逆向工程，这样你可以看到报告格式！<br><br>来看看吧！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Reverse engineer anything!<br><br>Recent updates have not only expanded what this repo can do, but how your agent reports the results<br><br>I did a quick video summarizing the updates in v7.0 and 7.1, and did a demo REAing a vscode extension so you can see the reporting format!<br><br>Check it out!</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/276bd5b58b9b51bcd4f1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">morluto <span style="font-size:12px;color:#999999;font-weight:400;">@morluto</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">rea v7.1.0现已上线<br>73位贡献者，2800个已合并PR！<br>- 大结果保持在你的agent预算之内<br>- 跨更多架构的更深入固件分析<br>- 深入查看.NET应用、PyTorch检查点等<br>- 更多格式支持，包括Flash SWF、Windows事件日志、Game Boy、PlayStation、MetaTrader EX5和Lua字节码<br><br>+ 网站上新增了一个页面，展示我们所有的贡献者<br><a href="https://github.com/morluto/rea" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/morluto/rea</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">rea v7.1.0 is now live<br>73 contributors, 2800 merged prs!<br>- big results stay within your agent's budget<br>- deeper firmware analysis across more architectures<br>- look inside .NET apps, PyTorch checkpoints &amp; more<br>- more format support including Flash SWF, Windows event logs, Game Boy, PlayStation, MetaTrader EX5 &amp; Lua bytecode<br><br>+ a new page on the website to showcase all our contributors<br><a href="https://github.com/morluto/rea" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/morluto/rea</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PopJSON为Agent优化Swift JSONL解析</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @tualatrix · 2026-12-14 10:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今天我正式开源 PopAgent 背后的一个 JSON 基础库：PopJSON。<br><br>它是一个纯 Swift 实现的、Production-ready、比 swift-yyjson 还快、对 Swift 生态友好（drop-in 的 Codable 支持）、并且为 JSONL 数据格式优化过的基础库。<br><br>现在的 Agent 软件，除了解析 JSON 之外，每天都会Decode/Encode 大量的 JSONL 文件，因此这块处理绝不能慢。PopAgent 诞生的出发点就是成为快速和轻量的 Agent 应用，因此 PopJSON 就这样制造出来了。<br><br>尽管我前面说了它这么多优点，还是值得提一下，PopJSON 现在还不支持 Foundation 的诸多特性：比如 keyDecodingStrategy / keyEncodingStrategy 等等。欢迎体验（或者来捉虫、提 PR）。<br><br>- 附图：Benchmark<br>- GitHub：<a href="https://github.com/tutu-studio/PopJSON" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/tutu-studio/PopJSON</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/20128e64a5532c105886.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/97f213a73dfa647b6ffb.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/32ff4a6d290095bdc2b2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GPT 6.3 Astra凭发动机声诊断故障</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-14 10:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">一个很好的 GPT 6.3 Astra 应用案例，根据发动机声音诊断出哪里出了问题，思路值得借鉴。<br><br>据作者说（未经证实）：它不仅准确判断出了问题（外万向节磨损），还制作了一个 3D 模型，展示出具体是哪个零件出了问题和原因。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">atareh <span style="font-size:12px;color:#999999;font-weight:400;">@atareh</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">连汽车修理工都逃不过AI 💀<br><br>我把一段汽车音频给了Astra 6.3，让它仅凭音频诊断出了什么问题<br><br>它不仅把问题判断对了（外侧CV球笼磨损），还创建了一个3D模型来展示导致问题的确切部件（以及如何导致的）<br><br>我用另外5个案例做了同样的测试，它正确诊断了4/5（而它漏掉的那1个，正确答案是它的第二猜测）<br><br>AI正在席卷一切 😭</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Not even car mechanics are safe from AI 💀<br><br>I gave Astra 6.3 audio from a car and asked it to diagnose what was wrong with just the audio<br><br>Not only did it get the issue right (worn outer CV joint), it also created a 3D model to show the exact part that was causing the issue (and how)<br><br>I did this with 5 others, and it diagnosed 4/5 correctly (and the 1 it missed, the right answer was it's second guess)<br><br>AI is coming for everything 😭</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a0417c1b8a6effae25d8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>quant-trading-math拆解量化交易数学公式</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitHub_Daily · 2026-12-14 10:41</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">开源项目 quant-trading-math 把量化交易机器人背后的核心数学拆成 10 个级别、50 个公式，全收进了一个仓库里。<br><br>每个公式都附了大白话解释、赚钱场景的逐步推导、隐藏答案的面试题，还有能直接导入的 Python 函数。<br><br>整套代码共 152 个函数、226 项单元测试，只依赖 numpy 和 scipy 两个基础库，从概率统计一路覆盖到衍生品和风控。<br><br>GitHub：<a href="https://github.com/51bodila/quant-trading-math" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/51bodila/quant-trading-math</a><br><br>我很喜欢里面检验策略是否靠运气的工具，喂一份日收益率 CSV 就能算清偏差。同样 1.18 的夏普比率，从 50 次回测里挑出来的直接判无效。<br><br>它还能作为 MCP 服务接进 Claude、Cursor 或 Codex，提供 150 个工具，让 AI 直接调函数算期权和凯利仓位，不再自己瞎蒙。<br><br>仓库里还附了导师提示词，适合自学或刷量化面试。提醒这套资料只管把数学算清楚，实盘前还是先用模拟盘验证。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/06ebac74f612eeccbdfa.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>vphone-cli支持在Apple Silicon启动虚拟iPhone</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2026-12-14 10:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">vphone-cli v2.20.0 — 在Apple Silicon上启动和管理虚拟iPhone，支持固件补丁、越狱变体和安全研究功能，用于iOS测试和分析。<a href="https://ktp.sh/l3U0fTsWdb" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/l3U0fTsWdb</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">vphone-cli v2.20.0 — Boot and manage virtual iPhones on Apple Silicon with firmware patching, jailbreak variants, and security research features for iOS testing and analysis. <a href="https://ktp.sh/l3U0fTsWdb" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/l3U0fTsWdb</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a96cedc01953d0a718c0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Azure存储故障致多区域服务中断</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-14 10:32</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Azure故障波及到了机场。在微软中断影响其系统后，IndiGo取消了269个航班，Elastic Cloud和PowerSchool也受到了影响。<br><br>IndiGo将其归咎于“全球微软服务中断引发的持续技术问题”。在01:25 UTC，它表示“我们的系统已恢复运行，服务正在逐步稳定。”<br><br>Elastic表示其在Azure区域的Elastic Cloud Hosted部署“可能不可用或处于降级状态”。<br><br>PowerSchool报告称“我们的学生信息系统（SIS）出现间歇性可用性问题，原因是影响多个区域的微软Azure服务大面积中断。”</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The Azure outage reached the airport. IndiGo cancelled 269 flights after the Microsoft disruption hit its systems, and Elastic Cloud and PowerSchool were hit too.<br><br>IndiGo blamed &quot;the ongoing technical issues arising from the global Microsoft service outage.&quot; At 01:25 UTC, it said &quot;our systems are up and running, and our services are progressively stabilizing.&quot;<br><br>Elastic said its Elastic Cloud Hosted deployments in Azure regions &quot;may be unavailable or running in a degraded state.&quot;<br><br>PowerSchool reported &quot;intermittent availability issues with our Student Information System (SIS) due to a widespread Microsoft Azure service disruption affecting multiple regions.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/318ceb26776acc1a6bd6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/1bc78345e450c3118422.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/245f9760051eb6a2c9cf.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">sysxplore <span style="font-size:12px;color:#999999;font-weight:400;">@sysxplore</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 微软Azure存储故障已影响至少37个区域的虚拟机、数据库和Web应用。<br><br>故障始于12月13日约17:30 UTC，当时管理其存储服务器的软件开始崩溃。微软表示，该软件——主机代理（RDAgent）——“意外终止或无法启动”，导致服务器无法处理存储请求。依赖该存储的虚拟机、Key Vault、SQL数据库、Cosmos DB和Web应用也受到了影响。<br><br>微软表示其“初步分析未发现网络安全事件的证据”。它发现了“主机代理内部内存损坏的迹象”，并认为这些故障“可能与最近的软件或配置更改有关”，但尚未确认是哪一项。<br><br>截至12月14日01:31 UTC，微软报告“约80%受影响的虚拟机已恢复”，而部分存储集群仍需手动恢复。在印度，IndiGo表示“全球微软服务中断”影响了其系统，媒体报道称其268个航班被取消。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 Microsoft's Azure Storage outage has disrupted virtual machines, databases and web apps across at least 37 regions.<br><br>The outage began around 17:30 UTC on 13 December, after the software that manages its storage servers began crashing. That software, the Host Agent (RDAgent), is &quot;unexpectedly terminating or failing to start,&quot; Microsoft says, leaving servers unable to serve storage requests. Virtual machines, Key Vault, SQL databases, Cosmos DB and web apps that depend on that storage were hit too.<br><br>Microsoft says its &quot;initial analysis has found no evidence of a cybersecurity event.&quot; It found &quot;indications of memory corruption within the Host Agent&quot; and believes the failures &quot;may be associated with a recent software or configuration change,&quot; though it has not confirmed which one.<br><br>By 01:31 UTC on 14 December, Microsoft reported &quot;approximately 80% of impacted VMs recovered,&quot; while some storage clusters still need manual recovery. In India, IndiGo said the &quot;global Microsoft service outage&quot; hit its systems, and news outlets reported 268 of its flights cancelled.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e9aac580da28aa0af82b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/2e46befd4c9dc4c9c881.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
