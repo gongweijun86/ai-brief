@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月15日 20:11">
+<title>AI技术雷达 · 12月15日 20:11 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Agent上下文分页压缩架构</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Meta用RAG检索长期广告记忆</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Agent可观测性需关联Issue链路</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Mote开源多Agent记忆系统</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent上下文分页压缩架构</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-15 19:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">画了一下《企业级 Agent 上下文窗口（Context Window）分页预算与渐进压缩架构图》，像操作系统管理虚拟内存一样管住大模型的 Token 窗口，彻底根治长对话下的 Context Rot 注意力衰减与账单失控<br><br>1. 不可驱逐静态前缀区（吃满 Prompt Cache）<br>系统指令、安全红线与核心工具索引严格固定字节序放在最前面，保证跨轮次 90%+ 前缀缓存命中。<br><br>2. 滑动窗口近期活跃区<br>完整保留最近 3–5 轮用户原话与最新工具返回值，保障当下交互细节零失真。<br><br>3. 渐进折叠摘要与外部句柄区<br>超过阈值的早期历史对话与大体积检索结果，自动折叠为结构化状态摘要并释放原文本，仅保留对象存储 ID 供按需回查。<br><br>Context Engineering 的核心不是把窗口撑大，而是严格控制每一轮送入模型的信息信噪比。你们目前单会话上下文上限一般卡在多少 K 开始触发压缩？</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0d832aad98fefe560848.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Meta用RAG检索长期广告记忆</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-15 19:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">[Meta 工程博客] Meta 长期记忆搜索建模：用类似 RAG 的检索扩展广告推荐能用到的历史上下文，点击率提升 1%<br><br>@Meta_Engineers 团队介绍了 Meta Long Memory Search Modeling，它把更长的用户互动历史用进广告推荐，借鉴大语言模型里的 RAG：把互动历史当作一组已建索引的文档，每次只取出一小部分相关上下文，让推荐照顾到长期偏好。<br><a href="https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/</a><br><br>广告推荐已经从序列学习扩展到接近大模型规模的基础模型，例如 GEM。更大的模型能学到更复杂的人和广告关系，但仍受能用多少历史限制。季节性购物习惯、兴趣慢慢变化这类长期模式，短历史窗口容易漏掉。默认做法 LastN 只保留最近 N 条事件或最近若干天，简单，也能滤掉噪声，但会丢掉仍有用的旧历史，而且对每个人用同一个截断。<br><br>把历史拉长，有三个连在一起的问题。整段历史并不都有用，要找出最相关的那一部分，避免被其余事件冲淡。存储、服务和处理完整历史的成本，随长度线性到二次增长，实时排序负担不起。模型在滚动的近期数据上训练，还会逐渐覆盖旧模式，出现灾难性遗忘。<br><br># 按 RAG 的四步来做<br><br>1. 查询：每次广告请求生成一个查询，编码近期程度、用户群体、广告类别和兴趣主题。它可以偏主题相关，也可以偏近期互动。<br><br>2. 索引：一个人可用于检索的互动历史，按时间和主题整理成可检索单元。每个单元汇总某一个数据源在一段时间内的互动。<br><br>3. 检索：检索模型给索引条目和查询打分，把稀疏、嘈杂的事件变成一组相关且不重复的紧凑信号。<br><br>4. 增强：检索结果成为排序模型的额外上下文，形式可以是嵌入、训练样本，或给用户序列模型和 GEM 用的事件。<br><br>最强匹配不一定最有用。近期行为容易重复，和当前请求最接近的历史，常常是同一近期兴趣的近似副本，新信息很少，还可能挤掉旧信号。为此用了最大边际相关性（MMR）：每个候选既看它是否贴合当前兴趣和正在排序的广告，又看它和已选内容有多不同。高度重复的候选会被扣分，即使它本身相关。这样近期兴趣、反复出现的兴趣和更长的考虑周期都可以被覆盖。<br><br># 基础设施怎么压进时限<br><br>每次请求都要在很紧的延迟预算里给大量候选广告排序，而且这套能力要能服务多个排序模型。他们用了四个办法。连续几天的历史合成更粗的按周单元。学到的表示量化成紧凑的数值格式。历史放进向量数据库，用近邻搜索找匹配，不必每次扫完整段历史。建索引等准备工作在请求到达前完成，不占用对延迟敏感的路径。<br><br># 两种用法<br><br>推理时，可以检索历史嵌入，作为排序模型的额外特征。几个月前反复出现的兴趣，仍能影响后来一次相关的排序，决策仍以当前请求为依据。<br><br>训练时，可以检索更早的训练样本，在第二轮训练里重放，用来对抗遗忘。模型因此能用上有用的旧模式，并学会什么时候该看更长周期的信号，而不必重新处理整段用户历史。<br><br>两边共用基础设施。训练数据教会模型何时该用长期信号，在线检索再把这些信号放进一次排序请求。<br><br># 效果和后续<br><br>这套方法自 2025 年起已用于主要广告排序模型。有选择地利用长期历史，让 Facebook Feed 和 Reels 上的广告点击率提升 1%，转化率提升 1.2%。和线性扩展历史相比，它在点击率和转化率模型上取得更好的归一化熵（NE，越低越好）。再加上系统改进，建模投入产出比提高 5 到 10 倍，端到端服务开销增加很少。<br><br>后续会把长历史直接放进用户序列模型，压缩成固定长度的序列，同时保留原始事件细节和学到的潜在表示。还会继续做模型与基础设施的协同设计，扩展到更长的历史，并捕捉逐年重复的季节模式。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/38f3786016fe80685642.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Engineering at Meta <span style="font-size:12px;color:#999999;font-weight:400;">@Meta_Engineers</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">将广告模型的历史扩展到短窗口之外会遇到三道墙：找到真正重要的交互、随历史长度线性到二次增长的存储和服务成本，以及灾难性遗忘。<br><br>⚙️ Meta Long Memory Search Modeling 通过检索来应对这些问题：基于时间的分块、量化表示、在向量索引上进行最近邻搜索，以及在延迟关键路径之外进行异步准备。在训练时，它会重放较早的样本来对抗遗忘。<br><br>📈 结果：Meta Long Memory Search Modeling 在 Facebook Feed 和 Reels 上带来了 1% 的点击率提升和 1.2% 的转化率提升，同时在计算上比线性历史扩展高效 5-10 倍。<br><br>🔗 阅读技术深度解析：<a href="https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Scaling ads models’ history beyond a short window runs into three walls: finding the interactions that matter, storage and serving costs that grow linearly to quadratically with history length, and catastrophic forgetting.<br><br>⚙️ Meta Long Memory Search Modeling tackles them with retrieval: time-based chunking, quantized representations, nearest-neighbor search over a vector index, and asynchronous preparation off the latency-critical path. At training time, it replays older examples to counter forgetting.<br><br>📈 The result: Meta Long Memory Search Modeling has delivered a 1% lift in click-through rate on Facebook Feed and Reels and 1.2% lift in conversion rate, while being 5-10x more efficient on compute than linear history scaling.<br><br>🔗 Read the technical deep dive: <a href="https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent可观测性需关联Issue链路</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kasong2048 · 2026-12-15 16:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">所有 AI 基建里最重要，也是最值得投入的是“可观测性“的建设。<br><br>可观测性指“通过系统对外暴露的信息，推断其内部状态、理解其行为及背后原因的能力”，包括 3 个指标：<br>- Logs（日志）：记录系统在运行过程中发生的事实<br>- Traces（追踪）：关联同一次任务在不同系统中产生的记录，还原完整的执行过程<br>- Metrics（指标）：用数值衡量系统的运行状态及变化趋势<br><br>可观测性有啥用？就像武林高手的内力 —— 本身没实际作用，但提高后对其他任何武功都有增益<br><br>在你的项目中，试试 Agent 能否准确回答下面的问题：<br>- 哪个 Agent 的哪个决策导致了 xx 线上事故？<br>- 从 GPT 换到 Gemini 这段时间，编码质量是否提高？<br>- 完成 xx 需求，Agent 有多少时间是被浪费的？<br><br>如果他能给出“有实际数据支撑、逻辑严密”的答案，而不是仅靠推测，那你的可观测性建设做的就不错。<br><br>如果你想做可观测性建设，我的建议是：以“issue 编号”为 Traces，关联需求迭代流转的所有系统 log，比如：<br>- Agent Session ID 能关联 issue<br>- 编码过程脚本执行被记录 log，且能关联 issue<br>- “Agent 做某个决策的原因”能关联 issue<br>- 测试用例 log（通过与否、报错信息、耗时等）能关联 issue<br><br>这样，你的 Agent 回答任何问题前就有 2 个维度的完整数据支撑：<br>- 横向：需求完整的迭代链路（通过 issue 串联）<br>- 纵向：需求流经的任何系统的详细 log</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Mote开源多Agent记忆系统</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @gengdaJ · 2026-12-15 16:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我把给御三家制作的Agent记忆系统底座完全体——Mote，正式开源了！！！<br>你的对话记忆，永远自己掌控，构建自己的世界上下文！<br><br>不管是单独的Codex、Claude Code和Antigravity，还是多Agent工具Mira、Orca和T3 Code，全部适配。<br><br>相较于上一个版本：<br>1、新增Antigravity记忆自动沉淀，打通御三家体系。<br>2、候选总数减少50%，有效记忆召回数量基本没变。<br>3、解析文档机制大幅优化，索引速度提高2倍。<br>4、写前检查冲突，防止记忆矛盾点消耗人脑判断。<br><br>我把最最最新版也推送上去了，里面有 hybrid 2 混合检索机制优化版本，但是影子期还没过，没得到具体数据，但是大家可以直接试用了，我觉得问题不大。<br><br>GitHub开源地址：<a href="https://github.com/mcncarl/Mote" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/mcncarl/Mote</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3757ab145e2ca9eab2e4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/c0752482fe0dfbe854d9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Freefall复刻Skydive开源版</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @aigclink · 2026-12-15 16:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">有人用Skydive对Skydive进行逆向工程，指挥Astra 6.3和Fable 5.2，花了30分钟搞出了开源版的OpenAI Skydive：Freefall<br><br>可以接入任意大模型，包括本地模型<br><br>Freefall把实时屏幕感知、语音交互、任务规划、快速决策、流式指令执行等能力整合到了一起，实现了类Skydive的体验<br><br>同样能一边看着电脑屏幕，一边用语音指挥AI操作<br><br>支持后台操作，在指定应用内执行任务不抢占鼠标<br><br>自带MCP Server，可接入编程Agent<br><br>#Freefall  #OpenAISkydive</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d8654a4d0178f714ac82.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
