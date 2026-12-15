@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月15日 17:20">
+<title>AI技术雷达 · 12月15日 17:20 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Neon与Astra双模型编程协作方法论</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Open Artifacts新增评论批注功能</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;open486在单颗FPGA上运行Windows 95</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;GPT-6.3 Astra实测：优势与短板并存</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">10</span>&nbsp;&nbsp;.NET用五类检查拦截AI生成代码缺陷</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Neon与Astra双模型编程协作方法论</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fankaishuoai · 2026-12-15 14:33</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Neon + Astra 双模型协作的编程最佳实践来了。<br><br>我最近用 Gemini 4 Neon + GPT-6.3 Astra 的组合，密集开发，总共提交了400多次commits，摸索出来的最佳实践：<br><br>一，功能和架构设计阶段<br><br> Neon(high) 初稿 -&gt; Astra(high) 审核 -&gt; Neon(high) 定稿<br><br>1. Neon 初稿：Neon 非常积极主动而且大局观非常好(超过了 Opus5.5 )，特别适合写初稿。<br><br>另外千万别用 Astra 写初稿，非常扣细节，写出来的设计稿又臭又长，没有重点，能把你看吐了。<br><br>2. Astra(high) 审核：Neon 会漏很多关键细节，而Astra 较真扣细节，所以让 Astra 审核非常关键，可以堵住绝大多数漏洞。<br><br>3. Neon(high) 定稿：Neon 拿到 Astra 的审稿意见自己整合即可。<br><br>二，开发和验收阶段<br><br>Astra(high) 编码 -&gt; Neon(high) / Astra(xhigh) 两路验收<br><br>1. Astra(high) 编码，这里有好几个注意点：<br><br>1）Astra 写代码的好处是bug极少，很多时候一遍过，最多返工一两次。Neon 写代码漏洞很多，往往要返工很多次，所以 Astra 写后端代码明显更好。<br><br>2）你不能让 Astra 自由发挥，否则写的代码又臭又长，极度膨胀，所以前面 Neon为主的定稿起了关键的约束作用。<br><br>3）不要用 Codex，写的代码防御性极强极其臃肿。改用 Pi Agent + Astra，又快又省token，防御性极大改善，相信我，你会感激我的。<br><br>4）Astra 写代码没必要 上 xhigh / max，速度太慢，而且会让你代码写的极其臃肿。<br><br>2. Neon(high) / Astra(xhigh/max) 两路验收<br><br>1）前面 Astra 的代码已经很好，Neon 大多数情况下验收不出什么问题，但是关键的功能和代码重构不能放心 Neon 的验收，要加一路 Astra(xhigh) 验收，还能抓出不少bug。<br><br>2）同模型验收你不放心的话，也可以改成 Opus 5.5 验收。不过我实战证明，Astra(high) 写的代码，其实 Opus 5.5 也很少能抓出bug。<br><br>3）Astra(xhigh/max) 验收的时候，你切记告诉它：无阻塞bug即放行。不然会没完没了给你抓各种各种无关紧要的边界条件。<br><br>如果你想从头到尾一波流，中间不需要人工介入，可以预先设定好角色，例如我在Paseo中设定：<br><br>1. 架构师：agy/neon + high<br>2. 程序员：pi/astra-6.3 astra + high<br>3. 老法师：pi/astra-6.3 astra + xhigh<br><br>先和架构师经过几轮讨论确定feature之后，写这样的提示词如下：<br><br>架构师确定设计文档后，拉起程序员只读审核，汇总程序员意见形成设计定稿；<br>然后开worktree，拉起程序员分阶段开发，每开发完一个阶段，架构师验收一个阶段，如验收失败让程序员改到验收通过为止；<br>开发阶段全部完成后，架构师全局验收，拉起老法师并行全局验收(验收标准为无阻塞bug即可)，如验收失败让程序员修改，直至全部验收通过。<br>最后架构师合并，提交、推送、打tag、写release notes，并本地部署发布新版本，清理分支和其他临时产物。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Open Artifacts新增评论批注功能</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-15 13:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">虽然为 Open Artifacts 加的评论批注这个功能全程 Vibe Coding，但也是反复打磨了一天<br><br>1. 第一步是跟 Fable 一起写一个技术方案（图 1），想清楚做成什么样，这过程可能会有反复<br><br>2. 第二步就让 Fable 指挥 Opus 去实施，Fable 负责验收<br><br>中间的时候都是让它提供截图，从截图就可以看出效果，根据截图就可以知道有什么问题，随时调整。<br><br>比如其中有个功能是给评论加上编号，改了好多版本<br><br>3. 最后还是要手工测试验证一下，从用户的角度去看看有哪些问题，把发现的问题反馈过去让它修改<br><br>差不多就是我一直说的：<br><br>1. 人定义问题，和 AI 一起反复做技术方案<br><br>2. 人要负责验证，不止是最后，中间的时候就可以介入<br><br>3. 最好的模型负责设计和验收，普通模型负责执行<br><br>4. 所有需要人确认的尽可能简单方便，比如 HTML 或者 Markdown 格式的文档、报告，比如运行截图，比如直接在内置浏览器打开的网页，等等。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e44495841b2bee23763f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3c12a28346662e7c3101.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/906e0af3ceefa9921c0c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d651a2f389a756ad1a49.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3f9d41218b6dca399402.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ee604525d891acfcf50d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/12699bbd648b7bc95b31.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/49db92efb54383657de9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/302bbf02770fd050b8df.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3674b804d38970065f36.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3601b88acb29ebed9176.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">宝玉 <span style="font-size:12px;color:#999999;font-weight:400;">@dotey</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">为 Open Artifacts 的评论加上了标注功能<br><br>现在在写评论的时候，可以方便的用铅笔涂画、画框、加编号、写文字、画箭头，最终发送评论的时候可以连截图一起发送。<br><br><a href="https://github.com/openartifactsai/open-artifacts" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/openartifactsai/open-artifacts</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b0ba5e43641f0cf0e1a0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GPT-6.3 Astra用30分钟生成梅西进球分析视频</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @FinanceYF5 · 2026-12-15 17:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">有人把梅西对埃及那个进球丢给 GPT-6.3 Astra，让它分析埃及的防守哪里出了问题，给每个球员打分，再做一段带箭头和配音的讲解视频。<br><br>30分钟后成片就出来了。剪辑、球员高亮、战术分析、距离测算、配音，还有一段原创钢琴配乐，全是 Astra 做的。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/734890c869e103bbbf69.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Moustafa Elhadary <span style="font-size:12px;color:#999999;font-weight:400;">@TheMoustafa_</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我给 GPT 6.3 Astra 看了一段梅西对阵埃及队进球的视频，让它分析埃及队防守哪里出了问题，给每名球员打分，并制作一个带箭头和旁白的视频解说。30 分钟后它就做出了这个视频！<br><br>视频里你看到的一切（剪辑、拼接、球员高亮、比赛分析、距离计算、旁白、原创钢琴配乐、结尾的梅西文字叠加）全都是 Astra 完成的！<br><br>今天就试试吧！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">i gave GPT 6.3 Astra a video of Messi's goal against Egypt and asked it to analyze where the Egyptian defense went wrong, grade each player and make a video explainer with arrows and a voiceover. it made this video 30 mins later! <br><br>Everything you see in the video (the editing, splicing, player highlights, game analysis, distance calculation, voice over, original piano score, messi text overlay in the end) is all done by Astra!<br><br>Try this today!</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8566d7e61c9fca66e893.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GitHub Copilot应用集成Azure DevOps</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-15 17:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Azure DevOps 集成登陆 GitHub Copilot 应用 <a href="https://bit.ly/4gwVHJu" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4gwVHJu</a> 作者 Matt Saunders</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Azure DevOps Integration Arrives in the GitHub Copilot App <a href="https://bit.ly/4gwVHJu" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4gwVHJu</a> by Matt Saunders</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Maestro与MCP构建移动测试自动化框架</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-15 17:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">使用 Maestro 和 MCP 构建移动测试自动化框架 <a href="https://bit.ly/3YbvN7Q" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/3YbvN7Q</a> 作者 Shoumik Chakravarty，由 Sergio De Simone 审校</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Building a Mobile Testing Automation Framework with Maestro and MCP <a href="https://bit.ly/3YbvN7Q" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/3YbvN7Q</a> by Shoumik Chakravarty, reviewed by Sergio De Simone</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>海光信息发布AI芯片深算四号</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @NewsCaixin · 2026-12-15 16:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">【海光信息发布AI芯片深算四号 欲对标英伟达B300】“未来三至五年，中国可用算力将出现极度紧张的情况”，中科曙光董事长、海光信息董事长、国家先进计算产业创新中心主任历军在光合组织2026人工智能创新大会上指出，必须直面半导体工艺落后、单芯片性能和功耗受限的现实。<a href="https://www.caixin.com/2026-12-15/102515553.html?originReferrer=twitter" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.caixin.com/2026-12-15/102515553.html?originReferrer=twitter</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5c5239756ade9a638776.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude支持iOS和Android自定义小组件</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @op7418 · 2026-12-15 16:52</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">没想到是 Claude 第一个做了这个功能。<br><br>我还记得在去年楷杰第一次给我展示马卡龙的时候，我跟他说过这个点子。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Claude <span style="font-size:12px;color:#999999;font-weight:400;">@claudeai</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">用 Claude 制作你自己的主屏幕小组件。<br><br>描述你想看到的内容，比如下次会议的笔记或匹克球记分牌，Claude 就会把它做出来。小组件可以从你连接的应用中拉取数据并保持最新。<br><br>现已在 iOS 和 Android 上推出测试版。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Make your own Home Screen widgets with Claude.<br><br>Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.<br><br>Now in beta on iOS and Android. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c4d81ef755170bc61d9d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>open486在单颗FPGA上运行Windows 95</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-15 16:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">有人在单个 FPGA 芯片里重建了一整台 486 PC，大约 30 秒就能启动 Windows 95。<br><br>它叫 open486。它能运行 DOOM、Quake、Wolfenstein 3D 和 Prince of Persia，带有 Sound Blaster 16 音频和 OPL3 FM 音乐。<br><br>Windows 95 自带的网络驱动能通过 DHCP 获取 IP 地址并浏览网页。<br><br>该项目于 11 月 12 日启动，是 Aleksander Osman 的开源 486 核心 ao486 的移植版。它现在运行自己的八级 CPU 核心，内置 x87 FPU，频率为 85 MHz。<br><br>这一切都运行在一块 Digilent Arty A7-100T FPGA 板上，源码将以 Apache 2.0 许可证发布。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Someone rebuilt an entire 486 PC inside a single FPGA chip, and it boots Windows 95 in about 30 seconds.<br><br>It's called open486. It runs DOOM, Quake, Wolfenstein 3D and Prince of Persia, with Sound Blaster 16 audio and OPL3 FM music.<br><br>Windows 95's own built-in network driver gets an IP address over DHCP and browses the web.<br><br>The project started on 12 November as a port of ao486, Aleksander Osman's open-source 486 core. It now runs its own eight-stage CPU core, with the x87 FPU built in, at 85 MHz.<br><br>It all runs on a Digilent Arty A7-100T FPGA board, and the source is coming under the Apache 2.0 license.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/579038cb36e3931a7f74.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/135a59a5be8ab646cfca.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GPT-6.3 Astra实测：优势与短板并存</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Bitturing · 2026-12-15 10:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">GPT-6.3 Astra 深度体验：优势明显，但还不是全能模型。<br><br>过去 48 小时，花了大量时间测试 GPT-6.3 Astra。从实际表现来看，OpenAI 这次在推理能力、空间理解和长程任务执行方面有了明显进步。<br><br>GPT-6.3 Astra 的优势：<br><br>1、编程与工程能力<br><br>在复杂代码理解、后端故障排查、架构分析和解决方案设计方面表现出色。尤其是复杂项目中的问题定位，个人实测优于 Neon 和 Opus。<br><br>2、深度思考与决策辅助<br><br>在目标规划、思路拓展和复杂问题分析上，相比以往的 GPT 模型，展现出了更强的创造性和思维延展能力。<br><br>3、3D、游戏与多媒体开发<br><br>这是此次升级最亮眼的部分。空间理解、场景构建、渲染效果和长程任务执行能力表现突出，尤其适合游戏原型开发和复杂交互项目。<br><br>仍然存在的短板：<br><br>1、视觉设计<br><br>对参考素材、提示词和工作流的依赖较强，默认输出的设计审美和完成度仍不及 Opus 5.5。<br><br>2、内容创作与营销文案<br><br>对话体验不错，但文字输出依然存在明显的模板化倾向。在语言自然度、表达张力和风格控制方面，个人更倾向于 Gemini 4 Neon。<br><br>3、自主业务执行<br><br>在边界明确的技术任务中具备较强的持续执行能力，但面对复杂、开放式的商业工作流，任务推进的主动性和稳定性仍有提升空间。<br><br>综合来看：<br><br>GPT-6.3 Astra：复杂编程、深度推理、3D 与游戏开发。<br><br>Opus 5.5：视觉设计、审美表达。<br><br>Gemini 4 Neon：内容创作、营销文案。<br><br>现阶段，没必要执着于寻找一个最强模型。<br><br>根据不同任务选择最合适的模型，比单纯追逐模型排名更有实际价值。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>.NET用五类检查拦截AI生成代码缺陷</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @milan_milanovic · 2026-12-14 15:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">𝟱 𝗖𝗵𝗲𝗰𝗸𝘀 𝗧𝗵𝗮𝘁 𝗖𝗮𝘁𝗰𝗵 𝗕𝗮𝗱 𝗔𝗜 𝗖𝗼𝗱𝗲 𝗕𝗲𝗳𝗼𝗿𝗲 𝗮 𝗖𝗼𝗱𝗲 𝗥𝗲𝘃𝗶𝗲𝘄<br><br>AI 智能体越来越擅长生成代码，有时甚至太好了，因为它们生成代码的速度比我们审查的速度还快。<br><br>作为 .NET 开发者，我们拥有的优秀工具让我们被宠坏了（不是吗 :)）。这里有一些方法可以确保 AI 生成的代码在进入代码审查之前达到高质量：<br><br>𝟭. 𝗖𝗼𝗺𝗽𝗶𝗹𝗲𝗿 &amp; 𝗻𝘂𝗹𝗹𝗮𝗯𝗹𝗲 𝗿𝗲𝗳𝗲𝗿𝗲𝗻𝗰𝗲 𝘁𝘆𝗽𝗲 𝘄𝗮𝗿𝗻𝗶𝗻𝗴𝘀<br><br>通过可空引用类型，我们告诉编译器何时预期某个变量可为空，当我们不遵守这一点时它会提醒我们。<br><br>💡 启用 𝚃𝚛𝚎𝚊𝚝𝚆𝚊𝚛𝚗𝚒𝚗𝚐𝚜𝙰𝚜𝙴𝚛𝚛𝚘𝚛𝚜 让所有警告导致构建失败<br><br>𝟮. 𝗔𝗻𝗮𝗹𝘆𝘇𝗲𝗿𝘀<br><br>分析器是检查我们代码中常见质量和风格问题的规则。.NET SDK 开箱即提供了一堆（在 .NET 5+ 上默认启用）<br><br>💡 默认情况下只有一小部分分析器规则会提升为构建警告。你可以使用 .𝚎𝚍𝚒𝚝𝚘𝚛𝚌𝚘𝚗𝚏𝚒𝚐 提升更多规则。<br><br>注意，代码风格分析器默认不会作为命令行构建的一部分运行，启用 𝙴𝚗𝚏𝚘𝚛𝚌𝚎𝙲𝚘𝚍𝚎𝚂𝚝𝚢𝚕𝚎𝙸𝚗𝙱𝚞𝚒𝚕𝚍 可以改变这一点<br><br>𝟯. 𝗨𝗻𝗶𝘁 𝘁𝗲𝘀𝘁𝘀<br><br>这些测试验证单个方法或组件的行为，不依赖文件系统、数据库或网络等。它们是确保业务逻辑得到充分覆盖的好地方。<br><br>𝟰. 𝗔𝗿𝗰𝗵𝗶𝘁𝗲𝗰𝘁𝘂𝗿𝗲 𝘁𝗲𝘀𝘁𝘀<br><br>像 NetArchTest 这样的库让我们可以编写测试来验证架构规则，例如数据层命名空间中的类不被表示层依赖。你可以使用任何你喜欢的测试框架，并可作为构建管道的一部分运行。<br><br>𝟱. 𝗜𝗻𝘁𝗲𝗴𝗿𝗮𝘁𝗶𝗼𝗻 𝘁𝗲𝘀𝘁𝘀<br><br>验证跨组件边界行为的测试，通常会使用真实数据库和完整的 HTTP 请求管道。在 <a href="http://ASP.NET" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://ASP.NET</a> Core 中，你可以使用 𝚆𝚎𝚋𝙰𝚙𝚙𝚕𝚒𝚌𝚊𝚝𝚒𝚘𝚗𝙵𝚊𝚌𝚝𝚘𝚛𝚢 在内存测试服务器上启动你的应用程序。<br><br>这些测试运行时间可能更长，所以请确保用它们覆盖你最重要的用户旅程。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">𝟱 𝗖𝗵𝗲𝗰𝗸𝘀 𝗧𝗵𝗮𝘁 𝗖𝗮𝘁𝗰𝗵 𝗕𝗮𝗱 𝗔𝗜 𝗖𝗼𝗱𝗲 𝗕𝗲𝗳𝗼𝗿𝗲 𝗮 𝗖𝗼𝗱𝗲 𝗥𝗲𝘃𝗶𝗲𝘄<br><br>AI agents are getting good at generating code, sometimes too good, as they generate code faster than we can review it.<br><br>As .NET developers we're spoiled by the great tooling we have at our disposal (aren't we :). Here are a few ways you can make sure AI generated code is up to high quality before it makes it to code review:<br><br>𝟭. 𝗖𝗼𝗺𝗽𝗶𝗹𝗲𝗿 &amp; 𝗻𝘂𝗹𝗹𝗮𝗯𝗹𝗲 𝗿𝗲𝗳𝗲𝗿𝗲𝗻𝗰𝗲 𝘁𝘆𝗽𝗲 𝘄𝗮𝗿𝗻𝗶𝗻𝗴𝘀<br><br>With nullable reference types we tell the compiler when we expect a variable to be nullable, and it'll let us know when we're not sticking to that.<br><br>💡 Enable 𝚃𝚛𝚎𝚊𝚝𝚆𝚊𝚛𝚗𝚒𝚗𝚐𝚜𝙰𝚜𝙴𝚛𝚛𝚘𝚛𝚜 to make all warnings fail your build<br><br>𝟮. 𝗔𝗻𝗮𝗹𝘆𝘇𝗲𝗿𝘀<br><br>Analyzers are rules that check our code for common quality and style issues. We get a bunch of them out of the box with the .NET SDK (enabled by default on .NET 5+)<br><br>💡 By default only a small subset of analyzer rules are raised to build warnings. You can raise more using .𝚎𝚍𝚒𝚝𝚘𝚛𝚌𝚘𝚗𝚏𝚒𝚐.<br><br>Note that code style analyzers aren't run as part of command line builds by default, enable 𝙴𝚗𝚏𝚘𝚛𝚌𝚎𝙲𝚘𝚍𝚎𝚂𝚝𝚢𝚕𝚎𝙸𝚗𝙱𝚞𝚒𝚕𝚍 to change that<br><br>𝟯. 𝗨𝗻𝗶𝘁 𝘁𝗲𝘀𝘁𝘀<br><br>These tests verify the behaviour of a single method or component, without any dependencies on say the file system, a database or the network. They are a great place to make sure your business logic is covered properly.<br><br>𝟰. 𝗔𝗿𝗰𝗵𝗶𝘁𝗲𝗰𝘁𝘂𝗿𝗲 𝘁𝗲𝘀𝘁𝘀<br><br>Libraries like NetArchTest allow us to write tests that verify rules about our architecture, for example that classes in our data layer namespace are not depended on by our presentation layer. You can use any test framework you like and can be run as part of your build pipeline.<br><br>𝟱. 𝗜𝗻𝘁𝗲𝗴𝗿𝗮𝘁𝗶𝗼𝗻 𝘁𝗲𝘀𝘁𝘀<br><br>Tests that verify behaviour across component boundaries, typically will make use of a real database and the full HTTP request pipeline. In <a href="http://ASP.NET" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://ASP.NET</a> Core you can use 𝚆𝚎𝚋𝙰𝚙𝚙𝚕𝚒𝚌𝚊𝚝𝚒𝚘𝚗𝙵𝚊𝚌𝚝𝚘𝚛𝚢 to spin up your application against a test server in-memory.<br><br>These tests can take longer to run so make sure you're covering your most important user journeys with them.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/683f0e198fbcaebef4b6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
