@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月15日 23:26">
+<title>AI技术雷达 · 12月15日 23:26 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Anthropic 用 Agent 将 Python API 迁至 Rust</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Gemini agent 合并聊天与任务为单一对话</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;ClaudeDevs 用历史 PR 评测代码审查效果</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;同花顺开源 Financial-API 供给 Agent 数据</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Loop 工程将构建耗时压至 90 秒</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 用 Agent 将 Python API 迁至 Rust</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaomovps · 2026-12-15 17:55</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Pi 联创刚发了一篇挺狠的文章：编程语言，已经开始不写给人看了<br><br>昨天刚聊过 Armin Ronacher 拿 Pi 调路由器，他 12 月 13 号又发了篇《A Language For Nobody》，把最近 AI 写代码圈子里最暗流涌动的 4 个变化摊开了<br><br>1、Anthropic 没人懂 Rust，靠 Agent 把核心 API 迁完了<br><br>Anthropic 工程师 Kately Lesse 透露，他们几乎全自动把 Python 写的 API 服务和 Messages API 改成了 Rust，跳过了以前偏爱的 Go，理由很简单，Rust 的类型系统和借用检查器能帮 Agent 在运行前拦住大部分低级错误<br><br>2、Rust 编译太慢，Agent 自己把编译器卷快了 2 倍<br><br>高并发 Agent 天天狂编 Rust，编译速度和硬盘占用立刻成了瓶颈，社区冒出一堆魔改分支，Astral 做的实验分支 Ohm 让 Agent 对着指标猛优化，编译提速超过 2 倍，硬盘少占一半，上游人工维护根本追不上<br><br>3、12 小时造一门新语言，已经开始替换日常工具<br><br>Anomaly 的 Kit Langton 上个月放出新语言 Blood，代码存 SQLite、去掉 unsafe，初版不到 12 小时搭出来，现在滚到 3.5 万次提交，已经用来重写 fd、du、jq 和 awk，只要有老工具和完整测试集当参照，Agent 就能照着把性能一路拉高，Astral 也让 Codex 用 Rust 复刻了 CPython 字节码编译器，前 10,000 个 PyPI 包输出完全一致<br><br>4、GPT-6.3 代码让人类反胃，却拿了榜单第一<br><br>Armin 直接吐槽 GPT-6.3 Astra 的代码对人类读者极不友好，不过它在 SlopCodeBench 排第一，这算不上训练翻车，模型本来就在按 Token 效率和 Agent 消费习惯吐代码，人类好不好读已经排在后面了<br><br>顺带看一眼社区的站队，Zig 禁止 LLM 提交 PR，大客户 Bun 转头迁去了 Rust，以后选技术栈和写项目，单靠代码写得漂不漂亮撑不住，把强类型约束和自动化测试集搭严实才是真正值钱的资产<br><br>原文链接：<br><a href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/43990cd01e2c57e6124c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">小墨同学 <span style="font-size:12px;color:#999999;font-weight:400;">@xiaomovps</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">看到 DeepSeek 今天发新模型，我突然想起大家以前常问的一件事，梁文锋早年为什么敢囤那么多显卡<br><br>2021 年那会儿 ChatGPT 还没影，国内多数人连大模型都没听过，但是梁文锋已经拍板花了约十个亿建萤火二号，一口气买下约一万张英伟达 A100<br><br>当时外界怎么看都觉得看不懂，后来他接受《暗涌》采访自己也说，光做量化交易根本用不了这么多卡，买下来纯粹是好奇人工智能能走到哪一步，想早点把算力底座攥在手里<br><br>这步当时看着挺冒险的棋，硬是帮 DeepSeek 拿到了大模型时代的入场券，靠着提前攒下的这批卡，一路把开源模型做进了全球第一梯队<br><br>但是谁都明白，老卡总有天花板，高端显卡卡得越来越紧之后，很多人心里其实一直悬着一个问号，国产芯片到底能不能真的接得住顶级大模型<br><br>今天上线的 DeepSeek V4.1 Flash 1214，算是交出了一份挺实在的阶段性答卷，官方更新日志第一句就明写着，这个版本是通过英伟达和华为昇腾 950DT 联合训练出来的，继续 MIT 开源，网页、App 和接口原价直接切过去<br><br>往前倒不到两周，12 月 1 日他们才刚开源框架，证明华为昇腾 950DT 能稳稳扛住线上大规模推理，也就是帮用户回答问题，没想到这么快就已经跨到了拿英伟达加昇腾一起把主力模型训出来<br><br>更让我意外的是实际成绩，我把新版本和两个月前 1017 版本的配置文件逐行比了一遍，架构和参数一行都没改，干活时依然只动用 8B 到 16B 的小身板<br><br>但是靠着新一轮训练和学会同时并行调工具，它做复杂编程任务的耗时直接砍掉一大半，官方曲线图里低思考档用不到旧版最高档三分之一的时间就打平了分数，实战代码榜 SWE-sweep 反超 Claude Opus 5.5，操作电脑的 OSWorld 也冲到了 83.3 分<br><br>除此之外，更新日志最后还有一句很容易被扫过去的话，官方专门增强了模型帮自己写底层算子、搭训练基础设施和框架的能力<br><br>翻译给不太懂技术的朋友听，国产芯片以前最难追上英伟达的地方，很多时候卡在软件生态，换一种芯片就得靠大量工程师一行行手调适配，现在 DeepSeek 已经在让自家模型学会写这些底层代码，反过来帮跨芯片训练修路<br><br>当然官方也很坦诚，在极难的科研数学题上，这个轻量模型离最贵的海外闭源旗舰还有距离<br><br>把这五年串起来看确实挺有意思，当年梁文锋花十个亿囤英伟达，是在别人定规则的牌桌上抢一张门票，今天用华为昇腾联合训练，再让 AI 自己去补国产芯片的软件短板，国内团队已经开始试着自己造引擎了<br><br>落到普通人身上其实最实在，只要国产算力和开源模型真正咬合起来，以后便宜又好用的 AI 就没那么容易被卡住断供，我们每天用的工具只会越来越快、越来越省钱</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e41d2de1b7c130219689.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/07f4d23aa0bfeb78a648.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Gemini agent 合并聊天与任务为单一对话</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-15 02:22</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Google 推出新版 Gemini agent：所有杂事放进一个对话，美国、加拿大、澳大利亚、韩国免费用；Gemini Live 挂断后还能接着干活<br><br>Google 12 月 14 日发布新版 Gemini agent。Gemini 左侧菜单多了一个“Agent”标签，点进去是一条一直接着聊的长对话：随口问的问题、正在推进的计划、交给它在后台跑的差事，都在这一条对话里。<br><br>它每天早上会发一份当天简报，白天有要紧事才来提醒你，比如账单快逾期、两个会撞了时间。同一天，手机上的 Gemini Live 也升级了：你可以边说话边派活，挂断电话它照样把活干完。<br><br>【谁能用，要不要钱】<br><br>新版 agent 从今天起在美国、加拿大、澳大利亚、韩国逐步推送，接下来几天陆续开放，免费。手机、网页、Mac 和 Windows 版都有。Google 说明年初扩展到更多国家。<br><br>帮助中心写了几个门槛：要年满 18 岁，要用个人 Google 账号，工作和学校账号暂时用不了；还要打开聊天记录和“任务”功能，并连上 Gmail、日历和 Drive。<br><br>免费也有额度。帮助中心写，它和 Gemini 的“任务”功能共用一套按算力计的额度，最多同时跑 15 个任务。免费用户每天具体能用多少，官方没给数字。订阅 Google AI 套餐额度更高，主动提醒也更频繁；按帮助中心的总额度表，Plus 是免费用户的 2 倍，Pro 是 4 倍。<br><br>这条对话不能自己选模型，默认用 Gemini 4 Hydrogen，按问题难度调整思考深度。12 月 9 日进驻 Workspace 的那个 Gemini agent 是给公司账号用的，针对 Gemini 4 Neon 调优，和今天这个面向个人的不是一回事。<br><br>Gemini Live 的新能力范围更广：今天起在 Android 和 iOS 上全球推送，支持 70 多种语言和方言，免费，但英国和欧洲经济区暂时不在内。背后是 12 月 2 日发布的语音模型 Gemini 4 Live，Google 说它开口回应快了 3 倍多，据 9to5Google 报道，开口前的等待从一秒多缩到 0.39 秒。<br><br>【和之前的“任务”模式是什么关系】<br><br>11 月 17 日 Google 已经把“任务”功能免费开放：在 Gemini 首页把开关从“聊天”拨到“任务”，它就能替你打电话、比价、下单。按帮助中心，现在除欧洲经济区、英国、瑞士和尼日利亚，Gemini 能用的地方基本都能用。<br><br>新版 agent 是把聊天和任务合进同一条对话，不用再来回拨开关。原来的单独对话和 Notebooks 都还在，想就一个问题深聊，照样开新对话。Google 说以后在单独对话里也不用拨开关，Gemini 会根据你说的话自己判断该聊天还是该干活。<br><br>用过“每日简报”的人，早间简报之后会挪进这条对话。<br><br>【它能替你干什么】<br><br>你可以一口气派好几件事：问博物馆几点开门，顺手让它去买票，再让它盯着某件商品降价。它在后台干活时，Gemini 图标会变成 Gmail、日历、购物等图标，告诉你它正在用哪个应用。点开“Activity”能看每一步进度，随时叫停或接手它的浏览器。<br><br>Gemini Live 能看你给它看的东西。对着一排收纳箱拍一圈，它把里面有什么列进 Google 表格；在商店里扫几件商品，它整理成节日心愿单。你锁屏、去开会，它继续做，做完发通知。<br><br>【打电话、付款、登录网站，怎么防出错】<br><br>打电话：Gemini 可以替你给维修店问报价、给门店问库存、约服务时间，打完把要点发回对话。只在美国、加拿大、澳大利亚和新西兰能用，韩国用户没有这项。按 11 月的博客，美国印第安纳等 5 个州也不行；Gemini 接通后会先说明自己是 AI，商家可以随时选择退出。<br><br>付款：只限美国，用 Google Pay 结账，信用卡积分照拿，收据进 Google Wallet。帮助中心写，盯价下单时要先设好商品、商家、预算（最多 1000 美元）和有效期（最多 14 天）。“下单前确认”默认打开，你也可以关掉，关掉后条件一满足它就直接付款。<br><br>登录网站：遇到登录页，Gemini 会先问你，你同意后它用 Google 密码管理器里存的账号登录，博客说不会暴露你的密码。帮助中心写，用 Google 账号或密码管理器登录网站，每次都要你确认。<br><br>发邮件、改日历、订东西前它都会先问，你可以选“仅这次允许”或“始终允许”。“始终允许”会同时作用到这条对话和所有任务。帮助中心也提醒了提示词注入的风险：网页或邮件里藏的恶意指令可能骗它把你的邮件内容发出去。网页上的活放在单独的硬件隔离虚拟机里跑。<br><br>【和 ChatGPT dots、Meta Muse 比】<br><br>Gemini agent 的优势是现成的：Gmail、日历、Drive、照片、存好的密码、Google Pay 本来就在你的 Google 账号里，不用再连第三方应用。<br><br>OpenAI 的 dots 要付费，最低要 ChatGPT Plus（正在逐步开放），地区覆盖更广，欧洲、英国、瑞士都能用；它能连你自己的电脑，还能进 Slack。Meta 的 Muse 和 Gemini 一样大部分功能免费，想多用再订阅，已在美国、英国和欧盟上线，在美国和英国还能直接在 WhatsApp 里用。<br><br>几点限制：免费额度没有具体数字；接 Google 短信（让它读短信、帮你回）是“即将”在 Android 上测试，而且只给美国手机端的 Google AI 订阅用户；新版 agent 目前只在四个国家，Live 的新能力暂不含英国和欧洲经济区。<br><br>原文：<a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/</a><br>Gemini Live 升级：<a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/</a><br>帮助中心：<a href="https://support.google.com/gemini/answer/19051148" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://support.google.com/gemini/answer/19051148</a><br> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/912d4c4437b7c51bd719.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ClaudeDevs 用历史 PR 评测代码审查效果</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-15 10:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">ClaudeDevs 推出 /eval-builder：用历史 pull request 评测 /code-review，看它抓住和漏掉了哪些已知 bug<br><br>团队可以在把 /code-review 推广给同事之前，先用自己的代码测一遍。如果审查漏掉了某个 bug，就往 REVIEW.md 里加一条规则，再跑一遍评测，看这条规则有没有帮上忙。开始时在仓库里运行 /eval-builder，Claude 会找出那些引入了 bug、后来又被修好的 PR，据此建立测试集。它也能测试 Claude Approvals 的分类器。目前是公开测试，需要 Claude 订阅，评测会计入用量。<br><a href="https://code.claude.com/docs/en/eval-builder" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://code.claude.com/docs/en/eval-builder</a><br><br># 它怎么工作<br><br>文档把第一次运行分成三步：<br>1. 找出过去的 bug。 Claude 找到引入了 bug、后来又被修好的 PR，存成测试集。<br>2. 测试审查。 /code-review 按这些 PR 合并当时的样子逐个审查，你可以看到它抓住了哪些 bug。<br>3. 补上缺口。 针对漏掉的 bug 往 REVIEW.md 加规则，再跑一遍，看规则是否有效。<br><br>测试集里既有后来被证实引入了 bug 的 PR，也有没有已知 bug 的正常 PR。第一次建集时，Claude 最多找出 3 个引入了 bug 的 PR，再加上相似的正常 PR。你可以告诉它事故记录在哪里，也可以只让它看 Git 历史。确认每个 PR 确实引入了对应的 bug、描述也准确之后，测试集保存在 .claude/code-review/eval/，提交这个文件夹就能和团队共用。<br><br>默认情况下，/code-review 会以 high 强度把每个 PR 审查三遍。建测试集和跑评测都会计入用量。每次运行前，Claude 会显示审查次数和这次运行的费用上限，实际总额可能超过这个上限。<br><br>里面先找到 136 处修复和回滚，其中 30 处追溯到了引入问题的 PR，最后留下 10 个明确的 bug，又挑了 10 个相似的正常 PR，一共审查 20 个。结果里，#1482 的重复扣款和 #1490 的过期登录仍然有效被抓住了，#1517 的 CSV 导出丢掉最后一行被漏掉了。正常 PR 里，有的没有多余评论，有的被标成噪音。汇总是 10 个已知问题抓住了 8 个，每个正常 PR 平均 1.3 条评论。<br><br># 怎么读分数<br><br>评测结束后会给出两个分数。<br>Recall 是已知 bug 里被抓住的数量。每个 bug 算一个发现，一个 PR 可以有多个 bug。某个 bug 要在该 PR 超过一半的审查里被标为 important，才算抓住。<br>Noise 是审查正常 PR 时平均产生多少条评论。你标成真实 bug 的评论不计入。<br><br>文档里一个公开仓库的首次运行示例是：4 个已知问题抓住 3 个；正常 PR 每次审查平均 4.1 条评论，其中 0.3 条是重要评论。这些分数针对的是 /code-review 命令。在 GitHub 上给 PR 留评论的 Code Review 服务会自己再审一遍，结果可能不同。<br><br>总分把多个 PR 合在一起。要看漏了哪些 bug、为什么漏，可以问 Claude。结果和测试集存在一起，之前的运行也可以回头查。如果改了 REVIEW.md 之后噪音下降，可以让 Claude 列出消失的评论，其中有些可能其实是真实 bug。<br><br># 把测试集做大，再调规则<br><br>测试一条 REVIEW.md 规则之前，文档建议把测试集扩大到至少 20 个引入过 bug 的 PR，正常 PR 也配同样多，分数才稳定到可以比较。以后每修好一个 bug，可以再运行 /eval-builder，把引入它的 PR 加进去。<br><br>测试集里引入过 bug 的 PR 达到 20 个之后，评测会留下大约三分之一做最终检查。这部分你只能看到总分，用来判断一条规则对当初没有拿来写规则的 bug 是否也有效。<br><br>调整规则时，文档建议先关掉自动更新，并保持模型和测试集不变。改 REVIEW.md 之前先把评测跑两遍，看看完全相同的运行之间分数会波动多少。加上规则后再跑，Claude 会说明分数变化是否超过偶然波动，并建议要不要保留这条规则。要让 /code-review 遵循这条规则，需要把 REVIEW.md 合并进默认分支。托管的 Code Review 服务也读同一个文件，所以它的审查也可能跟着变。<br><br># 也可以测 Approvals 分类器<br><br>运行 /eval-builder classifier 加上分类器名称，可以在合并前检查自定义分类器的判断。分类器的 outputs 需要使用 criteria 或 ordinal 类型。Claude 帮你挑选过去的 PR，你指定每个 PR 应该得到什么答案，然后看答对了多少。示例是 6 个答案对了 5 个，也就是 83%。答错时，改工作区里的分类器文件，再跑一遍。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bb63f3e3b77acfdd7fc5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">ClaudeDevs <span style="font-size:12px;color:#999999;font-weight:400;">@ClaudeDevs</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们正在让构建你自己的代码审查评测变得更容易。<br><br>Claude Code 中的 /eval-builder 可以把过去的拉取请求转化为一个评测。它会对带有已知 bug 的 PR 运行 /code-review，并向你展示它捕获了哪些 bug、遗漏了哪些 bug。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We're making it easier to build your own code review evals.<br><br>/eval-builder in Claude Code turns your past pull requests into an eval. It runs /code-review on PRs with known bugs and shows you which bugs it caught and which it missed. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bed5f7e711ea4250d068.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>同花顺开源 Financial-API 供给 Agent 数据</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @haoge6699 · 2026-12-15 03:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">同花顺已把 Financial-API 正式开源，意图写得毫不遮掩：专门给 AI Agent 供给 A 股金融数据。<br><br>放在从前，Agent 要获取数据，只能靠自己慢慢爬、自己折腾数据源；如今这条通道已经有人事先铺好了。<br><br>可查询的范围相当完整：实盘行情、历史 K 线、涨跌停、个股异动、龙虎榜、热榜，全都覆盖。做分析也好，跑回测也罢，都能省下不少功夫。<br><br>接入途径也准备得十分齐全，API、MCP、Python、Agent Skill 一概支持，Claude、Cursor 这类工具挂上去即可直接调用。<br><br>开源地址：<a href="https://github.com/Hithink-Tech-Org/Financial-API" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Hithink-Tech-Org/Financial-API</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/92b2736df5aa6815f11a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Loop 工程将构建耗时压至 90 秒</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @newsycombinator · 2026-12-15 23:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">一篇文章介绍了循环工程，即做出更改、衡量结果并修复回归的 AI 辅助工作流。其中一个例子将构建时间从 10 分钟缩短到了 90 秒。<br><br>🔗 <a href="https://jonathannen.com/principles-of-loop-engineering/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://jonathannen.com/principles-of-loop-engineering/</a><br>💬 <a href="https://news.ycombinator.com/item?id=50903585" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=50903585</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">An article describes loop engineering, AI-assisted workflows that make changes, measure results and fix regressions. One example cut build times from 10 minutes to 90 seconds.<br><br>🔗 <a href="https://jonathannen.com/principles-of-loop-engineering/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://jonathannen.com/principles-of-loop-engineering/</a><br>💬 <a href="https://news.ycombinator.com/item?id=50903585" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=50903585</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>iOS 健康应用加入健康年龄评估</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ChineseWSJ · 2026-12-15 22:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">#视频 此次随iOS 27.3推出的“长寿“标签页更新着眼于健康寿命，既支持用户用iPhone居家测试力量、平衡感与柔韧性，也能结合Apple Watch及自行录入的数据，以AI动态评估“健康年龄“。《华尔街日报》记者Julie Jargon探访了洛杉矶一处实验室，苹果公司曾在此完成新版“健康“应用的部分测试。封面图片来源：Grant Bell for WSJ <a href="https://www.wsj.com/video/china/9BB5CEE3-593D-4AD0-B2A4-B035BB33A075" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.wsj.com/video/china/9BB5CEE3-593D-4AD0-B2A4-B035BB33A075</a></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
