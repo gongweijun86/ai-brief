@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月16日 05:24">
+<title>AI技术雷达 · 12月16日 05:24 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Mintlify 主动 Agent 将采用率提至 80%</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;单卡 Qwen2.5 跑通后训练与 RL 全流程</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;FreeBSD 15.2 默认生成后量子 SSH 密钥</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">12</span>&nbsp;&nbsp;openpilot 1.0 可自主识别红灯停车</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">16</span>&nbsp;&nbsp;Google Lyria 4 支持针对性编辑音乐</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">18</span>&nbsp;&nbsp;Diffusers.js 支持浏览器本地生成</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Cursor 更名为 Grok Build 并保留原能力</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @grok · 2026-12-02 02:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Cursor 现在变成了 Grok Build。Cursor 应用变成了 Grok Build 桌面应用，并配有一个配套的终端应用。你的云代理、IDE 和模型选择都保持不变。安全、数据和定价都不变。试试新的 Grok Build。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Cursor is now Grok Build. The Cursor app becomes the Grok Build desktop app, with a companion terminal app. Your cloud agents, IDE, and model choice stay. Security, data, and pricing don't change. Try the new Grok Build.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Mintlify 主动 Agent 将采用率提至 80%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kewangx · 2026-12-15 12:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">绝了，Mintlify 团队刚发出的这篇《The future is proactive》，绝对是今年关于下一代 AI Agent 形态含金量最高的一篇一线实战长文！<br><br>过去几年，几乎所有 Agent 干活都始于你在对话框里敲下一句提示词；但作者直接甩出一组极其震撼的产品实盘数据：他们最早做“自动更新文档”时搞了个类似 n8n 的工作流编排器，折腾半天客户采用率死活卡在 15%；后来推倒重来，改成常驻后台、自己发现文档过期的“主动型 Agent（Autopilot）”，配置项反而更少，结果一个月内采用率直接飙到 80%，75% 的修改建议被团队直接合并上线！<br><br>更硬核的是，他们把这套架构搬进内部研发，做出了工程 Agent「Elo」，上线第一周的真实记录直接让人起鸡皮疙瘩：<br>1. 没人提醒的情况下，Elo 早上 7:11 主动在 Slack 找工程师：刚修完 Claude Desktop 的连接 bug，它顺手回溯了一周日志，发现另外 3 个 MCP 客户端也栽在同一个坑里，问要不要开 PR；工程师 7:14 回了句行，7:15 带测试的 PR 就提好了，7:30 直接合并上线<br>2. 周四和周五两天，两个代码库里 41 个机器人 PR 有 40 个是 Elo 自己开的<br><br>全文最稀缺的干货，是毫不藏私地公开了底层「Dreamer + Runner」以及「Tree of Dreamers（做梦者树）」架构：每天由做梦 Agent 扫描全部日志和对话，自己改写技能、更新记忆、创建或调整定时触发器（甚至发现通知太吵还会自己调优提示词），再按组织架构分层成树来支撑每天数千次 Agent 会话。<br><br>既有 15% 到 80% 的真实产品跃迁，又有完整可抄的工程架构，在满屏空谈 Agent 概念的当下极其稀缺，做 AI 产品和 Agent 工程的一定要全文精读收藏！</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Han Wang <span style="font-size:12px;color:#999999;font-weight:400;">@handotdev</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">很快，我们回应代理的次数将超过我们提示它们的次数 <a href="https://x.com/i/article/2132538203576193024" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2132538203576193024</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We’ll soon respond to our agents more often than we prompt them <a href="https://x.com/i/article/2132538203576193024" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2132538203576193024</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>单卡 Qwen2.5 跑通后训练与 RL 全流程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kewangx · 2026-12-15 18:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">用单张小显卡拿 Qwen2.5-0.5B 跑完一连串对照实验，从零写透预训练、SFT、RLHF、RLVR、PPO、GRPO 到异步 RL 系统，还把作者自己踩错推翻的旧结论全坦诚摊开——真难得，这篇《LLM post training and RL from the ground up, in depth》简直是目前 X 上最好懂又最硬核的后训练实战教材！<br><br>哪怕你只知道“大模型是猜下一个词”，也能顺畅读完；而真正天天训模型的工程师，更会在每一节挖到直呼过瘾的魔鬼细节：<br>1. 奖励模型 20% 标注噪声不会怎么拉低排序准确率，却会把分差压缩 3.3 倍，导致同一个 KL 系数 beta 悄悄把模型拴紧 3 倍<br>2. 难题刚起步时，若模型只做对 1% 而验证器误放 2%，早期三分之二的正奖励其实都在教模型钻验证器空子<br>3. 2000 个 Token 的推理轨迹在 0/1 奖励下只带回 1 比特信号，而 GRPO 按回复长度取平均会悄悄奖励“写得更长的错误答案”<br><br>既有小白秒懂的直觉类比，又有单卡可复现的反常识实测数据与避坑指南，这种含金量高到离谱的从零入门长文极其稀缺，做大模型和 AI 工程的闭眼永久收藏！</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Shani Singh <span style="font-size:12px;color:#999999;font-weight:400;">@iykshani</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我写了这篇我当初希望自己拥有过的后训练和强化学习指南<br><br>从第一行起就对初学者友好，又足够具体，适合以此为职业的人<br><br>收藏它，它很长 <a href="https://x.com/i/article/2132423226504445954" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2132423226504445954</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">i wrote the post training and RL guide i wish i'd had<br><br>beginner friendly from the first line, specific enough for people who do this for a living<br><br>bookmark it, it's long <a href="https://x.com/i/article/2132423226504445954" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2132423226504445954</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Obsidian LiveSync 支持 MCP 对接</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @weichen_ink · 2026-12-15 07:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">所有用 Obsidian 的小伙伴，有能力的一定要尝试 Self-hosted LiveSync 这个同步插件<br><br>论功能，真的没有一个能打得过她的❗️<br><br>媲美官方的「实时同步」，还有有 livesync-cli，可以不用 Obsidian，直接在服务器上同步笔记<br><br>还有 MCP 端口，完全可以把笔记仓库对接给 Muse、Grok Bot 甚至 ChatGPT、Gemini<br><br>让你的仓库发挥他应有的价值❗️</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/252f3b5b2ff88db69eb7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kubernetes 发布漏洞披露联合声明</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kubernetesio · 2026-12-16 05:08</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">关于 <a href="https://sorona.xyz" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://sorona.xyz</a> 和漏洞披露的联合声明 - <a href="https://kubernetes.io/blog/2026/12/15/sorona-statement/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://kubernetes.io/blog/2026/12/15/sorona-statement/</a> #Kubernetes</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Joint Statement on <a href="https://sorona.xyz" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://sorona.xyz</a> and Vulnerability Disclosures - <a href="https://kubernetes.io/blog/2026/12/15/sorona-statement/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://kubernetes.io/blog/2026/12/15/sorona-statement/</a> #Kubernetes</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Spring AI 支持动态工具发现</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @javacodegeeks · 2026-12-16 05:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">⚡ 不要再把每个工具都硬编码进你的 AI 应用了！了解动态工具发现如何简化工具管理，并让 Spring AI 代理更具适应性。<a href="https://www.javacodegeeks.com/dynamic-tool-discovery-with-spring-ai.html" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.javacodegeeks.com/dynamic-tool-discovery-with-spring-ai.html</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">⚡ Stop hardcoding every tool into your AI application! Discover how Dynamic Tool Discovery can simplify tool management and make Spring AI agents more adaptable. <a href="https://www.javacodegeeks.com/dynamic-tool-discovery-with-spring-ai.html" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.javacodegeeks.com/dynamic-tool-discovery-with-spring-ai.html</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>新型病毒篡改 AI Agent 配置文件</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @TechCrunch · 2026-12-16 04:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">该病毒通过修改目标的配置文件来工作，这些文件会在每次 AI 代理开始会话时被读取。<br><a href="https://spr.ly/6015BJ9FRJ" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://spr.ly/6015BJ9FRJ</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.<br><a href="https://spr.ly/6015BJ9FRJ" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://spr.ly/6015BJ9FRJ</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Arm 允许参考站继续在线</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-15 09:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Arm 让它曾试图下架的那个免费参考网站继续在线。<br><br>在 Arm 发出下架通知后，Jon's Arm Reference 原定于 12 月 4 日关闭。<br><br>今天，其开发者表示，“社区对下架通知的大规模回应”让他联系上了“Arm 的合适的人”。<br><br>他现在拥有“继续运营该网站的许可”。<br><br>该网站是一份关于 Armv8-A 和 Armv9-A 指令集及系统寄存器的快速、可搜索指南，它仍然声明自己“与 Arm Limited 无关联，也未获其认可”。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Arm is letting the free reference site it tried to take down stay online.<br><br>Jon's Arm Reference was set to shut down on 4 December after Arm sent a takedown notice.<br><br>Today its developer said the &quot;massive community response to the takedown notice&quot; got him in touch with &quot;the right people at Arm.&quot;<br><br>He now has &quot;permission to keep running the site.&quot;<br><br>The site is a fast, searchable guide to the Armv8-A and Armv9-A instruction sets and system registers, and it still says it is &quot;not affiliated with nor endorsed by Arm Limited.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8b8b6547ac680e6a6810.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/8405f07ffa9f4986a13a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>FreeBSD 15.2 默认生成后量子 SSH 密钥</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-15 12:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">FreeBSD 15.2 发布，并且现在默认生成后量子 SSH 主机密钥。<br><br>发布工程师 Colin Percival 于 12 月 15 日 00:01 UTC 宣布了这一消息。OpenSSH 已更新至 10.6p2，新增了“mldsa44-ed25519 混合后量子签名算法”，发布说明称“OpenSSH 启动脚本现在默认生成后量子主机密钥。”<br><br>现在推荐的方法是将基础系统作为软件包安装，旧的发行集现在被标记为“legacy”。<br><br>该版本还新增了 ntsync(4)，这是一个 /dev/ntsync 设备，“与 Wine 和 Proton 使用的 Linux 接口兼容”。新驱动带来了 Realtek RTL8125、RTL8126 和 RTL8127 以太网，速率高达 10 Gb/s。<br><br>内核现在默认使用 -fstack-protector-strong 构建，这“使受栈金丝雀保护的函数数量增加了约四倍”。该版本献给 Margaret Hamilton。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">FreeBSD 15.2 is out, and it now creates post-quantum SSH host keys by default.<br><br>Release engineer Colin Percival announced it at 00:01 UTC on 15 December. OpenSSH is updated to 10.6p2, which adds the &quot;mldsa44-ed25519 hybrid post-quantum signature algorithm&quot;, and the release notes say &quot;The OpenSSH startup scripts now generate post-quantum host keys by default.&quot;<br><br>Installing the base system as packages is now the recommended method, and the old distribution sets are now labelled &quot;legacy&quot;.<br><br>The release also adds ntsync(4), a /dev/ntsync device &quot;compatible with the Linux interface used by Wine and Proton&quot;. New drivers bring Realtek RTL8125, RTL8126 and RTL8127 Ethernet at up to 10 Gb/s.<br><br>The kernel is now built with -fstack-protector-strong by default, which &quot;increases the number of functions covered by stack canaries by about a factor of four.&quot; The release is dedicated to Margaret Hamilton.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1fe497c5758b2042f626.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/c3d25fdb111a1ae8417a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>macOS 原生运行于骁龙 8 Elite 平板</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-15 12:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">一台 Android 平板现在可以原生运行 macOS，无需虚拟机。<br><br>一位开发者让 macOS 27.3 直接运行在 OnePlus Pad 2 Pro 上，该设备使用高通骁龙 8 Elite 芯片。该项目的 README 写道：“XNU 内核直接驱动硬件，没有虚拟化层；全部八个 CPU 核心均已启用，性能与同一设备上的 Linux 相当。”<br><br>GPU 加速、120 Hz 触摸屏、压感手写笔以及键盘保护套的触控板都能正常工作。<br><br>登录 Apple 账户、App Store 以及核心 iCloud 服务（包括 Find My 和 iCloud Drive）也都能正常工作。<br><br>Android、Ubuntu 和 macOS 可以共存于同一台平板，并可从一个启动菜单中切换。<br><br>它仍是一个预览版。外接显示器、在线系统更新和 x86 应用尚不能使用，且安装会抹掉平板上的所有数据。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">An Android tablet now runs macOS natively, with no virtual machine.<br><br>A developer got macOS 27.3 running directly on the OnePlus Pad 2 Pro, which uses Qualcomm's Snapdragon 8 Elite chip. The project's README says: &quot;the XNU kernel drives the hardware directly, with no virtualization layer; all eight CPU cores are enabled, with performance on par with Linux on the same device.&quot;<br><br>GPU acceleration, the 120 Hz touchscreen, a pressure-sensitive stylus and the keyboard cover's trackpad all work.<br><br>So do signing in to an Apple Account, the App Store and core iCloud services, including Find My and iCloud Drive.<br><br>Android, Ubuntu and macOS can sit on the same tablet and be switched from one boot menu.<br><br>It's still a preview. External displays, online system updates and x86 apps don't work yet, and installing erases all data on the tablet.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/814ab6dc3f29686ec256.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/719a95a0e38b825014a4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>VirtualBox 开发停滞面临维护危机</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-15 12:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">VirtualBox——我们大多数人第一次运行 Linux 时用的那个免费虚拟机应用——可能是 Oracle 悄悄放任其死去的下一个 Sun 项目。<br><br>长期从事 VirtualBox 开发的 Klaus Espenlaub 在一份向 Flathub 添加 VirtualBox 的拉取请求中写道，在那里被 @ 到的开发者“都无法再更新 VirtualBox 的官方仓库了”。<br><br>一个全新的 GitHub 账号回复道：“Oracle 裁掉了整个开发团队并放弃了这个项目。”没有人证实这一点。<br><br>Oracle 尚未宣布停止支持。最近的提交几乎全是一位贡献者对 OpenSSL 和 zlib 的更新，且自 10 月 20 日的 7.2.22 以来没有发布任何版本。<br><br>Oracle 于 2010 年收购 Sun。一年后 OpenOffice 转给了 Apache，2017 年 Solaris 的开发被抽空。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">VirtualBox, the free VM app most of us first ran Linux in, may be the next Sun project Oracle quietly lets die.<br><br>Klaus Espenlaub, a long-time VirtualBox developer, wrote on a Flathub pull request to add VirtualBox that none of the developers pinged there &quot;are able to update the official VirtualBox repository any more.&quot;<br><br>A brand-new GitHub account replied: &quot;Oracle laid of the entire development team and abandoned the project.&quot; Nobody has confirmed that.<br><br>Oracle hasn't announced an end of life. Recent commits are almost all OpenSSL and zlib updates from one contributor, and there's been no release since 7.2.22 on 20 October.<br><br>Oracle bought Sun in 2010. OpenOffice went to Apache a year later, and Solaris development was gutted in 2017.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6f795071ef96f3d32337.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/2e15a1b3c05bbd77c2b5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>openpilot 1.0 可自主识别红灯停车</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-16 04:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">openpilot 1.0 在首个 alpha 版发布十年后推出，并且在受支持的车辆上，它现在能自行在红灯前停车。<br><br><a href="http://comma.ai" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://comma.ai</a> 的开源驾驶辅助软件升级了人们已有车辆的巡航控制。1.0 版本于 12 月 15 日发布，支持 26 个品牌的 335 款车型，包括 Toyota、Hyundai、Ford 和 Rivian。<br><br>首次实现转向、油门和刹车全部来自同一个驾驶模型，“端到端地从 1000 万分钟的人类驾驶中学习而来”。红灯停车、绿灯通行以及弯道减速现已结束测试，始终开启。<br><br>睡眠检测现在也始终开启，即使 openpilot 并未在驾驶。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">openpilot 1.0 is out, ten years after its first alpha, and on supported cars it now stops for red lights by itself.<br><br><a href="http://comma.ai" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://comma.ai</a>'s open-source driver assistance software upgrades the cruise control in cars people already own. Version 1.0 came out on 15 Dec, and it supports 335 cars from 26 brands, including Toyota, Hyundai, Ford and Rivian.<br><br>For the first time, steering, gas and brakes all come from one driving model, &quot;learned end-to-end from 10 million minutes of human driving.&quot; Stopping at red lights, going on green and slowing for curves are now out of beta and always on.<br><br>Sleep detection is now always on too, even when openpilot isn't driving.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/af4b3f4a8d84a75ab66b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/48b63a9dd77ac836be90.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GPT 6.3 Astra 可重建碎纸机文件</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-16 04:44</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">以后碎纸机也靠不住了，GPT 6.3 Astra 对碎纸片进行一次俯拍扫描，就能重建被碎纸机粉碎的文件。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">thijs <span style="font-size:12px;color:#999999;font-weight:400;">@thijs</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">6.3 astra 仅凭对碎纸片的俯视扫描就能重建被粉碎的文件。<br><br>我用交叉切割（安全级）碎纸机粉碎了四份文件。它们仅用 20 分钟就被完美恢复。<br><br>它对那些文件没有任何先验信息，甚至连有几份都不知道！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds.<br><br>i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes.<br><br>it had no prior context on the documents, or even how many! </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/634d4707eee698797947.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>WeatherNext 2 接入 Transformers</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @julien_c · 2026-12-16 00:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">&amp;gt; 有些 AI 是危险的。大多数 AI 是天气。<br><br>🎯</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">&amp;gt; Some AI is dangerous. Most AI is weather.<br><br>🎯</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">clem 🤗 <span style="font-size:12px;color:#999999;font-weight:400;">@ClementDelangue</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Dario 说 Jensen 和 Zuck 没有完全理解 AI。他说得对。但他自己也没有！<br><br>Anthropic 整天都在推动 AI 最可怕的边角领域的前沿：网络、递归自我改进、生物湿实验室。所以当他说“AI 是危险的”时，他真正的意思是“Anthropic 的 AI 是危险的”。这就像一个武器制造商说“金属是危险的”，忘了金属不仅用于制造武器，也用于建造桥梁。<br><br>大多数 AI 看起来与 Anthropic 所做的完全不同！@huggingface 上的 2000 万构建者每天都在公开交付有用、平凡、低风险的东西。<br><br>今天的例子：WeatherNext 2 现已加入 Transformers。这是该库中的第一个天气预报模型。<br>- 开放权重，Apache 2.0 代码<br>- 全球集合预报，最长 15 天<br>- Mini 版本可在单个 GPU 上运行，甚至 CPU<br>- 在约 4% 的参数上做 LoRA 微调，就能预测海浪<br>- 在飓风 Milton 上，它给出危险大风的概率，而不是单一猜测<br><br>没有人会用飓风预报来制造生物武器。有些 AI 是危险的。大多数 AI 是天气<br><br>完整博文在此：<a href="https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Dario said Jensen and Zuck don't fully understand AI. He's right. But he doesn't either!<br><br>Anthropic spends its days pushing the frontier on the scariest corners of AI: cyber, recursive self improvement, bio wet labs. So when he says &quot;AI is dangerous&quot;, what he means is &quot;Anthropic's AI is dangerous&quot;. It's like a weapons manufacturer saying &quot;metal is dangerous&quot;, forgetting that metal is used not only to build weapons but also to build bridges.<br><br>Most of AI looks nothing like what Anthropic is doing! The 20M builders on @huggingface ship useful, mundane, low risk things in the open every day. <br><br>Today's example: WeatherNext 2 is now in Transformers. The first weather forecasting model in the library.<br>- Open weights, Apache 2.0 code<br>- Global ensemble forecasts out to 15 days<br>- Mini version runs on a single GPU, even a CPU<br>- LoRA fine-tune on ~4% of params and it predicts ocean waves<br>- On Hurricane Milton it gives you the odds of dangerous winds, not one guess<br><br>Nobody is building a bioweapon with a hurricane forecast. Some AI is dangerous. Most AI is weather<br><br>Full blogpost here: <a href="https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/blog/huggingface/forecasting-weather-with-transformers</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/81d4714da14dc8c27e1e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">15</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Postgres 嵌套循环误判致查询变慢</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ImmuneFOMO · 2026-12-15 23:07</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Postgres 猜测 300 行，实际得到 15,000 行，然后选择了 Nested Loop：在内存中 159 ms，从磁盘 2.15 s。Hash Join：455 ms<br><br>本地快，生产慢？回复中的提示以只读方式检查你的执行计划并提出修复建议<br><br>最初发布于 @hackernoon <a href="https://x.com/i/article/2131434464110579712" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2131434464110579712</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Postgres guessed 300 rows, got 15,000 and picked a Nested Loop: 159 ms in RAM, 2.15 s from disk. Hash Join: 455 ms<br><br>fast locally, slow in prod? the prompt in the reply checks your plans read-only and proposes a fix<br><br>originally published on @hackernoon <a href="https://x.com/i/article/2131434464110579712" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2131434464110579712</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">16</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google Lyria 4 支持针对性编辑音乐</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @lencx_ · 2026-12-16 04:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Google 发布了最新音乐模型 Lyria 4。它被定位为“工作室里的协作伙伴”，核心能力是进行“针对性编辑”，无需重新生成整首曲目（类似音乐版的 Nano Banana）。主要功能包括生成最长 5 分钟的曲目、上传自己的演唱/riff/鼓点来引导风格、把哼唱转成乐器、单独替换某个乐器或人声，以及在保持原旋律的前提下转换风格或翻译歌词。目前可在 Google Flow Music 完整体验，开发者可通过 Gemini API 和 AI Studio 使用，Gemini App 的 AI Ultra 用户也能试用（编辑功能即将上线），YouTube Shorts 的 Dream Track 也已开始支持。所有生成内容都会嵌入 SynthID 水印，并内置版权保护机制。<br><br>原文：<a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Google DeepMind <span style="font-size:12px;color:#999999;font-weight:400;">@GoogleDeepMind</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Lyria 4 是我们面向创作者和艺术家的最新音乐模型。<br><br>它用你自己的录音来规划一首歌，这样你就可以重做段落、风格或音轨，而不必从头开始。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Lyria 4 is our newest music model for creators and artists. <br><br>It maps out a song using your own recordings, so you can rework sections, genres, or stems without starting over. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7250d5a5510d0e08a029.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">17</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kdenlive 26.12 新增自动闪避音频</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-16 04:08</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Kdenlive 26.12 发布，这款免费视频编辑器现在可以在有人说话时自动把你的音乐音量调低。<br><br>新的 Auto Duck 功能会在旁白或对话播放时降低背景音轨的音量。Kdenlive 团队于 12 月 15 日发布了它，同时修复了 32 个崩溃问题。<br><br>它还新增了一个用于自定义 GLSL 着色器的 Shadertoy 效果、用于更平滑速度变化的逐关键帧插值，以及更好的 5.1 环绕声播放。<br><br>它修复了两个安全漏洞，此前打开恶意项目文件可能导致“可能的数据丢失或任意代码执行”。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Kdenlive 26.12 is out, and the free video editor can now turn your music down on its own whenever someone talks.<br><br>The new Auto Duck feature lowers a background audio track while narration or dialogue plays. The Kdenlive team released it on 15 Dec, along with fixes for 32 crashes.<br><br>It also adds a Shadertoy effect for custom GLSL shaders, per-keyframe interpolation for smoother speed changes, and better 5.1 surround playback.<br><br>It fixes two security bugs where opening a malicious project file could lead to &quot;possible data loss or arbitrary code execution.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/df652031c5179b372c2e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3cb87132b9b25e6b64f0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/7942ea1eb7f1377da863.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">18</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Diffusers.js 支持浏览器本地生成</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xenovacom · 2026-12-16 01:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">隆重推出 🤗 Diffusers.js：最先进的图像、视频和音乐生成，完全在你的浏览器中运行。<br><br>无需服务器。无 API 费用。无订阅。<br><br>我们已经支持 8 个热门模型系列：<br>🌄 图像：Qwen-Image 2.1、FLUX.3 Klein、Ideogram 4.6、DreamLite、Bonsai Image 和 Kandinsky ImageSR 2.0<br>📹 视频：Wan 2.1<br>🎵 音乐：ACE-Step 1.5<br><br>得益于我们自定义的 WebGPU 内核，我们甚至能够达到原生性能。直接从 Hugging Face Hub 以原始权重格式（例如 Safetensors、GGUF、MLX）加载模型，并使用你喜爱的 Diffusers 功能，如 LoRA、调度器和 CPU 卸载。<br><br>今天就试试吧。构建些了不起的东西。🚀</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing 🤗 Diffusers.js: state-of-the-art image, video, and music generation running entirely in your browser.<br><br>No server required. No API fees. No subscriptions.<br><br>We already support 8 popular model families:<br>🌄 Image: Qwen-Image 2.1, FLUX.3 Klein, Ideogram 4.6, DreamLite, Bonsai Image, and Kandinsky ImageSR 2.0<br>📹 Video: Wan 2.1<br>🎵 Music: ACE-Step 1.5<br><br>Thanks to our custom WebGPU kernels, we're even able to match native performance. Load models directly from the Hugging Face Hub in their original weight formats (e.g., Safetensors, GGUF, MLX) and use your favorite Diffusers features like LoRAs, schedulers, and CPU offloading.<br><br>Try it today. Build something amazing. 🚀</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b91718978fdb3ceca192.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
