@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月16日 20:24">
+<title>AI技术雷达 · 12月16日 20:24 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Kubernetes v1.38 将 Agent 列为一级公民</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;INTACT-JEPA 开源机器人世界模型</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Matt Pocock 开源 34.9 万星工程技能集</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;企业级 Agent 写操作需拆分两级幂等键</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kubernetes v1.38 将 Agent 列为一级公民</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xu_paco · 2026-12-16 18:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Kubernetes v1.38 今晚发布：Agent 正在成为一等公民<br><br><a href="https://mp.weixin.qq.com/s/th1tbJqc7z0iU10uXvyTCQ" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://mp.weixin.qq.com/s/th1tbJqc7z0iU10uXvyTCQ</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/88eaaa0a02434d331e08.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>INTACT-JEPA 开源机器人世界模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Lovislexus · 2026-12-16 00:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🚨 机器人世界模型 JEPA 源码公开了！🔥<br><br>浙大、清华的 INTACT-JEPA 项目，直接根据目标预测机器人该怎么行动，省掉大量动作搜索。<br><br>项目公布的测试成绩：<br><br>训练 1 轮，成功率 95.61%<br>推理延迟仅 3.9–4.8ms<br>训练代码、评估工具、模型权重均已公开<br>MIT 开源协议<br><br>有 NVIDIA 显卡的可以下载跑跑看，研究世界模型又多了一个现成的实验项目！</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ea6ec2df4b78de60cf98.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Matt Pocock 开源 34.9 万星工程技能集</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @bingbogamer · 2026-12-16 18:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">你的 Agent 是不是也这样：活干得飞快，但干的根本不是你想要的那个？🧩<br><br>Matt Pocock 把他每天用的工程技能全开源了，34.9 万星，MIT 协议，免费不用 Key。不是那种接管你整个流程的框架，就是一堆小而能拼的技能，Claude Code、Codex、Copilot、Cursor 都能装。<br><br>我挑几个最实用的说 📋<br><br>动手前先拷问你：/grill-with-docs 会像资深同事一样追问需求，把术语和决策记进文档，省得写完才发现理解错了<br><br>代码老跑不通：/tdd 走红-绿-重构循环，/diagnosing-bugs 按阶段定位问题，不让 Agent 瞎猜着改<br><br>项目越写越烂：/improve-codebase-architecture 扫一遍代码库，告诉你先救哪块，作者建议每隔几天跑一次 🛠️<br><br>装法也简单，Claude Code 跑 claude plugin install mattpocock-skills@claude-plugins-official，Codex 两条命令，其他 Agent 用 npx skills@latest add mattpocock/skills；装完每个仓库跑一次 /setup-matt-pocock-skills 回答几个问题就行，不用配一堆环境。<br><br><a href="https://github.com/mattpocock/skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/mattpocock/skills</a><br><br>先存着，下次开新项目前装上。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MSnip 3MB 原生 Swift 多功能 Mac 截图工具</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitHub_Daily · 2026-12-16 15:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">仅 3 MB 大小、零第三方依赖，纯原生 Swift 写的 Mac 工具 MSnip，把截图贴图、录屏、离线识字和划词翻译全装进了一个应用里。<br><br>只调用 macOS 自带框架，刚启动占 15 MB 内存、日常截图后约 23 MB，待机 0% CPU，识字子进程闲置 25 秒自动退出还回内存。<br><br>除了基础截图标注和桌面贴图，还支持纵横双向长截图、边录边画的 MP4 和 GIF 录屏，以及表格转 Markdown、公式转 LaTeX 和一键隐私打码。<br><br>GitHub：<a href="https://github.com/xy-tuoren/MSnip" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/xy-tuoren/MSnip</a><br><br>翻译也做得很全，框选外文按快捷键就能离线原位覆盖翻译，输入框里写完中文还能就地替换成英文，不污染剪贴板。<br><br>最让我意外的是终端粘贴路径这个细节，截完报错直接往 Claude Code 或 Codex 里贴，会自动填上 PNG 路径，聊天软件里则照常贴原图。<br><br>源码公开且个人免费使用，支持 macOS 14 及以上系统，装好就能上手，不想在 Mac 上同时挂三四个小工具的可以试试。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e0c9b421b235ef51b0dd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Viral Topic Distill 自动提炼社媒爆款选题</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @bozhou_ai · 2026-12-16 19:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">以后做自媒体找选题，可能真的不用自己刷手机了。<br><br>找到一个开源项目，输入你想做的领域，它就能帮你把 YouTube、TikTok、Reddit 上的爆款和高赞评论扒下来，直接生成选题。<br><br>做同行对标最省事的地方，是不用再挨个翻主页、抄数据、整理评论了。<br><br>填入对标频道，就能对比各条视频的标题、时长和播放量，看同行哪些内容最火。<br><br>把爆款底下的高赞评论集中起来，看观众还想知道什么。<br>结合你的账号定位，一次生成 10 个选题，每个都附上推荐理由和建议的内容形式。<br><br>选题可以直接复制成 Markdown，原始数据也能打包下载。<br><br>有网页版，也能装成 Claude Code 的 Skill。<br><br><a href="https://github.com/lonely-dance-lab/viral-topic-distill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/lonely-dance-lab/viral-topic-distill</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/865a2baa84c37e2241d8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>BazaarLink 上线 DeepSeek V4.1 无审查版</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @bazaarlink_ai · 2026-12-16 17:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">DeepSeek V4.1 Flash 1214 Uncensored 已在 BazaarLink 上线。<br><br>• 针对授权渗透测试、红队演练、漏洞研究和恶意软件分析，拒绝更少<br>• 输入 $0.14 / 输出 $0.53 每 1M tokens 起<br>• 兼容 Claude、OpenAI 和 Gemini API，按量付费</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">DeepSeek V4.1 Flash 1214 Uncensored is live on BazaarLink.<br><br>• Fewer refusals for authorized pentesting, red teaming, vulnerability research and malware analysis<br>• From $0.14 in / $0.53 out per 1M tokens<br>• Claude, OpenAI and Gemini API compatible, pay as you go</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>企业级 Agent 写操作需拆分两级幂等键</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-16 19:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">讨论一个场景；线上做带外部写操作（如发催办邮件、创建采购单）的企业级 Agent 时，幂等设计最容易走两个极端：要么完全没加幂等锁，网络一抖动重复发两遍通知；要么直接按“收件人 + 标题”做全局永久去重，导致业务员两分钟后主动说“刚刚那封再帮我重发一遍”时被网关死死拦住。<br><br>生产级 Agent 写操作必须拆分“执行层幂等”与“意图层幂等”两级主键👇<br><br>1. 执行层幂等键：turn_id + tool_call_id（防系统级重放）<br>针对同一轮对话推理中因网络超时、网关重试或流式断连重跑引发的重复调用，执行器严格按当前轮次编号与工具调用唯一 ID 拦截，30 分钟内直接返回首次缓存结果，绝不二次写库。<br>2. 意图层短窗口防抖锁：user_id + intent_hash（防手抖连击）<br>针对用户短时间内连续点击或模型陷入死循环连续发起相同业务动作，设置 10–30 秒极短时间窗口防抖熔断；超过该窗口后，视为用户发起的全新独立业务指令予以放行。<br><br>3. 高危资金与不可逆变更强制显式确认<br>涉及转账、删库或对外合同发送，无论幂等窗口是否过期，二次执行均强制弹出包含新交易流水号的确认卡片。<br>你们团队给 Agent 的写入类 Tool 设计幂等控制时，是怎么区分“系统异常重试”和“用户主动再次发起”的？</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax Code 提出 Harness 三维效率框架</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @world_0618 · 2026-12-16 08:19</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">昨天跟哥哥们 @Ronny_MiniMax @xing_zhu7  代表 Minimax Code @MiniMax_Code  去快手交流 Agent Harness 的一些设计和实践，时隔三年再次回到老东家， 感觉还是非常熟悉，这次交流碰撞也让我们系统下梳理下我们团队近期的一些想法和做的事情。<br><br>提炼总结纯享版：<br><br>1. Token Efficiency，Token 的使用效率。<br><br>模型再强，最终用户还是会感知到完成一个任务需要花多少钱，自己的额度消耗得有多快。<br><br>这里面有一个挺有意思的现象，以前我们团队觉得降低 Token 消耗和提升模型效果之间，多少需要做一些取舍。但是在实际做 Harness 的过程中发现，很多时候降低 Token 消耗的同时，模型的效果反而还会提升。<br><br>比如工具的按需加载、上下文的剪枝、通过 PTC 减少模型和工具之间不必要的多轮交互。<br><br>本质上你在减少 Token 消耗的同时，也减少了上下文中的噪声，提升了信噪比，模型反而能够更好地理解和完成你的任务。<br><br>当然这里面有一个很重要的前提，就是要有严格的效果评测。我们希望在保证效果的前提下，尽可能地降低每一个任务的完成成本，持续地去优化效果和成本之间的帕累托前沿。<br><br>这也是我们团队这段时间做 Harness 一个非常深的感受。<br><br>现在提出一个 idea 很快，让 AI 帮你把这个 idea 实现出来也很快，反而是怎么证明你的这个 idea 真的有用，要花费非常多的时间和精力。<br><br>所以我们觉得每一个做 Harness 的工程师，都应该具备自己设计实验、构建 Benchmark 的能力。<br><br>2. Attention Efficiency，人的注意力效率。<br><br>不知道大家有没有一个这样的感受，随着模型的能力越来越强，Agent 越来越好用，反而越来越累了。<br><br>因为当我对 Agent 的信任度越来越高的时候，我会越来越贪心地想要同时并行更多的任务。<br><br>以前我只需要关注一个 Session，现在我可能同时开着十几个 Session，每一个 Session 都在疯狂地给我吐信息，我还得不断地在这些 Session 之间切换，去了解它们的进度、做决策、验收结果。<br><br>模型的能力有 Scaling Law，但是人的注意力没有。<br><br>而且在做 MiniMax Code 的过程中，我们发现有两种非常极端的用户。<br><br>一种用户把 Coding Agent 当成豆包来用，一个 Session 从头聊到尾，所有的事情都在这一个 Session 里面完成。聊到最后，可能只是问了一句今天天气怎么样，就消耗了大量的额度。<br><br>另一种用户一天能开十几个甚至二十几个 Session，并行推进非常多的事情，但是经常会忘记自己还有哪些事情没有做完，哪些事情需要自己去关注。<br><br>这也是我们为什么要做 Bunny 的一个非常重要的原因。<br><br>我们希望有一个 Agent 能够帮你去拆解、分发、协调和跟进你的任务，让你不再需要自己去管理这么多的 Session。<br><br>在恰当的时间，给你恰当的信息，让你做出恰当的决策。<br><br>我觉得随着模型能力的进一步提升，人的注意力会逐渐成为整个 Agent 生产力体系里面最稀缺的资源之一。<br><br>3. Leverage Efficiency，复利效率。<br><br>当 Token 的使用效率和人的注意力效率都得到提升之后，我们就有能力通过 Agent 去做非常多的事情。<br><br>那今天我花了这么多 Token、这么多精力解决的一个问题，怎么能够让明天的我，甚至其他人，不需要再花同样的成本去解决一遍？<br><br>比如我们为什么要做 Skill？<br><br>因为在完成一个任务的过程中，我们可能踩了非常多的坑，经过多次尝试才找到了一套比较好的解决方案。把这个过程沉淀成一个 Skill，下一次再遇到类似的问题，Agent 就可以直接复用之前的经验。<br><br>而这个 Skill 一旦被复用，它又会反过来提升我们的 Token Efficiency 和 Attention Efficiency。<br><br>包括 MCP、Plugin，甚至是我们通过 Agent 做出来的各种各样的应用，怎么让这些东西能够更好地被复用、被分享、被分发，我觉得都是一个好的 Harness 需要去思考的问题。<br><br>所以现在每当我们想给 MiniMax Code 增加一个新的功能，或者看到业界又出现了一个非常有意思的 Agent 设计的时候，我都会想一想，这个东西到底在优化哪一个维度的效率？<br><br>让 AI 干同样的活花更少的钱，让人花同样的精力干更多的活，让每一次干过的活都能产生更多的价值。<br><br>这大概就是我目前对 Agent Harness 的一些理解。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/76d6cf5a3986240e7f8f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/b8204ce84253046c9612.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>强化学习数学基础教材开源</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @facaishijia · 2026-12-16 10:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">《强化学习的数学基础》这本书开源了，路数摆得又顺又亮堂：一脚从数学踩进去，把 RL 的筋骨一层层剥开瞧。<br><br>整部书的主线，就压在最老牌、也最容易上手的网格世界上头；<br><br>每个算法底下那套推导都不糊弄，肯摊开来一个字一个字讲，牵着你的手挪过去，不省步，也不绕远。<br><br>🔗 <a href="https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1aecb1133e609f6a8467.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
