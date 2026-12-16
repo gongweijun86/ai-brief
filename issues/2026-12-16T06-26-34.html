@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月16日 14:26">
+<title>AI技术雷达 · 12月16日 14:26 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Claude Code上线桌面网页语音编程</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Orca统一调度多款编程Agent</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Anthropic报告：多智能体提速但边际递减</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Atel将Agent观测数据存本地SQLite</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Pi 1.8源码拆解聚焦Coding Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jasonbuildai · 2026-12-16 13:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">还是习惯一篇文章讲完，全文比较长，大概两万多字。<br>对照的是Pi的1.8版本源码（12月初发布的），应该是目前比较新的项目拆解。<br>几乎所有点都覆盖了，重点是Coding Agent部分尤其是AgentSession <a href="https://x.com/i/article/2133061432275259392" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2133061432275259392</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Code上线桌面网页语音编程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dohewater · 2026-12-16 13:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic 刚给 Claude Code 桌面端和网页端上了双向语音对话测试版，覆盖 Pro、Max、Ultra 和 Team 套餐。点一下声波按钮直接说出你想建什么或改哪里，Claude 会用语音回你，同时把指令直接送进当前编码会话里执行。<br><br>翻了 Claude Code 官方高阶用法指南，Anthropic 内部团队其实早就在大量用语音写代码了——他们总结得很实在：人说话速度大约是打字的 3 倍，更重要的是，开口讲需求时大家天然愿意把上下文、约束和边界一次交代清楚，很少像打字那样偷懒只敲十几个字。<br><br>顺手记一下当前边界：如果你习惯用命令行 CLI，`/voice` 目前只提供语音听写（按住或单击空格录音），而且要求用 Claude 账号登录，直接走 API Key、Bedrock 或 SSH 云会话都用不了。<br><br>写代码从“手敲语法”走到“手打提示词”，现在又跨到“边聊边改”，输入门槛每降一档，拼的就越是把需求想清楚的能力。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Orca统一调度多款编程Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @MarcosPurs46815 · 2026-12-16 13:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">本周 GitHub 涨星最猛的 AI 仓库，第一名 Orca，一周 +19,479 星。<br><br>它干的事：一个入口调度 Claude Code、Grok、Codex 一堆编程 Agent，自动拆任务、并行开发，手机电脑都能远程指挥。<br><br>我天天用它管十几个 Agent。涨星我不意外。<br><br>意外的是速度。一周两万星，说明大家都卡在同一个问题上：Agent 太多，管不过来。<br><br>原帖：<a href="https://x.com/HeLi8866/status/2132825960663925102" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/HeLi8866/status/2132825960663925102</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">何笠同学 <span style="font-size:12px;color:#999999;font-weight:400;">@HeLi8866</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">本周 GitHub 上涨星最猛的 AI 仓库，前十都在这了⬇️：<br><br>1. Orca（本周 +19,479 🌟）<br><br>一个入口统一调度 Claude Code、Grok、Codex 等编程 Agent，自动拆解任务、并行开发，手机和电脑都能远程指挥。<br><br><a href="https://github.com/stablyai/orca" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/stablyai/orca</a><br><br>2. dsh-Go（+12,530 🌟）<br><br>把 DeepSeek Harness 装进手机，既能在手机端运行 Agent，也能远程操控电脑上的开发任务，出门照样 Vibe Coding。<br><br><a href="https://github.com/ccch1mneyyy/dsh-Go" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/ccch1mneyyy/dsh-Go</a><br><br>3. Sculta（+11,142 🌟）<br><br>仅约 1.7MB 的纯 Rust 3D 建模引擎，专为 AI Agent 打造，支持 CLI 和 MCP，无需启动庞大的 Blender 就能完成建模任务。<br><br><a href="https://github.com/wrong-nebula/sculta" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/wrong-nebula/sculta</a><br><br>4. Claude-BugHunter（+9,864 🌟）<br><br>专为 Claude Code 打造的安全测试技能包，集成 85 个 Skills、16 条命令和 681 种已公开漏洞报告模式，辅助授权安全审计。<br><br><a href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/elementalsouls/Claude-BugHunter</a><br><br>5. FreeHand（ +7,602 🌟）<br><br>微软开源的极简 Agent 框架，只保留一个 Bash 工具、约 200 词的提示词和上下文管理，把任务执行交给模型自主决策。<br><br><a href="https://github.com/microsoft/FreeHand" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/microsoft/FreeHand</a><br><br>6. REA（+6,996 🌟）<br><br>给 AI 编程助手装上逆向分析能力，辅助理解 App、游戏、网站的功能设计、软件架构和底层运行逻辑。<br><br><a href="https://github.com/morluto/rea" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/morluto/rea</a><br><br>7. Ponytail（+6,229 🌟）<br><br>专治 AI 编程过度设计、疯狂堆代码的毛病。让 Agent 像资深工程师一样思考，能复用就复用，能少写就少写。<br><br><a href="https://github.com/DietrichGebert/ponytail" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/DietrichGebert/ponytail</a><br><br>8. Game-Anything（+6,104 🌟）<br><br>把枯燥的知识点、学习资料变成真正可以游玩的互动游戏，直接通过游戏掌握知识。<br><br><a href="https://github.com/HKUDS/Game-Anything" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/HKUDS/Game-Anything</a><br><br>9. HyperFrames（+5,454 🌟）<br><br>HeyGen 开源的 AI 视频制作工具，让 Claude Code、Codex 通过编写 HTML 制作动画、营销视频，并直接渲染成 MP4。<br><br><a href="https://github.com/heygen-com/hyperframes" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/heygen-com/hyperframes</a><br><br>10. ECC（+4,713 🌟）<br><br>一整套 Agent 能力增强系统，集成 Skills、长期记忆、行为规则、安全机制和开发工作流，支持 Claude Code、Codex、Cursor 等工具。<br><br><a href="https://github.com/affaan-m/ECC" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/affaan-m/ECC</a><br><br>搞 AI 编程、视频创作和 Agent 自动化的兄弟，建议先收藏，里面不少项目都能直接用到自己的工作流里！🔖</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/aa9e82b2a605dd18250a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d22c0b7466f33562f757.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic报告：多智能体提速但边际递减</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @AIxCrypto101 · 2026-12-16 12:54</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic 最常用的内部平台上，同一时间大约有 43,000 个智能体在跑，员工约 5,300 人。两个数一除，差不多是 8 倍。可这不等于多了 8 倍人手。<br><br>12 月 15 日，Anthropic（@AnthropicAI）旗下的 Anthropic Institute 发布报告《Evidence from scaling agents at Anthropic》，官方账号在北京时间 12 月 16 日凌晨 2:36 发帖介绍。报告里的数字是这样的：截至 2026 年 10 月，Anthropic 最常用的内部智能体平台上，同一时间大约有 43,000 个智能体在运行，8 月是约 30,000 个；今年秋天员工约 5,300 人。约四分之三的智能体在 10 个及以上的团队里干活。研究团队里，员工一天同时开着的智能体数量，中位数从 3 月的约 3 个涨到 10 月的约 10 个。<br><br>但报告自己提醒了一件事：智能体多，不等于干成的事按比例多。报告里有一段。一位工程师发现，一个智能体团队处理日常请求比平时慢了。原因是这些智能体开始要求每条简单命令都配上自己的脚本、版本号、计划备忘、预演和事后报告。有一天，这个团队向另一个智能体请求许可 61,435 次，还另外拉了 11 个智能体来处理这些手续，并自己搭了一套软件发布系统。报告接着写道，消息量和新增代码量，几乎可以肯定高估了智能体带来的效率提升。<br><br>那多智能体团队到底多出来什么？报告给的答案主要是快。它用「团队扩展系数」衡量团队变大后完成同样水平的活能快多少：系数为 0，加人没用；为 1，人数翻倍、速度翻倍。14 项内部测试里，这个系数在 0.38 到 0.91 之间，多数任务里每多加一个智能体仍有帮助，但平均不如前一个。报告也写了，时间给够，小团队最终也能做到大团队的水平。在这 14 项测试的平均结果里，100 个智能体的团队，达到「100 个智能体团队最终得分」的 95%，比 10 个智能体的团队快约 10 倍，输出 token（模型生成的文字单位）只用了约 1.14 倍。多花一点算力，换大量时间。<br><br>团队一大，盯着它们的活也跟着变多。报告估算，2026 年 5 月，一位工程师要把自己的智能体一周写出的东西读完，需要 10 个多工作周。为了少让人读，现在智能体会检查自己和彼此的工作：10 月约三分之一的输出 token 花在这类检查上，约三分之二的智能体会话里，智能体纠正过自己。报告也承认，智能体的判断代替不了清楚的规则，多个智能体一起干活时，还可能变得过度谨慎，把指令用到本不该用的地方。<br><br>所以这组数字，最好拆成三件分开看。同时在跑的智能体有多少，是一件。这些智能体有没有在做有用的事，是另一件。同样的结果是不是更快拿到了，又是一件。43,000 对 5,300，说的是第一件。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f37a054ae1c88969cf19.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Atel将Agent观测数据存本地SQLite</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fngly343149 · 2026-12-16 12:39</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">把agent提示词整段扔进第三方观测平台的，泄露的可能是自家全部业务逻辑！<br>grahamhelton/atel：项目本地的agent观测，全存本地SQLite文件。<br>· 每个项目一个数据库文件，两个项目的trace不混账，删文件就等于清记录<br>· 隐私开关全环境变量：ATEL_PI_PROMPTS=0不存用户消息，ATEL_PI_USAGE=0省token统计，只剩元数据都行<br>· Go写的单二进制，目前★114，创建十几天<br>怎么用：管agent账单和排障的先接上，token用量、耗时、失败点都在本地表里，自己写SQL查。<br>判断：agent观测会分流出一个本地派系，合规敏感的活儿不走云。<br>怎么用：一行命令装好Go单二进制，把它接进agent就自动往本地库记账，开关全在环境变量。<br>仓库快照：114 星、10 复刻、3 个未关闭议题、2026-12-12 建仓<br><a href="https://github.com/grahamhelton/atel" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/grahamhelton/atel</a><br>#可观测性 #隐私 #Agent开发</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/da8084d4a849d881010b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
