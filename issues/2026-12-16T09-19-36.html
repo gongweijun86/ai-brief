@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月16日 17:19">
+<title>AI技术雷达 · 12月16日 17:19 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;nanochat 开源大模型全流程训练源码</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Seedance 用廉价旧芯片运行视频生成</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;五篇 Agent 记忆工程实践综述</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Workspace MCP 限流新规与四个实操坑</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>nanochat 开源大模型全流程训练源码</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @htGGOtRE3586939 · 2026-12-16 16:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">如果你想真正弄懂大模型是怎么训练出来的，推荐读一遍 Andrej Karpathy 的 nanochat 源码。<br><br>这个项目最早发布于 2025 年 10 月 13 日，采用 MIT 开源协议，涵盖了大模型从训练到应用的完整流程：<br><br>• Tokenizer 分词器训练<br>• Transformer 模型构建<br>• 大规模文本预训练<br>• SFT 监督微调<br>• 模型评测与推理<br><br>根据官方仓库的实验记录，2026 年 3 月 14 日，项目在 8 张 H100 上，将达到 GPT-2 指定评测水平的训练时间缩短至约 1.65 小时。<br><br>普通电脑也能运行缩小版训练实验，不过模型能力有限。<br><br>相比直接调用 API，自己完整训练一次小模型，更容易理解大模型内部究竟发生了什么。<br><br>源码免费，训练算力另计。<br><br>GitHub：<br><a href="https://github.com/karpathy/nanochat" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/karpathy/nanochat</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Seedance 用廉价旧芯片运行视频生成</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-16 15:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">字节跳动 CEO 梁汝波在火山引擎原动力大会上说，字节的视频生成模型 Seedance 不用抢顶级显卡，拿五年前为搜索、推荐设计的淘汰芯片拼起来就能跑，单颗成本只要 30 美元。公司手头最紧缺的高性能算力，目前几乎全留给了文字大模型。<br><br>这有点反常识，因为感觉上无论大语言模型还是视频生成模型，都需要高端显卡才能跑，但实际上视频生成和文本生成对于显卡的能力要求是有差别的。<br><br>显卡芯片有两项基本能力：<br>1. 计算能力，就是每秒能做多少次数学运算。<br>2. 内存带宽，就是每秒能把多少数据从显存搬进计算单元。<br><br>这可能有点不太好懂，打个比方，如果把 GPU 想象成一间厨房，计算单元就好比厨师，计算能力就好比厨师做菜的速度；内存带宽就好比把食材送到厨师手上的速度。<br><br>大语言模型是一个 Token 接一个 Token 往后生成的，每次生成要读取庞大的模型参数和历史信息，所以对内存带宽的要求就高。就好比这厨师做的菜很简单，手速又快，三下两下就做完了，那就得拼命得给他送菜，不然就要干等了，所以高带宽显存（HBM）对大语言模型很重要。而且用户对文本生成的速度是很敏感的，生成慢了无法接受。<br><br>Seedance 这类视频生成模型采用扩散架构（DiT），它可以同时处理多个视频帧里的大量画面区块，靠多轮去噪一步步修出清晰画面，同一批模型参数读进来一次，就能重复用于大量画面区块的计算。就好比这厨师在做一道复杂精细的菜，食材到了要反复打磨才能完工，相当于一次运来食材，厨师可以连续炒出很多份菜。<br><br>这样一来，瓶颈更多落在计算能力上，对内存带宽的依赖就低了不少。用户对视频生成已经接受了速度慢，等几分钟也能接受。<br><br>这也解释了为什么视频生成可以消耗庞大的计算量，同时又不怎么占用最稀缺、最昂贵的高端 GPU。<br><br>字节可能通过软硬件协同优化，把五年前用在互联网上的原本已经淘汰的廉价推理芯片，变成了依然具有商业价值的视频生成算力。<br><br>不过，单颗芯片只要 30 美元，不代表把它们连成集群后的整体成本也这么低。五年前的老芯片单颗性能有限，得把很多颗拼在一起才能顶上一张高端显卡的算力。一旦集群规模扩大，配套的网络设备、机柜空间和供电散热开销都会跟着涨，芯片之间传数据也会折损一部分效率，所以整体成本不能只看单颗芯片的价格。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/baae07184ef77ed23af3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>五篇 Agent 记忆工程实践综述</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @chasen_liao · 2026-12-16 15:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我给大家整理了 5 篇讲 Agent 记忆的好文章，从怎么记、怎么查，到写进去之后怎么管<br><br>1 Anthropic《The components of agent memory》<br><br>把 agent memory 定义成跨会话留下来、之后还能读的知识，重点讲 dreaming 怎么回头整理笔记、改掉记错的地方<br><a href="https://www.anthropic.com/research/components-of-agent-memory" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.anthropic.com/research/components-of-agent-memory</a><br><br>也可以看看我的这一篇长文嘿嘿👇<br><br>2 Hatchery《The bitter lesson for agent memory》<br><br>不抽取、不整合，让 agent 用 SQL 和全文检索去查自己的原始事件日志<br>他们自己测的 DolphinBench 上是 85.7%，花费 4.73 美元，对照的 Graphon 是 84.0%、11.84 美元<br>同一套 dreaming wiki，在 Sonnet 5.5 上加了 0.227，在 Opus 5.5 上是 -0.011<br><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</a><br><br>3 Databricks《MemCurrent: Designing Persistent Memory for Production Agents》<br><br>原始会话记录只追加保存，整理出来的经验写成文件，会话开始先把索引给 agent，需要时再搜索、按标识取全文<br>显式要求走 agent 的记忆工具，马上生效；其余靠后台 dreaming 从新会话里提炼，顺手拆分过大的文件、合并重复、处理冲突<br>他们自己的内部评测里，有记忆时的通过率是没有记忆时的三倍，同时 token 少 31%、快 26%<br><a href="https://www.databricks.com/blog/memcurrent-designing-persistent-memory-production-agents" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.databricks.com/blog/memcurrent-designing-persistent-memory-production-agents</a><br><br>4 Marmelab《Share LLM Memory With Markdown Files In Git》<br><br>项目记忆是 Git 里的一个 Markdown 文件夹，和代码放在一起，改动会出现在 PR 的 diff 里，像代码一样评审<br>作者发现，常见的记忆方案加新事实容易，撤掉已经不成立的旧决定很难<br>他先做了一个 Datalog 引擎来拦冲突的写入，结果 agent 根本不调它，直接改文件，记忆照样是一致的<br>新决定写进来时，agent 会顺手改掉相关的旧条目，漏掉的交给 PR 评审兜住<br><a href="https://marmelab.com/blog/2026/12/10/improving-llm-memory.html" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://marmelab.com/blog/2026/12/10/improving-llm-memory.html</a><br><br>5 AWS《当 Agent 的记忆变成垃圾场》<br><br>多轮对话 Agent 上线几个月后，长期记忆里堆满了写入时就已经过期的信息<br>先判断什么值得记：一个月后还成立吗，系统能不能实时查到，下次知道这条会不会改变回复<br>写入侧设了四道关卡，只有正常回复且确认送达的轮次才进抽取，episodic 要把真实的工具调用轨迹一起喂进去<br>检索按记忆类型分开，偏好和事实在回忆过去时查，经验在任务做到一半卡住时查<br><a href="https://aws.amazon.com/cn/blogs/china/agent-conversational-agent-agentcore-memory-using-practice/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://aws.amazon.com/cn/blogs/china/agent-conversational-agent-agentcore-memory-using-practice/</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Chasen <span style="font-size:12px;color:#999999;font-weight:400;">@chasen_liao</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">其实大家都小瞧了 memory 的作用，现在的 personal agent 想要做得好，memory 一定不能做的太差，A\ 的这一篇文章我读了挺多遍的，受益匪浅，现在也想分享给大家 😁 <a href="https://x.com/i/article/2132333049182609408" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2132333049182609408</a></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Workspace MCP 限流新规与四个实操坑</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ResetTor · 2026-12-16 16:43</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">外部 Agent 读 Gmail 2 月起限流，这 4 个官方坑没人提<br><br>今天刷屏的“谷歌 2 月起限制 Agent 读 Gmail”并不是今天刚出的消息，官方早在 2026 年 11 月 24 日就公布了。对照 Google 官方文档和更新日志，热帖漏掉了 4 月的收费线，也漏掉了四个实操坑。<br><br>2027 年 2 月 1 日起，MCP 强制要求和 Workspace AI Tools Addendum 正式生效。外部 AI Agent 访问 Workspace 数据，必须走官方 Workspace MCP servers 或命令行工具 gwscli；继续直连 REST API 的项目，无论选哪一档，都会被锁在免费的 Standard Tier 限额内。想要更高额度，必须切到 MCP 或 gwscli，并绑定 Google Cloud 结算账号升级 Scaled Tier——这一档从 2027 年 4 月 1 日起正式计费。<br><br>实操中最容易踩的四个坑：<br><br>1. 额度按“项目 × 产品”算。已正式上线的 8 个 Workspace MCP servers（Gmail、Calendar、Drive、Docs、Sheets、Slides、Chat、Tasks），免费档上限都是每项目、每产品每天 5,000 次请求，免绑卡。个人跑一个项目通常够用，但单项目挂几百上千名用户的第三方 Agent 产品很快就会撞墙。<br><br>2. 5,000 次请求不等于 5,000 次工具调用。官方更新日志明确提醒，部分 MCP 工具底层会拆成多次 API 调用，扣额度按多次请求算。<br><br>3. gwscli 不是绕开 MCP 的后门。官方文档写明它底层同样调用 Workspace MCP servers，想拿 CLI 当平替避开规则是走不通的。<br><br>4. 内部豁免门槛高，个人免费 Gmail 拿不到。组织内 Agent 确实可以申请 Internal-use exception，继续用 REST 且免升 Scaled Tier，但必须在同一 Workspace 组织内使用、不得直接向第三方共享访问（导入迁移除外），由超级管理员开通，且项目只能用内部 OAuth 或 service accounts，不能含外部 OAuth 同意屏幕或客户端。<br><br>现在可以先打开 Google Cloud 控制台的 API quotas dashboard，查看单项目用量、限流风险和月度费用预估。另据 <a href="http://Tray.ai" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://Tray.ai</a> 整理，开启 Scaled Tier 会覆盖整个项目；AWS 开发者社区文章则提示，MCP 端需单独建勾选 Use this client for an AI-powered agent 的 OAuth 客户端，且新附录禁止训练模型、将派生 embedding 或记忆索引保留期压到最多 30 天（这两项建议对照官方配置文档和附录原文复核）。<br><br>这套新规真正卡住的，是多租户第三方 Agent 产品和长期抓取邮件、网盘建记忆库的工具：一边把高频流量赶进 4 月付费档，一边挡住外部把数据镜像搬走。个人跑个小脚本，短期远没热帖说得那么慌。<br><br>原帖和官方文档链接放评论区。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/00dbc30dfde46755638a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kling 4.5 预览版上线草稿模式</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Kling_ai · 2026-12-16 11:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">探索更多想法，尝试不同的创意方向，并使用 Draft Mode 更快地迭代。在进行最终生成之前，先找到合适的镜头。<br><br>在 Kling 4.5 Preview 中试用 Draft Mode。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Explore more ideas, experiment with different creative directions, and iterate faster with Draft Mode. Find the right shot before committing to your final generation.<br><br>Try Draft Mode in Kling 4.5 Preview. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8448c9137e4487797942.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>插件从信息流中过滤 AI 生成图片</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @BouncerForFeed · 2026-10-15 17:08</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我受不了 AI 艺术，所以我做了一个插件，把它从你的信息流中移除。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">I can't stand AI art, so I made a plugin that removes it from your feed.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>SidePulse 合盖后仍让 Agent 跑完任务</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @pkuhar · 2026-12-14 19:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">当你合上盖子时，Agents 会发生什么？<br>有了 SidePulse，什么都不会改变。<br><br>它们会继续运行直到完成，然后让笔记本电脑进入睡眠状态。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">What happens to the Agents when you close the lid?<br>With SidePulse, nothing changes. <br><br>They continue until they are finished, then it lets the laptop sleep.</p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
