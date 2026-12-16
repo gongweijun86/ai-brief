@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月16日 23:06">
+<title>AI技术雷达 · 12月16日 23:06 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;调用大模型可绕开臃肿SDK直连HTTP</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Pi 社区两款扩展补全自动实验与原生界面</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Terminal-Bench 成绩受评测框架影响显著</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;GitHub 推出 Agent Host Protocol 跨设备会话</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>调用大模型可绕开臃肿SDK直连HTTP</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Dlife2026 · 2026-12-16 17:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今天 Hacker News 上最解气的一条技术吐槽：有位 Go 开发者写了个调用大模型的小程序，编译完直接傻眼——可执行文件飙到 100 多 MB，一查发现整整 75 MB 全是 OpenAI 和 Anthropic 官方 SDK 塞进去的。<br><br>更离谱的是他点进源码仓库一看：Anthropic 的 SDK 光构建就要吃 2 GB，根目录文件多到在 GitHub 上光往下滚到 README 就得划整整一分钟。他一怒之下把两个官方 SDK 全删了，改直接发原生 HTTP 请求，体积瞬间瘦身、编译起飞。<br><br>最戏剧的是评论区的神反转：<br>1. 帖子刚挂上首页没几小时，OpenAI API 团队工程师直接冲进评论区认错，当场提了个 commit 把二进制体积先砍掉 20%，还说在考虑出极简版；<br>2. 旁边老哥直接贴出实测补刀：自己用 Go 直连 7 家大模型 API（含流式输出），一共只写了 4,331 行，体积才加了 0.2 MB。<br><br>现在调大模型接口，与其硬扛几十兆的臃肿官方 SDK，不如直接把接口文档丢给 AI 现写一个几十行的原生 HTTP 客户端，轻快还省心。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Pi 社区两款扩展补全自动实验与原生界面</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaomovps · 2026-12-16 21:43</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Pi 社区最近爆火的 2 个开源项目，一个项目直接解决了 PI 没有 GUI 的问题🔥<br><br>好几天没有看 PI 社区了，今天刚翻完 GitHub 发现有两个热度特别高的项目、刚好补齐了 PI agent 的两个有缺陷的地方：<br><br>1、pi-autoresearch（8,560 Star，MIT）<br><br>把 Karpathy 的自动实验思路做成了 Pi 扩展，只要是能测出指标的活，比如单测速度、打包体积或构建耗时，它就自动循环改代码、跑基准，指标涨了自动提交，退步或报错直接回滚，还带浏览器实时看板<br><br>一行装好：pi install npm:pi-autoresearch，进 Pi 敲 /autoresearch 就能跑，不过前提是你的校验脚本得写严，不然容易刷出假分<br><br><a href="https://github.com/davebcn87/pi-autoresearch" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/davebcn87/pi-autoresearch</a><br><br>2、gentle-shell-gpui（707 Star，主仓 3,453 Star，MIT）<br><br>基于 Gentle Shell 和 Pi RPC 做的原生 Rust + GPUI 桌面工作台，非套壳网页，支持 macOS、Windows 和 Linux，把多 Agent 标签页、平铺终端、Git 分支图、worktree 和实时 Diff 审查装进一个原生窗口<br><br>适合嫌纯终端滚屏乱的朋友，装之前注意底层需要配 4.8 以上版本的 Gentle Shell，而且 RPC 模式下 Auto 权限可能会拦掉部分操作<br><br><a href="https://github.com/Gentleman-Programming/gentle-shell-gpui" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Gentleman-Programming/gentle-shell-gpui</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d745e10fc59db9784c00.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/1953affba71b7cf37a18.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">小墨同学 <span style="font-size:12px;color:#999999;font-weight:400;">@xiaomovps</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">MiniMax Code CLI 对比 PI agent 还是有可取之处，这让我比较意外<br><br>今天有空做了一下 MiniMax Code CLI @MiniMax_Code  PI agent 的多轮测试，总共考察了三个方面<br><br>1、第一个方面 初始上下文内容的加载，发现这方面的话 MiniMax Code 在standard 模式 加载的提示词默认会很多，但是也要区别于其他的两个模式，不同的模式下的话 提示词差距还是很大的<br><br>2、Token 缓存方面的话 各有千秋，PI agent 这边缓存可以达到 99.6%，MiniMax Code PTC 模式的话 91.4%在非 PTC 模式的话 可以达到 98.8%，都算是一个非常高的缓存比例了<br><br>而且在上下文方式处理上也有很大的区别，PI agent 默认的话 偏向于全量 1M 的上下文，MiniMax Code 在 400K 左右就执行了上下文压缩，这对于喜欢雷霆大思考的 MiniMax 来说，执行感觉上还是有很大的区别<br><br>3、第三个方面的话是 MiniMax Code 做得好的方面 因为在工具调用和任务执行方面，基本上调用了几十次工具都是完整调用，PI agent 方面就逊色很多，做了其他方面的尝试，这可能就是针对模型和工具的优化<br><br>我是希望 MiniMax Code 后面可以越做越好，虽然说我这个简单的测试不太能说明问题，但是根据我自己的使用体验 我也希望官方可以针对这几个方面去做优化</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c69b2aff8dba83ad33da.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Terminal-Bench 成绩受评测框架影响显著</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xulijian1994 · 2026-12-16 16:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">还真有人跟 AA 的跑分较上真了，海外博主 @someRandomDev5 自掏腰包拿出150美元，准备看看 DeepSeek V4.1 Flash 1214 的官方跑分到底有没有水分<br><br>他按照 DeepSeek 官方推荐的配置重新跑了一遍 Terminal-Bench 4.1，还让 GPT-6.3 Astra Ultra 帮忙翻查评测框架、历史运行日志和评分程序<br><br>整个调查过程比较长，我给大家省流一下<br><br>1️⃣ 同一个模型，换个评测框架，成绩能差多少<br><br>先看上一代1017版本的成绩<br><br>▪️ DeepSeek 官方：39.2%<br>▪️ Harbor：38.5%<br>▪️ AA：32.3%<br>▪️ Vals：30.3%<br><br>前两家用的是 Claude Code，后两家用的是 mini-swe-agent<br><br>有意思的是，使用相同框架的评测机构，成绩反而比较接近<br><br>Harness 可以简单理解为模型的工作环境，怎么调用工具、怎么执行命令、怎么处理报错、怎么管理上下文，都由它负责<br><br>就像我们平时把同一个模型接入不同的 Agent 工具，实际使用体验也会有很大差别<br><br>2️⃣ DeepSeek 官方推荐的配置里，有一个非常重要的东西<br><br>上下文自动压缩<br><br>博主翻出了一份 Harbor 的历史运行日志，DeepSeek 在成功完成一道题的过程中，前后进行了9次上下文压缩，累计削减了133万 Token 的历史信息<br><br>如果没有这9次压缩，这道题还能不能做完，就很值得讨论了<br><br>而 AA 使用的 mini-swe-agent，恰好不支持上下文自动压缩<br><br>3️⃣ 博主亲自下场复测1214，成绩怎么样<br><br>66道题已经完成64道，通过35道，失败29道，暂时拿到了54.69%<br><br>作为对比<br><br>▪️ AA 实测：53%<br>▪️ 海外博主复测：54.69%<br>▪️ DeepSeek 官方：61.1%<br><br>博主没有就此结束，而是让 GPT-6.3 Astra Ultra 去检查那些被判定为失败的题目<br><br>这一查，又查出了几个有意思的东西<br><br>4️⃣ 模型把题做对了，评分程序却不认<br><br>一道前端修复题，DeepSeek 实现了正确的页面效果，12次布局偏移检测全部为零，但因为没有使用评分程序指定的 CSS 类名，被判定为失败<br><br>相当于数学题答案做对了，因为解法和参考答案不一样，被老师扣了分<br><br>修正评分逻辑后，15项检查全部通过<br><br>5️⃣ 模型把代码修好了，评分程序却在测试旧代码<br><br>另一道修复服务器代码的题目，DeepSeek 已经提交了修复方案，评分程序却绕过了修改后的代码，继续测试旧的实现<br><br>原本13项测试只通过了1项，改为实际执行修复后的代码，13项全部通过<br><br>6️⃣ 做题环境和阅卷环境居然也不一样<br><br>第三道题因为 Python 环境不一致，评分程序产生了456个错误，28批浏览器测试中有25批失败<br><br>统一环境后，456个错误全部消失，浏览器测试只剩下1批失败<br><br>不过这道题确实没有完全解决，所以博主也没有给 DeepSeek 补分<br><br>7️⃣ 再看看修正后的成绩<br><br>没有重新运行 DeepSeek，没有修改模型提交的代码，仅修正评分程序<br><br>▪️ AA 实测：53%<br>▪️ 博主原始成绩：54.69%<br>▪️ 博主修正后成绩：57.81%<br>▪️ DeepSeek 官方成绩：61.1%<br><br>距离官方成绩还有差距，但已经比 AA 的成绩高出了4.81个百分点<br><br>另外一家独立评测机构 BenchAudit 给1214打出的 True Index 为60.1分，位列其开放权重模型第一<br><br>8️⃣ 最有意思的来了，AA 自己也承认了一个问题<br><br>我又去翻了一下 AA 官方发布的评测说明<br><br>Terminal-Bench 4.1<br><br>▪️ DeepSeek 官方：61.1%<br>▪️ AA 实测：53%<br><br>Terminal-Bench-Science 0.1<br><br>▪️ DeepSeek 官方：46.5%<br>▪️ AA 实测：30%<br><br>到了更加复杂、耗时更长的科学研究任务，双方的成绩差距直接扩大到了16.5个百分点<br><br>AA 自己给出的解释是，由于 mini-swe-agent 不支持上下文自动压缩，约41%的测试尝试耗尽了100万 Token 的上下文窗口<br><br>通俗一点讲，就是题还没做完，草稿纸先用完了，而且不允许换新的<br><br>9️⃣ 那 AA 自己换一个支持自动压缩的框架呢<br><br>在另一项 Coding Agent Index 评测中，AA 使用了 DeepSeek 自己的 DSH 框架<br><br>这次没有任何一次测试耗尽100万 Token 的上下文<br><br>1214 拿到了49分，追平 Kimi K3.1 Pro，并列开放权重模型第一<br><br>这虽然是另一套评测，但两种框架下的上下文耗尽情况，已经很能说明问题了<br><br>更有意思的是，Terminal-Bench 4.1 和 Terminal-Bench-Science 这两个项目，加起来占了 AA 智能指数25%的权重<br><br>整个事情盘点下来，官方跑得比 AA 高，海外博主复测也比 AA 高，修正评分程序之后又高了一截，AA 自己换了一套支持上下文压缩的框架，模型的表现也相当不错<br><br>统一评测框架当然有利于横向比较，但统一不等于公平<br><br>尤其是 Agent 类评测，你测的是模型和框架共同完成任务的能力，最后公布的却是模型的智能指数<br><br>至于 AA 到底是不是野榜，大家自行判断🤣🤣</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>CeDesk 开源自托管客服工单系统</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @AmolWalunjsv18 · 2026-12-15 21:33</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们刚刚开源了 CeDesk。<br><br>一个由你自己托管的帮助台。共享收件箱、SLA、自动化、客户门户，以及从 Zendesk、Freshdesk 和 Help Scout 导入。<br><br>MIT 许可。你的数据留在你自己的服务器上。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We just open-sourced CeDesk.<br><br>A help desk you host yourself. Shared inbox, SLAs, automations, customer portal, and imports from Zendesk, Freshdesk and Help Scout.<br><br>MIT licensed. Your data stays on your server.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Craft Flow 在 AGY 侧栏直连 Google Flow 生图生视频</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @FiniYang · 2026-12-16 12:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🔥 开源！所有做视频的人都给我马上、立刻、现在去安装这个 Antigravity 插件 Craft Flow !!!<br><br>直接在 AGY 侧栏就能丝滑操作 Google Flow 生图、<br>生视频，成品自动落回本地工程，已支持 Lyria 4！<br><br>只用自己的 Google Flow 会员积分创作<br>支持多账号切换与草稿隔离，每次先看积分报价再确认提交；<br>排队或误关面板 30 分钟内可续查、7 天内找回成品且不重复扣点<br><br>功能介绍 &amp; 下载 &amp; 仓库地址见评论区</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/27d2d2d9a5c541b77664.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GitHub 推出 Agent Host Protocol 跨设备会话</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-16 22:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Github 推出用于跨设备 AI 智能体会话的 Agent Host Protocol <a href="https://bit.ly/4jTfYdc" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4jTfYdc</a> 作者 @KumiliLeela</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions <a href="https://bit.ly/4jTfYdc" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4jTfYdc</a> by @KumiliLeela</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Faugus Launcher 支持 Linux 安装 GOG 游戏</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-16 22:55</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Faugus Launcher 现在可以在 Linux 上安装你的 GOG 游戏，无需 GOG Galaxy。<br><br>Faugus 是一个轻量级 Linux 应用，用于通过 Proton 运行 Windows 游戏。12 月 15 日发布的 2.6.5 版本新增了 GOG 登录、游戏库、安装、更新、修复和卸载功能，使用的是 heroic-gogdl，即由 Heroic 团队维护的 GOG 后端。<br><br>它还新增了 GOG 和 Epic 游戏的云存档功能。当存档不一致时，由你选择保留哪一份。<br><br>需要额外安装器的 Epic 游戏（如育碧的作品）现在会在首次启动时自动获取。来自 Epic 的 Rockstar 游戏通过一个伪造的 EpicGamesLauncher.exe 启动。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Faugus Launcher can now install your GOG games on Linux without GOG Galaxy.<br><br>Faugus is a lightweight Linux app for running Windows games through Proton. Version 2.6.5, released on 15 December, adds GOG sign-in, library, install, update, repair and uninstall, using heroic-gogdl, the GOG backend maintained by the Heroic team.<br><br>It also adds cloud saves for GOG and Epic games. When the saves differ, you choose which ones to keep.<br><br>Epic games that need extra installers, like Ubisoft titles, now get them on first launch. Rockstar games from Epic launch through a fake EpicGamesLauncher.exe.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c96f0a05539e56c77d96.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/a8cdfc93ee74afc66ccc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Debian 下一代代号定为 Gabby</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-16 22:54</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Debian 16 有名字了，而 Debian 14 甚至还没发布。<br><br>发布团队于 12 月 15 日在其 Debian 14 冻结邮件的末尾宣布了这一消息：“发布团队已决定，forky 和 duke 之后的版本将命名为 gabby。”<br><br>Gabby 是 Gabby Gabby，即《玩具总动员4》中那个 1950 年代的拉绳玩偶。<br><br>这意味着接下来的三个 Debian 版本都是《玩具总动员4》的玩具：Forky、Duke 和 Gabby。<br><br>Forky 的首次冻结还有三个月，在 2027 年 3 月 15 日。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Debian 16 has a name, and Debian 14 isn't even out yet.<br><br>The release team announced it on 15 December, at the bottom of its Debian 14 freeze email: &quot;The release team has decided that the release after forky and duke will be called gabby.&quot;<br><br>Gabby is Gabby Gabby, the 1950s pull-string doll from Toy Story 4.<br><br>That makes the next three Debian releases all Toy Story 4 toys: Forky, Duke and Gabby.<br><br>Forky's first freeze is still three months away, on 15 March 2027.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c1a796b10db17c4b1705.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/560941e359d613049628.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>XWayland 26.1 移除 EGLStream 并支持跨桌面剪贴板</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-16 22:54</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">XWayland 26.1 发布了，这是这个在 Wayland 桌面上运行 X11 应用的组件两年多来的首个功能版本。<br><br>它移除了 EGLStream，即旧驱动使用的仅限 NVIDIA 的路径，并允许你在 rootful XWayland（在一个窗口中运行整个 X11 桌面）和你的 Wayland 桌面其余部分之间复制粘贴。<br><br>Red Hat 的 Olivier Fourdan 于 12 月 16 日宣布了这一消息。Rootful 全屏现在使用你的真实屏幕分辨率，而不是将 640x480 放大，并且 Wayland seat 会作为 XInput 2 设备出现，以支持多 seat 配置。<br><br>根据新的安全规则，崩溃和拒绝服务类 bug 不再算作安全问题：“单纯的服务器崩溃不是安全问题。”</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">XWayland 26.1 is out, the first feature release in more than two years for the piece that runs X11 apps on Wayland desktops.<br><br>It drops EGLStream, the NVIDIA-only path older drivers used, and lets you copy and paste between rootful XWayland (a whole X11 desktop in one window) and the rest of your Wayland desktop.<br><br>Red Hat's Olivier Fourdan announced it on 16 December. Rootful fullscreen now uses your real screen resolution instead of scaling up 640x480, and Wayland seats show up as XInput 2 devices for multi-seat setups.<br><br>Under the new security rules, crashes and denial-of-service bugs no longer count as security issues: &quot;A straight server crash is not a security issue.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b22548db4c8d87de0e67.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d4a14baccaa3bedea49d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>iMed-6.0 Horus 登顶 MMMU-Pro 与病理榜</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @aN_oiF · 2026-12-15 23:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">等等……一个医疗 AI 刚刚在艺术与设计领域排名第一？🤯<br><br>中国的 iMed-6.0 Horus 在一项国际知名的 AI 基准测试中横扫全部 6 个学科。<br><br>它还在 MMMU-Pro 以及所有 DALPHIN 数字病理排行榜上位居榜首。<br><br>我们到底从什么时候开始不再把这称为专用 AI？</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Wait… a medical AI just ranked #1 in Art &amp;amp; Design? 🤯<br><br>China’s iMed-6.0 Horus swept all 6 disciplines on an internationally renowned AI benchmark.<br><br>It also topped MMMU-Pro and all DALPHIN digital pathology leaderboards.<br><br>At what point do we stop calling this a specialized AI? </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/84d6f0fb51a2f7e4da70.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Blender 白模锁定镜头一次生成商业广告</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @0xlangeai · 2026-12-16 22:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">以前动辄十几万棚拍的 40 秒高定商业广告，Miller 一个人、全程没开剪映，只花了 66 块钱直接交片<br><br>最离谱的是全片 10 个镜头只生成了 10 次、0 次翻车重跑：靠 Antigravity 写 Blender 3D 白模脚本先把空间、光影和 120 度机械臂运镜全锁死，再进视频模型一把出片<br><br>彻底告别“AI 抽卡拼贴感”，两套实操 Skill 还直接免登录白送，做 AI 广告和短片的赶紧收藏</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Miller <span style="font-size:12px;color:#999999;font-weight:400;">@TuyetloanP81840</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2133177420777746432" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2133177420777746432</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2133177420777746432" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2133177420777746432</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>nb3-pixel-character-craft 生成像素角色行走动画</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @vikingmute · 2026-12-16 22:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这个 nano banana3 生成 true-pixel 2D game character sprites 的 repo 真的是太棒了：<br><a href="https://github.com/cayden970207/nb3-pixel-character-craft" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/cayden970207/nb3-pixel-character-craft</a><br><br>装了 skill，然后立马去试了一下，把游戏中立绘的一个平面形象通过 nano banana3 生成8 帧丝滑走路的gif，然后就可以退订 pixellab 了，这个真的是 “哥 快删了吧 在小红书能卖 XXX 多少钱”<br>原作者也在推上 好像很火 可惜看完了以后就关了没找到  想谢谢他 真棒的guide</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/be302c66873ed95457a3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
