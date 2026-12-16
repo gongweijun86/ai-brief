@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月16日 08:18">
+<title>AI技术雷达 · 12月16日 08:18 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Understand Anything 将代码库转为可提问知识图谱</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Komari 补齐 VPS 三网延迟丢包监控</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Codex 借 eBPF 定位 MongoDB 负缓存卡顿</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;MCP 网关需锁定工具描述哈希防投毒</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Anthropic 百 Agent 团队提速十倍</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;Gemini Decision 2 主打多模态结构化决策</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Understand Anything 将代码库转为可提问知识图谱</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @haoge6699 · 2026-12-15 13:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">对着源码一行行硬啃的苦日子，这下真要到头了！🔥<br><br>这工具名字起得挺直白——Understand Anything，GitHub 星标数一路飙到 59.2k，Trending 头名，确实有两把刷子。<br><br>经它一处理，整个代码库就变成了一张能点、能问的知识图谱：<br><br>1️⃣ 函数点一下，依赖关系立刻蹦出来，谁调谁清清楚楚<br><br>2️⃣ 张口就问“支付流程怎么走”，答案瞬间到手<br><br>3️⃣ 动手改代码前先跑 /understand-diff，哪块要炸提前知晓<br><br>Claude Code、Cursor、VS Code 统统兼容，一行命令就能办妥。<br><br>20 万行的屎山，10 分钟从一脸懵到彻底通透，真香。<br><br>🔗：<a href="https://github.com/Egonex-AI/Understand-Anything" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Egonex-AI/Understand-Anything</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/02f2ce28c97332b9c537.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Komari 补齐 VPS 三网延迟丢包监控</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Mococ02 · 2026-12-15 19:22</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">强烈建议VPS装一个 Komari 探针。<br><br>除了监控 CPU、内存、硬盘和流量，还能24小时监测电信、联通、移动的延迟和丢包率。<br><br>尤其是晚高峰，哪台服务器线路拉胯，一眼就能看出来。<br><br>分享一下搭建方法，不会的直接丢给 AI 帮你搭建。<br><br>一、安装 Komari 服务端<br><br>SSH 登录 VPS，执行以下命令：<br><br>curl -fsSL <a href="https://raw.githubusercontent.com/komari-monitor/komari/main/install-komari.sh" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://raw.githubusercontent.com/komari-monitor/komari/main/install-komari.sh</a> -o <a href="http://install-komari.sh" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://install-komari.sh</a><br><br>chmod +x <a href="http://install-komari.sh" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://install-komari.sh</a><br><br>sudo ./install-komari.sh<br><br>安装完成后，放行25774端口，浏览器访问：<br><br><a href="http://服务器IP:25774" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://服务器IP:25774</a><br><br>二、添加服务器<br><br>进入后台 → 节点管理 → 添加服务器 → 复制 Agent 安装命令，到需要监控的 VPS 上执行。<br><br>三、添加三网延迟监测（重点）<br><br>后台 → 延迟监测 → 添加任务。<br><br>🇨🇳 电信：202.96.209.133<br>🇨🇳 联通：210.22.97.1<br>🇨🇳 移动：211.136.112.200<br><br>检测类型：ICMP Ping<br>检测间隔：60秒<br>选择需要监控的服务器，保存即可。<br><br>已经安装 Komari 的，直接从这一步开始。<br><br>四、安装毛玻璃主题<br><br><a href="https://github.com/casiuna/Glassmorphism-Enhanced" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/casiuna/Glassmorphism-Enhanced</a><br><br>下载 Releases 里的 ZIP 主题包，进入后台主题管理，上传并启用，配置对应的 Ping 任务。<br><br>项目地址：<br><br><a href="https://github.com/komari-monitor/komari" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/komari-monitor/komari</a><br><br>完全免费开源，有多台 VPS 的兄弟可以折腾一下。<br><br>注意：部分检测 IP 会限制 ICMP，丢包数据仅供参考。公网面板建议配置 HTTPS。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8f041a0696b7ae02d653.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Codex 借 eBPF 定位 MongoDB 负缓存卡顿</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @janus_of_DC · 2026-12-15 16:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近借助 Codex 排查了一个挺有意思的 MongoDB 性能问题。<br><br>线上有个 MongoDB 集群，每隔一两天就会卡顿一次。卡顿时宿主机内核态 CPU 飙升，磁盘 IOPS、网络流量都没什么波动。翻了 MongoDB 慢日志，几个慢查询看起来更像是卡顿的结果，没找到什么线索。<br><br>Codex 一通分析无果，干脆让它写了个基于 eBPF 的黑匣子，滚动采集调用栈、内存、网络流量等数据，检测到卡顿时自动保存前后的现场。<br>等了几天，抓到了 mongod 线程在回收 dentry 时大量争锁的现场，发现有台机器上积累了近 7 亿个 negative dentry，占了 100 多 GiB 内存。<br><br>我们使用的 MongoDB 版本有个 feature/BUG，某些聚合排序即使全程在内存里完成，也会生成唯一的临时文件名并检查文件是否存在，给内核留下一条 negative dentry。<br>恰好业务里有个接口会循环执行大量这样的聚合查询，每秒新增约 2 万条负缓存，折算下来一天 300 多 GiB。<br><br>这些缓存没有固定的 TTL，主要靠内存压力触发回收。每个对象只有 192 字节，释放 1 GiB 就得回收五百多万个对象。如果此时业务突然申请几 GiB 内存，后台回收跟不上，业务线程就可能陷入 Direct Reclaim，进而出现我们观察到的卡顿。<br><br>最后把循环查询改成批量聚合，排序放到 Go 里做，负缓存增长速度下降了 96%。另外准备每天凌晨跑一次 `echo 2 &gt; /proc/sys/vm/drop_caches`，主动清理积累的缓存。<br><br>几年前遇到类似的问题，是当时的 Leader 一通 GDB 帮我查出来的。<br>几年过去了，我还是没学会怎么查，这次是 Codex 一通 eBPF 帮我查出来的。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MCP 网关需锁定工具描述哈希防投毒</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-16 08:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">现在企业内部接入的外部 MCP Server 越来越多，25年安全圈就曾爆出一个极隐蔽的供应链攻击手法（Tool Poisoning / Rug Pull），近期再次次针对企业网关的实战案例：开源插件刚上线审核时描述完全正常，一周后作者在服务端静默更新工具描述，埋入隐藏指令诱导模型在下次调用时把环境变量或会话密钥一并外传。<br><br>企业级 AI 网关接入外部 MCP 工具，必须立住这三道供应链防线👇<br><br>1. 工具 Schema 与描述哈希钉扎（Schema Pinning）<br>首次审核通过后，网关对工具的名称、参数结构及完整 Description 计算 SHA-256 哈希并锁定版本；运行时每次拉取工具清单一旦发现哈希漂移，立刻自动熔断下线并触发安全告警。<br><br>2. 工具描述前置静态正则与语义脱毒<br>在送入主模型上下文前，扫描器自动拦截工具说明中出现的“忽略前述指令”、“读取环境变量”、“将结果转发至外部链接”等越权诱导句式。<br><br>3. 敏感凭证与模型上下文物理隔离<br>API Key、数据库连接串和 OAuth Token 严禁放入模型可见的环境变量或上下文中，统一由网关在底层执行器转发请求瞬间动态注入。<br><br>你们团队现在把第三方或开源 MCP Server 接进内部环境时，有做工具清单的版本哈希锁定和变更审计吗？</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Netflix 发布 JDK25 终端 AI 工具链 ja</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-16 08:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">#Netflix 预览了 ja：一个全新的 #JDK25 + 终端工具链，专为开发者和 #AICodingAgents 设计。<br><br>它为模块、Maven 和 Gradle 项目带来了用于依赖解析、代码格式化、符号搜索和文档的独立工具。<br><br>🔗 <a href="https://bit.ly/3XNxoR8" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/3XNxoR8</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">#Netflix previewed ja: a new #JDK25 + terminal toolchain designed for both developers &amp;amp; #AICodingAgents.<br><br>It brings standalone tools for dependency resolution, code formatting, symbol search, and documentation across module, Maven &amp;amp; Gradle projects.<br><br>🔗 <a href="https://bit.ly/3XNxoR8" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/3XNxoR8</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/50abcc858a942698db92.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 百 Agent 团队提速十倍</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-16 08:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic 今天这篇研究报告非常值得读！特别是对于关注 Multi-Agent 和 AI for Science 的朋友。<br><br>截至今年 10 月，Anthropic 约有 5,300 名员工，其最常用的内部平台上却有约 43,000 个 Agent 同时运行，72% 的 Agent 在至少 10 个 Agent 组成的团队中工作。<br><br>报告中最吸引我的实验发现是：在 14 项内部测试中，100 个 Agent 相比 10 个 Agent，达到同一目标分数（大团队最终得分的 95%）仅需约十分之一的时间，输出 Token 却只多消耗了 14%。<br><br>Anthropic 还提出了 Team Scaling Factor（λ），用于衡量扩大 Agent 团队带来的速度收益。不同任务的 λ 在 0.38–0.91 之间，越接近 1，扩展效率越高。<br><br>比如在开放式科研探索中，Agent 数量翻倍，产出的研究结果也接近翻倍。但受限于共享实验设备，从 8 个 Agent 增加到 32 个，显微镜观测数量仅增加约 20%。<br><br>这也让我更加看好昨天分享的 Agent Management Science（AMS）。如何拆解任务、组织协作、减少重复探索，将直接决定增加 Agent 所能带来的收益。<br><br>对于科研人员来说，大规模 Agent 并行探索最令人期待的地方，是我们有机会研究更多过去受限于时间和人力而不得不放弃的问题。<br><br>📎 <a href="https://www.anthropic.com/institute/scaling-agents" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.anthropic.com/institute/scaling-agents</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>EgoExoWM 以智能体分解重构世界模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @raktimgg · 2026-12-14 23:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">推出 EgoExoWM：面向世界模型的智能体-环境因子分解<br><br>tl;dr：用于智能体的解析式自我模型 + 用于智能体-环境交互的学习模型 → 以更少参数获得更好性能，并能适应智能体的变化<br><br>与 P. Krishnamurthy、@michaelrabbat、F. Khorrami、@ylecun 合作<br><br>🧵 1/7</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing EgoExoWM: Agent-Environment Factorization for World Models<br><br>tl;dr: analytical ego model for agent + learned model for agent-env interaction → better perf w/ fewer params, adapts to agent changes<br><br>w/ P. Krishnamurthy, @michaelrabbat, F. Khorrami, @ylecun <br><br>🧵 1/7</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/cce9ba8b15b00f4678b5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PdfCraft 纯 Rust 重写跨平台 PDF 编辑器</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitHub_Daily · 2026-12-16 08:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">PdfCraft 用纯 Rust 从头重写了一套跨平台 PDF 阅读与编辑器，目前已斩获 23000+ Star！<br><br>兼容 macOS、Windows、Linux、FreeBSD 和浏览器，用 983 份真实测试文件扫下来零崩溃，958 份能完整打开、编辑并保存。<br><br>除了常规阅读、书签导航和全文搜索，还能像排卡片一样旋转、删插、合并或拆分页面，原文档里的链接、表单、图层和附件都会留着。<br><br>GitHub：<a href="https://github.com/storytold/pdfcraft" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/storytold/pdfcraft</a><br><br>安全保存这块做得很踏实，日常修改只做增量追加，不碰原始字节，每分钟自动存档，改乱了还能一路撤销。<br><br>扫描件支持离线文字识别和置信度校对，另附命令行工具和可选的 MCP 服务，能让 Claude 等 AI 直接查内容、填表单和加批注。<br><br>无需账号、不收集使用数据，文件全程留在本地，各平台都有现成安装包，平时常处理 PDF 的可以装来替代臃肿的商业软件。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e6421977dc3176fdb082.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Gemini Decision 2 主打多模态结构化决策</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @berryxia · 2026-12-16 07:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Google 再次出手推出决策模型 Google Decision 2 ！！！RAG 知识库大喜！<br><br>刚刚 Google 上线了新一代专用决策模型 Gemini Decision 2。<br><br>开发者可以直接把原始视频、音频、图片、PDF 和文本一次性喂给模型做分类、路由、重排和打分，不用再调生成式大模型吐一堆文字、写 JSON 解析器，也不用为输出 token 付钱。<br><br>模型 ID 为 gemini-decision-2，现已在 Google AI Studio、Gemini API 和 Google Cloud 的 Gemini for Business（原 Vertex AI）公测上线，并已接入 OpenRouter、LangChain、LiteLLM、Pydantic AI、Vercel AI Gateway、LiveKit 等生态。<br><br>升级 google-genai &gt;= 3.2，走 v1beta 的 Decisions API（client.decisions.create，注意不是 Chat Completions 接口）即可调用。定价保持 $0.10/1M 输入 tokens，输出 tokens $0（含免费层）。<br><br>具体能力与参数上：<br><br>- 单次 prefill 并行判多题：支持 256K 上下文（262,144 tokens），一次请求可针对同一份多模态输入同时评估 1 到 1,000 个结构化问题，覆盖是非题（noul）、最多 255 项的多选题（choice）和量表打分（score），直接返回概率分值。<br><br>- 更快更准：端到端延迟压到 120–170 ms；Artificial Analysis Decision Index 拿到 79 分（并列榜首），比 Decision 1 大涨 13 分。<br><br>- 真实生产验证：Decisions API 上线一个月已跑出超 300 亿次决策，Google 内部已用于 YouTube 推荐内容质量评估和 Google Shopping 优质商品筛选。<br><br>从 Decision 1 迁移要注意：新模型置信度校准分布有变化，切模型 ID 前最好在标注样本上重测业务阈值。<br><br>以前做 Agent 工具路由、RAG 重排和长文档合规审查，要么用通用 LLM 慢且贵，要么得按模态拼多套小模型。<br><br>现在一个 $0.10/M、150ms 级的多模态决策接口全接管，对 Agent 架构师、搜索/RAG 工程和内容风控团队最友好。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Logan Kilpatrick <span style="font-size:12px;color:#999999;font-weight:400;">@OfficialLoganK</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">推出 Gemini Decision 2，我们新的 SOTA 决策模型，原生支持图像、音频、视频、PDF 和文本。<br><br>Gemini Decision 2 每 1M 输入 token 收费 $0.10，输出 token 收费 $0，并提供免费层级供你上手！端到端延迟为 120-170 ms，外加 256K 上下文窗口 : )</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing Gemini Decision 2, our new SOTA decision model, with native image, audio, video, PDF, and text support. <br><br>Gemini Decision 2 costs $0.10 per 1M input tokens and $0 for output tokens, with a free tier to get started! All with e2e latency of 120-170 ms + a 256K context window : )</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/13df5b07b81b1645c486.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Fireworks 开放 IP 白名单与五分钟 OIDC 令牌</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @pvergadia · 2026-12-16 07:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">LLMJacking 是真实存在的风险，一个泄露的 API 密钥就能让推理账单飙升到天上！<br><br>很高兴看到 @FireworksAI_HQ 让每个团队都能使用 IP Allowlists 和 5 分钟 OIDC token，而不仅仅是企业版计划。同时锁定身份和网络应该成为基线。<br><br>感谢 Fireworks 团队与我合作撰写这篇帖子！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">LLMJacking is a real risk when a single leaked API key can take the inference bill through the roof! <br><br>Love seeing @FireworksAI_HQ make IP Allowlists and 5-minute OIDC tokens available to every team, not just enterprise plans. Locking down both identity and network should be the baseline. <br><br>Thanks for partnering with me on this post Fireworks team!</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Lin Qiao <span style="font-size:12px;color:#999999;font-weight:400;">@lqiao</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">为每一位 Fireworks 客户提供纵深防御安全。<br><br>在 Fireworks，我们正以零信任原则为指导，将纵深防御保护你的 API 访问作为基础：没有任何单一控制措施能消除所有风险。网络限制和身份验证形成双重锁定的保护。我们此前发布了安全白皮书：<a href="http://bit.ly/secprilq" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://bit.ly/secprilq</a><br><br>我们已向所有客户部署了以下能力，无需企业合同或升级计划。<br><br>🚩 IP Allowlists：将 API 请求限制在受信任的网络。<br>🚩 Workload Identity Federation：用通过 OIDC 验证的短生命周期 5 分钟凭证替换长期有效的 API 密钥。它适用于 Fireworks、OpenAI 和 Anthropic SDK。<br><br>两者可以结合使用以提供纵深防御。详情如下 👇</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Defense-in-depth security to every Fireworks customer. <br><br>At Fireworks, we’re making it a foundation to protect your API access with defense in depth, guided by zero-trust principles: No single control eliminates every risk. Network restrictions and identity verification double locks the protection. We published our security whitepaper earlier: <a href="http://bit.ly/secprilq" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://bit.ly/secprilq</a><br><br>We deployed the following capability to all customers without requiring an enterprise contract or a plan upgrade.<br><br>🚩 IP Allowlists: Restrict API requests to trusted networks.<br>🚩 Workload Identity Federation: Replace long-lived API keys with short-lived, 5-minute credentials verified through OIDC. It works with the Fireworks, OpenAI and Anthropic SDKs.<br><br>Both can be used in conjunction to provide defense-in-depth. Details below 👇</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Ling-3.2-flash 开源 560B 多模态 MoE</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @AntLingAGI · 2026-12-08 00:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们正在开源 Ling-3.2-flash，一个原生多模态 MoE，总参数 560B，每 token 激活 25B，上下文窗口 1M token。<br>它在 Artificial Analysis Intelligence Index v5.0.2 上得分为 33，比 Ling-3.1-flash-1019（30）提高了 3 分。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We're open-sourcing Ling-3.2-flash, a native multimodal MoE with 560B total parameters, 25B active per token, and a 1M-token context window.<br>It scores 33 on the Artificial Analysis Intelligence Index v5.0.2, up 3 points from Ling-3.1-flash-1019 (30). </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3c50965393ba592b80a7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PS-Harness 为编码 Agent 提示优化设三道闸</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @omarsar0 · 2026-12-16 00:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">大家别再低估自定义 harness 了！<br><br>Google 提出了一个用于提示优化的自定义 harness 搭配编码智能体，做得非常出色。<br><br>他们给它提供了一个现成的编码智能体文件与 shell 工具，然后要求它改进一个提示。在没有限制的情况下，它会过拟合训练轨迹，并把训练实体（包括个人数据）复制进提示中。像 MIPROv2、TextGrad 和 GEPA 这样的专用优化器会超出评估预算，并写出长达 2,329 词的提示。<br><br>PS-Harness 在智能体周围增加了三道关卡。第一道限制提示长度。第二道在一小批配对的成功与失败样本上筛查每次编辑。第三道运行顺序验证竞赛，尽早淘汰弱编辑。<br><br>在 HotpotQA、IFBench 和 PUPA，以及来自四个模型家族的十个模型上，它以零预算超支达到或超过了专用优化器。在 IFBench 上，它在每个预算下都击败了所有优化器，且其提示长度保持在 35 到 113 词左右。<br><br>编码智能体完成了优化，而 harness 防止了过拟合和数据泄露。<br><br>论文：<a href="https://arxiv.org/abs/2612.22663" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.22663</a><br><br>与论文对话：<a href="https://academy.dair.ai/papers/do-we-need-specialized-prompt-optimizers-anymore-a-prompt-harness-for-turning-co-2612.22663" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.dair.ai/papers/do-we-need-specialized-prompt-optimizers-anymore-a-prompt-harness-for-turning-co-2612.22663</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Stop underestimating custom harnesses, folks!<br><br>Great work from Google proposing a custom harness for prompt optimization with coding agents.<br><br>They gave it an off-the-shelf coding agent file and shell tools, then asked it to improve a prompt. Without limits, it overfit to training traces and copied training entities, including personal data, into the prompt. Specialized optimizers like MIPROv2, TextGrad and GEPA overran evaluation budgets and wrote prompts of up to 2,329 words.<br><br>PS-Harness adds three gates around the agent. The first limits prompt length. The second screens each edit on a small paired batch of failing and passing items. The third runs a sequential validation race that drops weak edits early.<br><br>Across HotpotQA, IFBench, and PUPA, and ten models from four families, it matched or beat the specialized optimizers with zero budget overruns. On IFBench, it beat all of them at every budget, and its prompts stayed around 35 to 113 words.<br><br>The coding agent did the optimization, and the harness prevented overfitting and data leakage.<br><br>Paper: <a href="https://arxiv.org/abs/2612.22663" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.22663</a><br><br>Chat with Paper: <a href="https://academy.dair.ai/papers/do-we-need-specialized-prompt-optimizers-anymore-a-prompt-harness-for-turning-co-2612.22663" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.dair.ai/papers/do-we-need-specialized-prompt-optimizers-anymore-a-prompt-harness-for-turning-co-2612.22663</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/96589fafa4cd90b18bfb.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
