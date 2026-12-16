@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月16日 23:27">
+<title>AI技术雷达 · 12月16日 23:27 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Palantir Agent 支持任务中断续跑</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;willphan-skills 让 Agent 生成 UI 宣传片</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;GitHub PR 新增 Artifacts 证据附件</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;Agent 互操作标准正转向中立治理契约</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Palantir Agent 支持任务中断续跑</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HavenZhao · 2026-12-16 19:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">FDE模式的鼻祖Palantir，昨天把Agent SDK和Agent Manager正式推出来了。<br><br>里面有个变化挺值得注意的，Agent不用在一次对话里把所有事做完。它可以把任务进行到哪一步存下来，等现场的人反馈，或者等领导审批，回头再接着往下做。<br><br>这才像企业里干活的样子。<br><br>一般来说，公司里的很多事不是查一次、调一次接口就完了。比如一张整改单，要先发现问题，再派给现场核实，等人回了消息，再提交审批，批完才能关闭。前前后后可能要几天，跨好几个部门、好几个系统。<br><br>以前的Agent，对话一结束，事情就断了。现在开始能像一个人一样，把一件事一直跟到底。<br><br>对于我们做本体平台的人来说，这意味着光让AI看懂业务、查得到数据已经不够了。还得让它在规则和权限的范围内，一步步把任务往前推，最后还能看到结果怎么样。<br><br>那等本体平台能看懂业务、能执行操作、能管任务、而且还能跟踪结果的时候，它会不会慢慢变成企业新一代业务系统的底座？哈哈。<br><br>有做本体平台的X友吗，你们怎么看Palantir的新特性？</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>willphan-skills 让 Agent 生成 UI 宣传片</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fngly343149 · 2026-12-16 21:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">UI宣传片做成技能！<br>willdphan/willphan-skills，12-03建仓，203星，3个把界面工作做出来又秀出去的agent技能。<br>· 以前产品宣传片请动效师按条做，现在wireframe reveal让线框自己画出来、部件升起成玻璃块、8秒成片直接出<br>· 给Figma frame，同一个frame每次出同一条片，UI的loader还在动<br>· ui-depth-shot把UI截图做成带真实镜头虚化的照片，studio-sound给产品片做逐帧锁定的配乐音效<br>· 1920x1080、60fps的MP4，headless Chrome逐帧渲染<br>怎么用：npx skills add willdphan/willphan-skills，要Node 18+、ffmpeg、playwright装chromium<br>往后看：产品UI宣传片变成一键生成后，按条收费的动效外包先降价。<br>划算：独立开发者发产品片，省一条动效外包钱，还省两天排期。<br><a href="https://github.com/willdphan/willphan-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/willdphan/willphan-skills</a><br>#AgentSkills #产品演示 #效率</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/05689576b0e519583684.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Atlas 完成工厂端到端排序试点</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @BostonDynamics · 2026-12-16 23:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Atlas 刚刚在 @Hyundai Metaplant America 完成了一项端到端测序试点，直接与工厂系统集成，扫描条形码，并通过 Orbit 报告实时指标。最重要的是：当零件掉落时，Atlas 自主恢复了。<br>以下是我们如何为真实世界的工厂工作构建物理 AI 的预览（完整的 9 分钟技术演讲见下方推文串 👇）</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Atlas just completed an end-to-end sequencing pilot at @Hyundai Metaplant America, integrating directly with factory systems, scanning barcodes, and reporting live metrics through Orbit. Most importantly: when parts dropped, Atlas recovered autonomously.<br>Here’s a look at how we’re building physical AI for real-world factory work (full 9-minute tech talk in the thread below 👇)</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/24a940790b98d3a00116.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>neon-demo 纯 C 场景压缩至 2M</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @supermartian · 2026-12-16 23:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><a href="https://github.com/supermartian/neon-demo/tree/main/sixth-floor" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/supermartian/neon-demo/tree/main/sixth-floor</a>  激了6.3一把，这次直接干到只有2M了，而且一大半是贴图和音乐。<br><br>朋友们，你们到底有什么理由用着大好的agent去写一些五六百M的slop？</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Martian <span style="font-size:12px;color:#999999;font-weight:400;">@supermartian</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">沉浸在创作中无法自拔，这次让6.3再改进精细点的渲染方式，从头做了个纯c和neon的demo scene，整个二进制目前64MB。回头把代码放出来。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d91d493f63af358c11dd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GitHub PR 新增 Artifacts 证据附件</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @milan_milanovic · 2026-12-16 23:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">这是一个不错的补充</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">This is a nice addition</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">GitHub Changelog <span style="font-size:12px;color:#999999;font-weight:400;">@GHchangelog</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">拉取请求现在包含一个 Artifacts 标签页，用于附加与特定提交关联的 Markdown 或 HTML 证据，例如分析、演示和可视化报告。<br><br><a href="https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Pull requests now include an Artifacts tab for attaching Markdown or HTML evidence like analysis, demos, and visual reports tied to specific commits.<br><br><a href="https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LaLiga 误将 Cloudflare 共享 IP 判为盗播源</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-16 22:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">LaLiga 因一个电视频道标志向 Helium 浏览器发出了盗版威胁。<br><br>这封日期为 12 月 9 日的信函告知 Helium，<a href="http://helium.computer" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://helium.computer</a> 托管在 IP 地址 188.114.97.5 上，并且在第 15 比赛日期间，“有人正在通过你的 IP 地址 facilitation 对 LALIGA 足球比赛的非法访问。”<br><br>其附带的截图显示了一场 LaLiga 比赛，上面印有一个链接。<br><br>该链接打开的是 Canal+ Sport 6 标志的 PNG 图像。<br><br>该 IP 属于 Cloudflare，Cloudflare 在同一共享 IP 地址上托管了许多不相关的网站，信函要求 Helium“立即请求你的服务提供商（Cloudflare）”停止从该 IP 进行共享。<br><br>LaLiga 表示，如果这种情况继续下去，它将采取“适当的法律行动（刑事和民事）”，并将要求互联网提供商屏蔽“托管侵犯我们权利的网站的 IP 地址”。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">LaLiga sent the Helium browser a piracy threat over a TV channel logo.<br><br>The letter, dated 9 December, tells Helium that <a href="http://helium.computer" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://helium.computer</a> is hosted at IP address 188.114.97.5 and that during matchday 15, &quot;illegal access to LALIGA soccer matches was being facilitated from your IP address.&quot;<br><br>Its attached screenshot shows a LaLiga match with a link printed on it.<br><br>That link opens a PNG image of the Canal+ Sport 6 logo.<br><br>The IP belongs to Cloudflare, which hosts many unrelated websites on the same shared IP addresses, and the letter asks Helium to &quot;immediately request your service provider (Cloudflare)&quot; to stop the sharing from that IP.<br><br>If it continues, LaLiga says it will take &quot;appropriate legal action (criminal and civil)&quot;, and that it will ask internet providers to block &quot;those IP addresses where websites that violate our rights are hosted.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e924bb474c4b2040ab53.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/4d62c97a8e5d1d872e57.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Adobe 新增关闭生成式填充等 AI 功能开关</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @TechCrunch · 2026-12-16 22:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Adobe 的新设置将关闭 Generative Fill 等功能。此举是在摄影师对 AI 编辑工具提出投诉以及对其图像真实性表示担忧之后做出的。<br><a href="https://spr.ly/6019BJcb97" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://spr.ly/6019BJcb97</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.<br><a href="https://spr.ly/6019BJcb97" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://spr.ly/6019BJcb97</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent 互操作标准正转向中立治理契约</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @StackOverflow · 2026-12-16 22:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">剧情反转：今年最大的 AI 新闻并非来自模型发布。它来自一个标准组织。在 @OReillyMedia 的这篇 Dispatch 中，Tommy Tran 探讨了智能体互操作性标准将如何与模型进步一样，在未来三年内塑造团队的交付内容，以及为什么自定义胶水代码正在让位于中立治理下的共享契约。<br><br><a href="https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/?utm_medium=social&amp;utm_source=twitter&amp;utm_campaign=so-blog&amp;utm_content=oreilly-interfaces-tran" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/?utm_medium=social&amp;utm_source=twitter&amp;utm_campaign=so-blog&amp;utm_content=oreilly-interfaces-tran</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Plot twist: the biggest AI news of the year didn't come from a model drop. It came from a standards body. In this Dispatch from @OReillyMedia, Tommy Tran explores how agent interoperability standards will shape what teams ship over the next three years as much as model gains, and why custom glue code is giving way to shared contracts under neutral governance.<br><br><a href="https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/?utm_medium=social&amp;utm_source=twitter&amp;utm_campaign=so-blog&amp;utm_content=oreilly-interfaces-tran" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/?utm_medium=social&amp;utm_source=twitter&amp;utm_campaign=so-blog&amp;utm_content=oreilly-interfaces-tran</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/fe247c61b5a4bc84c3ae.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenDesign TV 开源支持本地视频生成</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @tuturetom · 2026-12-16 21:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">完全本地跑视频方案正式开源！太炸裂了💥<br><br>我们内建支持了一键部署 Minimax H3，完全本地跑！单机就能跑！<br><br>没想到有一天也能用 DeepSeek + Minimax H3 做短漫剧 🥳 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c9fe9e200f2f139192fb.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Tom Huang <span style="font-size:12px;color:#999999;font-weight:400;">@tuturetom</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">正式开源 OpenDesign TV🎬！我们把 Higgsfield 和 LibTV 开源了！无需 Seedance 2.5 也能拍爆款短剧🔥<br><br>Codex/CC/DSH 直接操作画布，秒变你的短剧、漫剧、影视工作台！一键直出百万播放爆款短剧，全球翻译分发，成本降低十倍，上架就能赚钱💰<br><br>不到 48 小时 25 万行代码！全球首个开源全栈 AI 影视工作台，22 种 Agent、Seedance/HappyWan/MAGI-2 等 631+ 模型、内建 Rust 版 Blender，Apache-2.0 协议🔥</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ebd4bda80233fada6b86.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
