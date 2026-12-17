@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月17日 20:04">
+<title>AI技术雷达 · 12月17日 20:04 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Codex CLI 经本地代理会使 Harness 降级</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Qwen4-35B 编码实战逊于 Qwen3.8-FN</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Anthropic 无状态 Harness 降 p95 延迟 90%</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Anthropic 推出官方 Rust SDK 公测</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Codex CLI 经本地代理会使 Harness 降级</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fly3nn · 2026-12-17 14:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">⚠️还在用 Magpie 这类本地网关接管 Codex CLI 的兄弟，考虑一下切回原生直连吧<br><br>之前为了统一管多模型路由，我也把 Codex CLI 接进了本地 Magpie 反代<br>以为只是换个路由，结果扒开原生的 models_cache.json 和 Magpie 下发的 magpie-desktop-models.json 一对比，直接看傻了…<br><br>同一个 gpt-6.3-astral，走代理居然触发官方 Harness 三连硬降级😱😱<br><br>1. 执行器被砍<br>shell_type 从原生 unified_exec 退化成 shell_command，痛失原生统一执行器<br><br>2. 多代理回退<br>multi_agent_version 从原生 v2 硬降回旧版 v1<br><br>3. 系统指令锁死<br>原生由官方动态下发同步最新调优，走代理直接锁死静态 27KB 的 base_instructions<br><br>还有两个混搭误区：<br><br>一是最好别通过 Magpie 往 Codex 里硬塞 DeepSeek 这类 1M 窗口第三方模型<br>Codex 的 freeform 补丁机制第三方适配度远不如原生 GPT，而且缺少 500k 自动压缩封顶控制<br><br>二是别把 GPT 订阅放进 Magpie 给其他通用 Agent 当主力<br>Plus 的 5h 和周额度本来就紧，只有在 Codex 原生直连下才能吃满 unified_exec + multi_agent v2 + freeform 补丁 + 500k 窗口（95% 有效率）全套工程加成<br>转给别的 Agent 跑纯属自废武功还白烧额度🌚<br><br>折腾完最终定型的双轨分工最优解：<br><br>1. Codex CLI 回归原生主战<br>清掉 config.toml 里的 openai_base_url、model_catalog_json 和 [model_providers.magpie]，恢复 codex login status 原生订阅直连，专跑 gpt<br><br>2. Pi CLI 走 Magpie 路由兜底<br>接自有供应商跑，靠 Pi 原生 compaction.modelOverrides 配 context-cap.ts 把超 500k 窗口死死压在 500k 触发自动压缩<br>Codex 额度见底时，在 Orca 同一 Worktree 内直接切 Pi 无缝顶上！<br><br>magpie 我用了好久了，真的超级方便，但耐不住各厂商自家 AI与 agent 高度适配+优化，之前玩的全是残血。。。🤦‍♂️</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>HappyWan 支持按时间与参考编辑视频</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @alibaba_cloud · 2026-12-16 21:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">那个镜头。那个动作。那个细节。<br><br>使用 HappyWan 进行编辑：<br>• 选择时间戳或时间范围<br>• 用文本或参考来引导修改<br>• 保持视觉连贯性<br><br>在阿里云 Model Studio 中尝试你的下一次 HappyWan 编辑。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">That shot. That action. That detail.<br><br>Edit with HappyWan:<br>• Pick a timestamp or time range<br>• Guide changes with text or references<br>• Maintain visual continuity  <br><br>Try your next HappyWan edit in Alibaba Cloud Model Studio.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen4-35B 编码实战逊于 Qwen3.8-FN</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @niandwo · 2026-12-17 15:44</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">无奈，我把重度使用了一周的 Qwen4-35B-A3B 又换回了 Qwen3.8-Flash-Next。<br>用来编程和复杂任务 Qwen4-35B 离 Qwen3.8-FN 差距比我想象的要大。<br><br>每个尺寸的模型都有它的定位，跑分再优秀也需要实战检验：<br><br>Qwen4-35B有它的优势，硬件要求低 Prefill 和 Decode 速度极快，在32G显存 + 64G内存的硬件上就可以跑 3 槽 256K上下文。<br><br>我平时给客户微调模型需要整理大量数据集，几个 G 的文档不可能手动整理，基本都是挂本地模型在跑，以前用 Qwen3.8-FN 速度和并发都不够（只能2个并发192K上下文）感觉有点慢。<br><br>直到 Qwen4-35B 出来后，我配了（3个并发槽 256K上下文 模型权重 Q5_K_XL 量化版），用 3 个 agent 在跑，推理速度更快，几乎节约一半时间。质量也没问题，令我非常满意。<br><br>直到我接了一个小的网页单子（前端Vue + 后端Gin），Qwen4-35B 在 OpenCode 跑了46分钟左右就出了第一版，前端没问题，后端接口、鉴权和安全非常糊弄，甚至有1个接口路径都写错，它也没测出来。<br>然后我苦口婆心的纠正了它3次后终于搞定（非程序员看不懂代码的话3次估计纠正不过来），这里大概又花了20分钟左右。<br><br>到这里我就开始怀疑它的能力了！<br><br>然后同样的硬件我把 Qwen3.8-FN （192K上下文）又配置起来，相同的提示词和需求文档在 OpenCode 又跑一次，用时 51 分钟，一遍就过，它甚至用我在 OpenCode 配置的 Cloudflare 代码审计skills 跑了一次测试（开发文档有要求做安全测试），没有查出完全隐患。<br><br>到这里我就傻眼了，也纠结了，这种差距我是没有想到的，但又舍不得换掉 Qwen4-35B 因为它速度实在是太快了...<br><br>接下来的每个空闲时间我就在网上找便宜的 DDR5 内存，最终花了4225买了两根32G的内存，现在我这台推理主机是 32G显存 + 128G 内存，我配上 Qwen3.8-Flash-Next-IQ4_XS 模型，三槽并发 200K 上下文，我没有再去测试相同的项目，但是我知道它只会更强，因为之前甚至只是 IQ3_S 级别的量化版本。<br><br>Qwen4-35B-A3B 在同尺寸里依然很能打，但它和 Qwen3.8-FN 在工程能力上的差距，远没有榜单上那么小。<br><br>现在我在主机上写了模型切换脚本：搞数据集用 Qwen4-35B，日常开发和 Hermes 还是会选 Qwen3.8-FN，再次期待 Qwen4-Flash-Next 的发布。<br><br>这不是严谨的评测，只是实战分享🤝</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/247063a1b2e2542bcdf5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 无状态 Harness 降 p95 延迟 90%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaomovps · 2026-12-17 13:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic 砍掉 90% 延迟，顺手把 Harness 的终局剧透了<br><br>重翻 Anthropic 的 Managed Agents 架构文，原本看云端优化，看完才发现它把 Harness 的走向讲透了<br><br>先看文章讲了什么，他们把绑死在容器里的架构拆成三层，Session 存独立日志，Harness 做无状态循环，Sandbox 当随时可重拉的手脚<br><br>推理直接开跑，真要动手才按需拉沙盒，中位首字延迟降约 60%，p95 长尾降超 90%，密钥锁进外部保险库走代理代签，沙盒被打穿也偷不走权限<br><br>再往深看，它讲清楚了 Harness 的核心逻辑：往外壳塞重流程和防呆补丁，模型一换代全成白烧额度的死代码<br><br>耐打的 Harness 会越做越薄、越无状态，只兜住循环、日志落盘和权限边界，像 Pi Agent 配 Pi Durable 反而更能扛过模型换代<br><br>往后看，Harness 大概率往三处走：分层解耦让任务跨模型跨机器续跑，密钥与沙盒物理隔离成标配<br><br>重型套壳会越来越难活，最后只留大厂云端无感底座和本地极薄开源外壳<br><br>不过这套架构偏重云端托管，个人本地守住状态落盘、主密钥不裸丢执行环境两条底线就够稳了<br><br>原文：<a href="https://www.anthropic.com/research/managed-agents" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.anthropic.com/research/managed-agents</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b39a4f2e78ab81b2e121.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3bf2faf55d1f6f38fb96.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">小墨同学 <span style="font-size:12px;color:#999999;font-weight:400;">@xiaomovps</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">Pi 和 Oh My Pi，正在把 Agent Harness 推向两个极端🔥<br><br>本质上他们都是一个爹妈生的，甚至 Oh My Pi 本身就是从 Pi Fork 出来的，但是后期发展越往对方的极端方向走。<br><br>Pi 的思路很简单：核心能精简的尽量精简，额外的功能都交给插件。<br><br>默认工具少、系统提示词短，Extension、Skill、Memory、Subagent 这些东西，尽量不替你做决定。<br><br>所以 Pi 更像一个毛坯房，东西不多，但结构干净，每一块能力基本都在你的掌控里。<br><br>Oh My Pi 刚好反过来：Harness 能做的事情，我尽量都做到里面。<br><br>简单对比几个最明显的地方：<br><br>1、Pi 默认工具很克制；Oh My Pi 直接塞进 LSP、Debugger、AST、Browser、Subagent、Memory。<br><br>2、Pi 更倾向传统的代码编辑方式；Oh My Pi 连 Edit Protocol 都重新做了，用 Hashline 降低修改代码时的定位和冲突问题。<br><br>3、Pi 对 Context 保持简单；Oh My Pi 甚至做了 SnapCompact，把历史上下文渲染成图片，再交给视觉模型继续读。<br><br>其实两个方向我不会说哪个对哪个错，因为我很多时候会结合对应的群体去考虑。<br><br>不是每个人都是极客或者喜欢简洁自由的Agent，更多的其实是小白，他们需要的就是上手可用的方案。<br><br>社区多向发展才是我希望的，做完的东西会越来越多。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2872e18e722c1af49eeb.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/f6de5f48b8a87fa58adf.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 推出官方 Rust SDK 公测</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @AISuperDomain · 2026-12-17 19:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🦀 Anthropic 正式推出官方 Rust SDK，目前已进入公开测试阶段！<br><br>现在开发者可以直接使用 Rust 调用完整的 Messages API 和 Claude Managed Agents，构建 AI 原生应用和智能体。<br><br>只需一条命令即可安装：<br><br>`cargo add anthropic`<br><br>结合 Rust 的高性能、内存安全和并发处理能力，非常适合开发高性能 AI Agent、本地 AI 编程工具、CLI 工具以及大规模并发的 AI 后端服务。<br><br>我认为这次更新最值得关注的是对 Claude Managed Agents 的支持，进一步降低了使用 Rust 构建生产级 AI Agent 的门槛。<br><br>🔗 <a href="https://x.com/ClaudeDevs/status/2133275978743087178" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/ClaudeDevs/status/2133275978743087178</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">ClaudeDevs <span style="font-size:12px;color:#999999;font-weight:400;">@ClaudeDevs</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Anthropic Rust SDK 现已进入公开测试版 🦀<br><br> 在 Rust 中使用完整的 Messages API 和 Claude Managed Agents。<br><br> 安装：`cargo add anthropic` </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The Anthropic Rust SDK is now in public beta 🦀<br><br> Use the full Messages API and Claude Managed Agents from Rust.<br><br> To install: `cargo add anthropic` </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/602501affea1b0a78774.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>头部网站封锁 Agent 比例几周减半</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @chun_wang35417 · 2026-12-17 19:15</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">OpenAI 透露：头部一千个网站封锁Agent 的比例，几周内降了一半多<br><br>去年网站防 AI Agent简直跟防贼一样，验证码、封 IP、robots写满各种禁止条例<br><br>今年风向变了，不让 Agent 进来，就等于不让客人进门<br><br>因为以后逛网站的，可能根本不是人，是替人来买东西、查资料、订票的 Agent<br><br>网站的客人换了物种，门卫的态度就立刻就变了<br><br>谁掌握流量入口，谁就是爹</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Voz 本地完成转写与说话人标注</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @desertantlabs · 2026-12-17 17:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">构建永不离开笔记本电脑的会议记录。Voz 转写通话，Who 标注每位发言人，Title 为记录命名，全部在设备上完成，没有按分钟计费，也没有需要运行的基础设施。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Build meeting notes that never leave the laptop. Voz transcribes the call, Who labels each speaker and Title names the notes, all on the device, with no bill per minute and no infrastructure to run.</p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
