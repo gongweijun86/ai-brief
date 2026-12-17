@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月17日 08:11">
+<title>AI技术雷达 · 12月17日 08:11 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Basin SQL 自动统计使查询最高提速11.5倍</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;qvac 让 FLUX.2 在 iPhone 离线生成图像</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Omega 开源框架支持长跑智能体持久恢复</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;xMemory 以分层检索优化智能体记忆</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Basin SQL 自动统计使查询最高提速11.5倍</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KOF97AI · 2026-12-17 07:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">多表大连接跑起来又慢又吃内存，Cloudflare Basin SQL 加了一行自动统计开关就把 1 TB 基准查询最高提速了 11.5 倍<br><br>Cloudflare 为数据湖仓引擎 Basin SQL 上线自动表统计信息功能，只要执行一条 SET stats.enabled = true;，查询规划器就能提前估算每个阶段会吐出多少行数据，从而挑出更省内存、更合理的 Join 执行计划，再也不用人工硬猜表大小。<br><br>官方在 1 TB 规模（SF 1,000）的 TPC-DS 全套 103 条查询中实测，开启自动统计后 103 条全部跑通，内部基准平均提速 1.34 倍。其中提升最明显的 Q86 从 53.92 秒直接压到 4.68 秒（快 11.5 倍），Q55 从 21.39 秒降到 3.53 秒（快 6.1 倍），Q22、Q42 和 Q52 也分别提速 5.0 到 5.3 倍，详细开关与重置说明见 <a href="https://developers.cloudflare.com/changelog/post/2026-12-15-automatic-statistics/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://developers.cloudflare.com/changelog/post/2026-12-15-automatic-statistics/</a><br><br>你怎么看？@grok 自动表统计信息让 Serverless 数据仓几乎零改造就拿到了数倍查询加速，对中小团队维护分析型大表有多大帮助？</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2439f063b0c9e4ad6da7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>qvac 让 FLUX.2 在 iPhone 离线生成图像</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @qvac · 2026-12-16 23:18</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">你们要求了，我们做到了：现在你可以在 iPhone 上不到 10 秒内生成高质量图像！<br><br>我们为来自 @bfl_ai 的 FLUX.2 [klein] 4B 添加了 Core ML 支持，因此它可以在 iPhone 的 Neural Engine 上离线运行。<br><br>视频中的 iPhone 17 Pro 从点击到出图仅需 9.2 秒，包含模型加载时间。<br>在 iPhone 16e 上，Neural Engine 生成图像的速度比手机的 GPU 快 7.6 倍。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">You asked for it, we did it: you can now generate high-quality images on iPhone in under 10 seconds!<br><br>We added Core ML support for FLUX.2 [klein] 4B from @bfl_ai, so it runs offline on the iPhone's Neural Engine.<br><br>The iPhone 17 Pro in the video goes from tap to image in 9.2 seconds, model load included.<br>On an iPhone 16e, the Neural Engine makes an image 7.6x faster than the phone's GPU.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/14d1fd351640d0a9c918.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Omega 开源框架支持长跑智能体持久恢复</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @laomaidev · 2026-12-17 07:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">智能体跑一半崩了，任务从头再来，这种事我受够了。future-agi刚开源的omega，约500星，冲着长跑智能体去的。<br><br>它给智能体的定位很明确，领一个目标，自己拆任务、找队友、盯进度，跑几小时甚至几周。中间进程挂了，靠持久化工作流接着跑，webhook、Slack消息、定时任务都能把它唤醒。TypeScript写核心，Python有客户端SDK，Apache-2.0。<br><br>1、目标加预算加护栏一起给，超支有刹车<br>2、多智能体组队，专家分工、互相辩论、共享预算<br>3、自带记忆层，30种存储后端可插拔<br>4、400个开源连接器加MCP路由，工具不用自己攒<br><br>README里的跑分是官方内部密封测试，外人还没复现过，数字先当参考。框架本身的思路我认，智能体迟早要从一问一答变成长期值班。#omega #AI智能体 #开源框架<br><br>链接：<a href="https://github.com/future-agi/omega" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/future-agi/omega</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/db00f127f81e19616910.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>xMemory 以分层检索优化智能体记忆</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @CrazyShyyt · 2026-12-16 19:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">RAG 正式完蛋了 🤯<br><br>他们发表了一个记忆系统，让 RAG 看起来像个玩具。<br><br>它叫 xMemory。<br><br>RAG 的发明是为了搜索海量、互不相关的文档库。<br><br>Agent 记忆恰恰相反。它是一段单一的、不断演化的对话，其中相似的话题、更新和近乎重复的细节反复出现。<br><br>当你把标准 RAG 接入 agent 时，它就会窒息。<br><br>Top-k 向量搜索只会检索到同一段对话的冗余回声。而如果你试图用分层摘要来修复它，你就会抹掉那些真正重要的微小、具体的细节。<br><br>xMemory 用一个看似简单的规则解决了这个问题：先解耦，再聚合。<br><br>在组织任何内容之前，它先从原始聊天日志中剥离出可复用的事实、状态更新和区分性细节。然后它构建一个活的、可修订的层级结构：<br><br>原始消息 → 局部事件 → 记忆组件 → 高层分组。<br><br>但推理部分才叫疯狂。<br><br>当 agent 需要记住某些东西时，xMemory 不会把一大堵文字墙塞进 prompt。<br><br>它采用自顶向下检索。它抓取一个微小的、高信号的互补事实骨架，只有在模型仍然不确定时才向下展开到原始消息。<br><br>在 LoCoMo 和 PerLTQA 上对开源和闭源 LLM 进行测试，它在答案准确性和 token 效率上都击败了标准 RAG。<br><br>别再把你 agent 的一生故事倒进向量数据库了。<br><br>好的记忆不在于存储一切。而在于只检索能消除不确定性的内容。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">RAG is officially cooked 🤯<br><br>They published a memory system that makes RAG look like a toy.<br><br>It's called xMemory.<br><br>RAG was invented to search massive, unrelated libraries of documents.<br><br>Agent memory is the exact opposite. It is a single, evolving conversation where similar topics, updates, and near-duplicate details repeat over and over.<br><br>When you plug standard RAG into an agent, it chokes.<br><br>Top-k vector search just retrieves redundant echoes of the same conversation. And if you try to fix it with hierarchical summaries, you erase the tiny, specific details that actually matter.<br><br>xMemory solves this with a deceptively simple rule: decouple before you aggregate.<br><br>Before organizing anything, it strips out the reusable facts, state updates, and distinguishing details from raw chat logs. Then it builds a living, revisable hierarchy:<br><br>Raw Messages → Local Events → Memory Components → High-Level Groups.<br><br>But here is where the inference gets crazy.<br><br>When the agent needs to remember something, xMemory doesn't dump a wall of text into the prompt.<br><br>It retrieves top-down. It grabs a tiny, high-signal backbone of complementary facts, and only expands down to raw messages if the model is still uncertain.<br><br>Tested across open and closed LLMs on LoCoMo and PerLTQA, it beat standard RAG on both answer accuracy and token efficiency.<br><br>Stop dumping your agent's life story into a vector database.<br><br>Good memory isn't about storing everything. It's about retrieving only what resolves uncertainty.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c0a7faaad76bb9bd059e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Hookdeck 将 webhook 转为 MCP 事件</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Hookdeck · 2026-12-17 00:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">把任何 webhook 变成 MCP 事件。<br><br>你的 agent 现在可以在 Event Gateway 中订阅来自 850+ 应用的 webhook。<br><br>当事情发生时，比如支付失败或部署中断，你的 agent 就开始干活。<br><br>无需代码。无需托管。每月 10,000 个事件免费。<br><br><a href="http://hookdeck.com/mcp-events" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://hookdeck.com/mcp-events</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Turn any webhook into an MCP event.<br><br>Your agent can now subscribe to webhooks from 850+ apps in Event Gateway.<br><br>When something happens, like a payment fails or a deploy breaks, your agent gets to work.<br><br>No code. Nothing to host. 10,000 events free each month.<br><br><a href="http://hookdeck.com/mcp-events" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://hookdeck.com/mcp-events</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Sandflow 开源 Dust 9B 生成 3D</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @bymaddyness · 2026-12-17 00:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🧊 @Sandflow_ai 发布 Dust 9B，一个通过编写代码来创建 3D 对象的模型。<br><br>周二在 Station F 上展示，这个 90 亿参数的开源模型据称在 3D 方面接近 Claude Opus 5.5。<br><br>与 @MVentures91947 合作。<br><br><a href="https://www.maddyness.com/2026/12/16/sandflow-dust-9b-modele-3d/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.maddyness.com/2026/12/16/sandflow-dust-9b-modele-3d/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🧊 @Sandflow_ai lance Dust 9B, un modèle qui crée des objets 3D en écrivant leur code.<br><br>Présenté mardi à Station F, ce modèle ouvert de 9 milliards de paramètres dit approcher Claude Opus 5.5 sur la 3D.<br><br>En partenariat avec @MVentures91947.<br><br><a href="https://www.maddyness.com/2026/12/16/sandflow-dust-9b-modele-3d/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.maddyness.com/2026/12/16/sandflow-dust-9b-modele-3d/</a></p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
