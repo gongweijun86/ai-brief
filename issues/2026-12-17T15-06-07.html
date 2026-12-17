@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月17日 23:06">
+<title>AI技术雷达 · 12月17日 23:06 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Anthropic 开源 20 篇 AI Agent 构建指南</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;NVIDIA AutoFA 自动分析 Agent 评估故障</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Dembrandt 将网站样式提取为设计令牌</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Tailscale 自建 DERP 降低手机连 Mac 延迟</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 开源 20 篇 AI Agent 构建指南</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @mr_mofun · 2026-12-17 19:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic自家工程师悄悄发布了一整本关于如何构建AI Agent的“教科书”，共20篇文章，全部免费开放，无付费墙。<br><br>从基础Agent循环和MCP，到16个并行Claude写C编译器、用Rust重写API，覆盖完整实践。<br><br>PATTERNS（模式）<br><br>1. Building effective agents：工作流 vs 自主循环、路由、编排器与评估器<br><a href="http://anthropic.com/research/building-effective-agents" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/building-effective-agents</a><br><br>2. Multi-agent research system：主Agent如何协调并行子Agent并合并结果<br><a href="http://anthropic.com/research/multi-agent-research-system" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/multi-agent-research-system</a><br><br>3. Context engineering：用压缩和结构化笔记整理最小高信号token集<br><a href="http://anthropic.com/research/effective-context-engineering-for-ai-agents" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/effective-context-engineering-for-ai-agents</a><br><br>4. Contextual retrieval：给chunk加上下文，结合嵌入和BM25降低RAG失败<br><a href="http://anthropic.com/research/contextual-retrieval" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/contextual-retrieval</a><br><br>TOOLS（工具）<br><br>5. Writing tools for agents：整合嘈杂端点，让Claude迭代工具schema<br><a href="http://anthropic.com/research/writing-tools-for-agents" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/writing-tools-for-agents</a><br><br>6. Advanced tool use：动态工具搜索与跨1000+工具的编程式调用<br><a href="http://anthropic.com/research/advanced-tool-use" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/advanced-tool-use</a><br><br>7. Code execution with MCP：从代码调用MCP工具，token消耗从15万降到2千（降98.7%）<br><a href="http://anthropic.com/research/code-execution-with-mcp" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/code-execution-with-mcp</a><br><br>8. Agent Skills：渐进式披露，仅在任务匹配时加载SKILL.md<br><a href="http://anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills</a><br><br>HARNESSES（harness / 运行框架）<br><br>9. Long-running agent harnesses：初始化与编码Agent在上下文窗口间交接干净状态<br><a href="http://anthropic.com/research/effective-harnesses-for-long-running-agents" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/effective-harnesses-for-long-running-agents</a><br><br>10. Harness design for apps：规划者、构建者、批评者循环，支持数小时全栈构建<br><a href="http://anthropic.com/research/harness-design-long-running-apps" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/harness-design-long-running-apps</a><br><br>11. Scaling Managed Agents：把“大脑”（harness）与“手”（容器）解耦<br><a href="http://anthropic.com/research/managed-agents" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/managed-agents</a><br><br>12. Demystifying agent evals：代码评分、LLM裁判与多轮轨迹校准<br><a href="http://anthropic.com/research/demystifying-evals-for-ai-agents" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/demystifying-evals-for-ai-agents</a><br><br>SAFETY（安全）<br><br>13. Claude Code sandboxing：操作系统级文件与网络隔离<br><a href="http://anthropic.com/research/claude-code-sandboxing" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/claude-code-sandboxing</a><br><br>14. Claude Code auto mode：用户批准93%提示，分类器自动审核风险操作<br><a href="http://anthropic.com/research/claude-code-auto-mode" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/claude-code-auto-mode</a><br><br>15. How we contain Claude：纵深防御，限制爆炸半径<br><a href="http://anthropic.com/research/how-we-contain-claude" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/how-we-contain-claude</a><br><br>16. Confidential Inference：密码学证明的可信虚拟机，保护提示词与模型权重<br><a href="http://anthropic.com/research/confidential-inference-trusted-vms" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/confidential-inference-trusted-vms</a><br><br>AT SCALE（大规模）<br><br>17. Infrastructure noise in evals：CPU、内存、超时限制对基准的影响可能大于模型本身<br><a href="http://anthropic.com/research/infrastructure-noise" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/infrastructure-noise</a><br><br>18. 16 Claudes write a C compiler：并行Agent团队构建能启动Linux内核的Rust C编译器<br><a href="http://anthropic.com/research/building-c-compiler" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/building-c-compiler</a><br><br>19. Migrating Messages API to Rust：Agent团队逐diff验证新API<br><a href="http://anthropic.com/research/migrating-api-to-rust" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/migrating-api-to-rust</a><br><br>20. Redesigning source control：每日合并量增10倍，Anthropic围绕Scion构建新VCS<br><a href="http://anthropic.com/research/redesigning-source-control" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://anthropic.com/research/redesigning-source-control</a><br><br>建议今晚先从这三篇开始：Building effective agents、Context <br>engineering、Code execution with MCP。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c3c9ca88563bf0515a6c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Tailscale 退出节点统一多设备网络出口</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Jerry_Galaxy · 2026-12-17 18:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">2027之前你应该掌握的一个重要技能，卸载手机上的小火箭和Clash，卸载笔记本上的代理客户端，所有设备安装tailscale组成私网，将你家里闲置PC/Mac盘活成你所有设备的网络出口，只在家里PC/Mac一个地方配置代理客户端V2rayN/Clash，一个地方维护分流策略，其他设备唯一要做的就是启动tailscale官方客户端并设置家里机器为唯一的Exit Node。<br><br>你将得到什么？手机和笔记本续航大幅增加，手机和笔记本不用维护分流规则，你全部设备随时上外网并访问家里服务，所有设备出口IP统一，这是下一代多设备上网方案。如果你还在为每一台设备都安装代理客户端并维护规则，我不想跟你讲话。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2cebc10ce977ca22f95d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MCP 接入老微服务面临上下文与治理问题</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-17 19:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">聊个真实的体感：很多团队现在不管三七二十一，把公司内部十几个老微服务全套一层 MCP Server 往 Agent 里塞。 结果工具描述占满上万 Token 上下文，鉴权透传、灰度发布和全链路追踪全得推倒重写。<br><br>内部封闭系统的工具调用，到底是老老实实走统一 API 网关 + 结构化 Function Calling，还是全面拥抱 MCP 协议？各位技术大佬怎么看？</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GitHub 收录十万本多格式电子书</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Kira199601 · 2026-12-17 16:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">微信读书、京东读书、喜马拉雅上那些叫得出名字的热门书，统统让这个 GitHub 仓库收进了自己兜里，足足十万本：经典文学、经管、心理学、技术手册……你脑子里想得起来的，差不多都被它吞了。<br><br>绝的是，epub、mobi、azw3 三种格式一样不缺，Kindle、手机、平板想怎么读就怎么读，满世界找格式转换工具的日子，算是彻底过去了。<br><br>传送门：<br><a href="https://github.com/jbiaojerry/ebook-treasure-chest" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/jbiaojerry/ebook-treasure-chest</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ecbd3d8b4bc5fb117909.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>NVIDIA AutoFA 自动分析 Agent 评估故障</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @szw666888 · 2026-12-17 17:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">卧槽！英伟达 ((@NVIDIAAI)    开源了自家的 评测框架。。。。这是把焚决都交出来了？？<br><br>做过 Agent 开发的朋友，一定懂这个痛点：最折磨人的不是写代码，而是“看 Eval 故障日志”。<br><br>Agent 链路稍微一长（复杂 Workflow 或多智能体），跑评估一挂，面对几万行的 Trace 日志直接两眼一黑： 究竟是 Prompt 跑偏了、工具调用超时、中间上下文被污染，还是某个子 Agent 产生了幻觉？人肉去捞日志排查，效率低到令人发指。<br><br>英伟达刚开源的 AutoFA（Automated Failure Analysis） 踩中了 Agent 落地阶段最刚需的环节——自动化故障根因分析与回归测试：<br><br>1️⃣ 日志聚类与模式识别：自动吞掉 Eval 日志与 Trace 信息，用 LLM 去分类、提取反复出现的故障模式（Failure Taxonomy），不用再人工猜盲盒； <br><br>2️⃣ 转化为可复现的检查项（Checklists）：把每次挂掉的轨迹提炼成可自动化重跑的测试断言； <br><br>3️⃣ 形成闭环修复：改完 Prompt、Tool 或策略后，精准重跑失败用例，验证修复效果。<br><br>以前做软件开发有 CI/CD、单元测试和断言；<br>现在做 AI Agent，我们正缺乏这种 面向不确定性系统<br>（Probabilistic System）的故障诊断与回归测试工具链。<br><br>从 Agent 链路调试，到这次的自动排障，AI 工程化正在从“玄学调优”走向“工业化可观测性”。<br><br>做 Agent 评估和自动化测试的同学强烈建议关注。<br><br>🔗 传送门：<a href="https://github.com/NVIDIA/AutoFA" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/NVIDIA/AutoFA</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">NVIDIA AI <span style="font-size:12px;color:#999999;font-weight:400;">@NVIDIAAI</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">你的 agent 未通过了一项评测。它错在哪里了？👀<br><br>AutoFA 是来自 @NVIDIA 的开源研究预览版，它分析 agent 轨迹，揭示反复出现的失败模式，并将其转化为你可以在修复后重新运行的检查项。<br><br>试一试：<a href="https://github.com/NVIDIA/AutoFA" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/NVIDIA/AutoFA</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Your agent failed an eval. Where did it go wrong? 👀<br><br>AutoFA is an open-source research preview from @NVIDIA that analyzes agent traces, surfaces recurring failure patterns, and turns them into checks you can rerun after a fix.<br><br>Try it: <a href="https://github.com/NVIDIA/AutoFA" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/NVIDIA/AutoFA</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f59530668a98e15ec694.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Dembrandt 将网站样式提取为设计令牌</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaoanlab · 2026-12-17 21:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">一条命令，把网站的颜色、字体、间距、圆角全扒成设计令牌——以前逐个吸色抄数值，Dembrandt 几秒就交卷。<br><br>它解决的是规范总对不齐：页面改了几版，色值、字号、阴影各写各的，没人说得清标准到底是什么。<br><br>4309 星，MIT 开源。Playwright 真渲染页面，读 DOM 计算样式，导出 W3C 令牌、Tailwind 或 shadcn 主题，还能接 MCP 让 Agent 调用。<br><br>适合前端和设计系统维护者；Canvas、WebGL 页面用不上，没 DOM 就读不到。扒别人站点只做学习，别复制品牌商标。<br><br>先拿自家站跑一遍，存基线挂进 CI。哪次改版把颜色圆角改偏，流水线亮红灯，比巡查靠谱。<br><br>规范在文档，还是散 CSS？<br><br>#开源项目 #前端开发<br><br><a href="https://github.com/dembrandt/dembrandt" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/dembrandt/dembrandt</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Tailscale 自建 DERP 降低手机连 Mac 延迟</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @MarcosPurs46815 · 2026-12-17 10:39</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">手机连电脑上的 Orca 卡，多半不是网速问题，是绕远了。<br><br>Orca 官方的中转服务器在美国，你在国内点一下，信号先飞去美国再飞回来。我让 AI 在上海加了个自己的中转站，实测延迟：<br><br>上海自建 14.2 ms<br>官方东京 43.6 ms<br>官方香港 45.7 ms<br>Orca 官方 244.8 ms<br><br>有人用 frp 搭中继，也能快。但 frp 永远绕中转站。我这套能直连就直连（实测 13 ms），直连不了才走上海。切 Wi-Fi、5G、公司网自动重连，代理规则一行没改。<br><br>成本也不高：国内云服务器最便宜 38 元一年，我用的阿里云 99 元一年。<br><br>搭法就 4 步：国内便宜云放行 TCP 13477 + UDP 3478；签一张 10 年 IP 自签证书，免域名免备案；跑官方 derper，开 verify-clients 防白嫖；Tailscale ACL 加 derpMap，官方节点不删，自建挂了自动回退。<br><br>懒得自己搭，把这段丢给你的 Agent：<br><br>「帮我给 Tailscale 自建一个国内 DERP 中继加速手机连 Mac：用我已有的国内云主机，放行 TCP 13477 和 UDP 3478；签 10 年期 IP 自签证书并算 sha256-raw 指纹；部署官方 derper 并开 --verify-clients 只服务我的 Tailnet；在 ACL 里加 derpMap 自建区域、保留官方节点；最后用 tailscale netcheck 验证自建节点延迟最低、手机和 Mac 都选中它，并告诉我手机到 Mac 是直连还是中继。」<br><br>中转站只转发加密包，看不到内容。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b229ed4d146d47b9b327.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI/ML 论文与配图写作指南</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @liuzhuang1234 · 2026-12-17 06:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我花了 10 年时间写 AI/ML 论文，一直努力让论文尽可能易于读者阅读。<br><br>一年前，我把学到的东西写进了两个 .md 文件里。希望能触达更多人类和 agent :)<br><br><a href="https://github.com/zlab-princeton-internal/writing-guide" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/zlab-princeton-internal/writing-guide</a><br><a href="https://github.com/zlab-princeton-internal/figure-guide" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/zlab-princeton-internal/figure-guide</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">I've spent 10 years writing AI/ML papers and have always tried to make them as easy as possible for the readers.<br><br>I wrote down what I learned in two .md files a year ago. hoping to reach a few more humans and agents :)<br><br><a href="https://github.com/zlab-princeton-internal/writing-guide" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/zlab-princeton-internal/writing-guide</a><br><a href="https://github.com/zlab-princeton-internal/figure-guide" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/zlab-princeton-internal/figure-guide</a></p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
