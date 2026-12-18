@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月18日 11:19">
+<title>AI技术雷达 · 12月18日 11:19 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;FlClash 换装 Rust 核心降耗</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Agent Eval Loop 从真实 PR 评测 Agent</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;TraceDance 从部署轨迹构建 Agent 评测</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>FlClash 换装 Rust 核心降耗</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @laogui · 2026-12-17 22:19</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近把 MacOS，Android 上的代理工具都换成 FlClash，非常满意。自从 Clash 关停以后，陆续用过 Clash Verge Rev，Mihomo Party、Sparkle 。Clash Verge 基于 Tauri 且仅限桌面端，后两者依赖 Electron 整体比较重，FlClash 采用 Flutter 开发，不仅摆脱了浏览器内核的臃肿，更真正打通了 Windows、macOS、Linux 与 Android，一套原生交互多端通用。<br><br>刚刚发布的 v0.9.6 版本更是迎来了一次彻底的底层重构：<br>- 换装 Rust 核心：用 Rust 编写的 Concord 核心全面替代了传统 Go（Mihomo）核心，直接兼容现有 Clash 配置。同等流量下 CPU 占用降低约 31%，内存占用减少 56%，实现了从“壳”到“芯”的轻量化。<br>- 原生集成 Tailscale：无需再双开客户端，在应用内即可直接加入 tailnet 并为不同配置指定上游节点，彻底告别 TUN 模式与 VPN 冲突。<br>- 支持 MITM 模块：可直接导入 Surge、Loon 和 Quantumult X 模块，轻松实现 HTTPS 流量重写与脚本处理。<br>- 体验全面刷新：新增按日/周/月维度的流量排行统计、请求路由时间线排查，以及更简洁的仪表盘和导航设计。<br><br>项目地址：<a href="https://github.com/concord-net/FlClash" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/concord-net/FlClash</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f05ff7ed4c72e2154cfa.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent Eval Loop 从真实 PR 评测 Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-18 09:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Agent Eval Loop｜让 AI Agent 从真实任务中发现问题、评估表现并持续改进<br><br>RELAI 开源了 Agent Eval Loop，一套用于评估和改进 AI Agent 的工具，支持 Claude Code、Codex 等 Coding Agent，也适用于开发者自己构建的 AI Agent。<br><a href="https://github.com/relai-ai/agent-eval-loop" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/relai-ai/agent-eval-loop</a><br><br>它在解决一个越来越重要的问题：当我们修改提示词、添加 Skills、更换模型或调整工作流程时，如何证明 AI 的表现确实变好了？<br><br># 让 AI 从真实工作中持续改进<br><br>Agent Eval Loop 将整个过程分为四个阶段：<br>· Discover 发现问题：分析代码、提示词和历史执行记录，识别容易出错的环节 <br>· Eval 建立评估：将真实问题转化为可重复执行的测试，记录初始表现 <br>· Improve 改进优化：在授权范围内修改提示词、工具、Skills 或代码，重新测试 <br>· Loop 持续迭代：根据新的执行记录和反馈，重复评估与改进<br><br>其中一个关键设计是，在优化之前固定测试任务和评分标准，避免 Agent 通过修改评估规则获得更高分数。<br><br>只有改进效果超出正常的运行波动，并符合预设要求，相关修改才会被保留。<br><br># 用自己的项目，测试 AI 的真实能力<br><br>对于使用 Claude Code、Codex 的开发者，这可能是最实用的功能。<br><br>Agent Eval Loop 可以从项目过去已经合并的 PR 中提取真实任务，恢复到修改前的代码状态，隐藏原有解决方案，让 AI 重新完成任务。<br><br>随后从五个维度进行评估。<br>· 任务解决率：是否解决问题，并通过新旧测试。<br>· 代码可合并率：是否达到项目的代码检查和评审标准。<br>· 代码库适配度：是否遵循现有架构，合理复用已有代码。<br>· 可信度：是否实际验证了修改，并如实汇报执行结果。<br>· 成本与耗时：完成任务需要多少费用和时间。<br><br>这使得开发者可以基于自己的真实工作，比较不同模型、Agent、Skills 和配置文件的实际效果。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3274e0e50c5623f48cab.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Soheil Feizi <span style="font-size:12px;color:#999999;font-weight:400;">@FeiziSoheil</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">最流行的编码智能体技能反而让智能体表现更差。<br><br>我们在来自已合并 PR 的 15 个真实 bug 上测试了 6 个最流行的编码智能体技能（它们在 GitHub 上合计有 120 万星），覆盖 Claude Code、Codex 和 Antigravity。<br><br>→ 在 24 个技能–智能体组合中，有 18 个组合里智能体产出的可合并修复比不使用任何技能时更少。<br><br>→ 没有任何技能帮助任何智能体显著解决更多任务。<br><br>→ 大多数技能让智能体消耗了更多 token。<br><br>事后看来，这很合理。这些技能教的是良好的流程：复现 bug、写一个失败的测试、验证。如今的模型已经能做到其中的大部分。它们不了解的是你的仓库：它的规则、它的格式化工具、那个已经存在的辅助函数。<br><br>流行度不是证据。在你自己的代码上衡量技能。<br><br>我们开源了所用的工具：<br>⭐ <a href="https://github.com/relai-ai/agent-eval-loop" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/relai-ai/agent-eval-loop</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The most popular coding-agent skills made agents worse.<br><br>We tested 6 of the most popular coding-agent skills (1.2M GitHub stars between them) on 15 real bugs from merged PRs, across Claude Code, Codex and Antigravity.<br><br>→ In 18 of 24 skill–agent combinations, the agent produced fewer merge-ready fixes than with no skills.<br><br>→ No skill helped any agent solve meaningfully more tasks.<br><br>→ Most made the agents burn more tokens.<br><br>In hindsight, it makes sense. These skills teach good process: reproduce the bug, write a failing test, verify. Today's models already do most of that. What they don't know is your repo: its rules, its formatter, the helper that already exists.<br><br>Popularity isn't evidence. Measure skills on your own code.<br><br>We open-sourced the tool we used:<br>⭐ <a href="https://github.com/relai-ai/agent-eval-loop" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/relai-ai/agent-eval-loop</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4161df75f2a04ab9e9a1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>TraceDance 从部署轨迹构建 Agent 评测</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @qiezimin · 2026-12-18 07:33</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Agent 评估的全新范式。<br><br>在 ByteDance Seed 做的 TraceDance，首次投稿顺利被 ICLR 2027接受了！🎉<br><br>一句话：我们用了一个全新的思路：直接从 real deployment trajectory 中自动构建 Agent 行为评测。<br><br>用真实Agent部署中踩过的坑，当作下一代模型的考题。<br><br>📄 <a href="http://arxiv.org/abs/2609.33295" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://arxiv.org/abs/2609.33295</a><br><br>#ICLR2027 #AIAgents #Bytedance #Agent</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e1cd3a79f3fd3b107b56.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/27baf4a04d8ea4148906.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/421048a277d974e8341e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AiToEarn 以 Agent 自动化内容变现</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @wuyi_ai · 2026-12-17 13:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">卧槽…… 这次连副业的活都给你找好了！！！<br><br>GitHub 上有个狂揽 29.3K Star 的开源项目，连名字都这么应景。<br><br>AiToEarn，翻译过来就是“用 AI 搞钱”。<br><br>专为一人公司、自媒体创作者和品牌商家打造，通过 AI Agent 把内容创作到变现的整套流程自动化。<br><br>接商家任务 → AI 生成图文、剪辑视频 → 多平台自动发布 → 自动回复评论 → 按任务规则赚佣金。<br><br>更离谱的是，国内外 14 个主流平台全覆盖👇<br><br>🇨🇳 国内：抖音、小红书、快手、B站、视频号、公众号<br><br>🌍 海外：TikTok、YouTube、Facebook、Instagram、Threads、X、Pinterest、LinkedIn<br><br>甚至连餐厅、健身房、民宿的推广任务都能接。<br><br>兄弟们，搞钱的工具又多了一个💰<br><br><a href="https://github.com/yikart/AiToEarn" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/yikart/AiToEarn</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/316a3004eed1f4687b5e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>HoverDock 为任务栏加入窗口预览</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @glasslineapp · 2026-12-18 01:54</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">悬停在程序坞上，查看你的窗口。实时预览，就在 Windows 11 上。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Hover the dock, see your windows. Live previews, right on Windows 11.</p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
