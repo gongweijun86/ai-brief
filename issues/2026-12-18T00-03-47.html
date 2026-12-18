@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月18日 08:03">
+<title>AI技术雷达 · 12月18日 08:03 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;AlphaPurify：Rust量化因子研究框架</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Mistral 5开源：单卡可跑95B模型</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Agensh 1.5：16 Agent降成本提通过率</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">13</span>&nbsp;&nbsp;TanStack Hotkeys 1.0：稳定快捷键库</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AlphaPurify：Rust量化因子研究框架</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_zheergen · 2026-12-17 09:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我去！15 年沪深 300 数据、400 多万行记录，跑完多空回测、因子检验，再生成 4 份交互式报告，居然不到 25 秒！<br><br>而且作者用的只是一颗普通的 i7 处理器。<br><br>AlphaPurify，603 Stars，一套基于 Polars 和 Rust 向量化计算的高性能量化因子研究框架。<br><br>做多因子选股，想到一个策略可能只需要几分钟，但验证这个因子到底有没有用，往往要花大量时间处理数据、编写回测和分析收益来源。<br><br>这个项目把因子清洗 → 有效性检验 → 分层回测 → 收益归因，全部集成到了一个 Python 库里。<br><br>核心亮点：<br><br>1️⃣ 40+ 种因子预处理：去极值、标准化、中性化，支持 Ridge、Lasso 和 PCA。<br><br>2️⃣ 因子有效性检验：通过 IC、Rank IC 分析因子的预测能力。<br><br>3️⃣ 多空分层回测：支持多头、空头、多空组合及不同分组的收益对比。<br><br>4️⃣ 精细化交易模拟：手续费、滑点、调仓、持仓权重漂移全部向量化计算。<br><br>5️⃣ 因子收益归因：分析策略收益究竟来自选股因子，还是其他风格暴露。<br><br>6️⃣ 白盒回测：可追溯任意时刻的个股持仓、权重变化及收益表现。<br><br>我比较看重它的收益归因功能。<br><br>比如你发现一个选股因子长期跑赢大盘，但进一步分析后，可能发现收益主要来自小市值暴露，换个市场环境就未必有效了。<br><br>这也是为什么量化研究不能只看一条漂亮的收益曲线。<br><br>做 A 股、美股量化、多因子选股和 Alpha 因子挖掘的朋友，这个项目值得收藏！<br><br>GitHub：<br><a href="https://github.com/eliasswu/AlphaPurify" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/eliasswu/AlphaPurify</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3a4e3ae2741e0231d353.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">爱吃折耳根的Ace <span style="font-size:12px;color:#999999;font-weight:400;">@_zheergen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">好家伙！TradingView 上居然有人把价格在收盘前触及某个点位的概率，直接画在了 K 线图上！<br><br>甚至还能实时计算，今天的最高点和最低点，有多大概率会再次被突破。<br><br>Excursion Probability Levels，一款基于 Pine Script v6 开发的日内价格概率分析指标。<br><br>以前判断行情还能涨多少、跌多少，通常会参考支撑阻力位、ATR 和布林带。<br><br>这个项目则引入了布朗运动的反射原理，结合历史波动率与期权隐含波动率，计算价格触及不同点位的概率。<br><br>核心亮点：<br><br>1️⃣ 概率价格区间：自动绘制上下两个方向的 50%、25%、10% 触及概率线。<br><br>2️⃣ 实时突破概率：动态计算日内最高点、最低点在收盘前被突破的可能性。<br><br>3️⃣ 动态概率锥：根据当前价格和剩余波动空间重新计算区间，临近收盘逐渐收窄。<br><br>4️⃣ 隐含波动率：支持接入 VOLI、VIX 等波动率指数，适应不同市场环境。<br><br>5️⃣ 历史概率验证：对比模型预测概率与历史实际触及频率，检验模型准确性。<br><br>我比较喜欢它最后这个功能。<br><br>比如模型给出的触及概率是 25%，那么过去 100 个交易日里，实际有多少天触及了这个位置？可以直接在图表上查看。<br><br>当然，触及概率不代表交易胜率，也不代表价格会在该位置反转。<br><br>做纳指、标普500、股指期货和日内量化交易的朋友，这套源码值得收藏！<br><br>GitHub：<br><a href="https://github.com/NQ-stats-MX/excursion-probability-levels" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/NQ-stats-MX/excursion-probability-levels</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9fb357254bbcfc5a71f7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Mistral 5开源：单卡可跑95B模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaoanlab · 2026-12-18 07:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Mistral半夜只甩了两条磁力链接，422B的开源权重直接能下了。<br><br>新家族叫Mistral 5：Nano总参数95B、激活7B，单张Hopper卡就能跑；Flash总参数422B、激活24B，智能指数40.4，对标DeepSeek、GLM、Qwen最新模型，和英伟达一起预训练。<br><br>API价也不贵，Flash每百万token输入0.21美元、输出0.6美元，Nano只要一半。权重是改版MIT，大型托管商商用要另签授权，预览版还会变。<br><br>单卡跑95B，对自部署的人是真香了。但先自己测一轮，别只看榜单分。<br><br>你会先下Nano试试，还是等正式版再说？<br><br>#Mistral #开源模型<br><a href="https://toolnavs.com/article/4384-mistral-5-nano-and-flash-preview-one-gpu-for-nano-flash-rivals-open-frontier" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://toolnavs.com/article/4384-mistral-5-nano-and-flash-preview-one-gpu-for-nano-flash-rivals-open-frontier</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>trufflehog v3.100.2：扫描泄露凭证</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2026-12-18 08:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">trufflehog v3.100.2 — 查找、验证并分析泄露的凭据 <a href="https://ktp.sh/VCEe74mgVk" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/VCEe74mgVk</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">trufflehog v3.100.2 — Find, verify, and analyze leaked credentials <a href="https://ktp.sh/VCEe74mgVk" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/VCEe74mgVk</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ee0afa7d6393fe1d7917.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DashHub：旧安卓设备变副屏控制台</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitHub_Daily · 2026-12-18 08:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">桌面上摆个专用快捷键控制台动辄上千元，抽屉里闲置的旧安卓手机和旧平板却一直在吃灰。<br><br>DashHub 能把旧安卓手机、平板、Google Nest Hub 或任何带浏览器的屏幕，通过局域网变成电脑的触控仪表盘和控制台。<br><br>支持同步歌词、Discord 语音控制、OBS 推流切换、调音台推子和自定义连招按键，内置 35 个免费扩展，拿来就能用。<br><br>GitHub：<a href="https://github.com/alexistb2904/DashHub" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/alexistb2904/DashHub</a><br><br>最实用的是能接入 Claude Code、Codex、GitHub Copilot 等 10 个编码 Agent，遇到权限确认直接弹到副屏，点一下就放行，不用来回切窗口。<br><br>电脑端兼容 Windows、macOS 和 Linux，安卓 8 及以上可装免费配套应用扫码配对，数据留在局域网内、无需账号，写个 30 行左右的 Python 文件就能扩新插件。<br><br>正打算买副屏控制台或者桌上缺个快捷面板的，先把抽屉里的旧手机翻出来试试。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2fda2d46183c2a2e1e34.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/372777d845313870766b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>slatedb-etcd：逻辑字节计入配额</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @siddontang · 2026-12-18 07:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">slatedb-etcd 将逻辑字节计入其配额。出现 NOSPACE 时，删除不需要的键并压缩旧版本。一旦低于配额，解除警报。<br><br>在 etcd 中，碎片整理一次回收一个成员的磁盘空间，并阻塞该成员上的读写。<br><br><a href="https://github.com/slatedb/slatedb-etcd" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/slatedb/slatedb-etcd</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">slatedb-etcd counts logical bytes toward its quota. On NOSPACE, delete unneeded keys and compact old revisions. Once below quota, disarm the alarm.<br><br>In etcd, defrag reclaims disk space one member at a time, blocking reads and writes on that member.<br><br><a href="https://github.com/slatedb/slatedb-etcd" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/slatedb/slatedb-etcd</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7a797b04f95b4f2fcc8a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agensh 1.5：16 Agent降成本提通过率</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @omarsar0 · 2026-12-18 00:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">微软研究院发布了 Agensh 1.5，这是一个用于长时间编码任务的多智能体框架。<br><br>他们表明，在相同的 96 智能体工时下，由 16 个智能体组成的团队在成本和测试通过率两方面都优于单个智能体。<br><br>我觉得有趣的是，将相同的预算分配给一个团队可以降低成本和实际耗时。<br><br>在五个最难的 ProgramBench 任务（FFmpeg、gromacs、pandoc、PHP-src 和 ctags）上，每次运行要么是单个智能体运行 96 小时，要么是 16 个智能体运行 6 小时。他们在 Claude Code 中使用 Claude Opus 5.5、在 Codex 中使用 GPT 6.1 Sol 进行了运行。<br><br>在五个任务上取平均，第一个检查点之后的成本-性能前沿上的每一个点都来自 16 智能体团队。<br><br>有趣的部分在这里：没有中央编排器。<br><br>智能体认领子任务，将工作合并到共享的 Gitea 仓库，并在 Mattermost 中互相发消息。<br><br>Agensh 1.5 的主要变化是智能体生命周期。在 1.0 中，长期存活的智能体会不断改进它们最初认领的区域。现在每个智能体自行决定何时完成，框架会在其位置启动一个新的智能体。<br><br>使用 Claude Opus 5.5 时，1.5 版本以每个任务 $2,140 的成本达到 75.7% 的测试通过率，而 1.0 版本为 75.0%、$2,542。在 20 个最难的 DeepSWE 任务上使用 8 个智能体，它达到 43.3%，而对比为 33.3%。<br><br>论文：<a href="https://arxiv.org/abs/2612.26966" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.26966</a><br><br>与论文对话：<a href="https://academy.dair.ai/papers/agensh-1-5-advancing-the-cost-performance-pareto-frontier-with-multi-agent-intel-2612.26966" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.dair.ai/papers/agensh-1-5-advancing-the-cost-performance-pareto-frontier-with-multi-agent-intel-2612.26966</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Microsoft Research released Agensh 1.5, a multi-agent harness for long coding tasks.<br><br>They show that at the same 96 agent-hours, a team of 16 agents beats a single agent on both cost and test-pass rate.<br><br>I find it interesting that splitting the same budget across a team can lower cost and wall-clock time.<br><br>Each run on the five hardest ProgramBench tasks (FFmpeg, gromacs, pandoc, PHP-src and ctags) gets either one agent for 96 hours or 16 agents for 6 hours. They ran it with Claude Opus 5.5 in Claude Code and GPT 6.1 Sol in Codex.<br><br>Averaged over the five tasks, every point on the cost-performance frontier after the first checkpoints comes from the 16-agent team.<br><br>Here is the interesting part: there is no central orchestrator.<br><br>Agents claim sub-tasks, merge work into a shared Gitea repo, and message each other in Mattermost.<br><br>The main change in Agensh 1.5 is the agent lifecycle. In 1.0, long-lived agents kept refining the first area they claimed. Now each agent decides when it is done, and the harness starts a fresh agent in its place.<br><br>With Claude Opus 5.5, version 1.5 reached 75.7% test pass at $2,140 per task, against 75.0% at $2,542 for 1.0. On the 20 hardest DeepSWE tasks with 8 agents, it reached 43.3% against 33.3%.<br><br>Paper: <a href="https://arxiv.org/abs/2612.26966" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.26966</a><br><br>Chat with Paper: <a href="https://academy.dair.ai/papers/agensh-1-5-advancing-the-cost-performance-pareto-frontier-with-multi-agent-intel-2612.26966" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.dair.ai/papers/agensh-1-5-advancing-the-cost-performance-pareto-frontier-with-multi-agent-intel-2612.26966</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/73549c0656f3a5d6f9de.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic公开Claude生物学猜想</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @rickawsb · 2026-12-18 07:43</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">生命科学不存在了</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Anthropic <span style="font-size:12px;color:#999999;font-weight:400;">@AnthropicAI</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们与 Claude 合作，在分子生物学领域产生了数万个候选发现。<br><br>我们现在分享其中首批数百个 Claude 猜想——并提供高达 1 亿美元的资助资金供科学家进行验证。<br><br><a href="https://www.anthropic.com/conjectures" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.anthropic.com/conjectures</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.<br><br>We’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them.<br><br><a href="https://www.anthropic.com/conjectures" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.anthropic.com/conjectures</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1eb5f036394ae3270e11.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MCP协议无状态化：移除会话握手</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-18 07:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">如果现在新建 MCP Server，还把粘性会话、Session Store 和常驻 SSE 长连接当成生产部署的标配，架构思路可能已经落后了。<br><br>MCP 其实7月份正式规范已经完成协议层无状态化：<br><br>移除 initialize 握手和 Mcp-Session-Id，请求自带元数据，普通轮询 LB 即可实现协议层水平扩容。<br>通过 Mcp-Method、Mcp-Name 等 HTTP Header 实现网关路由、限流，无需为了识别工具名称解析整个 JSON Body。<br>工具列表支持 ttlMs 和 cacheScope，配合按需订阅，降低常驻长连接的维护成本。<br><br>当然，协议无状态不代表业务无状态，跨轮任务和业务上下文仍然需要独立管理。<br><br>都快2027年了，你们生产环境的 MCP Server 还在靠 Session-ID 做粘性路由吗？</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude猜想项目：AI生成数万生物线索</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @DarioAmodei · 2026-12-18 04:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">在我过去从事生物学的职业生涯中，令我印象深刻的是，如果我们能更善于在科学家收集的大量生物数据中发现模式，我们本可以取得多大进展。<br><br>AI 让这种模式发现变得容易得多——事实上，它现在已经达到了如此善于发现模式的程度，以至于能够为科学研究提出真正优秀的想法。我们的生命科学团队一直在与 Claude 智能体合作，挖掘 DNA 和其他数据，它们已经发现了数万个供科学家探索的新想法。我们今天将其中一些最有充分依据（且可能最具影响力）的想法作为 Claude 猜想分享出来。<br><br>所有这些想法仍然需要确认，通常是通过实验室实验。我们已经开始在自己的实验室中测试其中一些，但我们希望科学界加入我们。因此，我们提供高达 1 亿美元的资助和 Claude 额度，支持科学家独立探索这些猜想。<br><br>Claude 猜想项目本身就是一个实验。我们不确定这是否是与科学界合作的正确方式，我们非常欢迎关于我们如何能以最终带来更好科学的方式来做这件事的反馈。<br><br>在我的文章《Machines of Loving Grace》中，我写到了一些发现如何对科学进步产生了不成比例的影响——例如，那些使我们能够灵活而精确地干预生物系统的发现，比如基因编辑。我们今天分享的一些猜想有潜力成为这样的技术。其中之一是一个新的 RNA 引导的 DNA 切割酶家族（我们的研究人员将其命名为 FRIDGE）——在 Claude 智能体描述它之后，我们的团队在短短两周内就通过实验验证了它。我们尚不知道这是否会是一个有用的工具，但这项工作表明 Claude 可以帮助我们快速识别和表征这些系统。<br><br>对我来说，生物学显然是 AI 能为人类带来重大益处的领域。它已经被应用于研究过程的多个阶段（从帮助撰写资助申请到操作实验室设备），但到目前为止，它仅在产生研究想法方面做出了有限的贡献。现在还为时过早，但我们希望阅读 Claude 猜想能让科学家相信这种情况已经开始改变。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">In my past career in biology, I was struck by how much more progress we could make if only we were better at spotting patterns in the vast amount of biological data that scientists have collected. <br><br>AI has made this pattern-spotting far easier—in fact, it has now reached a point where it is good enough at spotting patterns that it can arrive at genuinely good ideas for scientific research. Our life sciences team has been working with Claude agents to dig through DNA and other data, and they’ve uncovered tens of thousands of new ideas for scientists to explore. We’re sharing some of the most well-supported (and potentially impactful) ones today as Claude Conjectures.<br><br>All of these ideas still need confirmation, usually by lab experiment. We’ve started testing a few of them in our own lab, but we want the scientific community to join us. So we’re providing up to $100 million in grants and Claude credits to support scientists to explore these conjectures independently.<br><br>The Claude Conjectures project is itself an experiment. We don’t know for sure if this is the right way to work with the scientific community, and we’re very open to feedback on how we could do it in ways that would, ultimately, lead to better science.<br><br>In my essay Machines of Loving Grace, I wrote about how some discoveries have had a disproportionate impact on scientific progress—for example, those that allow us to flexibly yet precisely intervene in biological systems, such as gene editing. Some of the conjectures we’re sharing today have the potential to be such techniques. One is a new family of RNA-guided enzymes that cut DNA (which our researchers have named FRIDGE)—after the Claude agents described it, our team experimentally validated it in just two weeks. We don’t yet know if this will be a useful tool, but this work shows that Claude can help us identify and characterize these systems quickly.<br><br>Biology is, to me, the most obvious area where AI can have major benefits for humanity. It is already being applied to several stages of the research process (from helping write grant applications to operating lab machinery), but until now it has only made modest contributions to generating research ideas. These are early days, but we hope that reading Claude Conjectures will convince scientists that this has begun to change.</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Anthropic <span style="font-size:12px;color:#999999;font-weight:400;">@AnthropicAI</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.<br><br>We’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them.<br><br><a href="https://www.anthropic.com/conjectures" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.anthropic.com/conjectures</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1eb5f036394ae3270e11.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google Green Light：AI优化红绿灯配时</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Google · 2026-12-18 06:18</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">你开车回家时一路遇到的绿灯可能不全是运气 🚦。<br><br>我们的 Green Light 计划利用 AI 帮助城市工程师改善交通信号灯配时，让司机能连续遇到更多绿灯。<br><br>工作原理如下 ⬇️ </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">That stretch of green lights you hit while driving home might not be pure luck 🚦.<br><br>Our Green Light initiative uses AI to help city engineers improve their traffic light timing, so drivers can catch more greens in a row.<br><br>Here’s how it works ⬇️ </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/db689fe35b9daf5878df.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/650103d414840bcc678f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/9957e444d31ee113cc0d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>NextDNS：默认拦截住宅IP域名</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @NextDNS · 2026-12-18 00:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">攻击者利用被入侵的家庭路由器和物联网设备来投递恶意软件并中继命令与控制（C2）流量。<br><br>🚨 FBI、CISA、NSA 和 NCSC 的联合公告以及独立威胁研究见本帖 ↓<br><br>你使用的网站和应用中，很少有理由直接连接到别人的家庭网络。<br><br>今天，我们推出了一项安全启发式规则，自动阻止解析到住宅 IP 地址的域名。<br><br>Block Residential Hosting 现已在 Security 标签页中提供。<br><br>关注 @NextDNS 获取更多安全发布。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Attackers use compromised home routers and IoT devices to deliver malware and relay command and control (C2) traffic.<br><br>🚨 Joint FBI, CISA, NSA and NCSC advisory and independent threat research in the thread ↓<br><br>Very few websites and apps you use have any reason to connect directly to someone else’s home network.<br><br>Today, we’re introducing a security heuristic that automatically blocks domains resolving to residential IP addresses.<br><br>Block Residential Hosting now in the Security tab.<br><br>Follow @NextDNS for more security releases.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/cd4f77c3b60251907c25.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Rustup优先启用后量子密钥交换</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-18 07:22</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Rustup 1.29.4 已发布，它终于把后量子加密放在了首位。<br><br>Rustup 是大多数人用来安装和更新 Rust 的工具。Rustup 团队于 12 月 17 日发布了 1.29.4，更新了 rustls 和 OpenSSL，因此 rustup 在下载工具链时现在会“尽可能使用后量子密码密钥交换算法”。<br><br>Rustup 自 2025 年 3 月的 1.28.0 起就支持后量子密码。Rust 基金会表示，截至 1.29.3，rustup“在可用时并未优先使用 PQ 密钥交换算法而非非 PQ 算法”，并且“过去任何版本的 rustup 在两者都可用时都未将 PQ 优先于非 PQ 算法”。<br><br>在 Windows 上，rustup-init 的自动 MSVC 安装现在默认使用 Visual Studio 2026，并支持 ARM64 主机。要更新，运行 rustup self update。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Rustup 1.29.4 is out, and it finally puts post-quantum encryption first.<br><br>Rustup is the tool most people use to install and update Rust. The Rustup Team released 1.29.4 on 17 December with updated rustls and OpenSSL, so rustup now uses &quot;post-quantum cryptography key exchange algorithms whenever possible&quot; when it downloads toolchains.<br><br>Rustup has supported post-quantum cryptography since 1.28.0 in March 2025. The Rust Foundation says that through 1.29.3, rustup &quot;did not prioritize PQ key exchange algorithms over non-PQ algorithms when available&quot;, and that &quot;No past versions of rustup have prioritized PQ above non-PQ algorithms when both are available.&quot;<br><br>On Windows, rustup-init's automatic MSVC installation now defaults to Visual Studio 2026 and supports ARM64 hosts. To update, run rustup self update.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a53a0c88a165eff9c93d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/812a365b8fc613f42af9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>TanStack Hotkeys 1.0：稳定快捷键库</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @lencx_ · 2026-12-18 07:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">TanStack Hotkeys v1.0 正式发布，API 进入稳定阶段。这是一个类型安全、支持多种键盘布局的快捷键库，专门处理跨平台差异、输入法（IME）干扰、按键事件丢失、弹窗快捷键冲突和无障碍访问等容易被忽略的细节。支持作用域隔离、组合键、连续按键、快捷键自定义与冲突检测、按键状态追踪，还可以统一管理应用内的快捷键，生成快捷键速查表，并提供 DevTools 方便调试。官方基于 132 种真实的操作系统键盘布局构建了测试集，在自建的跨浏览器基准测试中取得满分。核心包 gzip 压缩后约 11.2 kB，支持 React、Vue、Solid、Svelte、Angular 等主流框架。<br><a href="https://tanstack.com/blog/announcing-tanstack-hotkeys-v1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://tanstack.com/blog/announcing-tanstack-hotkeys-v1</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">TANSTACK <span style="font-size:12px;color:#999999;font-weight:400;">@tan_stack</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">宣布 Tanstack Hotkeys 1.0！现已稳定！<br><br>设置键盘快捷键看起来似乎是一项简单的任务，直到你遇到数量惊人的边缘情况和需要考虑的事项，而大多数应用最终从未处理过这些问题。<br><br>诸如跨平台差异、真正的国际布局支持、输入法、输入与覆盖层逃逸处理、丢失的 keyup 事件以及无障碍性等，往往只是事后才想到的。<br><br>我们花了过去一年时间构建一个类型安全的快捷键系统，帮助你在应用中自信地发布快捷键。<br><br>它针对 132 种真实操作系统键盘布局进行了测试，具有快捷键作用域、组合键或序列、速查表工具、快捷键提示、用户重新绑定、按住与锁定键跟踪、真正有用的开发者工具等诸多功能。<br><br>提供适用于 React、Preact、Vue、Solid、Svelte、Angular、Lit、Alpine、Ember、Octane 和原生 JS 的适配器！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Announcing Tanstack Hotkeys 1.0! Now Stable!<br><br>Setting up keyboard shortcuts seems like it would be an easy task, until you run into the surprisingly large number of edge cases and considerations that most apps never end up addressing.<br><br>Things like cross-platform differences, true international layout support, IMEs, input &amp; overlay escape handling, dropped keyup events, and accessibility are often just an afterthought.<br><br>We spent the past year building a type-safe hotkey system to help you ship hotkeys in your apps with confidence.<br><br>It's tested against 132 real OS keyboard layouts, with features like hotkey scoping, chords or sequences, cheat sheet utils, hotkey hints, user rebinding, held &amp; lock key tracking, devtools that are actually useful, and a lot more.<br><br>Adapters are available for React, Preact, Vue, Solid, Svelte, Angular, Lit, Alpine, Ember, Octane, and Vanilla JS!</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/df455b72111976fa8abd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Elastic 9.6：Linux勒索防护与推理服务</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @elastic · 2026-12-08 01:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Elastic 9.6 现已正式发布，在 Search &amp; AI、Observability 和 Security 方面带来了令人兴奋的新功能。<br><br>现已推出：面向 Linux 的基于行为的勒索软件防护，以及 Elastic Inference Service 更新，使 Kibana 聊天可以在阻止流式传输的代理后面工作。<br><br>Elastic 9.6 在 Search &amp; AI、Observability 和 Security 方面的全部内容：<a href="https://go.es.io/4BnQaxb" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://go.es.io/4BnQaxb</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Elastic 9.6 is now generally available, with exciting new features across Search &amp; AI, Observability and Security.<br><br>Now available: behavior-based ransomware protection for Linux, and Elastic Inference Service updates that let Kibana chat work behind proxies that block streaming.<br><br>Everything in Elastic 9.6 across Search &amp; AI, Observability and Security: <a href="https://go.es.io/4BnQaxb" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://go.es.io/4BnQaxb</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/be6166218342192de2ee.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">15</span><span style="color:#b5bbc2;font-weight:400;">｜</span>/ui-research：AI调研UI设计先例</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @lencx_ · 2026-12-18 07:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">前 Linear、Vercel 设计工程师 Emil Kowalski 推出了一个专门用于 UI 研究的 AI Skill —— /ui-research。<br><a href="https://aiforui.dev/skills/ui-research" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://aiforui.dev/skills/ui-research</a><br><br>随着 AI 写代码的能力越来越强，Emil 认为，是时候解决一个更难的问题了：到底该做什么？<br><br>比如，命令菜单在用户输入前应该展示什么？表格内联编辑的交互该怎么设计？与其让 AI 凭经验直接给出方案，不如先看看优秀的产品是怎么做的，以及为什么这么做。<br><br>/ui-research 会选取 4–6 个参考案例，涵盖同类产品、跨品类案例、开源实现和设计规范，逐一分析界面状态、键盘操作、触摸交互、动效和文案，标注每项发现的来源，再结合你的项目给出一个具体的建议。也可以让它生成一份 Handoff Prompt，交给其他 Agent 继续实现。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Emil Kowalski <span style="font-size:12px;color:#999999;font-weight:400;">@emilkowalski</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">新技能：/ui-research<br><br>随着模型在实现方面变得越来越好，是时候处理更困难的问题了：首先应该构建什么。<br><br>这个技能为你研究一个问题领域，查看现有的模式，并帮助你做出明智的决定。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">New skill: /ui-research<br><br>As the models get better at implementation, it's time to take care of the more difficult problems: what to build in the first place.<br><br>This skill researches a problem area for you, looks at the existing patterns, and help you make an informed decision. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e48a23455c44c4846a9c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
