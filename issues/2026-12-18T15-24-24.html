@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月18日 23:24">
+<title>AI技术雷达 · 12月18日 23:24 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Claude Code 最佳实践减少长会话失控</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Perplexity 工程版支持跨模型混编</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;cargo-portable 仅用 rustup 跨平台编译</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;优化单 Agent 可匹配多 Agent 且降本</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;EquiRouter 降低路由器的过度选模成本</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 编码信任依赖功能正确性定义</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kurobaRemu · 2026-12-18 18:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">观点：不要再让 AI 自由发挥去写测试了，哪怕是前沿模型也不能做好这件事——<br>本文是我根据AI coding经验写出的一篇长文，它讲述了如何根据软件功能类型正确的借助AI构建正确性护城河<br>AI时代，信任来自于你能否定义什么才是“正确” <a href="https://x.com/i/article/2133869614241304576" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2133869614241304576</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Code 最佳实践减少长会话失控</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiangding01 · 2026-12-18 08:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">完整翻译了 Claude 官方指南《Rethinking Claude Code best practices》。全文按引导、审批、检查、编排四部分，讲清长会话怎么配 CLAUDE.md、Auto mode、deny、沙盒、Stop hook、Review 和 Projects，含 12 段演示动画和文末 10 项体检 Prompt。 <a href="https://x.com/i/article/2133589109335879680" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2133589109335879680</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Perplexity 工程版支持跨模型混编</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Jesszzz69 · 2026-12-18 22:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Perplexity 正式下场做编程 Agent 了。<br><br>今天凌晨（01:39 SGT）@perplexity_ai 发布了 Perplexity for Engineering 和新版 Perplexity CLI，核心思路很直接：把工作流外壳和底层模型拆开，同一个窗口里直接跨模型混编，默认用 Gemini 4 Carbon 写代码、Claude Opus 5.5 做评审。<br><br>几个核实过的关键指标和细节一次摊开：<br><br>- 跑分与看图口径：在 Artificial Analysis Coding Agent Index v2.1 拿到官方披露的细分 60.2 分排第一。提前说明一个看图细节，配套跑分图按整数四舍五入，Perplexity CLI - Gemini 4 Carbon (high) 和排第二的 GitHub Copilot - Copilot Fusion (max) 柱子上都显示 60，并不是并列。<br>- 打通本地与远程，迁移成本低：不再只跑云端沙箱，能直连本地 Mac、远程 Linux 和 GPU 服务器，支持直接导入 SSH 配置，以及 Claude Code、Codex、Cursor 现有的 skills、MCP 和会话。<br><br>- 合盖后台继续干活：在 Mac 客户端或 CLI 派完长任务，合上电脑后 Teammates 会在后台继续跑，离开工位也能通过手机 App、Web 或 Slack 看进度、审 diff。<br><br>- CEO 披露的内部数据：据 Perplexity CEO @AravSrinivas 公开披露，12 月第一周公司 80% 的 PR 由这套工具生成，近半年合并 PR 涨了 3.7 倍，代码回滚率降超 55%。<br><br>平台和订阅门槛也说在前面：目前已上线 Mac 客户端和 CLI（macOS / Linux），仅限 Pro、Max 和自助 Enterprise 订阅用户；Windows 版、网页版和免费账号暂不可用。<br><br>编程 Agent 卷完单模型能力，已经开始正面卷跨模型混搭和接管现有工作流了。能直接把 Claude Code、Codex、Cursor 的 skills、MCP 和会话导进去用，明显就是冲着重度开发者迁移来的。<br><br><a href="https://x.com/perplexity_ai/status/2133618005741645871" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/perplexity_ai/status/2133618005741645871</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4e1c8fb4314a7726ca11.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Perplexity <span style="font-size:12px;color:#999999;font-weight:400;">@perplexity_ai</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">推出面向工程的 Perplexity。<br><br>Perplexity 现在是一个跨越本地开发环境、远程机器和云端的编码智能体。<br><br>它从单一工作区编排前沿模型和持久化 Teammates。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing Perplexity for Engineering.<br><br>Perplexity is now a coding agent across local dev environments, remote machines, and the cloud.<br><br>It orchestrates frontier models and persistent Teammates from a single workspace. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/14d326fdcee41e99fa2d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>cargo-portable 仅用 rustup 跨平台编译</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @QingQ77 · 2026-12-18 23:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">不用装 Docker、gcc 或整套交叉编译 sysroot，只靠 rustup 就能把 Rust 项目编译成可在多个系统与旧版 glibc 上运行的二进制文件。<br><br><a href="https://github.com/messense/cargo-portable" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/messense/cargo-portable</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/df7722d81f62b95710a3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>优化单 Agent 可匹配多 Agent 且降本</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @omarsar0 · 2026-12-18 23:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">来自剑桥大学和 Google 的推荐论文。<br><br>（收藏它）<br><br>关于使用单智能体还是多智能体系统，目前仍有巨大争议。这是一个引人入胜的研究问题。<br><br>这项工作发现，在 Sonnet 5 和 Gemini 3.8 Flash 上使用相同的测试时计算量时，一个经过优化的单智能体能够追平或击败他们测试的每一个多智能体系统，成本最高可降低 3 倍。<br><br>他们在推理、业务自动化、文档研究和软件工程任务上对两种设计都进行了优化。当优化器可以构建任一设计时，它探索了两种方案，并且通常返回单智能体。<br><br>这些单智能体在 SWE-bench Lite、WideSearch、ADRS 和 SkyDiscover 上也追平或击败了已发表的多智能体系统。他们以 HyperAgent 三分之二的成本击败了它。<br><br>多智能体配置只在较旧或较弱的骨干模型 Sonnet 4.6 和 Qwen3-235B 上胜出。在那里，全新的子智能体上下文帮助模型在长搜索中持续进行。<br><br>作者将多智能体的大部分收益归因于工作流和额外的计算量。在单一上下文中运行相同的工作流可以保留收益，并避免交接损失和缓存未命中。<br><br>论文：<a href="https://arxiv.org/abs/2612.28759" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.28759</a><br><br>与论文对话：<a href="https://academy.dair.ai/papers/what-do-additional-agents-buy-a-controlled-comparison-of-single-multi-agent-syst-2612.28759" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.dair.ai/papers/what-do-additional-agents-buy-a-controlled-comparison-of-single-multi-agent-syst-2612.28759</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Recommended paper from Cambridge and Google.<br><br>(bookmark it)<br><br>There is still a huge debate about whether to use a single-agent vs. multi-agent system. This is a fascinating research question.<br><br>This work finds that with equal test-time compute on Sonnet 5 and Gemini 3.8 Flash, an optimized single agent matched or beat every multi-agent system they tested, at up to 3x lower cost.<br><br>They optimized both designs across reasoning, business automation, document research, and software engineering tasks. When the optimizer could build either design, it explored both and usually returned a single agent.<br><br>The single agents also matched or beat published multi-agent systems on SWE-bench Lite, WideSearch, ADRS, and SkyDiscover. They beat HyperAgent at two-thirds of its cost.<br><br>Multi-agent setups won only on the older or weaker backbones, Sonnet 4.6 and Qwen3-235B. There, fresh subagent contexts helped the model keep going on long searches.<br><br>The authors trace most multi-agent gains to the workflow and the extra compute. Running the same workflow in one context keeps the gain and avoids handoff losses and cache misses.<br><br>Paper: <a href="https://arxiv.org/abs/2612.28759" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.28759</a><br><br>Chat with Paper: <a href="https://academy.dair.ai/papers/what-do-additional-agents-buy-a-controlled-comparison-of-single-multi-agent-syst-2612.28759" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://academy.dair.ai/papers/what-do-additional-agents-buy-a-controlled-comparison-of-single-multi-agent-syst-2612.28759</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d7f288196c41ca8684fb.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>TinyShip 服务密钥支持后台热配置</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @vikingmute · 2026-12-18 22:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">TinyShip <a href="http://tinyship.cn又迎来更新了" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://tinyship.cn又迎来更新了</a>，不知不觉这个项目已经一年了，但是我还是在做新项目的碎片时间一直更新，兑现推出的时候的承诺，是今年的第二十次大更新了，之后会写文章简单回顾一下这一年的项目的情况。<br><br>这次大更新是将原来写死在环节变量的密钥都支持后台动态配置，之前做项目每次换密钥，都得改环境变量再重启服务，挺折腾的。<br><br>这次给服务配置把支付、邮件、存储、短信和 AI 统一收到 管理后台一页里。默认继续读环境变量，需要调整时在后台填上就即时生效，不用重启，保存前还能点一下测连通，恢复默认就自动退回环境变量。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">TinyShip <a href="http://tinyship.cn又迎来更新了" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://tinyship.cn又迎来更新了</a>，不知不觉这个项目已经一年了，但是我还是在做新项目的碎片时间一直更新，兑现推出的时候的承诺，是今年的第二十次大更新了，之后会写文章简单回顾一下这一年的项目的情况。<br><br>这次大更新是将原来写死在环节变量的密钥都支持后台动态配置，之前做项目每次换密钥，都得改环境变量再重启服务，挺折腾的。<br><br>这次给服务配置把支付、邮件、存储、短信和 AI 统一收到 管理后台一页里。默认继续读环境变量，需要调整时在后台填上就即时生效，不用重启，保存前还能点一下测连通，恢复默认就自动退回环境变量。</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/33779e2673f108dcb745.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Viking <span style="font-size:12px;color:#999999;font-weight:400;">@vikingmute</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">我的第三个独立开发的项目 TinyShip 今天上线了  🎉🎉  <a href="http://tinyship.cn" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://tinyship.cn</a> <br><br>看起来是 another SaaS template，但我认为完全不是重复造轮子，市面上确实有非常多的 SaaS 模板，但我想创造的是一个全新不一样的体验。<br><br>1 支持双框架 ，为了满足不同框架爱好者，才用了 Next.js 和 Nuxt.js 双框架设计，这也是我在市面上看到的第一个 Nuxt 模版。<br><br>2 双市场策略，完全适配国内本土和出海项目，本土支持 微信登录/微信支付/阿里云短信 国际市场支持  Stripe、Creem 支付，主流 OAuth 登录 以及 Twilio 短信。<br>说起个人项目，现在非常多人都在鼓吹出海，目前市面上的模板也都是针对出海项目的。但我认为独立开发一定不能忽略国内市场。虽然一直都在说国内付费意愿低，在你最熟悉的市场，其实比已经竞争非常激烈的出海项目有时候更容易成功。<br><br>对于价格来说，大多数 SaaS 模板的定价都是对标国外架构，大多 100 到 200 美元。而给自己的定价策略是低价并且优质，让更多开发者有能力购买我的产品。所以价格是299人民币，早鸟价格期间 199 元，应该算是一个大多数人都能承受的价格了。<br><br>还有更多详情请看 👇</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e905822fe076f31d122d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent 上下文工程采用按需混合检索</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @antiAIvo · 2026-12-18 22:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Agent 上下文工程学习 07：按需检索与混合策略<br><br>想个很常见的场景，你从 GitHub 拉下一个几百个文件的代码库<br>早期 Agent 的做法，是提前把可能用到的资料一股脑全塞进窗口<br>可第一步还没跑完，谁也猜不准后面要看啥，全塞进去只会堆满噪音<br><br>现在像 Claude Code 这类主流 Agent，基本都改成了动态检索<br>窗口里不存全量内容，只留文件路径这类轻量索引，用到再自己去拉<br>这其实特别像数据库的索引，先查小索引定位，需要时再捞具体数据<br><br>Anthropic 文章里把这叫「渐进式披露」，听着玄乎其实特好懂<br>就跟你自己看一个陌生的开源项目一模一样，谁也不会从头背到尾<br>先看目录摸清大概，再搜关键字缩范围，最后只点开关键文件细看<br><br>当然全靠模型自己现找会慢一点，所以工程上最常用的还是混合策略<br>高频规则开局直接塞进去，比如项目里的 CLAUDE.md 和 README<br>具体业务代码则交给 grep 和读文件工具，用到哪块再拉哪块。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Lovable 一句话生成原生移动应用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @cxjwin · 2026-12-18 22:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Lovable 刚宣布能用一句话 Vibe-Code 原生 iOS 和 Android App 了，年底前首个还白送 20 credits。<br>全网又在喊“人人都是 App 开发者”。 我只想泼两盆冷水：<br>供给早就爆炸了：Sensor Tower 数据显示，今年上半年 App Store 新应用直接翻倍到约 56 万个，结果总下载量只涨了 2%。 翻译一下：AI 没创造新需求，只是把“写完就吃灰的 App”批量工业化了。<br>托管在别人家，随时变断头路：竞品 Anything 这个月刚跟苹果闹翻关停，1 月 4 号托管一停，上架了的 App 连登录和数据全废。Lovable 自己也提醒：下架网页或改数据库表结构，用户手机里的旧 App 一样崩。<br>2026 年底的残酷真相： 写代码的成本归零了，过审、留存、分发、独立后端的成本一分没降。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>EquiRouter 降低路由器的过度选模成本</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-12-18 21:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">为什么当更便宜的模型也能回答得一样好时，路由器却总是选择昂贵的模型？<br><br>南京大学和香港科技大学推出 EquiRouter，已被 NeurIPS 2026 接收，用于研究宽松预算下的强模型过度选择问题。<br><br>瓶颈：许多查询拥有价格不同但效用相当或近乎相当的候选模型。持续存在的模型级偏好会偏向高端模型；放宽预算会让这种偏好更容易表现为不必要的支出。<br><br>机制：从查询—模型交互表示中学习依赖查询的排序。一个成本感知的成对目标在保留有意义的质量差异的同时，在质量等价容差范围内偏好更便宜的候选模型。推理时则在可用预算下从排序中进行选择。<br><br>收益：为达到最强单一模型的整体质量，相对于各基准上最好的竞争方法，EquiRouter 在 RouterBench、MMR-Bench、MixInstruct 和 RouterEval 上分别将质量中性的归一化成本降低了 8.6%、11.2%、1.3% 和 10.8%。这些是在论文的效用和成本定义下特定于各基准的降幅，而非每个请求或部署上普遍适用的节省。<br><br>当 LLM 路由器过度付费：强模型偏好的代价<br><br>论文：<a href="https://arxiv.org/abs/2602.03478" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2602.03478</a><br>代码：<a href="https://github.com/LAMDA-Model-Reuse/EquiRouter" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/LAMDA-Model-Reuse/EquiRouter</a><br>我们的报告：<a href="https://www.jiqizhixin.com/articles/2026-11-28-7" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-11-28-7</a><br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Why does a router keep choosing the expensive model when a cheaper one can answer just as well?<br><br>Nanjing University and HKUST introduce EquiRouter, accepted to NeurIPS 2026, to study strong-model over-selection under loose budgets.<br><br>The bottleneck: Many queries have differently priced candidates with equivalent or nearly equivalent utility. Persistent model-level preferences favor premium models; relaxing the budget makes that preference easier to express as unnecessary spending.<br><br>The mechanism: Learn query-dependent rankings from query–model interaction representations. A cost-aware pairwise objective preserves meaningful quality differences while preferring cheaper candidates within a quality-equivalence tolerance. Inference then chooses from the ranking under the available budget.<br><br>The payoff: To match the strongest single model's overall quality, EquiRouter reduces quality-neutral normalized cost by 8.6%, 11.2%, 1.3%, and 10.8% on RouterBench, MMR-Bench, MixInstruct, and RouterEval, respectively, relative to each benchmark's best competing method. These are benchmark-specific reductions under the paper's utility and cost definitions, rather than a universal saving on every request or deployment.<br><br>When LLM Routers Overpay: The Cost of Strong-Model Preference<br><br>Paper: <a href="https://arxiv.org/abs/2602.03478" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2602.03478</a>  <br>Code: <a href="https://github.com/LAMDA-Model-Reuse/EquiRouter" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/LAMDA-Model-Reuse/EquiRouter</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-11-28-7" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-11-28-7</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/efb6f8f51741859eaefe.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Dtd Playlist 上线 Apple TV 版</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @liuyi0922 · 2026-12-18 21:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Dtd Playlist Apple TV 版现已上线。支持国区 Apple Music 绑定，不支持 Spotify</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">61 <span style="font-size:12px;color:#999999;font-weight:400;">@liuyi0922</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">你们的 Apple TV 上又多了一个好听的应用，Dtd Playlist for Apple TV 已经提交审核。 <a href="https://t.co/C4loZInB2H" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://t.co/C4loZInB2H</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7ccc9d8e80161a3fd4b7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>谜底黑胶 3.0 登陆 Google Play</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @liuyi0922 · 2026-12-18 21:41</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">谜底黑胶 3.0 安卓版已经在 Google Play 上线</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">MD Studio <span style="font-size:12px;color:#999999;font-weight:400;">@MDStudioHQ</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">MD Vinyl 3.0 for Android 来了。<br>我们知道你们很多人为这个版本等了很久。感谢你们的耐心。现在就在 Google Play 上更新并享受吧。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">MD Vinyl 3.0 for Android is here.<br>We know many of you have been waiting a long time for this one. Thank you for your patience. Update now on Google Play and enjoy. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1629831ff95ffeb60eba.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Grok 4.8 下周发布，4.9 随后推出</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hungryturbo · 2026-12-18 21:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Grok 4.8 下周发布，Grok 4.9 大概 3 到 4 周后发布。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Elon Musk <span style="font-size:12px;color:#999999;font-weight:400;">@elonmusk</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Grok 1.7T 正在进行 RL，下周将以 Grok 4.8 发布。相比 Grok 4.7 有重大改进，但还不是领先模型。<br><br>Grok 1.8T（循环式，数据大幅改进）下周完成训练，然后进入 RL，大约 3 或 4 周后以 Grok 4.9 发布。所有迹象都表明它会很强。<br><br>Grok 3.6T（循环式）在平安夜开始训练。如果它不具有前沿竞争力，我会感到惊讶。<br><br>我们的 C++ 技术栈正在良好地驱动模型生产线。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.<br><br>Grok 1.8T, which is looped and has much improved data, finishes training next week, then moves to RL and releases in about 3 or 4 weeks as Grok 4.9. All signs suggest it will be strong. <br><br>Grok 3.6T (looped) starts training on Christmas Eve. I would be surprised if it is not frontier competitive.<br><br>Our C++ stack is driving the model production line well.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1f38bab2b6c3700adf63.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
