@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月18日 14:10">
+<title>AI技术雷达 · 12月18日 14:10 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;OpenMAIC 用资料生成互动课程</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;GPT-6.3 Astra 拼回爱泼斯坦碎纸近九成</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Spotify 实测旧代码会让 AI 违规率升至 83%</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenMAIC 用资料生成互动课程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @servasyy_ai · 2026-12-18 10:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">提前立个 2027 年的目标：建一个出海站，目标 1 天 1 万美金。<br><br>前两天刷到 @yangleiocx3 把 7,298 个雅思词做成星空互动游戏，6 天 0 投放流水破万，美区 1 单就卖 $79.99。但从零开始搭建这种教学互动太费劲。<br><br>试了一圈，在 GitHub 上翻到一个开源项目，跟我之前试过的 AI 做课件工具不太一样，两点让我觉得确实能用起来：<br><br>- 丢自己资料就能出互动课：我把一份 4 行多智能体笔记扔进去，2 分钟吐出一套带 AI 老师、深色课件和 6 关测验的小游戏，拿来做互动微课或出海产品原型，省了大半开发量；<br>- 还有现成课堂当交互样板：听课能随时打断 AI 老师追问，旁边 AI 同学还会接话讨论，课里带可动手改的互动实验和项目工作台，不是单向听课。<br><br>这个项目叫 OpenMAIC，是清华大学教育学院与计算机系联合跨学科研究团队开源的（GitHub 47.5k+ Star），配置几乎像在做公益：平台本身开源不要钱。<br><br>最让我意外的是有免费公开课，整个 12 月官方 TAGI《迈向通用的人工智能》12 节公开课全免费（源自清华大学刘知远教授开设的 AI 通识课）。<br><br>新号注册直接送 3,000 体验积分，每天还再送 300 免费额度（AI 互动按平台额度扣费），完课也能参与官方抽奖。<br><br>具体上手过程在视频里，趁 12 月全免，先丢一份自己的笔记进去试试手：<a href="https://open.maic.chat/tagi?ref=x&amp;utm_content=2612_r02_k04" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://open.maic.chat/tagi?ref=x&amp;utm_content=2612_r02_k04</a><br><br>想听刘知远、于济凡两位老师聊「为什么要跟 AI 学 AI」和开源社区的想法，也可以顺路看他们和图灵的猫的 B 站对谈播客（B 站播放已破 50 万+）：<a href="https://www.bilibili.com/video/BV1ix1ezpEGR/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.bilibili.com/video/BV1ix1ezpEGR/</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/df60b2f2497e6a8439a5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Antigravity 接入 Gemini API 免费密钥续命</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ai_suxiaole · 2026-12-18 13:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">反重力额度用光，Antigravity 0 元续命方法来了！不用傻等每周刷新，2 步直接绕开限额！！<br><br>把操作步骤：<br><br>01｜去 Google AI Studio 领免费密钥<br>不用绑外币卡，直接申请个人 Gemini API Key。免费档里可以直接用 Gemini 4 Hydrogen（1M 上下文）和 3.8 Flash。<br>注意：Gemini 4 Carbon 和 Neon 不在 API 免费档，选了会直接报错。<br><br>02｜桌面端 v2.38+ 贴入并重启<br>先把 Antigravity 桌面端升到 v2.38 及以上，进 `Settings → Models → API Keys`，在额度条上方粘贴密钥、回车保存，点 `Relaunch` 重启。看到绿色 `Active` 就接管成功了（命令行 CLI 也可以通过 `GEMINI_API_KEY` 环境变量配置）。<br><br>03｜双额度自动分流，互不打架<br>开启后，本地对话和提交信息生成会走你的免费密钥，直接绕开周限额；云端远程对话、语音模式和听写等非模型功能，照常走官方套餐配额。<br><br>04｜避开这 3 个冤枉钱大坑<br>- 别为了模型买 Google AI Plus：官方模型表里，Plus 和免费版完全在同一列（都不给 Carbon 和 Neon，都给 Hydrogen）。<br>- 别买二手 Pro 试用号：Claude 5.5 仅限非试用的付费 Pro，试用号不给。<br>- 别碰第三方反代和拼车合租号，容易封号。<br><br>05｜ 2 个真实限制<br>- 仅支持个人谷歌账号的桌面端 v2.38+，不支持企业/学校账号、网页端、手机端和 VS Code 插件。<br><br>- 填上个人密钥期间，本地对话只能选 Gemini 系列，用不了第三方 Claude；而且密钥撞限流后不会自动切回官方免费池，等每周额度刷新后，要点垃圾桶删掉密钥再重启恢复。<br><br>正在用 Antigravity 的直接收藏。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b2f80497dcc179e05914.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GPT-6.3 Astra 拼回爱泼斯坦碎纸近九成</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-18 12:44</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">斯坦福学生用 GPT-6.3 Astra 拼回爱泼斯坦案碎纸：FBI 当年只拼回四分之一碎片，这次放回近九成<br><br>碎纸机碎掉的文件，用 AI 能拼回来吗？斯坦福 20 岁学生 Thijs Simonian 这周连做了两次演示。<br><br>• 12 月 15 日：他用十字切碎纸机碎了 4 份文件，把碎片俯拍扫描成一张图交给 GPT-6.3 Astra，他说 20 分钟就全部还原，模型事先不知道是什么文件、有几份<br>• 12 月 16 日：他用同样的思路处理爱泼斯坦案一批公开的碎纸扫描图，估计约 9772 块碎片里放回了 8768 块，拼出 182 份文件<br>• FBI 2021 年用专业拼接软件处理同一批碎纸，按 Simonian 的统计只放回约四分之一的碎片<br><br>这批碎纸的来历：2019 年 8 月 12 日，爱泼斯坦在狱中死后两天，FBI 在他私人岛屿一栋楼的书桌旁搜出一袋碎纸，谁碎的、什么时候碎的，至今没有记录。<br><br>2021 年，爱泼斯坦前女友麦克斯韦的案子开庭前，FBI 实验室把带字的碎条一条条贴到 60 块塑料板上扫描，再用碎纸拼接软件 Matchmaker 拼。据 Simonian 博客引用的实验室报告，软件自评还原度 22.11%，拼成的大多只是某页角落的几条。这 109 页扫描图今年 1 月随司法部的爱泼斯坦文件公开。<br><br>Simonian 的做法分两步。先让 Astra 把 109 页图里的每块碎片单独抠出来，并把同一块碎片的正反面配对，一共切出 17637 张小图。再让多个 AI agent 分工拼接，拼的时候可以对照 FBI 已拼好的部分和网上已有的资料。<br><br>正反面帮了大忙。他在博客里举例，一份员工名单上有两条碎片都写着“木匠”，正面怎么放都像对的，翻到背面才发现两条放反了位置，差了 22 行。<br><br>CBS 记者 Graham Kates 从今年 2 月起就在琢磨这批碎纸。他用当时的 Claude、ChatGPT、Gemini 试了几周没成功，又把几页打印出来，用孩子的手工剪刀剪开手拼，只拼出一个签名。据 CBS，他 12 月 16 日下午给 Simonian 打电话，Simonian 当天下午就拼完了。<br><br>拼出来的东西没什么爆料。CBS 说，大多是买菜和出行的收据、亚马逊订单，还有爱泼斯坦手写的便条、员工名单和几张照片。员工名单上的个人信息 CBS 没有公开，Simonian 也说，FBI 当年打了码的地方他同样打码，邮箱和电话号码也按司法部的做法遮住。<br><br>【普通人用 ChatGPT 能做到吗】<br><br>GPT-6.3 Astra 是 OpenAI 12 月 11 日发布的模型。按 OpenAI 帮助页，Plus、Pro、Business、Enterprise、Edu 用户可以在 ChatGPT 或 Codex 的模型列表里选它，免费版和 Go 用不了。<br><br>“两步搞定”是 CBS 的概括。Simonian 在 X 上回复网友说，他没用什么特别的提示词，但跟模型来回调了很多轮；爱泼斯坦这批是多个 agent 分工完成的，还拿 FBI 的半成品对答案。<br><br>Simonian 也有一条建议：一年前甚至五个月前试过 AI 做不成的事，新模型出来后值得再试一次。<br><br>【碎纸机还安全吗】<br><br>Simonian 演示用的是 P-4 级十字切碎纸机。P-4 是德国碎纸标准里的一个等级，每块碎片不超过 160 平方毫米，常见的是 4 毫米乘 40 毫米的小块。他说这是企业和政府推荐用来碎社保号、病历这类敏感信息的常见规格。他认为扫描清楚、时间够的话，更细的 P-5、“也许” P-6 也能拼，不过他还没试过更细的微切碎纸机。<br><br>拼碎纸早就有人做。Simonian 说以前手工也能拼，只是要好几天。2011 年美国国防部高级研究计划局（DARPA）悬赏 5 万美元办碎纸挑战赛，近 9000 支队伍参加，冠军队用电脑算法配合人工核对，花了约 600 人时、33 天拼出 5 份文件。<br><br>AI 把时间从几天、几周缩到了几十分钟到几小时，但前提没变：得有人先拿到整袋碎纸，把碎片一块块摊平扫描好。爱泼斯坦这批是 FBI 已经铺好、扫好的。Simonian 对《新闻周刊》说，大公司和政府早就把敏感文件碎成粉末或直接焚烧。<br><br>几点提醒：89.7% 和 182 份是 Simonian 自己的统计，没有第三方逐份核对过，他博客里也写了有的碎片位置还是暂定的，推文里另有“已恢复 86% 的文件”的说法，两个数字口径不同。目前没看到别人公开复现爱泼斯坦这批碎纸的结果。Simonian 的 X 简介写着他曾在 OpenAI 机器人团队工作过。<br><br>CBS 原文：<a href="https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.cbsnews.com/news/ai-chatgpt-reconstructs-shredded-epstein-files/</a><br>Simonian 碎纸演示：<a href="https://x.com/thijs/status/2132926162313920640" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/thijs/status/2132926162313920640</a><br>Simonian 博客：<a href="https://thijs.net/posts/epstein-files-unshredded" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://thijs.net/posts/epstein-files-unshredded</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">thijs <span style="font-size:12px;color:#999999;font-weight:400;">@thijs</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我已经复原了182份被粉碎的爱泼斯坦文件。<br><br>杰弗里·爱泼斯坦死后两天，FBI在他的私人岛屿上发现了被粉碎的文件。<br>他们公布了109页这些碎片的照片。<br><br>我们把它们拼回去了。已在 @jmailarchive 上线。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">I've recovered 182 shredded Epstein files.<br><br>Two days after Jeffrey Epstein died, the FBI discovered shredded documents on his private island.<br>They released 109 pages of photographs of the individual pieces.<br><br>We put them back together. Live on @jmailarchive. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/54dad1f71335ae3279a8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>FTS 开源三款 ICT 交易指标</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_zheergen · 2026-12-18 13:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">好家伙！Freedom Trading School 直接把旗下 3 款 TradingView 智能资金交易指标免费开源了！<br><br>连 ICT 交易体系中的流动性扫单、反转缺口、独角兽模型和跨市场 SMT 背离，都能自动识别。<br><br>FTS ICT TradingView Indicators，基于 Pine Script v6 开发，采用 MPL 2.0 开源协议。<br><br>以前学习 ICT 交易体系，需要自己标记市场结构、寻找流动性区域，还要同时观察多个交易品种之间的背离。<br><br>现在这三款指标可以配合起来使用。<br><br>核心亮点：<br><br>1️⃣ Killzones 交易时段：自动标记关键交易时段、前日及前周高低点。<br><br>2️⃣ 市场结构识别：自动检测 BOS 结构突破、CHoCH 趋势结构转变。<br><br>3️⃣ 价格失衡分析：支持 FVG 公允价值缺口、IFVG 反转缺口及溢价折价区。<br><br>4️⃣ Breaker Block：识别破坏块，并标记形成过程中发生的流动性扫单。<br><br>5️⃣ Unicorn 独角兽模型：自动寻找 Breaker Block 与 FVG 重叠的价格区域。<br><br>6️⃣ SMT 跨市场背离：同步对比纳指与标普500期货的波段高低点。<br><br>我比较喜欢它的 SMT 背离功能。<br><br>比如纳指突破前高，但标普500却没有同步创新高，指标就会在两张图表上标记这种结构性背离。<br><br>而且作者还免费提供了 ICT 术语词典、实盘图表示例和 PDF 学习资料。<br><br>三款指标均已发布到 TradingView，可直接添加使用，无需自己编写代码。<br><br>学习 ICT、SMC 聪明钱交易体系，以及做股指期货和价格行为交易的朋友，这套源码值得收藏！<br><br>GitHub：<br><a href="https://github.com/lchabrand/fts-ict-tradingview-indicators" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/lchabrand/fts-ict-tradingview-indicators</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e06cae37054c0e7c04b8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">爱吃折耳根的Ace <span style="font-size:12px;color:#999999;font-weight:400;">@_zheergen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">卧槽！TradingView 上三个经典的趋势动量指标，居然被同一个开发者全部移植到了 Python！<br><br>QQE MOD、Impulse MACD、Waddah Attar Explosion，不用打开 TradingView，也能在本地计算指标、研究交易信号！<br><br>三个项目均由开发者 edyatl 移植，基于 Python + TA-Lib，提供完整源码和 Jupyter Notebook 示例。<br><br>1️⃣ QQE MOD｜双重动量确认<br><a href="https://github.com/edyatl/qqe-mod" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/edyatl/qqe-mod</a><br><br>基于 RSI 平滑算法、动态趋势线和布林带，将两组不同参数的 QQE 结合起来，只有双方满足同向条件时，才显示对应的多空信号。<br><br>2️⃣ Impulse MACD｜震荡过滤<br><a href="https://github.com/edyatl/impulse-macd" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/edyatl/impulse-macd</a><br><br>TradingView 知名开发者 LazyBear 的经典指标，结合 SMMA 和零滞后 EMA，当动量处于均线通道内部时，主指标归零，减少横盘震荡带来的信号干扰。<br><br>3️⃣ Waddah Attar Explosion｜趋势爆发分析<br><a href="https://github.com/edyatl/waddah-attar-explosion" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/edyatl/waddah-attar-explosion</a><br><br>将 MACD 动量变化、布林带宽度和波动率过滤结合起来，通过 Explosion Line 和 Dead Zone 判断当前趋势是否具有足够的动量。<br><br>这三个指标组合起来挺有研究价值，一个负责动量确认，一个过滤震荡行情，一个观察趋势爆发强度。<br><br>移植到 Python 后，还能批量扫描股票、ETF、期货、外汇和 Crypto，结合自己的历史行情开发量化策略。<br><br>做 TradingView、Python 量化或者趋势交易研究的，这三套源码值得收藏！</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c772496ea7f90b3dd23a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ds41-fast 适配 4×DGX Spark 推理引擎</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @majewskizby · 2026-12-17 13:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">感谢中国和 @deepseek_ai 把这么强的开源模型带给全世界！🙏<br><br>作为一点小小的回礼，我从零写了一个面向 4× NVIDIA DGX Spark 的 100% 无损开源推理引擎 ds41-fast，希望能帮大家把 DeepSeek-V4.1-Flash 跑得飞起 🚀<br><br>原生权重、支持无交换机直连（switchless）、原生视觉与前缀缓存： <a href="https://github.com/knapcio/ds41-fast" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/knapcio/ds41-fast</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Spotify 实测旧代码会让 AI 违规率升至 83%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @LyrJeu · 2026-12-18 13:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">明明白纸黑字写着“不许用旧写法”，AI agent 还是有 83% 的概率照用不误——而且它不是没看见，是看见了之后，自己找了个理由把你的规矩给否了。<br><br>这不是段子，是 Spotify 工程团队（Tom Barkan-Benkler 和 Slava Savitskiy）在 12 月 10 日公开的一组实测。他们得出的核心结论很反直觉：给 AI 最强有力的指令，不是你写在规则文件（比如 AGENTS.md，专门给 AI 编程助手看的项目说明书）里的那些要求，而是它眼前看到的代码本身。当文档和现有代码打架时，AI 几乎一定会听代码的。<br><br>实验设计得非常干净。Spotify 的安卓代码库正在做技术迁移，要把一套老的异步写法（RxJava）换成新的（Kotlin 协程）。代码库里的 AGENTS.md 明确禁止再新增旧写法。团队挑了一个正在迁移的模块，设计了两个很小的常见任务：给现有接口加一个开关，以及在现有代码旁边新建一个处理类。<br><br>接着，他们拿完全相同的提示词（全程不提迁移、也不提新旧写法），分别在“迁移前”和“迁移后”两个版本的代码上，用 3 个主流模型（gpt-6-sol、claude-sonnet-5.5、gemini-3.8-flash）各跑了大约 15 次：<br><br>- 迁移前的旧代码上：88 次运行里，有 73 次违反规则写了旧写法，违规率高达 83%（只有 15 次守规矩）。<br>- 迁移后的新代码上：85 次运行里，0 次违规，100% 全按新标准来。<br><br>所有模型在两边都把功能做完了，区别只在于写出来的是“新代码”还是“旧债”。更离谱的是翻看运行记录后发现，AI 并不是漏看了 AGENTS.md——有些记录里，它明明白白提到了“规则禁止用旧写法”，但紧接着自己推理了一句“为了和周围代码保持风格一致”，然后照样把旧写法塞了进去。因为旁边的接口写了三次旧类型，它就顺手加了第四个。<br><br>这还没完，半成品代码还会直接让你多花钱。团队专门做了 12 组随机对照复测，并且每次都清空缓存（排除提示词缓存省钱的干扰），结果发现在迁移干净的代码上，完成同一个任务平均能省下 24% 的费用（95% 置信区间在省 11% 到 35% 之间）。原因很直接：新旧混杂的代码更难理解，AI 得花更多 token 去反复读、反复权衡。<br><br>那怎么办？Spotify 给出的思路分两步，缺一不可：<br><br>先把“口头规矩”换成“硬安检”。AGENTS.md 属于最弱的约束，既可能没被加载到，又会被 AI 顶嘴。真正管用的是 lint 或 CI 自动检查——只要新增了旧写法就直接报错不让通过，不管 AI 怎么想都绕不过去。<br><br>再把旧代码彻底清干净。自动检查只能止血，如果周围全是旧代码，AI 还是会先按旧的写、被报错拦下、再返工重写，白烧一遍 token。只有把迁移真正收尾，代码库本身变成“正确示范”，AI 才会零成本照着新规范写。<br><br>当然，这套结论也有边界。作者自己说明，这次只测了一个模块、两个小任务，而且没做编译和实际运行验证；如果你是从零开始的新项目，或者小仓库本来风格就很统一，规则文件一般不会和代码打架。但只要你在维护一个“改了一半、新旧并存”的老项目，又开始大量用 AI 干活，就要小心了——以前半截迁移只是丑一点，现在它会源源不断地教 AI 制造更多旧债，跑得越快，债滚得越大。<br><br>想让 AI 听话，光在提示词和文档里反复叮嘱用处有限；把眼前那堆旧代码清干净，它不用教就会跟着走。<br><br>你平时给 AI 写的规则文件（比如 AGENTS.md 或 Cursor Rules），它真的会乖乖遵守，还是经常“阳奉阴违”？<br><br>#AIAgent #AI编程</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>64G 一体机可部署 Qwen4 供 3 人使用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ai_xiaomu · 2026-12-18 08:15</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">aipc测了两天，告诉大家一个数据：<br><br>一个 64g 的一体机价格大概在 1 万出头，部署完 qwen4 后能满足 3 个人用，吞吐量在 40tks 左右，换算下是一个 agent员工的成本是几千块的硬件投入，后续就只有电费了。<br><br>然后我和 @cnzhihao 已经把财务 agent 部署上去了，如果效果好，你们想想到明年老板会不会把你撸了去买机器？</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/feeb0e4265219d785d3e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ae5573a8e01e130ce042.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
