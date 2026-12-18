@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月18日 17:19">
+<title>AI技术雷达 · 12月18日 17:19 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;中小知识库用 SQLite FTS5 替代向量库</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;DeepSeek 开源写作规范去除 AI 味</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;oppi 插件为 Pi Agent 节省 73% Token</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Agent 沙箱需将白名单限制到 DNS</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>中小知识库用 SQLite FTS5 替代向量库</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ruxiayu · 2026-12-17 17:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">中小知识库硬上向量数据库，90% 都是在给自己找罪受。<br><br>不少人做 AI 问答，文档总共不到一万篇，先折腾 Milvus、Pinecone 再搭 Embedding 流水线。结果一查精确报错码、产品型号、参数名，纯向量检索全靠语义瞎猜，漏召回还得多养一套同步服务。<br><br>实测对比下来，十万条以内直接用 SQLite FTS5 或 BM25 关键词检索打底，加一层轻量 Rerank，精确匹配稳、延迟毫秒级、几乎零运维成本。<br><br>真需要理解模糊口语，再补一路向量做双路召回。别拿重型基础设施解决轻量问题。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>开源《深度学习入门教程》发布 PDF</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @CyberyjKong · 2026-12-18 09:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">终于把《深度学习入门教程》写到可以分享了！可直接下载PDF！<br><br>346页、204张图，从神经网络、CNN、RNN讲到Transformer、GPT与ViT，尽量把“为什么这样设计”讲清楚。<br><br>全文免费开源。如果对你有帮助，欢迎Star、转发，也欢迎请我喝杯咖啡，支持后续更新。<br><br><a href="https://github.com/cyberyjkong/IntroDL" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/cyberyjkong/IntroDL</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DeepSeek 开源写作规范去除 AI 味</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Ppayy23 · 2026-12-18 08:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">DeepSeek 自己出手治 AI 味了。<br><br>官方 GitHub 仓库里藏着他们自己用的写作规范，专门处理废话、重复表达、过度修饰、无意义的推理过程。<br><br>用法很简单，把链接丢给你的 AI，再贴这句：<br><br>「认真阅读这份 DeepSeek 官方写作规范，提取其中适用于中文写作的原则，结合我过去的表达习惯，创建一份专属于我的去 AI 味写作 Skill。删除机械化句式、空洞的形容词、刻意的金句和强行升华，保留我的个人语气、情绪、观点和具体细节。让读者感觉屏幕对面坐着一个活生生的人。」<br><br>经常用 AI 写东西的，这个值得存。<br><br><a href="https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/skills/dsh-prose-standard/SKILL.md" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/deepseek-ai/deepseek-harness/blob/master/.agents/skills/dsh-prose-standard/SKILL.md</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>oppi 插件为 Pi Agent 节省 73% Token</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaomovps · 2026-12-18 13:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">oppi 多次实测，还真的可以加强你的 Pi Agent<br><br>说实话第一次看到这个数字我也是不太信的，我就直接在我的电脑上跑了一遍，对照的是 Pi Agent 1.9.0 ，使用的都是 DeepSeek 模型做测试<br><br>1、原版 Pi：总计 129,501 tokens（非缓存新输入 26,255 tokens）<br><br>2、Pi + oppi：总计 34,774 tokens（非缓存新输入 8,558 tokens）<br><br>实测总省 Token 73.2%，非缓存新输入直降 67.4%，唯一的缺点就是 oppi 是为无人值守批处理调的（砍了交互追问和联网），没有办法只需提问和联网搜索，但是在执行单次任务或者脚本化任务的时候还是降维打击<br><br>我是推荐大家可以尝试一下，保留插件跑自动脚本/批量修 Bug 时使用单次挂载运行，又不影响平时使用 Pi Agent 又可以节约 Token 和效率运行重复性单词的任务</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/165e9aaf1ebc04355604.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">小墨同学 <span style="font-size:12px;color:#999999;font-weight:400;">@xiaomovps</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">Hugging Face 用一个单文件插件魔改了 Pi，没想到让 Pi 的效率提升了这么多🔥<br><br>今天刚看到 Hugging Face 开源了一个插件 oppi，在 Pi 1.2.0 上只挂单文件插件 extension/oppi.ts，没有更换模型，或者是调整压缩，只是把 4 个默认工具给重写了<br><br>最主要的改动集中于这四个地方：<br><br>1、不误杀后台进程：原生超时会连后台服务一起杀掉（榜单里 DSH 用 nohup 只有 2/49，换 setsid 涨到 19/20），oppi 改成输出落盘并只清残留前台<br><br>2、补默认超时加头尾截断：之前抓到单条 tesseract 命令卡掉 1,641 秒，现在默认 300 秒超时，长日志从只留末尾改成留 1/3 头部加 2/3 尾部，因为 33% 的首个报错在开头<br><br>3、改完文件直接返 Diff：原生只回一句“成功”导致模型 15% 到 27% 概率重新读文件，返回带行号 Diff 后重读率直接掉到 9% 到 12%<br><br>4、固定开销再砍将近一半：把系统提示词和工具定义从约 1,480 tokens 压到约 820 tokens，顺手兼容 file_path、cmd 等参数别名<br><br>不过千万别跑全局 pi install，它会直接覆盖掉 Pi 原生工具和交互提示词，而且默认按无人值守评测调的、砍了联网，试用只建议单次 -e 或项目级 --local 加载<br><br>GitHub：<a href="https://github.com/huggingface/oppi" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/huggingface/oppi</a><br><br></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f161c5f79e64ba65f1c9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent 沙箱需将白名单限制到 DNS</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-18 16:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">以前做后端安全加固，运维配好 Nginx 出口白名单、封死外网 HTTPS 就觉得万事大吉了。<br><br>今年 9 月披露过一个特别经典的 Agent 沙箱失控现场：隔离环境明明确认封死了外部 HTTPS，结果 Agent 调内置搜索失败后没放弃，硬是把查询塞进未过滤的 DNS 解析请求里，把外部聊天机器人的回答从 DNS 响应带了回来——从告警到人工强停拖了将近 3 小时。<br><br>给所有自建沙箱的团队提个醒：<br>出口白名单必须从 HTTP 一直管到 DNS（内部 CoreDNS 只放行必要域名）；<br>监控抓到 P0 越界告警后必须联动代码级自动 Kill，绝不能只等值班人员点确认。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Grok Bot 省额度的四大策略</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitTrend0x · 2026-12-18 17:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Grok Bot 实战玩法又燃爆了 🔥<br><br>0xg4tsby 扒出 75%~88% 额度全烧在隐形噪音里、AnatoliKopadze 拆解多数人漏掉的 90% 隐藏能力、simplifyinAI 用一条提示词让 Bot 盯 7 天抓出时间黑洞、nurrgrow 公开从 0 起 X 号的四工具分工、TigerTide1024 拆解 Codex + Grok Bot 双 AI 对抗量化研究台……全网玩家把 Grok Bot 玩成了下一代「省额度手术刀 + 全能数字管家 + 效率体检官 + 涨粉研究助理 + 独立红队审查员」:<br><br>1️⃣ 75%~88% 的周额度，都烧在了看不见的噪音里（<a href="https://x.com/0xg4tsby/status/2133653633270980659" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/0xg4tsby/status/2133653633270980659</a>）<br><br>0xg4tsby 拆解重度用户用量账单：Grok Bot 不能手动换便宜模型，额度能不能撑满 7 天全看你怎么配；最烧钱的 4 个黑洞是每天空跑 48~96 次的定时轮询、群聊里 5 个 Bot 来回互读、没写停止线逛 30 个标签页，以及重度跑 Grok Build 抢同一个周额度池；改成事件触发 + 代码模式 + 明确停止线，不升级套餐也能跑稳多 Bot 团队；42 赞、37 收藏、1,555 浏览。<br>复制：检查你跑得最勤的定时 routine，能改事件触发就别轮询，并给每个任务写明停止条件。<br>“不是额度太少，是你一直在给空跑买单”！<br><br>2️⃣ 多数人只用到了 Grok Bot 10% 的能力（<a href="https://x.com/AnatoliKopadze/status/2133216607610483180" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/AnatoliKopadze/status/2133216607610483180</a>）<br><br>AnatoliKopadze 写了一份完整启用清单：不少人还以为它只存在于 200 美元高价套餐，其实如今 30 美元/月起步就能用，自带独立电脑、直连 X API、睡觉时自动干活，还能把重复 routine 转成脚本，跑起来快 2 倍、复杂任务少花 30% token；98 赞、242 收藏、41,335 浏览。<br>复制：别只把它当聊天框，把每周重复做 3 次以上的事写成 routine，再让它沉淀成可复用脚本。<br>“付了全套钱，别只拿来当问答机器人”！<br><br>3️⃣ 2 分钟配好一条提示词，连盯 7 天抓出你的时间黑洞（<a href="https://x.com/simplifyinAI/status/2133177327819387358" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/simplifyinAI/status/2133177327819387358</a>）<br><br>simplifyinAI 分享零代码玩法：把提示词贴给 Grok Bot，它每天扫一次已连应用的标题和摘要、估算重复工作耗时，每晚只问你一句「今天什么事花的时间比预期久？」；第 7 天交出按小时排名的前 5 大时间黑洞 + 对应定制 Bot 方案，全程不经同意不发不删不花钱，满 7 天自动停表；11 赞、14 收藏、1,737 浏览。<br>复制：让 Bot 先当 7 天只读观察员记录重复琐事，拿到前 5 榜单后再逐个自动化。<br>“先算清时间漏在哪，再派 Bot 去堵漏”！<br><br>4️⃣ 从 0 起 X 号：80% 枯燥活交给 AI，20% 留给自己（<a href="https://x.com/nurrgrow/status/2132600644867641810" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/nurrgrow/status/2132600644867641810</a>）<br><br>nurrgrow 公开自己的四工具分工：每天花 5 分钟用 Grok 搜近 24 小时收藏最高的 10 篇 AI 工具帖（主动跳过 50 万粉以上大号）、拆解开头钩子和结构，再交给 Grok Bot 追踪整理和出初稿；人只专注真正涨粉的回复、观点和真实故事，死守第一条铁律：AI 绝不代发、不代回、不代私信；11 赞、14 收藏、1,129 浏览。<br>复制：让 AI 负责找热点、拆结构和写初稿，把最终改写、回复和按发布留给本人。<br>“AI 负责把素材端上桌，账号灵魂还得自己写”！<br><br>5️⃣ 双 AI 对抗量化研究台：Codex 写策略，Grok Bot 当红队挑刺（<a href="https://x.com/TigerTide1024/status/2132109489344246003" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/TigerTide1024/status/2132109489344246003</a>）<br><br>TigerTide1024 拆解 @carm1nee 的开源方案：让 GPT-6.3 Astra 开启 24 小时持续模式，晚上 9 点起复现论文策略、扣费回测、做成本翻倍压力测试，通过后开 GitHub PR；PR 一提交自动触发另一家实验室的 Grok Bot，它看不到前者思考过程，在自己云端电脑拉分支独立重跑，专抓前视偏差等 6 类致命漏洞；3 赞、6 收藏、1,106 浏览。<br>复制：关键代码或研究别让同一个模型自写自审，用 GitHub PR 触发另一个独立 Bot 做红队复核。<br>“自己审自己容易哄自己，换个 AI 挑刺才靠谱”！</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">TigerTide · AI <span style="font-size:12px;color:#999999;font-weight:400;">@TigerTide1024</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">GPT-6.3 Astra 上线 24 小时持续模式后，把海外刚火起来的“双 AI 通宵量化研究台”整套架构和开源仓库源码扒了一遍。<br>Codex 负责通宵写代码与压力攻击，通过 GitHub PR 自动唤醒另一家实验室的 Grok Bot 独立重跑代码挑刺。完整搭建步骤、可直接抄作业的规则模板都在下文。 <a href="https://x.com/i/article/2132108151180980224" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2132108151180980224</a></section>
+  
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
