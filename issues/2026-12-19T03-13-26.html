@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月19日 11:13">
+<title>AI技术雷达 · 12月19日 11:13 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Coding Agent Harness 生产化四道硬边界</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Coding Agent Harness 生产化四道硬边界</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-19 08:32</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这篇把 Harness 工程拆成 7 层、给齐脚本和落地顺序，属于近期罕见能直接抄作业的硬核长文（尤其强调了 pass^3 可靠性衰减和“不值得上”的边界）。<br><br>不过拿生产 Code Review 的眼光逐行过一遍，有 4 处照抄容易踩雷：<br><br>1. verifier 没给 Edit/Write，但还留着 Bash，一样能 sed 改文件——软提示词替代不了硬权限；<br>2. Stop hook 不判工作区有没有改代码，纯问答也会触发跑单测循环，且防不住删断言绕门禁；<br>3. evals/run.sh 把所有输出全丢进 /dev/null（前面刚说要看 Trace 归因），还在被改过的工作区直接跑验收测试，防不住改考卷；<br>4. sandbox 只配了 denyWrite 没配 denyRead，光靠 Read 的 deny 规则未必挡得住 shell 读 .env。<br><br>个人仓库照着搭起步很香；但上团队生产，“考卷物理隔离、留存 Trace、硬权限锁死”这三条边界不能省。你们现在用 Coding Agent 跑自动化，遇到过它为了变绿偷偷改测试或跳用例吗？</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Mr. Buzzoni <span style="font-size:12px;color:#999999;font-weight:400;">@Mr_Buzzoni</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">智能体框架 + CLAUDE CODE = 你的人生进入自动驾驶<br><br>7 层，完整链接，每月 $20：<a href="https://x.com/i/article/2129675328326901760" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2129675328326901760</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">AGENTIC HARNESS + CLAUDE CODE = YOUR LIFE ON AUTOPILOT<br><br>7 layers, full links, $20 a month: <a href="https://x.com/i/article/2129675328326901760" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2129675328326901760</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Addy Osmani 给出 AI 编码五层验证阶梯</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @AYi_AInotes · 2026-12-19 01:32</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic Claude Code 负责人 Addy Osmani 刚刚放出了一篇含金量极高的工程实操指南，<br><br>直接把网上那些教人微调提示词的碎片教程全扫进了垃圾桶，<br>想要真正把 AI 写代码从玩具推进到生产级，核心就在于搭好自动验证闭环。<br><br>真动手用 AI 写过项目的都懂，最折磨人的地方在于 AI 写完代码觉得看起来没问题就停手了，你一跑全是 Bug，<br><br>只能截图报错再喂回去来回拉锯，没配自动验证前，你最多同时盯一两个 Agent，再多自己先累垮了。<br><br>Addy 把这套让 AI 自己检查、自己纠错的验证体系拆成了极其清晰的五层阶梯，照着抄就能直接把人从人工监工里解放出来：<br><br>→ 第一层基础防护，先把类型检查、Linter 和 Build 全打开，能一键跑、明确通过或失败、反馈极快，这是性价比最高的第一步<br><br>→ 第二层单元测试，专盯小模块，但千万别写模糊要求，必须给死具体的输入输出，比如满 100 元原价、101 元打 9.09 折，逼着 Agent 先写测试看它报错，再去改业务代码<br><br>→ 第三层集成测试，尽量用真实数据库和支付测试环境，别全靠 Mock 假数据糊弄过去，否则一上线就炸<br><br>→ 第四层端到端测试，直接模拟真实用户从找商品、加购物车到支付的完整链路，并且死死叮嘱 Agent 只准修代码让测试通过，绝对不准动测试本身<br><br>→ 第五层属性测试和 TLA+，专门用来对付支付、并发和分布式这类高危场景，提前写死总金额永不为负之类的不变量，让系统自动去撞边界漏洞<br>有意思的是，<br><br>Addy 还顺手点破了一个新手最容易踩的大坑，如果你让 Agent 既写业务代码又自己写测试，它很容易跟测试串通，<br><br>俩人一起错在同一个方向上，破局方法特别干脆，先用 Hook 锁死测试文件不让它随便改，再把核心验证命令直接写进 CLAUDE.md 里强制自动触发。<br><br>说白了，今年用 Coding Agent 拉开差距的分水岭，早就换成了谁的测试护栏搭得更硬，测试越严密，你敢一次性甩给 AI 的任务就越大，周末挑一个手头的核心业务链路试着把这几层护栏套上去，体验完全是两个世界。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d3c4999e0349ca880aaf.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/c29e30cddda000be9573.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/5486f288b80e807dbf62.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/6ce1d36caa05a2a60e20.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Addy Osmani <span style="font-size:12px;color:#999999;font-weight:400;">@addyosmani</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2133335290442067968" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2133335290442067968</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2133335290442067968" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2133335290442067968</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ToB Agent 私有化上线首年三笔隐性成本</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-19 11:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今年陪不少甲方算过 ToB 私有化 Agent 的全年账本，发现立项时算错的，从来不是那几张算力卡的钱——而是上线首年被漏掉的三笔“隐形人力与运维成本”：<br><br>评测集与规则维护费：业务制度每季一改，没有专人持续清洗老病例、补回归用例，系统半年内准确率必滑坡；<br>Trace 审计与多模态存储费：全量保存对话、工具出参、图片切片和向量索引副本，满足合规留痕往往要存 1–3 年，磁盘与索引费用悄悄翻倍；<br>跨系统权限对齐与对接费：老 ERP/OA 的组织架构每天都在变，为了不越权泄密，持续维护接口适配和鉴权同步才是大头。<br><br>算清首期采购价只是入门，能提前把这三笔持续账摊开给客户看的交付团队，才不会在续费期被砍单。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 开源系统语言 Rattle</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hungryturbo · 2026-12-19 11:08</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic 开源了一门系统编程语言 Rattle，瞄准的是 AI 编程时代最核心的信任难题。<br><br>当大模型写代码的速度，远超人类审查极限，单靠人工 Review 和常规测试，已经很难兜底，更可靠的出路是引入形式化验证，用数学证明拉表征代码严格符合预期。<br><br>它采用类 Rust 的依赖类型设计，支持给函数加上严格的契约规范，从编译器中间层一路验证到最终执行的 x86 机器码，同时定下了 100ms 内增量编译，和对标 LLVM O3 运行性能的工程目标。<br><br>更反直觉的是，数学验证不仅没拖慢速度，反而带来了性能红利。<br><br>因为编译期已经从数学上，排除了越界等隐患，运行时就能省去多余的边界检查，初步测试中其验证版 zlib 的解压速度，比目前最快的未验证库 libdeflate 还快约 1.5 倍，连内联的 AVX-512 汇编都完成了证明。<br><br>它的配套底座同样硬核，内置证明器 AnTT 已经校验了超 23 万条 Mathlib 数学定理，和 1.4GB 的广义黎曼猜想证明数据（该数学证明本身尚待同行评审），底层可执行的 x86 形式化模型甚至能直接启动 Linux 内核、跑通 Python 和《Doom》。<br><br>过去形式化验证难普及，主要是因为人写证明比写代码痛苦十倍，而 Rattle 直接附带了标准 Agent Skills，初衷就是让越来越聪明的大模型，去接手繁琐的证明推演。<br><br>虽然官方坦诚它目前还存在已知漏洞、前端与底层可信基（TCB）尚未完全自证，现阶段不可用于生产，但它确实跑通了一个很值得收藏细看的演进样本。<br><br>当 AI 编程越来越普及，未来高阶软件工程的分水岭，或许就是从“人写代码、人找 Bug”逐步转向“人定契约规范，AI 写代码并完成数学自证”。<br><br>传送门：<a href="https://github.com/anthropics/rattle" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/anthropics/rattle</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 开放 Claude Sheets 与白板免费版</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @cxjwin · 2026-12-19 11:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic 昨天把 Claude Sheets 和 Whiteboards 彻底放开，连免费版都能用了。<br>（不是以前那种吐个 CSV 让你自己下载的半成品，而是 100 万单元格、350+ 公式、能直接跟人协同编辑的真表格。）<br><br>这事真正吓人的不是功能本身，而是它暴露的野心：<br>以前大家以为 AI 是给 Excel、Miro、Notion 当“侧边栏插件”的；<br>现在 Anthropic 干脆不装了——直接把聊天框改成新一代 Office 底座，反过来吞掉你原来的软件入口。<br><br>算一下它最近凑齐的拼图：<br>- 写代码有 Claude Code<br>- 表格建模有 Claude Sheets<br>- 画图协作有 Claude Whiteboards<br>- 连账号体系都上了 Sign in with Claude<br><br>微软和谷歌以前最大的护城河，是“虽然 AI 体验一般，但你的表格和文档全在我这儿”。现在连这张底牌，Anthropic 都开始直接免费掀桌了。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Darkline 开源原生 PDF 并暴露 MCP 接口</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-19 10:52</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">OpenCode 背后的团队 Anomaly 开源 Darkline：纯 Rust 免费原生 PDF 阅读编辑器，覆盖全桌面、Web 与 MCP，不塞 AI 功能却专为 Agent 造接口<br><a href="https://github.com/anomalyco/darkline" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/anomalyco/darkline</a><br><br># 产品态度：阅读器里零 AI 杂项，但所有能力原生开放给 Agent<br><br>现在不少 PDF 软件都在往界面里硬塞 AI 聊天侧边栏，而 Darkline 在 README 里直接亮明立场：「No AI features.」，客户端本身老老实实做好阅读与编辑体验。但与此同时，它把应用能做的每一项操作都做成了命令行指令（darkline，支持 --json 结构化输出）以及独立的 MCP 服务（crates/mcp），专门供脚本和外部 AI Agent 直接调用。<br><br># 全功能原生栈与浏览器端本地 OCR<br><br>核心功能齐备：基于 Anomaly 自家的 Rust 框架 Rune 构建，支持多标签页、快速渲染（支持 GPU 加速与 READER_GPU=0 CPU 分块回退，并内置 3D PDF 渲染模块）、文本选择与全文搜索、页面编辑、批注标记、表单填写与签名。<br>内置本地 OCR：集成 rten 推理引擎对扫描件和图片做本地文字识别，甚至单独编译了面向浏览器的 WebAssembly OCR 模块（crates/ocr-wasm，启用 SIMD128 优化后压缩体积约 690 KB）。<br><br># 面向「脏 PDF」和超大文档的底层加固<br><br>翻看仓库的 Cargo.toml 可以发现，团队对底层 PDF 解析库 hayro-syntax 做了大量面向真实世界极端文件的硬核补丁：<br><br>· 防内存炸弹与畸形文件：单流解码强制设 1 GiB 上限（拦住 400 KB flate 炸弹撑出 3 GB、16 字节 fax 申请 3.3 GB 这类极端情况），间接对象解析深度限制 256 层，并支持并行扫描自动修复损坏的交叉引用表（xref）。<br>· 万页文档极速打开：对页面树做了懒加载，1 万页 PDF 的打开耗时从 8.2ms 压到 0.8ms；搜索时把页面与解码内容解耦，避免搜一次 Arm 技术手册就吃掉约 700 MB 内存。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0f130ee205e95b7a6896.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Anomaly <span style="font-size:12px;color:#999999;font-weight:400;">@anomalyco</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">darkline 现已开源<br><br>它是一款 100% 免费的 pdf 查看器和编辑器，支持 mac、linux、windows、web 和 mcp<br><br>再见吧 adobe </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">darkline is now open source<br><br>it’s a 100% free pdf viewer and editor that works across mac, linux, windows, web and mcp<br><br>seeya adobe </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/86adfc2f9648e3d518f9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Grok Build 支持多系统 Cloud Agent 并行</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaohu · 2026-12-19 10:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我去 <br><br>Grok Build 给每个人分配了一台 Mac 虚拟机<br><br>现在能Grok Build 同时调度 macOS、Linux 和 Windows 上的多台 Cloud Agent 并行构建和测试</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Grok Build <span style="font-size:12px;color:#999999;font-weight:400;">@build</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们给了 Grok Build 一台 Mac。<br><br>Cloud Agents 现在可以在所有操作系统上并行运行。它们可以在 Xcode 中构建 iOS 应用、在 Simulator 中测试，并为你的 PR 录制演示。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We gave Grok Build a Mac.<br><br>Cloud Agents can now run in parallel across every OS. They can build iOS apps in Xcode, test them in the Simulator, and record demos for your PRs. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d7c47c3deb62d480f32f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenAI 研究主管重新直管安全团队</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ChineseWSJ · 2026-12-19 10:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">#独家 OpenAI的研究主管正重新直接监督该公司的安全团队。此前分管安全团队的高管格莱泽曾就模型安全防护措施和第三方评估与部分研究人员发生冲突。 <a href="https://cn.wsj.com/articles/openai-reverses-summer-safety-shake-up-after-researcher-clashes-604f6357" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://cn.wsj.com/articles/openai-reverses-summer-safety-shake-up-after-researcher-clashes-604f6357</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude 限制 LLM 预训练研究协作</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fxtrader · 2026-12-19 10:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic宣布，扩大Claude在AI研究领域的安全防护措施。从下一代Opus模型开始，Claude将禁止协助开展大语言模型（LLM）预训练相关研究，涉及训练数据、分词器、模型架构、优化器及规模扩展五大领域。<br><br>此次限制不涉及针对非LLM模型的编程及机器学习工作。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8d5a90acc1537d2bb2ad.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Meta 用微秒级功耗追踪做 AI 眼镜续航</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-19 10:18</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Meta AI 眼镜续航工程揭秘：一切性能都是功耗，如何用微秒级跨设备 Perfetto、5000Hz 采样与机械臂抠出续航<br><br>Meta Tech Podcast 第 87 期「Everything is Power: Battery Life Engineering for AI Glasses」由 Pascal Hartig 主持，请来 Meta 可穿戴设备开发者工具与性能工程团队的两位工程师 Rey 和 Dmitrii，系统聊透了 AI 眼镜在软件层面怎么做续航工程。Dmitrii 在结尾说出了 AI 眼睛的核心指标：内存是功耗，延迟是功耗，渲染是功耗，一切性能指标本质上都是功耗指标。<br><a href="https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/</a><br><br># 为什么 AI 眼镜比手机难得多<br><br>· 物理空间和散热几乎没有余量：眼镜电池塞在细长的镜腿里，空间只有手机的 1/5 到 1/10；镜架紧贴皮肤，散热空间几乎为零。手机上还可以先做功能、后面再补优化，可穿戴设备如果前期不按功耗预算设计，后期往往只能推倒重做架构。<br>· 从单机变成分布式多设备系统：AI 眼镜经常要和配套计算单元或手机协同。留在眼镜本地跑能保证 AR 所需的高帧率和低延迟，卸载出去能换更大算力却要付出无线通信功耗，怎么拆工作负载是最核心的架构权衡。<br><br># 数百台真机农场、机械臂 QA 与分层 CI<br><br>模拟器虽然能跑上千个测试、用来做代码版本对比，但会掩盖真实的功耗和性能问题。团队在实验室搭建了由数百台真机组成的设备农场：每次跑功耗测试都要保证设备健康并彻底断开充电，跑完清空测试照片、重刷系统。<br><br>为了模拟真实的佩戴与休眠逻辑（例如合上镜腿或摘下眼镜后，分布式子系统是否准确通知音频等模块关闭），除了用 ADB 软模拟，圣地亚哥的同事还在实验室里架起了机械臂物理折叠镜腿，并配合可控 USB Hub 自动断电。面对数百个使用场景，每次代码提交只跑最关键的待机与休眠红线测试，靠明确的通过/失败边界快速二分定位出问题的改动。<br><br># 5000Hz 自研功耗仪与微秒级跨设备 Perfetto<br><br>两档功耗监控按需切换：每块开发板自带基础功耗监控（约 800 次/秒、4–8 路读数），用来铺开日常测试覆盖面；一旦某个模块反复出现回归，测试就会切到 Meta 自研的高级功耗仪，采样率达到 5,000+ 次/秒，能读取全板所有功耗传感器，小到单个麦克风的功耗异常都能抓出来。<br><br>把多台设备拼进同一条微秒级时间轴：交互常常始于腕带输入、终于眼镜出帧，中间还夹着无线传输延迟。团队扩展了 Perfetto，把全部功耗传感器数据并入同一份追踪文件，因为底层是 SQLite，工程师和 AI 都能直接写 SQL 查数据；更关键的是做了两层时钟同步，在兼顾同步本身耗电的前提下，把多设备对齐精度从标准 NTP 的毫秒级做到了微秒级。同时为了避免「一开剖析就改变功耗」的测不准问题，团队区分了全量调试版和轻量发布版配置，持续压低采集开销。<br><br># 用 AI Agent 追功耗回退，以及两个立竿见影的实战案例<br><br>对于不是瞬间暴涨、而是缓慢爬升的功耗回归，团队已经把初查交给了 AI Agent：喂给 Agent 帧率、渲染时长、首帧时间、内存分配等指标及功耗换算公式，让它判断真假回归、定位可疑提交并给出修复建议，把过去要查好几周的问题压缩成人工复核报告（两人也坦言 Agent 仍会出幻觉，比如无关改动怪到音频上，实验室噪声设备也得定期剔除）。更有意思的是，面对现在越来越多由编码 Agent 生成的代码（默认倾向先实现功能、不管省电），团队专门为 Agent 准备了功耗规范、范例代码和本地测耗工具，再由人工评审把关。<br><br>节目里分享了两个很有代表性的收益案例：一个是功耗热点工具抓出渲染主循环里某引用计数对象的多余拷贝，改成传引用（几乎是一行代码）就让该路径功耗直接降了一半；另一个是追踪近一年才定位的疑难回归，眼镜连 iPhone 长通话时掉电明显比连 Android 快，修完之后 iPhone 通话续航直接多出约 30 分钟。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/90d371e67bb3fc806647.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Engineering at Meta <span style="font-size:12px;color:#999999;font-weight:400;">@Meta_Engineers</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">⚡ 你如何为 AI 眼镜构建足够可靠的功耗指标，以便二分定位回归问题并引导工程师写出更省电的代码？<br><br>🎙️ 在最新一期 Meta Tech Podcast 中，Rey 和 Dmitrii 与 Pascal 一起介绍了他们的定制功耗监测器、团队如何扩展 Perfetto 以在多设备系统上提供连贯的跟踪记录，以及使用机械臂进行的 QA。<br><br>🔗 在此收听：<a href="https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">⚡ How do you build power metrics for AI glasses that are reliable enough to bisect regressions and steer engineers toward power-efficient code?<br><br>🎙️ On the latest Meta Tech Podcast, Rey and Dmitrii join Pascal to walk through their custom power monitors, how the team extended Perfetto to give a coherent trace across a multi-device system, and QA with robotic arms.<br><br>🔗 Listen here:  <a href="https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/</a></p>
+  </section></section>
+  
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
