@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月19日 14:03">
+<title>AI技术雷达 · 12月19日 14:03 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;20款开源工具补齐Gemini视频动效链</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Qwen4-35B双卡V100流水线跑出1737 tok/s</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;ForceHarness让冻结模型力控成功率90%</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Agent Skill脚本默认以本地权限裸跑</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>20款开源工具补齐Gemini视频动效链</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @0x5668 · 2026-12-19 12:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">20个开源工具，给Antigravity做视频和动效的人<br>把这条直接丢给你的智能体就行<br>Gemini 4 Neon光靠代码就能做出能跑的东西，差距在旁边配什么<br>按用途分好，一共20个<br>先装官方的3个<br>1. Gemini DemoLab（星标8.0k）：复现官方演示的技能、提示词和脚本合集<br>2. Gemini Skills（星标5.9k）：给Gemini接口、开发包和智能体用的官方技能<br>3. Gemini API CLI（星标5.3k）：给智能体加上语音、音乐、生图和视频分析<br>让画面动起来<br>4. OpenMotion（星标20.2k）：把参考视频变成能改的自有品牌动效<br>5. Video ShotCraft（星标27.7k）：124个镜头配方加150个预览，还能卡点<br>6. iart Motion Skills（星标3.3k）：文字、图表、讲解视频，56个动效技能<br>7. Bang Motion（星标3.8k）：片头、宣传片、5种讲解风格，都用网页技术做<br>8. React Bits（星标54.4k）：会动的按钮、文字、背景拿来就用<br>9. Emil Kowalski Skills（星标66.4k）：做过Vercel和Linear的设计工程师，写下什么叫动得舒服<br>10. <a href="http://Transitions.dev（星标6.9k" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://Transitions.dev（星标6.9k</a>）：调好的界面转场43个以上<br>11. Brag（星标24.4k）：做完的项目，一条命令变发布视频<br>做成立体的<br>12. img2threejs（星标23.4k）：一张图重建出能转动的Three.js模型<br>13. Blender MCP（星标39.7k）：让智能体操作Blender的场景、灯光和镜头<br>14. Blender Skills（星标6.6k）：从建模到绑定骨骼再到动画<br>15. Anatomy（星标31.7k）：报个机器名字，就能拆开看的立体图<br>16. ManimGX（星标3.1k）：数学和三维讲解动画，用显卡加速<br>补质感和声音<br>17. EffectCraft（星标9.9k）：用Rust写的动效合成工具<br>18. Tone.js（星标15.1k）：背景音乐和音效，都在浏览器里用代码做<br>导出成视频<br>19. HyperFrames（星标109.6k）：写网页就能出MP4，HeyGen做的视频编辑器<br>20. RAEA（星标6.4k）：视频、三维、游戏，用自己的显卡渲染<br>不用全装，拿不准就先上2、9、19这3个<br>有些对再分发和销售有限制，商用前先看许可证</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c1d2fdfe0549fe3a2a97.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen4-35B双卡V100流水线跑出1737 tok/s</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @servasyy_ai · 2026-12-19 10:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">卧槽 x 100 ！！！真是太炸裂了！！！！<br><br>Qwen4-35B 双卡v100轰出最高 2,208.5 tok/s！单路最高 1,737.7 tok/s ！！<br><br>关键是满血无审核破甲版！！！ 两卡合跑单路跑出 1,214.0 tok/s，两卡各跑一份合计 1,882.4 tok/s！重构 C++ 723 对 583，Agent 续写 599 是官方的 2 倍，破甲反而更能打。<br><br>两张快 8 岁的 Tesla V100 32GB，连 NVLink 都没有。同一道改代码题，海外大佬单卡是 623.7，我们单卡 1,111.4，两卡合跑直接 1,737.7，是他的 2.8 倍。<br><br>怎么做到的？模型 40 层劈成两半，一张算前 22 层，一张算后 18 层，两卡像流水线错开干活，每轮只交接一次。再配合照着原文猜字，一次验一大段。输出和单卡逐字一致，9 道检查全过。<br><br>老实说：这速度靠的是改代码这类大段照抄原文的活，写新文章还是 141 tok/s 左右。<br><br>手里有 V100 的先别急着出，这两张老卡还能再战几年。<br><br>模型和程序地址放评论区，你们喜欢的破甲版放第一个。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4487eccd703c35d7f514.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/9ef83cf0ebdb37386df7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d84d90bb31252e537b50.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/b1be3945917577a8891d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ForceHarness让冻结模型力控成功率90%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-12-19 14:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">在六项真实机器人接触任务中，GPT-6 Astra 在使用 ForceHarness 的情况下完成了 60 次试验中的 54 次，而在作者的评估中，无法获取力信息时仅完成了 60 次中的 2 次。<br><br>ForceHarness 来自新加坡国立大学的 ShowLab，它为冻结的前沿模型提供了一个用于接触密集型操作的工具接口。该工作是一篇 arXiv 预印本，不需要对模型进行微调，也不需要任务演示。<br><br>模型请求诸如探测、滑动或插入等动作。本地原语以控制器速度运行，并在接触、阻力、时间限制或其他定义条件下停止，避免了对每次控制更新都依赖缓慢 API 调用的做法。一个转换层会返回带有不确定性的物理量，帮助模型在选择下一步动作之前理解发生了什么。<br><br>真实设置使用 Franka FR3，通过关节扭矩和机器人雅可比矩阵估算力，不使用腕部力/扭矩传感器。固定的力、速度和工作空间保护机制保持在模型控制之外。该结果覆盖了此设置下每项任务的十次试验，而非确立跨机器人和环境的无限制可靠性。<br><br>ForceHarness：将力转化为冻结前沿模型的行动与物理<br><br>论文：<a href="https://arxiv.org/abs/2611.21099" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.21099</a>  <br>项目：<a href="https://showlab.github.io/ForceHarness" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://showlab.github.io/ForceHarness</a>  <br>代码：<a href="https://github.com/showlab/ForceHarness" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/showlab/ForceHarness</a>  <br>我们的报道：<a href="https://www.jiqizhixin.com/articles/2026-11-29-7" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-11-29-7</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">On six real-robot contact tasks, GPT-6 Astra completed 54 of 60 trials with ForceHarness, compared with 2 of 60 without force access in the authors' evaluation.<br><br>ForceHarness, from ShowLab at the National University of Singapore, gives frozen frontier models a tool interface for contact-rich manipulation. The work is an arXiv preprint and does not require model fine-tuning or task demonstrations.<br><br>The model requests actions such as probing, sliding, or inserting. Local primitives run at controller speed and stop on contact, resistance, a time limit, or another defined condition, avoiding dependence on slow API calls for every control update. A translation layer returns physical quantities with uncertainty, helping the model interpret what happened before choosing its next action.<br><br>The real setup uses a Franka FR3 and estimates force from joint torques and the robot Jacobian, without a wrist force/torque sensor. Fixed force, speed, and workspace guards remain outside the model's control. The result covers ten trials per task on this setup, rather than establishing unrestricted reliability across robots and environments.<br><br>ForceHarness: Turning Force into Action and Physics for Frozen Frontier Models<br><br>Paper: <a href="https://arxiv.org/abs/2611.21099" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.21099</a>  <br>Project: <a href="https://showlab.github.io/ForceHarness" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://showlab.github.io/ForceHarness</a>  <br>Code: <a href="https://github.com/showlab/ForceHarness" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/showlab/ForceHarness</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-11-29-7" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-11-29-7</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6c165abfacae3cea85aa.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ICT NY SMT IFVG将交易形态转回测代码</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_zheergen · 2026-12-19 13:41</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">学 ICT 最让人抓狂的是：亏了永远能找到理由，赚了也说不清为什么。事后看图形，个个都成立；事前下手，全是玄学。<br><br>有人干脆把 ICT 交易员每天手画的线、等的信号，全写成了可以回测的代码。<br><br>ICT NY SMT IFVG，基于 Pine Script v6 开发，MIT 开源。<br><br>有个限制挺有意思：每天只给 85 分钟找入场机会，最多出手一次。<br><br>交易逻辑：<br><br>1️⃣ 美东 09:35–11:00，避开美股开盘最猛的那段波动<br><br>2️⃣ 1 小时结构 + EMA20 + VWAP 定多空方向<br><br>3️⃣ 纳指对纳指、黄金对白银、BTC 对 ETH，比高低点背离<br><br>4️⃣ 等 FVG 反转，回踩缺口边缘或 50% 均衡位入场<br><br>5️⃣ 1R 减仓 60%，剩下移动止损追 2R、3R<br><br>整个交易逻辑很清晰：<br><br>高周期定方向 → 等待流动性扫单 → SMT 背离确认 → IFVG 回踩入场 → 分批止盈。<br><br>我最认同的一句话就在原帖里：ICT 最值得量化的地方，是把那些容易事后解释的形态，变成事前就定好的规则。<br><br>到底 SMT 背离有没有用？加上 IFVG 过滤后能改善多少？光看别人贴的图说不清——有了源码，这两个问题终于可以自己跑一遍。<br><br>支持 NQ、ES、黄金白银、外汇、BTC/ETH等。<br><br>GitHub：<a href="https://github.com/Rakeshks7/ict-ny-smt-ifvg-pine-v6" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Rakeshks7/ict-ny-smt-ifvg-pine-v6</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/40bbe430f9fcb0ac68be.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">爱吃折耳根的Ace <span style="font-size:12px;color:#999999;font-weight:400;">@_zheergen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">好家伙！有人直接把 9 个 AI Agent 组成的股票投研团队开源了！<br><br>支持 A 股、港股、美股，从盘前分析、盘中盯盘到盘后复盘，甚至连多空双方的辩论过程都能推送到手机上。<br><br>PanWatch（盯盘侠），2.7K Stars，MIT 开源，一套集成 TradingAgents 的 AI 智能盯盘系统。<br><br>只需要在持仓页面点击一下，AI 就会从技术面、基本面、市场情绪和新闻消息四个维度展开分析。<br><br>多空辩论 → 风控审查 → 投资经理汇总，按照作者的介绍，3–5 分钟就能生成一份完整的投研报告。<br><br>核心亮点：<br><br>1️⃣ 多市场监控：支持 A 股、港股、美股行情及多券商账户持仓管理。<br><br>2️⃣ 盘前分析：结合隔夜市场走势、财经新闻及技术形态生成盘前报告。<br><br>3️⃣ 盘中预警：自动监测放量突破、价格异动及 MACD、RSI、KDJ 指标共振。<br><br>4️⃣ 智能选股：通过 AI 评分筛选潜在机会，支持个股深度分析。<br><br>5️⃣ 盘后复盘：自动总结当日行情、资金流向及次日关注重点。<br><br>6️⃣ 消息推送：支持 Telegram、企业微信、钉钉、飞书及 Webhook。<br><br>我比较喜欢它将 AI 分析与个人持仓结合起来的设计。<br><br>每天市场上有成千上万条新闻，真正值得关注的，是哪些消息可能影响自己持有的股票。<br><br>而且支持 Docker 私有化部署，可以接入 DeepSeek 等模型，也可以通过 Ollama 运行本地模型。<br><br>平时做 A 股、港股、美股，或者想搭建个人 AI 投研系统的朋友，这个项目值得看看！<br><br>GitHub：<br><a href="https://github.com/TNT-Likely/PanWatch" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/TNT-Likely/PanWatch</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6e63174094b70da3d59e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Motorola Signature 27全量解锁支持GrapheneOS</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-19 13:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">GrapheneOS 表示，每一部 Motorola Signature 27 都是解锁的，因此其中任何一部都能够运行 GrapheneOS。<br><br>这款手机已经在售。官方 GrapheneOS 支持将于 2027 年初到来。与较旧的 Motorola 手机不同，解锁它不需要 Motorola 账户，也不需要解锁码，GrapheneOS 表示其“也在努力移除 7 天延迟”。<br><br>GrapheneOS 于 12 月 18 日在一篇 9to5Google 文章下发布了这一消息，该文章担心这款售价 1,599 美元的手机的未来，因为美国运营商不销售它。在同一讨论串中，GrapheneOS 警告称：“我们的许多用户购买了号称已解锁的二手 Pixel，结果发现是被锁定的，不得不退货。”<br><br>本月早些时候，GrapheneOS 在其论坛上表示“解锁不会使保修失效”。它还表示，支持 GrapheneOS 的更便宜的 Motorola 手机将在以后推出。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">GrapheneOS says every Motorola Signature 27 is unlocked, so any of them will be able to run GrapheneOS.<br><br>The phone is already on sale. Official GrapheneOS support is what arrives in early 2027. Unlike older Motorola phones, unlocking it needs no Motorola account and no unlock code, and GrapheneOS says it is &quot;working on getting the 7 day delay removed too.&quot;<br><br>GrapheneOS posted this on 18 December under a 9to5Google article worried about the $1,599 phone's future because US carriers don't sell it. In the same thread, GrapheneOS warned that &quot;Many of our users bought supposedly unlocked used Pixels which turned out to be locked and had to be returned.&quot;<br><br>Earlier this month, GrapheneOS said on its forum that &quot;Unlocking does not void the warranty.&quot; It also says cheaper Motorola phones with GrapheneOS support will come later.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d08328449a75197bf1d8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/20cb2c61ce7413b80661.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Linux Mint 22.3免重装升级至Mint 27</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-19 13:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Linux Mint 22.3 用户现在可以升级到 Mint 27，而无需重新安装。<br><br>Mint 已发布 Adrien 的官方升级指南。升级通过 mintupgrade 进行，这是一个与常规 Update Manager 分开的工具。Mint 表示升级可能需要数小时，并要求你先准备系统快照。<br><br>如果你使用的是 Mint 22、22.1 或 22.2，请先更新到 22.3，再进行升级。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Linux Mint 22.3 users can now upgrade to Mint 27 without reinstalling.<br><br>Mint has published its official upgrade guide for Adrien. The upgrade runs through mintupgrade, a separate tool from the regular Update Manager. Mint says it can take several hours and asks you to prepare a system snapshot first.<br><br>If you’re on Mint 22, 22.1 or 22.2, update to 22.3 before making the jump.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ab18139e663c17ecb9b2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/80a62e507f722090a765.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent Skill脚本默认以本地权限裸跑</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-19 13:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Agent Skills（SKILL.md）并入 Agentic AI Foundation（AAIF）开放生态后，工程团队普遍爱它的渐进加载设计——空闲状态下只占约 100 Token，真正命中任务才把细节和脚本拉进上下文，极省窗口。<br><br>但审查开源或第三方 Skill 包时，千万盯死一个极其要命的盲区：Skill 配套的辅助脚本默认以当前用户的本地权限直接执行，它不是天然沙箱化的。<br><br>给团队内部建 Skill 市场，三条准入铁律焊死：<br>源码扫描严禁硬编码 API Key 与明文凭证；<br>任何带文件系统写入或网络外发动作的脚本，强制收口进受限沙箱容器执行，不得在开发机裸跑；<br>锁死版本号与哈希校验，防止上游仓库静默更新夹带私货。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Astigmo用神经网络演化散光友好编程字体</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @AlotBLAHAJ · 2026-12-18 11:26</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今天看到最酷的文章，作者为自己造了一套散光友好的编程字体 Astigmo。<br><br>作者有轻度垂直散光，加上喜欢用很杂耍（划掉）的姿势用电脑（图 2），没法戴眼镜。垂直散光容易把横向笔画糊掉，于是他建了个 Font factory：先用 465 套字体叠上模拟的散光模糊，训练出一个小型神经网络（是的）充当“散光眼”来认字打分，重点看 il1I、0Oo 这些易混字符；再把字体拆成笔画参数，用梯度下降往高分和自己喜欢的 6 套真实字体靠。<br><br>但是这太像原有那 6 套字体了！于是他在 Claude 的帮助下跑了套 evolution loop，中途去掉对真实字体的约束，约 10 小时内演化出 243 个子代。新字体横画更粗、易混字符区分明显。最后按作者的审美微调、打磨了一下边缘，这套字体就出厂了。<br><br><a href="https://healeycodes.com/evolving-a-coding-font-for-astigmatism" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://healeycodes.com/evolving-a-coding-font-for-astigmatism</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/59a91a29ceaf5f003d57.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/96a9677d1ffefffe4938.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Yakit v1.4.9整合渗透测试与插件系统</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2026-12-19 13:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">yakit v1.4.9-1219 — 一体化渗透测试平台，带有 MITM 代理、Web 模糊测试器、反向连接处理器和插件系统，用于自动化安全测试与利用。<a href="https://ktp.sh/gte6YQrUen" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/gte6YQrUen</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">yakit v1.4.9-1219 — All-in-one penetration testing platform with MITM proxy, web fuzzer, reverse connection handler, and plugin system for automated security testing and exploitation. <a href="https://ktp.sh/gte6YQrUen" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/gte6YQrUen</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f60da4915addc1273773.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
