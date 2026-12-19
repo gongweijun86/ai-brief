@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月20日 05:20">
+<title>AI技术雷达 · 12月20日 05:20 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;OCRmyPDF 为扫描 PDF 添加可搜索文字层</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Clear 端侧降噪将静音段降至-63dB</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Facade Code 让多个编码 Agent 协同工作</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Bob 以 1MB 体积实现 3D 建模渲染</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Orca 轮询 Claude OAuth 凭证存在隐患</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @cxjwin · 2026-12-19 16:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">用 Claude Code 的朋友，如果装了 Orca 看额度，赶紧自查一下，这里面真的埋了个隐蔽的雷。<br><br>查完 Orca 官方文档和 GitHub 源码，实锤了几个细节：<br>1. 默认确实开启：Settings → Accounts → Claude → Claude usage polling 是默认打开的。<br>2. 独立拿你 Token 发请求：它会从 Keychain 或 .credentials.json 读出你 Claude Code 的 OAuth 凭证，由 Orca 进程自己向 <a href="http://api.anthropic.com/api/oauth/usage" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://api.anthropic.com/api/oauth/usage</a> 发请求，而且请求头写死了 User-Agent: claude-code/2.1.0，启动、窗口聚焦及每 15 分钟轮询一次。<br>3. 代理容易漏：它走的是 Electron 的 net.fetch，不读你终端 shell 的代理环境变量；而且这个额度接口比模型本身更容易撞 429 限流。<br><br>客观说一句，目前公开 issue 里还没实锤单靠查额度就被封号的案例，但 Anthropic 条款明确禁第三方收集或中转 OAuth 凭证。以 Anthropic 那个神经质的风控，实在没必要冒这个险。<br><br>避坑路径就在这：<br>Settings → Accounts → Claude → 关掉 Claude usage polling。<br>只留被动读取本地状态栏记录，少看两秒实时刷新，比把账号搭进去划算多了。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OCRmyPDF 为扫描 PDF 添加可搜索文字层</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @JMkernt · 2026-12-20 03:43</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">扫描的 PDF 只能看不能搜，找一句话得一页页翻？OCRmyPDF 给它加一层能搜的文字 📄<br><br>它是开源的命令行工具：把扫描件喂进去，它识别出文字，悄悄垫在原图下面，生成的新 PDF 看着和原来一样，但能全文搜索、能选中复制。合同、说明书、老资料扫成 PDF 后跑一遍，以后查关键词直接定位到页。<br><br>适合手里一堆扫描件、票据、旧书 PDF 的人。先拿一份十几页的扫描件试，确认识别质量，再批量处理整批文件。<br><br>1️⃣ 免费开源：MPL-2.0，仓库约 35533 星<br>2️⃣ 原图不动：只加文字层，版式不走样<br>3️⃣ 能批量：整文件夹挨个处理，也能用 Docker 跑<br><br>坑说清：中文扫描件要装中文语言包并指定语言，不然识别出来全是乱码；扫描太糊、歪得厉害的页，识别率救不回来，先把源文件扫清楚。<br><br>仓库：<a href="https://github.com/ocrmypdf/OCRmyPDF" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/ocrmypdf/OCRmyPDF</a> #PDF工具</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Clear 端侧降噪将静音段降至-63dB</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @desertantlabs · 2026-12-04 15:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">一段户外录音，Clear 处理前后对比。开启声音。经过 Clear 处理后，安静部分的背景噪音从 -39dB 降到 -63dB。Clear 在设备端运行：在 iPhone 16 Pro 上，5 分钟的音频只需 1 秒处理，模型大小为 9MB。已在我们 Swift、Kotlin 和 JavaScript SDK 中提供。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">An outdoor recording, before and after Clear. Sound on. After Clear, the background noise in the quiet parts drops from -39dB to -63dB. Clear runs on device: 5 minutes of audio in 1s on an iPhone 16 Pro, with a 9MB model. In our Swift, Kotlin and JavaScript SDKs.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Facade Code 让多个编码 Agent 协同工作</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @a3nz3g · 2026-11-07 01:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">隆重推出 Facade Code，一个 VS Code 扩展，让 Claude Code、Codex 和其他编码智能体协同工作。<br><br>- Agent Panel：在你已经在用的 VS Code 中并排运行多个智能体，使用你自己的订阅。无需新的 IDE。<br>- Agent Use：智能体可以启动其他智能体、给它们发送消息，并在它们的终端中输入。<br>- Agent Mesh：它们可以跨你所有的窗口和远程机器工作，你还可以用手机管理它们。<br><br>视频中：我在 VS Code 中启动智能体，它们就像普通标签页一样在编辑器中打开，它们互相发消息并互相控制，而我在手机上控制着分布在我的 Mac 和一台 SSH 机器上的 17 个智能体。<br><br>免费且开源（MIT）：<a href="https://github.com/y5ez3g/facadecode" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/y5ez3g/facadecode</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing Facade Code, a VS Code extension that lets Claude Code, Codex and other coding agents work together.<br><br>- Agent Panel: run many agents side by side in the VS Code you already use, with your own subscriptions. No new IDE.<br>- Agent Use: agents can start other agents, send them messages, and type into their terminals.<br>- Agent Mesh: they work across all your windows and remote machines, and you can manage them from your phone.<br><br>In the video: I start agents in VS Code and they open in the editor like any tab, they message and control each other, and from my phone I control 17 agents across my Mac and an SSH machine.<br><br>Free and open source (MIT): <a href="https://github.com/y5ez3g/facadecode" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/y5ez3g/facadecode</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0b1b40091b623518a963.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Bob 以 1MB 体积实现 3D 建模渲染</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HeLi8866 · 2026-12-19 21:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">💥炸了！Anthropic 的 Rattle 刚发布，就有人搞出了一个仅 1.03MB 的 3D 引擎，脚本建模全流程比 Blender 快 220 倍！！<br><br>项目名叫 Bob，专门为 AI Agent 打造，集 3D 建模、灯光和路径追踪渲染于一体。<br><br>对比 Blender：<br><br>▪ 建模全流程速度快 220 倍 <br>▪ 纯建模速度快 27 倍 <br>▪ 内存占用仅为其 1/111 <br>▪ 程序体积仅为其 1/145<br><br>对比轻量级建模工具 Sculta：<br><br>▪ 建模全流程速度快 2 倍 <br>▪ 纯建模速度快 2.3 倍 <br>▪ 内存占用仅为其 1/3 <br>▪ 程序体积仅为其 1/4<br><br>Blender 功能全面，但本体就有 149MB，还需要额外的依赖库。<br><br>而 Bob 硬生生把脚本建模、材质、灯光、动画和路径追踪渲染全部塞进了一个 1.03MB 的文件里，甚至不需要任何运行时依赖！<br><br>对于 AI Agent 来说，根本不需要复杂的图形操作界面，能够直接通过代码生成、渲染和导出 3D 模型才是关键。<br><br>项目还自带 SKILL.md，采用 MIT 协议免费开源！<br><br>GitHub 仓库放评论区了👇  </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6415cf74f819e49e6f57.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Swarmholler 支持本地检索 1186 万图书</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @heydengai · 2026-12-19 19:32</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anna’s Archive 刚关停没几天，就有人把它做成了离线版。<br><br>开源项目 Swarmholler，只需 1.71GB，就能在本地检索 1186 万条图书记录。<br><br><a href="https://github.com/emberian/swarmholler" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/emberian/swarmholler</a><br><br>更有意思的是它的设计。<br><br>目录存在你的硬盘里，书存在全球网友的硬盘里。断网搜书，联网按需下载。<br><br>以前找书，怕网站被关。<br><br>以后找书，怕最后一个做种的哥们关机。😂</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>HTML Canvas 集中对比多版 AI 原型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @t20000622yy · 2026-12-19 19:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我平常会让 AI 直接写 HTML 来画设计原型。<br><br>但是有时候一改就是好几版，然后每个版本又总是经常会有各自的我喜欢的地方，就很想把它们放在一起，直观地看看每一版之间的变化。<br><br>正好前几天在推上看到一个博主分享他的设计流程，觉得挺有意思，就自己也做了个给 AI 用的小工具，叫 HTML Canvas。<br><br>可以直接让 AI 把它画的每一版 HTML 原型都摆在同一张画布上，方便对比、体验交互，还可以直接在上面批注，让 AI 接着改。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5322a62269d2e99ac565.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
