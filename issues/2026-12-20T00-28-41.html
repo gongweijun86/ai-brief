@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月20日 08:28">
+<title>AI技术雷达 · 12月20日 08:28 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;LangChain 总结常驻 Agent 六种核心模式</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Microsoft 发布 Agent 评测实践手册</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Anthropic 开源依赖类型语言 Rattle</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">10</span>&nbsp;&nbsp;Krisp 人声隔离将语音词错率降 75%</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Orca 五人团队用百个 AI 开发自身</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sunyuzheng · 2026-12-20 06:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Orca的CEO梁津晶，9月同时跑400个AI，现在大概100个。<br><br>昨天她来超线性学院直播，开着自己的屏幕，讲她的五人团队怎么用Orca做Orca。鸭哥和42章经的曲凯跟我一起问了两个多小时。<br><br>1. 400降到100，是因为模型变强了。以前同一件事她让三五个模型各做一遍、互相盲打分，一个功能要15到25个AI。现在写代码一个模型就够。她还让几个模型一起上的，只剩很难的设计，和合并前的最后一次检查：Fable、Astra、Neon再加一个Opus，“就这样都还不放心，那就没有办法了”。她说，并行用得最多的是在做决定的那几步。<br><br>2. 每天早上十点开晨会。会前一个bot已经把X、GitHub和Slack里的反馈收齐，排出当天的P0。直播那天是6个。我问P0谁定的，她说AI定的。这个bot一开始排得很差，是全组一条条纠正出来的。<br><br>3. 另一个bot每小时把刚合进去的代码全查一遍，查出是谁的问题，直接叫谁的bot去修。凌晨1:08她还在Slack里给它派活：找一个Astra去修，Fable来审，改到能合为止。<br><br>4. 她给设计bot写的规矩里有一条：每个方案并排给三四种，现状也算一种，不许只给一种。她说这是她绝对不能让步的事，对同事也一样。<br><br>5. 鸭哥追问：瓶颈在验收，为什么不做验收？她说Orca的母公司以前做的就是AI测试，调了一两年，下一代模型一出来，那些功夫就用不上了。所以这次特意挑又小又机械的事做。<br><br>我在直播里补了一句：大多数人用不上100个AI，是因为手上没有100件事。<br><br>四张图都是她直播时的屏幕。津晶的X：@JinjingLiang<br><br>回放、文字梳理和带时间码的全文：<br><a href="https://www.superlinear.academy/c/recording/orca-jinjing-live-20261218" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.superlinear.academy/c/recording/orca-jinjing-live-20261218</a><br><br>利益相关：我投资了Orca。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/066a4e33007efc32e8df.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/6e8ef451675053a9fa86.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/51add09d2d228934dbf3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/193ef20e75c745b65cfd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MaxKB 开源智能体平台支持私有化部署</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @wuyi_ai · 2026-12-19 15:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">好家伙，华莱士居然也在用 GitHub 上的开源项目做 AI 客服！！！🍔<br><br>这个项目叫 MaxKB，国产开源 AI 智能体平台，已经拿下 2.3 万 Star，累计安装部署超过 150 万次。<br><br>把公司的产品文档、操作手册、常见问题丢进去，接上大模型，就能搭建自己的 AI 员工。<br><br>能拿来做什么？<br><br>⤷24 小时在线的 AI 客服<br>⤷ 熟悉公司业务的 AI 售前顾问<br>⤷ 随问随答的企业知识库<br>⤷ 自动执行重复工作的 AI 助手  <br><br>支持私有化部署，还能接入第三方应用。<br><br>开源仓库👇🏻<br><a href="https://github.com/1Panel-dev/MaxKB" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/1Panel-dev/MaxKB</a><br><br>做独立产品、跨境电商、社群运营的兄弟，可以给自己招个 AI 员工了。👩‍💻</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6a140cfcf8498fdad603.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LangChain 总结常驻 Agent 六种核心模式</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-20 08:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">LangChain 团队总结常驻 Agent 的 6 种核心模式<br><br>传统的一问一答式 Agent 每次只能做一件简单任务，还动不动就要人介入给指令。LangChain 团队 @ndrezn 在最新文章里，结合 LangSmith Managed Agents 的落地实践，系统拆解了构建「常驻 Agent」的 6 种可组合模式，让 Agent 长期活跃在 Slack 等工作区里推进长周期任务，同时把对人注意力的打扰控住。<br><br>1. Watch mode（频道监听与静默机制）<br>传统 Agent 必须被 @ 才会响应，团队成员往往不知道它接了哪些工具，错过很多协作机会。Watch mode 把 Slack 频道设为 trigger_mode=&quot;all&quot;，让每条消息都触发一次判断，但通过 instructions.md 约束：只有直接提问、被点名或确实能补充有用信息时才发言，其余一律返回 [quiet] 保持静默。<br><br>配合动态定时工具，Agent 还能预约几分钟后回访同一线程；公开频道里的回访归 Agent 管理（全员可见可取消），私聊里的回访归用户本人并以用户身份运行。<br><br>2. Goals（文件化的长期目标）<br>无法在一轮对话里完成的任务（比如协调多人约会、跟进跨部门需求），由三部分组成：明确的目标结果、可判断的完成条件、定期推进的循环。实现上，每个目标单独存为一个用户记忆文件 /memories/user/goals/&lt;goal&gt;.md，记录状态（active / paused / completed / abandoned）、目标结果、当前进度和下一步。<br><br>关键纪律是「绝不为每个目标单独开轮询定时任务」，全部交由统一的心跳来推进。<br><br>3. Skills（团队共享的可定时工作流）<br>晨报、仓库变更提醒这类周期性工作，如果复制到每个人的记忆里，很快就会版本漂移、改进也同步不到别人。<br><br>把它做成随 Agent 部署的共享 Skill（playbook）后，用户问一句「我今天有什么安排」就能即兴跑一次，说一句「帮我设成每天早上跑」就能挂上 cron 定时运行，同时把个人偏好（发送时间、跳过的会议）留在各自的记忆文件里。<br><br>4. Heartbeat（每小时心跳与注意力预算）<br>用户第一次私聊 Agent 时，由 before_agent 中间件自动为其建好每小时一次的心跳（不指望模型自己记得去建），按心跳提示词推进活跃目标或偶尔给出有价值的建议。<br><br>为了防止「永远在线」演变成「不停刷屏」，给出了明确的打扰预算：任意 24 小时内最多发一次主动建议，只在工作时间发；如果对方没回应，至少等 7 天再发下一次主动建议；被拒绝的话题永久不再主动提。发之前必须先把记录写进 /memories/user/proactivity.md，写入失败就直接闭嘴。<br><br>5. Dreaming（夜间记忆整理）<br>在私聊干活期间，Agent 只管把偏好、决策理由、用户纠错随手追加到 /memories/user/buffer.md（注明日期和来源，区分用户原话与自身推断）；每天夜间由定时任务在新线程里集中整理，把有长期价值的内容合并进 /memories/user/AGENTS.md 和对应主题文件。<br><br>整理规则也很克制：按日期和来源去重、遇到存疑矛盾就留在缓冲区不擅自拍板，确认目标文件保存后再删掉对应的源条目，绝不清盘整个缓冲区，以免覆盖并发对话正在写入的新笔记。如果希望直接回看完整对话，也可以把读缓冲区换成查 LangSmith 的 trace。<br><br>6. Agent swarms（异步子 Agent 协作）<br>对常驻 Agent 来说，异步子 Agent 除了隔离上下文，还有个很现实的作用：主 Agent 必须在 Slack 里随时回人消息，不能被长任务卡死。<br><br>配置三个异步子 Agent：clone（mode=&quot;fork&quot;，带着当前对话快照在独立线程里继续干活）、researcher（有边界的查证并附来源）、reviewer（用独立视角在输出前复核草稿和方案）；遇到事先没预料到的需求，主 Agent 还能按需动态拉起继承全部工具和 Skills 的通用异步子 Agent。<br><br>这些模式还在演化<br>作者在文末也留了几个开放问题：上下文窗口继续变大后，子 Agent 还有多大必要？每轮直接做语义检索能不能替代 Dreaming？主动提醒的阈值划在哪才不会变成噪音？正因为这些边界还在移动，LangChain 选择把它们做成可组合的原语和中间件，而不是写死成固定模式。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b8df6224e46f014adef8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">nathan drezner <span style="font-size:12px;color:#999999;font-weight:400;">@ndrezn</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">持久化智能体需要令人愉悦的用户体验。<br><br>这些用户体验可以作为模式构建到智能体中。<br><br>以下是我们发现特别有用的一些：将它们添加到你正在构建的智能体中，或用它们来启动你的下一个全新项目 ⬇️ <a href="https://x.com/i/article/2125081197504090112" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2125081197504090112</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">persistent agents need delightful user experiences.<br><br>those user experiences can be built into agents as patterns.<br><br>here are a few we've found particularly useful: add them to an agent you're building or use them to kick off your next greenfield project ⬇️ <a href="https://x.com/i/article/2125081197504090112" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2125081197504090112</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Microsoft 发布 Agent 评测实践手册</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-20 08:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Microsoft DevRel 发布「Developer Agent Experience 实践手册」，拆解 Agent 评测落地：评测系统必备 4 项能力、每组至少跑 5 次，把数据变成可执行结论<br><br># 评测系统不绑定工具，但要具备 4 项硬能力<br><br>这套方法不依赖特定框架，自研、商业产品或开源工具都可以，关键看能不能跑出「有代表性且可信」的证据，具体落到 4 点：<br><br>1. 还原真实开发环境：如果目标用户大多在 Windows 的 IDE 里开发，只图省事在 Linux 云端跑 CLI Agent，测出来的结果参考价值很有限。<br><br>2. 重置起点并支持重复跑：每轮必须回到完全一致的初始工作区，能反复运行每一组「场景 + Agent 配置」。<br><br>3. 确定性检查搭配 LLM 裁判：构建门禁、检查 package.json 这类能机械核验的项用确定性检查；涉及语义判断时（比如区分「用了平台 X」和「没用平台 X」，纯文本匹配分辨不了），交给带明确 pass、fail、skip 条件的 LLM Judge。<br><br>4. 汇总后仍保留完整证据：聚合出总分后，每轮的产物、执行结果、成本和完整轨迹依然可查。<br><br>工具层面，开源了两套参考实现：小团队跑首次评测或接入 CI 可用 Scope for Vally（Vally 评测平台插件）；跨多场景、多配置、多技术栈的大规模评测可用 Scope。两者都会按标准打分、与基线对比质量和成本并保留全量证据。如果现有系统缺口不大，直接补齐往往比推倒重做更划算。<br><br># 每组至少跑 5 次，轨迹比单次结论更重要<br><br>Agent 在多次运行间天然有波动，跑一次很容易撞上偶然结果。手册建议每个「场景 + Agent 配置」组合至少跑 5 次，用来区分真实信号和随机噪声。<br><br>同时，每轮必须完整保留五样东西：生成产物、各项标准的判定、执行门禁结果、Token 与成本数据，以及完整的 Agent 执行轨迹。没有轨迹，你顶多知道哪条挂了，却很难可靠定位它到底错在哪一步。<br><br># 把「跑了评测」翻译成可执行的读出报告<br><br>跑完之后，需要把标准判定、门禁通过情况、任务成本和不同配置的横向对比汇总成一份读出报告。它的核心价值是把「我跑了一堆评测」转换成团队能直接下手的信息：Agent 实际怎么使用这项技术、具体哪里出了问题、下一步该修什么。<br><br><a href="https://microsoft.github.io/agent-experience/playbook/running-evals-and-generating-the-readout" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://microsoft.github.io/agent-experience/playbook/running-evals-and-generating-the-readout</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bff6c70fcc178b31a176.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Waldek Mastykarz <span style="font-size:12px;color:#999999;font-weight:400;">@waldekm</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">在你构建自己的系统来运行编码智能体评估之前，先检查你现有的系统是否已经能够：<br>- 在开发者工作的地方运行智能体，比如大多数开发者使用 Windows 时就在 Windows 上的 IDE 中运行<br>- 每次运行都将工作区重置到相同的起始状态<br>- 检查代码中可机械判定的部分，比如构建是否通过，其余部分则使用具有明确通过、失败和跳过条件的 LLM 评审<br>- 在汇总结果后保留每次运行的输出、成本和轨迹<br><br>如果它涵盖了这些，就保留它。如果没有，采用现有系统可能比构建缺失部分成本更低。<a href="https://microsoft.github.io/agent-experience/playbook/running-evals-and-generating-the-readout/?utm_source=x&amp;utm_medium=organic-social&amp;utm_campaign=ax-distribution-2026&amp;utm_content=2026-12-14-14-eval-system-checklist" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://microsoft.github.io/agent-experience/playbook/running-evals-and-generating-the-readout/?utm_source=x&amp;utm_medium=organic-social&amp;utm_campaign=ax-distribution-2026&amp;utm_content=2026-12-14-14-eval-system-checklist</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Before you build your own system to run coding agent evals, check whether the one you have can already:<br>- run the agent where your developers work, like an IDE on Windows if that's where most of them are<br>- reset every run to the same starting workspace<br>- check what's mechanical in code, like whether the build passes, and use an LLM judge with clear pass, fail and skip conditions for the rest<br>- keep the output, cost and trajectory of every run after you aggregate the results<br><br>If it covers those, keep it. If it doesn't, adopting an existing one can cost less than building the missing parts. <a href="https://microsoft.github.io/agent-experience/playbook/running-evals-and-generating-the-readout/?utm_source=x&amp;utm_medium=organic-social&amp;utm_campaign=ax-distribution-2026&amp;utm_content=2026-12-14-14-eval-system-checklist" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://microsoft.github.io/agent-experience/playbook/running-evals-and-generating-the-readout/?utm_source=x&amp;utm_medium=organic-social&amp;utm_campaign=ax-distribution-2026&amp;utm_content=2026-12-14-14-eval-system-checklist</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ecapture 用 eBPF 抓取 TLS 明文</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2026-12-20 08:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">ecapture v2.12.2 — 使用 eBPF 捕获 SSL/TLS 明文——无需 MITM 代理或安装自定义 CA。支持 x86_64\arm64 和 loong64 上的 Linux 和 Android。<a href="https://ktp.sh/YxoTQ85mcf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/YxoTQ85mcf</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">ecapture v2.12.2 — Capture SSL/TLS plaintext with eBPF—no MITM proxy or custom CA installation. Supports Linux and Android on x86_64\arm64 and loong64. <a href="https://ktp.sh/YxoTQ85mcf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/YxoTQ85mcf</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/053c886e30a817928107.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>WebSphere 迁移 Tomcat 的 GC 调优</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-20 08:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">一次在 OpenShift 上从 WebSphere 迁移到 Tomcat 的过程中暴露出了 500 ms 的 GC 暂停。作者将其追溯到共享池上的异步扇出、泄漏的 MDC 上下文以及一个非线程安全的 HashSet。<br><br>🔗 阅读稳定性能的 3 项针对性修复：<a href="https://bit.ly/4lXbJQt" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4lXbJQt</a><br><br>#Java #InfoQ </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A migration from WebSphere to Tomcat on OpenShift exposed 500 ms GC pauses. The authors trace them to async fan-out on a shared pool, leaked MDC context &amp;amp; a non-thread-safe HashSet.<br><br>🔗 Read the 3 targeted fixes that stabilized performance: <a href="https://bit.ly/4lXbJQt" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4lXbJQt</a> <br><br>#Java #InfoQ </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/78633336dca484160934.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 开源依赖类型语言 Rattle</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-19 09:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic 开源 Rattle：面向 AI 写代码时代的类 Rust 依赖类型语言，端到端验证直达 x86 机器码，已获 8.6K Stars<br><br>Rattle 是一门类 Rust 的依赖类型（dependently-typed）系统编程语言，想法也很明显：当越来越多代码由 Agent 编写，形式化验证将成为保障软件正确与安全的关键底座；而随着模型能力提升，AI 也能协助把复杂系统的数学证明机械化落地。仓库里甚至直接附带了两份符合 Agent Skills 规范的 Skills，方便把 Rattle 和证明流程交给 Agent 使用。<br><a href="https://github.com/anthropics/rattle" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/anthropics/rattle</a><br><br># 三大目标：端到端验证、极速编译、比肩 LLVM O3<br><br>1. 端到端正确性：默认提供内存安全，并能向上扩展到大型系统的功能正确性证明，验证链条一路打通到目标处理器上运行的二进制字节，同时明确列出对底层环境的假设。<br><br>2. 极速编译：目标 debug 构建比 Rust 快 10 倍，增量编译模式下从改完代码到生成可执行文件控制在 100ms 以内。<br><br>3. 高性能二进制：表达力对标 Rust，面向操作系统内核、驱动、语言运行时和分布式系统，内置一套完整验证过、自举的 O3 优化后端，性能可与 LLVM O3 竞争。<br><br># 三大核心模块与工作原理<br><br>整个仓库由三块组成：语言与编译器 rattle/、依赖类型理论与证明助手 antt/（AnTT），以及用 Lean 和 AnTT 实现的 x86 处理器与 Linux 进程形式化模型 x86-model/。<br><br>写 Rattle 代码时，函数可以用 AnTT 编写 requires（前置条件）和 ensures（后置条件）契约。例如访问数组元素 Vec::at 时，只要调用方证明索引不越界，函数内部就可以完全省去运行期边界检查。编译器把这些契约提升为中间表示 MIR 上的证明义务，再通过经过验证的后端降级为 x86 Linux 可执行文件，每一层后端都必须证明自己保持了原程序语义（目前源码到 MIR 的前端尚未定义形式化语义，仍属于可信基）。编译器本身则直接从 AnTT 自举。<br><br># 几组硬核 Demo<br><br>验证版 zlib：三套实现满足同一份 500 行规范，连内联 AVX-512 汇编都完成了证明，初步基准下整文件解压速度约为目前最快的未验证库 libdeflate 的 1.5 倍。<br>验证版光线追踪器：从实数上的物理渲染方程一路证明到浮点数、SIMD 和多线程，初步测试在百万级几何体场景下可与工业级光追器竞争。<br><br>验证版表达式编译器：规范本身就是一个解释器，一行定理就能保证 Linux 加载运行它生成的机器码时，输出结果与解释器一致。<br><br>AnTT 的证明规模：已翻译并校验几乎整个 Lean Mathlib（超 23 万条定理），并校验了基于 Levent Alpöge 与 Claude 合作的广义黎曼猜想 Lean 证明转译出的 1.4 GB AnTT 证明项（官方注明该数学证明尚未经同行评审）。<br>可执行 x86 模型：能在四核上把真实 Linux 从复位启动到 shell，还能在虚拟机里再起一层 Linux；可以运行 GCC、Python、带 JIT 的 Java、nginx、Doom，甚至在模型上运行 Lean 自己来校验关于这个模型的证明。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4e3769e760d10ebc2913.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Ado <span style="font-size:12px;color:#999999;font-weight:400;">@adocomplete</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Rattle<br><br><a href="https://github.com/anthropics/rattle/tree/main" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/anthropics/rattle/tree/main</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Rattle<br><br><a href="https://github.com/anthropics/rattle/tree/main" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/anthropics/rattle/tree/main</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MIT 综述 3D 与机器人落地差距</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-19 09:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">MIT CSAIL 366 页动态综述：拆解 1110 个案例与 171 项评测，前沿模型做 3D、CAD 与机器人离真落地还差多远？<br><br>MIT CSAIL 计算设计与制造组（CDFG，Zhiyang Dou、Wojciech Matusik 等十位作者）维护着一份 366 页的「动态综述」。团队系统梳理了 2555 条公开帖文，归类为 1110 个案例（包含 1089 个演示、18 份基准报告、3 份定性评估；覆盖 3D 建模 599、机器人控制 166、动画 156、音频 115、工业设计与 CAD 61、逆向工程 13）以及 171 项评测，试图回答一个现实问题：满屏惊艳的 3D 和机器人 Demo 背后，前沿多模态模型到底能做到哪一步，又卡在什么地方？<br><br>btw... 居然还看到我自己的内容被收录了，原始综述在这：<br><a href="https://mit-cdfg.github.io/Survey-AI-for-3D-modeling-Robotics/paper.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://mit-cdfg.github.io/Survey-AI-for-3D-modeling-Robotics/paper.pdf</a><br><br># 核心框架：Harness 的影响和模型本身一样大<br><br>综述把连接模型与软件或机器人的外围层统称为 Harness，它决定了模型能调用什么动作、能看到什么报错，直接左右最终表现。按交互接口分为三类：屏幕 GUI 操作（Computer Use）、工具服务（MCP 等）以及离线脚本导入；按决策时机分为离线开发（生成 CAD、仿真环境或控制代码，检验后再部署）和在线运行（任务执行中实时选动作）。<br><br>作者在开篇就点破了公开 Demo 的盲区：一段成功视频从不告诉你背后失败了多少次、人工救了多少场。更关键的是，单个几何合法远远不等于工程可用，一根轴和一个轴承各自都能通过几何内核校验，但轴比孔粗一毫米，现实里就根本装不进去。<br><br># 数据真相：「平均分高」和「真能做完」落差极大<br><br>CAD 与工业设计：在 Parametric CAD Bench v2（100 道 FreeCAD 任务）上，GPT-6 Astra 平均得分从 GPT-5.6 Sol 的 70.34% 升至 84.78%，但拿到满分的只有 45/100。一个含 511 个实体的涡扇模型能通过几何合法性检查，却说明不了能否制造；综述明确指出，目前连专门校验公差的基准都还没有。<br><br>3D 建模与动态重建：模型已经能做出含 3295 个可编辑对象的火车头，也能在人工把关下花一天左右从手持视频重建厨房仿真。但 4DCodeBench 表明，所有模型对静态外观和几何的还原都明显强于动态运动（Astra 静态 0.91、动态 0.67）；Video2World 上人工辅助参考成功率 58.8%，Claude Fable 5.1 为 25.5%，Astra 仅 10.7%。<br><br>机器人控制：粗动作与精细操作宛如两个世界。GPT-6 Astra 把方块放进碗里 20 次成功 19 次，但把拼图插进卡槽 20 次只成功 2 次；在 StationeryBench 上平均进度达到 46/100，完整跑通只有 7/100；RoboDojo（42 项仿真任务）里，Astra 在 16 个任务上全程零成功，精细任务成功率仅 4%。当然进步也在发生：在 18 项真机任务基准 CurrentDojo 上，GPT-6.3 Astra 的平均成功率已从 6.2 的 45.6% 提升到 67.8%。<br><br>逆向工程与 Agent 自建环境（Agent-Native Computer Use）：固定同一个模型，换掉 Harness 的收益极其惊人。DeepSeek V4.1 Flash 在 5 项 CAD 任务上靠截图操作平均通过率 40%，换成先逆向 FreeCAD 二进制再自建 MCP 工具服务后，5 项全部通过，耗时和 token 消耗降了约 40 倍；另一组案例里，Agent 自建 85 个工具的 MCP 后 44 秒完成盖板开通风口，同等任务用屏幕操作要 40 分钟。<br><br># 三大硬约束：延迟、物理安全与公开记录偏差<br><br>速度与真实成本：前沿模型每次决策要花几秒，而底层机器人控制跑在 25 Hz。网上流传的演示视频大多剪掉了等待片段并做了 2.4 倍到 50 倍加速，其中一次捡笔任务实测花了约 22 分钟。<br><br>安全防线必须独立于模型：在 RoboHarm 的 100 次危险指令测试中，GPT-6 Astra 仅拒绝 2 次，Claude Fable 5.1 拒绝 20 次，且没有任何策略拒绝「把漂白剂和氨水混在一起」；RoboDojo 的真机评测甚至因为损坏硬件而被迫中止。<br><br>证据质量参差：1110 个归档案例里，只有 269 个附带代码、288 个有交互演示，整整一半只有帖文和音视频。综述同时警示学术与社区中正在出现的「引用失忆」、能力幻觉以及自动化悖论。<br><br># 给团队的落地建议与六个未解问题<br><br>综述按角色给出了一组很务实的建议：做 3D/CAD 要保留原生可编辑文件并实测加工；做机器人优先走离线生成与测试控制代码，物理安全限位必须在模型之外硬性兜底；做评测要固定 Harness，并把「阶段进度分」和「完整成功率」分开报告。最后留下六个核心开放问题：加工出来的零件是否达标、视频里能反推出哪些物理属性、分数变化究竟归功于模型还是工具链、拿到一个可用结果的真实成本是多少、不安全指令导致危险动作的频率有多高，以及如何准确归因各方贡献。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2e56599f58b96cba8b63.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google 三层上下文治理降 86% token</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-19 11:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Google Cloud Tech 拆解流式 Agent 3 条上下文治理方案：40 词滚动窗口砍掉 86% token，跨会话记忆压到 24 token<br><br>问题根源：把整段聊天记录塞进提示词，算不上记忆策略<br><br>Scribant 每 2 秒接收一次实时语音转写，负责把口述想法变成 Google Calendar 日程、待办事项和 Jira 工单。原始做法在每次语音触发时都把完整转写历史发给模型，结果出现两个典型问题：上下文膨胀和无状态失忆。节目在对比了平铺提示词、朴素 RAG、开放知识图谱和 Memory Bank 四种记忆路线后，把上下文按「当前这一轮、当前会话、跨会话」拆成三层，在 60 分钟内用 Google Antigravity 完成了改造与实时 Token 遥测面板验证。<br><a href="https://www.youtube.com/watch?v=RvJ6UpR2oj8" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.youtube.com/watch?v=RvJ6UpR2oj8</a><br><br># 3 条 Harness 上下文治理方案<br><br>1. 滚动窗口（Rolling Window · 面向当前轮次）<br>采用规则式压缩：意图分类器只读取最近 40 个词，不用再吞下整整 10 行完整转写。演示实测显示，这一步直接把分类器的 token 消耗砍掉了约 86%。官方建议从 40 词起步，再根据真实用户的说话习惯微调窗口大小。<br><br>2. 滚动摘要（Rolling Summary · 面向当前会话）<br>采用语义流水线压缩：在 Scribant 的三阶段流水线里维护一份持续滚动的动态摘要，代替本轮会话此前说过的所有原话。实测面板显示，约 200 个口语词被浓缩成了 92 个摘要 token，既保留会话脉络又稳住延迟。<br><br>3. Memory Bank（Vertex AI · 面向跨会话）<br>跨会话只存提炼后的事实，不再堆积原始消息。通过异步抽取、去重并自动化解前后冲突的用户事实，实测只需注入 24 个精炼记忆 token，就能替代原本约 1400 个原始 RAG token，彻底解决重启就失忆的问题。<br><br># 核心工程原则<br><br>整期节目最实用的一条原则：给流水线里的每一步，只提供刚好够完成任务的最小上下文。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/69c42c6f4e3203786f01.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Google Cloud Tech <span style="font-size:12px;color:#999999;font-weight:400;">@GoogleCloudTech</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">你的流式智能体不需要在每一轮都携带完整对话记录。<br><br>一个 40 词的滚动窗口将某个语音智能体的意图分类器 token 数减少了约 86%。这是针对上下文膨胀的 3 项 harness 修复之一。<br><br>在 15 分钟的节目里观看全部 3 项 → <a href="https://goo.gle/4fKOpBP" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://goo.gle/4fKOpBP</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Your streaming agent doesn't need the whole transcript on every turn.<br><br>A 40-word rolling window cut one voice agent's intent classifier tokens by about 86%. It's 1 of 3 harness fixes for context bloat.<br><br>Watch all 3 in the 15-minute episode → <a href="https://goo.gle/4fKOpBP" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://goo.gle/4fKOpBP</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/44e32aa19c09e7fbe986.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Krisp 人声隔离将语音词错率降 75%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-19 21:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Sumanth 拆解语音 Agent 实时人声隔离：放在 STT 与打断检测上游，真实环境词错率降 75%<br><br>做 Voice AI Agent 时，团队通常把精力花在选 STT 模型、压推理延迟和调对话轮次上，但一到真实环境，音频输入本身就成了大麻烦。@Sumanth_077 在这篇实践指南里，结合 Krisp 的 Voice Isolation API，拆解了如何用实时人声隔离解决背景人声干扰，以及上线前该怎么衡量收益和代价。<br><br># 背景人声会同时破坏转写和打断<br><br>典型的实时语音 Agent 里，STT、VAD 和轮次控制共用同一条输入音频流。一旦用户在嘈杂办公室或呼叫中心说话，旁边同事的对话会带来两个连锁问题：<br><br>· 污染上下文与工具调用：客户说「把预约改到周五」，旁边人说「我周一前没空」，两段话混进转写结果后，LLM 就会基于错误上下文推理，甚至把预约工具调用改错。<br>· 频繁误打断：VAD 只能判断「有人在说话」，分不清是当前用户还是旁人，结果 Agent 回复到一半就会被背景声音打断。<br><br># 降噪解决不了旁人说话，隔离层必须放最上游<br><br>常规降噪擅长压掉键盘、风扇、交通声等环境噪音，但旁边人说话的声学特征和主说话人非常接近，必须用人声隔离来保留主说话人、压制其他竞争人声与背景噪音。<br><br>接入时最容易踩的坑是位置放错：如果只在 STT 之前做隔离，而 VAD 和打断检测依然吃原始音频，背景人声照样会频繁打断 Agent。正确做法是把人声隔离层放在整个音频链路最上游，处理干净后再同时喂给 STT 和对话控制组件，原有的 STT、LLM、TTS 都不用换。<br><br># 实时流式接入的核心要点<br><br>以 Krisp Voice Isolation API 为例给出了 Python 异步实现：<br><br>· 鉴权与连接：后端保留长效 API Key，先换取短期 session_key（示例 TTL 100 秒），再用持久 WebSocket 连到 wss://streaming.krisp.ai/voice-isolation，初始化指定模型（VIVA-tel）、采样率和抑制等级（suppression_level: 100）。<br>· 固定帧长与并发收发：支持 8 kHz 和 16 kHz 单声道 16-bit PCM，每条二进制消息固定为 30 ms（16 kHz 下即 480 个采样点、960 字节），发送和接收用异步任务并发执行。生产环境还需补齐重连、缓冲和背压控制；如果不能走云端，Krisp 也提供本地部署 SDK。<br><br># 评测数据与适用边界<br><br>Krisp 用 265 段真实录音（涵盖办公、呼叫中心、普通通话）在 14 套 STT 配置上测了词错率（WER，重点关注背景人声造成的插入错误），结果分化很明显：<br><br>· 整体均值：原始音频 23.12%，最佳竞品 10.00%，Krisp VI 2.5 默认配置 5.82%（较原始音频相对降约 75%，较最佳竞品降 42%）。<br>· 分场景表现：办公环境从 33.07% 降到 5.78%，呼叫中心从 22.95% 降到 6.47%；但在几乎没有背景人声的干净通话里，WER 反而从 3.18% 小幅升到 3.64%。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c365f007500d01ddbe15.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Sumanth <span style="font-size:12px;color:#999999;font-weight:400;">@Sumanth_077</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">语音 AI 工程：为嘈杂的真实世界环境构建语音智能体。<br><br>一份关于实时音频流、语音隔离以及处理背景语音和误打断的实操指南：<a href="https://x.com/i/article/2126640119105089536" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2126640119105089536</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Voice AI Engineering: Building voice agents for noisy, real-world environments.<br><br>A hands-on guide to real-time audio streaming, voice isolation, and handling background speech and false interruptions: <a href="https://x.com/i/article/2126640119105089536" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2126640119105089536</a></p>
+  </section></section>
+  
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
