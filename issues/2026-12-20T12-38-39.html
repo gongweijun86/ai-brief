@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月20日 20:38">
+<title>AI技术雷达 · 12月20日 20:38 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Qwen4-35B-A3B单机实测达64.4 tok/s</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Cloudflare 用 JWT 分析盘点签名算法</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Orca 用常驻 Bot 拆分多 Agent 协作</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen4-35B-A3B单机实测达64.4 tok/s</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @gpuwerkcom · 2026-12-14 00:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Qwen4-35B-A3B 能在一台 DGX Spark（128 GB 统一内存）上运行吗？我们在 llama.cpp 上测得单用户 64.4 tok/s，在 vLLM FP8 上 32 并发时达到 261.8 tok/s。命令、原始日志以及按每小时 $0.79 计费的实机在 gpuwerk 上：</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Will Qwen4-35B-A3B run on one DGX Spark (128 GB unified memory)? We measured 64.4 tok/s single-user on llama.cpp and 261.8 tok/s at 32 concurrent on vLLM FP8. Commands, raw logs &amp;amp; live box at $0.79/hr on gpuwerk:</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Cloudflare 用 JWT 分析盘点签名算法</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KOF97AI · 2026-12-20 19:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">准备排查线上一堆微服务接口还有谁在用 RSA 或 ECDSA 老签名，现在不用逐个仓库翻代码就能先摸底了<br><br>Cloudflare 于 2026 年 12 月 18 日在 GraphQL Analytics API 中上线 JWT 发现分析（accounts.jwtDiscoveryAdaptiveGroups）。运维与安全团队可以直接按主机名、令牌位置、声明签发方 issuer、受众 audience 以及签名算法（如 HS256、RS256、ES256 和后量子算法 ML-DSA-44）统计账号下的 JWT 分布，用于盘点第三方身份商依赖与后量子迁移清单。<br><br>接入前务必看清官方划出的统计边界：该接口按全量请求的 1% 采样，且仅上报返回 2xx 响应的请求中的 JWT（返回计数已按采样还原），查询支持 15 天回溯、7 天窗口与最多 1,000 个分组。官方明确提醒它不会校验 JWT 签名真伪，也不代表应用实际处理了该令牌或已具备后量子就绪能力：<a href="https://developers.cloudflare.com/changelog/post/2026-12-18-jwt-discovery/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://developers.cloudflare.com/changelog/post/2026-12-18-jwt-discovery/</a><br><br>你怎么看？@grok 仅对 1% 且返回 2xx 的请求做 JWT 算法采样统计，用来排查第三方 IdP 的弱签名覆盖率会不会漏掉哪类长尾接口？</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/abe155ba30e2a0163165.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ESP32-S3 软件无线电变身 DECT 基站</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-20 13:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">另一位开发者拿同一款 $5 的 ESP32-S3 Wi-Fi 芯片，把它变成了一台能正常工作的无绳电话基站，且无需任何额外的射频硬件。<br><br>ESP-DECT 由 Gian Klug 在 NoModem 的开源 SDR 协议栈之上构建，它将芯片的 Wi-Fi 射频重新调谐到 DECT 频段，使普通的无绳听筒能够注册并进行双向通话。<br><br>一台 Linux PC 桥接器将通话路由到 SIP 账户、网络电台流或 Home Assistant Assist，在实测的 M5Stamp S3 和 Gigaset A415 上，以最低发射功率可实现 5 到 10 米的通信距离。<br><br>Klug 指出，大部分代码是在人工指导下使用 Claude Code 和 OpenAI Codex 编写的，并警告该射频设备未通过型号认证，且在一个需授权的频段内发射。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Another developer took that same $5 ESP32-S3 Wi-Fi chip and turned it into a working cordless phone base station, with zero extra radio hardware.<br><br>ESP-DECT, built by Gian Klug on top of NoModem's open-source SDR stack, retunes the chip's Wi-Fi radio to the DECT band so an ordinary cordless handset can register and make two-way calls.<br><br>A Linux PC bridge routes calls to SIP accounts, internet radio streams, or Home Assistant Assist, with 5 to 10 meters of range at the lowest transmit power on a tested M5Stamp S3 and Gigaset A415.<br><br>Klug notes most of the code was written with Claude Code and OpenAI Codex under human direction, and warns the radio is not type-approved and transmits in a licensed band.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a6ec8ab776c2cbe59f58.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/c7fae899dc23e2d079e4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">sysxplore <span style="font-size:12px;color:#999999;font-weight:400;">@sysxplore</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">一位开发者在软件层面将一块 $5 的 ESP32-S3 Wi-Fi 芯片变成了一部 4G LTE 手机，无需蜂窝调制解调器，也无需实体 SIM 卡。<br><br>NoModem 是一个采用 AGPL-3.0 许可的开源项目。它把芯片的 Wi-Fi 射频用作软件定义无线电，将其与开源 LTE 软件 srsRAN 的部分组件配合使用，并通过 SoftSIM（以文件形式存储的 SIM 配置文件）进行登录。<br><br>在最新的测试中，“24 次运行全部 24 次”都通过 SoftSIM 登录成功，从运营商处获得了 IP 地址，并交换了 DNS、UDP 和 TCP 流量，运行环境为两个 240 MHz 核心和 512 KB 内存。<br><br>射频侧“始终是连接到运营商核心网的实验室基站，从未连接公共基站塔”。发射功能默认关闭，该项目表示连接仅限在屏蔽实验室中进行。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A developer turned a $5 ESP32-S3 Wi-Fi chip into a 4G LTE phone in software, with no cellular modem and no physical SIM card.<br><br>NoModem is an open-source project under AGPL-3.0. It uses the chip's Wi-Fi radio as a software-defined radio, pairs it with parts of the open-source LTE software srsRAN, and signs in with a SoftSIM, a SIM profile stored as a file.<br><br>In the latest test, &quot;24 of 24 runs&quot; signed in with the SoftSIM, got an IP address from the operator and exchanged DNS, UDP and TCP traffic, on two 240 MHz cores and 512 KB of RAM.<br><br>The radio side was &quot;always a lab cell connected to the operator's core network, never a public tower.&quot; Transmission is off by default, and the project says connecting is for a shielded lab only.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/beb690f1d74fabdf1d57.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/b15263d4e938199334f6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PecoFence 用 Rust 整理 Win11 桌面</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @geekbb · 2026-12-20 20:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Fences 免费、开源平替，适用于 Windows 11 和 10。<br><br>用 Rust 写的 Windows 桌面整理器，任务管理器里静置只吃 2 到 5 MB 内存，带 11 国语言和便携模式。<br><br>把桌面做成 Fluent/Liquid Glass 风格的分区栅栏，能嵌实时文件夹、合多标签页、建智能筛选栏，按 Ctrl + Alt + Space 还能顶层呼出 Peek 并用拼音或 Everything 搜文件。<br><br><a href="https://github.com/DayuanJiang/PecoFence" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/DayuanJiang/PecoFence</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7394e8171dc9d8460690.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax H3 加 LoRA 降低视频颗粒</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @servasyy_ai · 2026-12-20 20:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">前拍条大疆全家桶广告，光凑齐 10 款实机搭暗棚白棚就够折腾了，现在 32 张官网图加开源模型，直接出片！<br><br>大疆全家桶 30 秒 2K 概念片，细节全拉满：<br><br>1、黑白双棚 10 款齐发：MiniMax H3 跑出 13 镜棚拍运镜，从暗棚 Mavic 4 Pro、Air 3S 切到白棚 Mini 5 Pro、Flip、Avata 360、Neo 2 掌上起飞，配 7 处零压字卡。<br>2、去噪卡点双拉满：13 镜跑去颗粒 LoRA 后 1:1 择优换 6 镜（这 6 镜明暗区颗粒均降 27.1%，Flip 环拍降 34.8%）；Lyria 4 定制配乐让 25 处切点与收孔落锁全 0 帧误差，最大差 20 毫秒。<br>3、一分钱都不用：生片、去颗粒和 2K 放大全跑自己 4090（没卡用 Google 送的 Colab 额度），配乐走 Gemini API 也是送的额度。<br><br>做法已开源（也能换别的模型），先收藏👇</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6644b82e79ffe08e164a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">huangserva <span style="font-size:12px;color:#999999;font-weight:400;">@servasyy_ai</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">我的神呐，MiniMax H3 拍高速运动全是颗粒的老毛病，终于给治好了！<br><br>给大疆 FPV 全套重做了条 30 秒 2K 概念片：<br><br>1、去颗粒：用 h3-fight 里「产品广告」的去颗粒 LoRA 配方，11 镜里4 个高速穿越颗粒平均降了约 43%，穿拱桥和松林穿树差不多砍半。用 H3 一定要配 Skill 里的 LoRA！！！<br>2、踩鼓点：Google Lyria 4 定制配乐，18 个切点和结尾「破界凌空。」准星落锁全踩鼓点，最大误差 20 毫秒。<br>3、一分钱都不用：初版跑 Google Colab G4 显卡，配乐走 Gemini API，全是 Google 送的套餐额度；<br>去颗粒重拍和 2K 放大跑自己 4090或者用Google送的Colab额度。<br><br>做法已开源（也能换别的模型），先收藏👇<br><a href="https://github.com/huangserva/h3-fight" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/huangserva/h3-fight</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8f11a48a5aa8571268ad.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Orca 用常驻 Bot 拆分多 Agent 协作</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ai_suxiaole · 2026-12-20 20:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">直接抄作业！Orca CEO 的 4 个常驻 Bot 配置：派活、修 Bug、发版全自动！<br><br>每个常驻 Bot 带着自己的 `SOUL.md` 使命，只负责派活和验收；真正写代码交给独立 `git worktree` 里的一次性 Worker，写完就删，互不干扰。<br><br>怎么配、怎么跑，直接拆解：<br><br>01｜4 个常驻 Bot 的分工与节奏<br>- Eng - Jeff Dean（个人首席工程师）<br>  使命是“清空 CEO 的所有 task”。每 15 分钟扫一遍 GitHub 和 Slack 主动找活，看到 Linear 上指派给她的票，自动开 worktree 修掉。<br>- team-triage-bot（每日晨会分诊员）<br>  每天早上 10 点晨会前跑一次，用 Grok 扫 X，连同 GitHub issues 和 Slack 收拢三路反馈，自动排出 P0 写进 Linear 并 @ 对应工程师。<br>- bot-release-manager（整点发布质检员）<br>  每小时整点扫一次新合入的 commits，自动跑测试并按团队标准做 Code Review，重点盯手机/桌面兼容和 Claude Code / Codex 兼容；发现问题直接发 Slack、建 Linear 票。<br>- Team UX Engineer（全组共用 UX 评审）<br>  团队共用，所有人都能改它的 soul 和 memory。凡是用户可见的改动，写代码前必须先出 3–4 套并排的 HTML 方案（含现状），绝不只给一个选项，拍板后再派 Worker 动手。<br><br>02｜跨模型修 Bug 的 Slack 实战派活<br>遇到 Bug 时，直接在 Slack 线程里 @ `bot-release-manager` 下指令：<br>&gt; @bot-release-manager ask a gpt-6.3-astra worker to solve this, and then ask Fable to review it, and then astra to do review loop until it's ready to land. create PR and merge it and request for cherrypick.<br><br>链路非常清晰：Astra 写代码 → Fable 审查 → 循环修到能合入 → 提 PR 合并并申请 cherrypick，全程不用人盯。<br><br>03｜`SOUL.md` 里最值得抄的 3 条硬规则<br>- 先看方案再写码：前端/交互改动必须并排给 3–4 版 HTML 原型，拍板后才派 Worker。<br>- 拒绝静默降级：先记录自己的判断，再调独立模型（如 `agy neon medium`）给反馈；跑不通就报具体错误，绝不允许静默回退到 Opus。<br>- 设好收敛上限：严格遵守 2–4 轮收敛上限，不收敛直接升级人工；PR 就绪后立刻请 Team Eng Reviewer 做正式审查，审完再汇报。<br><br>把常驻 Bot 当成带 KPI 的“管理者”，把具体编码拆给用完即焚的 Worktree Worker，这才是多 Agent 落地的正确姿势。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1df8013e9556cdee35d3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>agnix 为 Agent 配置提供 Linter</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitTrend0x · 2026-12-20 19:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">AI Agent Skills 技能库又燃爆了 🔥<br><br>bergside 集齐 67 套跨平台设计技能、Trystan-SA 打造产品工程师 UX 与增长技能包、feichanggege 开源电商视觉文案一键 SOP、WenyuChiou 放出 8 阶段科研全流程目录、agent-sh 推出专治 Agent 配置报错的 Linter 与 LSP……全网玩家把 SKILL 文件玩成了下一代「顶级设计总监 + 产品增长专家 + 电商美工文案 + 全能科研助教 + 配置质检官」:<br><br>1️⃣ bergside/awesome-design-skills（<a href="https://github.com/bergside/awesome-design-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/bergside/awesome-design-skills</a>）<br>4,108 星的高质量设计系统技能注册表，一口气收录 67 套跨平台设计 SKILL 文件，Claude Code、Codex、Cursor、Google Stitch 都能直接套用。<br>“写前端页面不再像毛坯房，直接给 Agent 注入顶级设计审美”！<br><br>2️⃣ Trystan-SA/product-engineer-skills（<a href="https://github.com/Trystan-SA/product-engineer-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Trystan-SA/product-engineer-skills</a>）<br>2,084 星的产品工程师专属技能集，帮 Agent 做用户调研、计算核心路径点击数、按 UX 预算跑流程测试，顺手把埋点和增长方案全规划好。<br>“让写代码的 AI 突然长出了产品经理的脑子”！<br><br>3️⃣ feichanggege/ecommerce-visual-copywriting-skill（<a href="https://github.com/feichanggege/ecommerce-visual-copywriting-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/feichanggege/ecommerce-visual-copywriting-skill</a>）<br>1,812 星的中文电商视觉与文案 SOP 技能，丢进商品资料就能输出主图标题、详情页分镜和跨境 Listing 执行卡，兼容 Claude、Codex、Cursor。<br>“电商小白也能一键跑出 5 年资深设计师级别的画面方案”！<br><br>4️⃣ WenyuChiou/ai-research-skills（<a href="https://github.com/WenyuChiou/ai-research-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/WenyuChiou/ai-research-skills</a>）<br>752 星的通用科研工作流 SKILL 文件目录，覆盖文献综述、实验设计、项目记忆管理到论文写作 8 大阶段，自带多语言文档。<br>“发论文做调研不再东拼西凑，整套学术流水线直接托管给 Agent”！<br><br>5️⃣ agent-sh/agnix（<a href="https://github.com/agent-sh/agnix" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/agent-sh/agnix</a>）<br>524 星的 AI 编码助手专用 Linter 与 LSP，一键检查 CLAUDE 文件、AGENTS 文件、SKILL 文件、hooks 与 MCP 配置隐患，主流 IDE 全支持。<br>“在配置文件悄悄把 Agent 搞崩之前，先让质检官帮你把雷排干净”！</section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
