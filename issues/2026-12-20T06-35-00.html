@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月20日 14:35">
+<title>AI技术雷达 · 12月20日 14:35 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;混合注意力成LLM架构新主流</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Agent 上线可靠性工程实践清单</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Grok Bot 云上月产两千 PR</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;长程 Agent 上下文控制的四种方法</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>混合注意力成LLM架构新主流</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-20 09:54</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">纯 Full Attention 的时代，可能真的要过去了。<br><br>Sebastian Raschka 这份年终 LLM 架构盘点，信息密度很高。<br><br>在他收录的 2026 年下半年开源模型中，已经没有一个模型在所有层都使用 Full Attention。一半采用混合架构，另一半甚至完全取消了全局密集注意力层。<br><br>这和 Agent 的发展密切相关。一个 Coding Agent 翻阅大量代码、执行上百次工具调用后，每生成一个 Token 都要为漫长的历史上下文付出计算成本。<br><br>但与此同时，另一个很火的方向 Looped Transformer，却在主动增加每个 Token 的计算量。<br><br>比如 Thinking Machines 的 Inkling 2 Mini，让中间 12 层共享权重、循环执行 3 次，让模型有机会在生成下一个 Token 前完成更多内部推理。<br><br>把这两个趋势放在一起看就很有意思了。<br><br>一边想方设法降低读取历史的成本，一边舍得花更多算力让模型思考。<br><br>我觉得，如何重新分配推理时的算力，会是 2027 年 LLM 架构设计的一条重要主线。<br><br>原文还涵盖了 10 款开源模型的架构对比、Qwen4 本地推理实测，以及中美开源模型之间的技术借鉴，很值得阅读。<br><br>📎 <a href="https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>anarlog 本地优先 AI 会议记事本</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitTrend0x · 2026-12-20 08:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今天 GitHub 开源替代品和 AI 实战 Agent 直接屠榜了！<br><br>5 个星标暴增最狠的项目，专业拆解下！<br><br>1. fastrepl/anarlog<br>本地优先的开源 AI 会议记事本<br>纯 Rust + GPUI 原生打造，不拉机器人进会议室、数据全存本地 SQLite、自带 Key 就能用，直接平替收费的 Granola。<br>🔗 直达：<a href="https://github.com/fastrepl/anarlog" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/fastrepl/anarlog</a><br>开会最烦满屏都是“XX AI 助手已加入会议”，这玩意安静蹲在本地帮你记完还保护隐私。今日狂飙 598 星、总星冲破 1.1 万，打工人刚需直接拉满！<br>🟢<br><br>2. 0x4m4/hexstrike-ai<br>AI Agent 全自动安全渗透 MCP 平台<br>把 150+ 主流网络安全工具打包进 MCP，直接让 Claude、GPT、Copilot 自主调度跑漏洞扫描与安全自动化。<br>🔗 直达：<a href="https://github.com/0x4m4/hexstrike-ai" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/0x4m4/hexstrike-ai</a><br>以前安全工程师要敲半天命令行组合拳，现在 AI 自己挑工具、跑检测、出报告。单日暴涨 334 星、总星 1.57 万，红蓝对抗正式进入 Agent 时代！<br>🟢🟢<br><br>3. google/GNM<br>Google 开源参数化人体模型与感知栈<br>Google 正式放出 GNM 开源生态，首发 GNM Head，从底层统一数字人与人体 3D 感知建模管线。<br>🔗 直达：<a href="https://github.com/google/GNM" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/google/GNM</a><br>大厂一出手就是基础设施级标准，做数字人、动作捕捉和空间计算的开发者直接少走三年弯路。今天猛涨 329 星，开源视觉圈直接沸腾！<br>🟢🟢🟢<br><br>4. NVIDIA/physicsnemo<br>英伟达开源物理 AI 训练与部署框架<br>基于 PyTorch 的 Physics-AI 全栈框架，专门用来研究、训练和规模化部署懂物理规律的科学大模型。<br>🔗 直达：<a href="https://github.com/NVIDIA/physicsnemo" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/NVIDIA/physicsnemo</a><br>当纯语言模型还在卷嘴皮子，老黄已经把流体、材料、气象这些硬核物理世界搬上 GPU 了。单日再收 305 星，硬科技护城河深不见底！<br>🟢🟢🟢🟢<br><br>5. HKUDS/Vibe-Trading<br>港大开源个人 AI 交易 Agent<br>一条命令给你的 Agent 装上完整交易研究与执行能力，把分析、策略和盯盘融成一个私人交易副驾。<br>🔗 直达：<a href="https://github.com/HKUDS/Vibe-Trading" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/HKUDS/Vibe-Trading</a><br>写代码有 Vibe Coding，现在连交易研究都卷出 Vibe Trading 了。今天再涨 241 星、总星飙破 4 万大关，含金量直接爆表！<br>🟢🟢🟢🟢🟢<br><br>⚠️⚠️<br>总结：<br>2026 年最吃香的开源项目只有两类：替打工人省钱护隐私的本地神器，以及替人类接管专业活的垂直 Agent。早一天用上，就早一天拉开身位！</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent 上线可靠性工程实践清单</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @szw666888 · 2026-12-19 19:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">只有真正做过Agent的人才会懂。。。。<br><br>Agent 可靠性，那些没人会在 Demo 里展示的部分：<br><br>🔧 工具调用<br>执行前先按 Schema 校验参数<br>返回模型能读懂、且能据此恢复的报错<br>所有外部调用都加超时限制<br>涉及写入、发送或扣费的操作，必须加幂等键<br><br>💾 状态管理<br>每一步都存 Checkpoint，崩溃后断点续传而不是重头再来<br>长周期工作流引入持久化执行（Durable Execution）<br>把执行计划（Plan）和对话历史分开维护<br><br>🔄 循环控制<br>设置最大步数上限<br>检测用相同参数反复调用同一工具的死循环<br>为单次运行设置 Token 和实际耗时预算<br><br>🔁 重试机制<br>瞬时故障用退避 + 抖动策略<br>绝不盲目重试非幂等操作<br>降级回退到固定的模型版本，别指望昨天刚发的新版<br><br>🧠 上下文管理<br>窗口填满前，提前压缩旧的对话轮次<br>截断过长的工具输出，完整数据另存他处<br>压缩完成后，重新加载关键指令<br><br>👤 人工介入<br>不可逆操作必须加人工审批卡点<br>同一步骤反复失败时，及时转交人工<br><br>📊 可观测性<br>追踪每一步执行、工具调用和模型响应<br>记录每次运行确切的 Prompt 和模型版本<br>离线回放失败记录，直接沉淀为评测集（Evals）<br><br>Demo 秀的是能力上限，真正上线拼的全是这些下限。<br><br>#AIAgent #LLM #AI工程</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Akshay Shinde <span style="font-size:12px;color:#999999;font-weight:400;">@ConsciousRide</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">agent 可靠性，那些没人演示的部分：<br><br>工具调用<br><br>- 执行前根据 schema 验证参数<br>- 返回模型能读懂并从中恢复的错误<br>- 每个外部调用都设置超时<br>- 任何写入、发送或扣费的操作都使用幂等键<br><br>状态<br><br>- 每一步之后设置检查点，使崩溃后能恢复而不是重新开始<br>- 为长时运行的工作流提供持久化执行<br>- 将计划与聊天历史分开保存<br><br>循环<br><br>- 最大步数限制<br>- 检测参数完全相同的重复工具调用<br>- 每次运行的 token 和 wall clock 预算<br><br>重试<br><br>- 对瞬时故障使用退避和抖动<br>- 绝不要盲目重试非幂等操作<br>- 回退到固定版本的模型，而不是昨天刚发布的那个<br><br>上下文<br><br>- 在窗口填满之前压缩旧轮次<br>- 截断工具输出，将完整载荷存储到别处<br>- 压缩后重新加载关键指令<br><br>人类<br><br>- 对不可逆操作设置审批关卡<br>- 当 agent 反复在同一步失败时上报<br><br>可观测性<br><br>- 追踪每一步、每次工具调用和每个模型响应<br>- 记录每次运行的确切提示词和模型版本<br>- 离线重放失败的运行，并将其转化为评测</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">agent reliability, the parts nobody demos:<br><br>tool calls<br><br>- validate arguments against the schema before executing<br>- return errors the model can read and recover from<br>- timeouts on every external call<br>- idempotency keys on anything that writes, sends or charges<br><br>state<br><br>- checkpoint after each step so a crash resumes instead of restarting<br>- durable execution for long running workflows<br>- keep the plan separate from chat history<br><br>loops<br><br>- max step limits<br>- detect repeated tool calls with identical arguments<br>- token and wall clock budgets per run<br><br>retries<br><br>- backoff and jitter for transient failures<br>- never blindly retry a non idempotent action<br>- fall back to a pinned model version, not whatever shipped yesterday<br><br>context<br><br>- compact old turns before the window fills<br>- truncate tool outputs, store the full payload elsewhere<br>- reload critical instructions after compaction<br><br>humans<br><br>- approval gates for irreversible actions<br>- escalate when the agent keeps failing the same step<br><br>observability<br><br>- trace every step, tool call and model response<br>- log the exact prompt and model version per run<br>- replay failed runs offline and turn them into evals</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 仿真优化小便器防溅形状</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Beauty_And_Sou · 2026-12-20 10:18</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🔍 AI Fact-Check 2.0<br><br>GPT-6.3 Astra 真的解决了小便池尿液溅回问题吗？<br><br>⚪ 综合判定：Unverified<br>🟢 逻辑·因果判定：Likely true<br><br>■ 帖子的主张<br><br>据称 AI 对 6 种小便池进行了建模，开发出 48 种新的曲线形状。并用 C 语言执行了 13,854 次流体模拟。<br><br>最优形状「Spline #45」的结果：<br><br>・对衣物和鞋子的飞溅：减少 97.98%<br>・对地面的飞溅：减少 92.56%<br>・流入排水口的比例：99.87%<br>・120 组对比试验<br><br>■ 科学验证<br><br>实际上，2025 年 4 月发表在 PNAS Nexus 上的研究，通过数学形状优化和实物实验，将飞溅量减少到了传统型的 1.4%。<br><br>也就是说，飞溅减少了 98.6%。<br><br>同程度的改善在此次 AI 开发之前就已通过实验得到证实。不过，由于测量条件不同，无法直接比较性能。<br><br>■ 逻辑·因果分析<br><br>形状优化<br>　↓<br>较浅的碰撞角度<br>　↓<br>垂直于表面的动能减少<br>　↓<br>飞溅受到抑制<br><br>这一物理原理有科学依据。<br><br>因此，判断 AI 通过数值模拟开发出有效形状的可能性很高。<br><br>不过，具体性能数值尚未验证。<br><br>■ 对误解的评估<br><br>🔴 Highly likely false<br><br>・大量计算和使用 C 语言能保证科学准确性。<br>・二维模型能完全再现三维流体现象。<br>・模拟结果必然与实测值一致。<br>・通过 48 种对比就能证明数学上的全局最优解。<br>・仅凭体格差异就能覆盖所有使用条件。<br>・碰撞角度和形状是飞溅的唯一原因。<br>・表面特性、流速、液体特性无关。<br>・小数点后的精度能证明物理正确性。<br>・在所有使用条件下都能得到相同的减少率和排水率。<br>・AI 首次发现了基本原理。<br>・此前不存在类似的形状。<br>・在学习条件下的优化能保证未知条件下的性能。<br><br>🟠 Likely false<br><br>・问题已完全解决。<br>・120 组试验是使用实物进行的实验。<br>・97.98% 的减少率已通过实验证实。<br>・Spline #45 是所有形状中最优的。<br><br>⚪ Indeterminate<br><br>・开发的完全自主性<br>・独立的科学验证<br>・作为工业产品的实用性<br>・所有模拟的执行<br>・不同数值的测量条件<br><br>※这是对帖子可能引发的误解的评估，与发帖者的明确主张相区分。<br><br>■ 结论<br><br>现有科学研究强烈支持此次 AI 开发的物理合理性。<br><br>AI 的成果可能并非发现新的物理定律，而是利用已知物理原理进行的独特形状优化。<br><br>这本身就是具有技术价值的成果。<br><br>■ 科学参考文献<br><br>PNAS Nexus（2025）<br>Splash-free urinals for global sustainability and accessibility<br><a href="https://doi.org/10.1093/pnasnexus/pgaf087" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://doi.org/10.1093/pnasnexus/pgaf087</a><br><br>━━━━━━━━━━━━━━<br>AI Fact-Check 2.0<br>2026.12.20<br><br>Overall Verdict：Unverified<br>Logical Conclusion：Partially supported<br>Logical-Causal Verdict：Likely true<br>Analytical Confidence：Medium<br><br>限制：具体的计算代码、实验数据、性能数值尚未验证。<br>━━━━━━━━━━━━━━<br><br>#事实核查 #生成式AI #流体力学<br>#工学 #模拟 #科学</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🔍 AI Fact-Check 2.0<br><br>GPT-6.3 Astraは本当に小便器の尿の跳ね返り問題を解決したのか？<br><br>⚪ 総合判定：Unverified<br>🟢 論理・因果判定：Likely true<br><br>■ 投稿の主張<br><br>AIが6種類の小便器をモデル化し、48種類の新しい曲線形状を開発。C言語で13,854回の流体シミュレーションを実行したとされています。<br><br>最適形状「Spline #45」の結果：<br><br>・衣服と靴への飛散：97.98％減少<br>・床への飛散：92.56％減少<br>・排水口への流入：99.87％<br>・120組の比較試験<br><br>■ 科学的検証<br><br>実は、2025年4月にPNAS Nexusで発表された研究では、数学的な形状最適化と実物を用いた実験によって、飛散量を従来型の1.4％まで減少させています。<br><br>つまり、98.6％の飛散削減です。<br><br>同程度の改善は、今回のAI開発以前に実験的に実証されています。ただし、測定条件が異なるため、性能の直接比較はできません。<br><br>■ 論理・因果分析<br><br>形状の最適化<br>　↓<br>浅い衝突角度<br>　↓<br>表面に垂直な運動エネルギーの減少<br>　↓<br>飛散の抑制<br><br>この物理的原理には科学的根拠があります。<br><br>したがって、AIが数値シミュレーションによって効果的な形状を開発した可能性は高いと判断します。<br><br>ただし、具体的な性能数値は未検証です。<br><br>■ 誤解の評価<br><br>🔴 Highly likely false<br><br>・多数の計算やC言語の使用が科学的正確性を保証する。<br>・2次元モデルが3次元流体現象を完全に再現する。<br>・シミュレーション結果が実測値と必ず一致する。<br>・48種類の比較で数学的な大域最適解が証明される。<br>・体格の違いだけで全使用条件を網羅できる。<br>・衝突角度や形状だけが飛散の原因である。<br>・表面特性、流速、液体特性は無関係である。<br>・小数点以下の精度が物理的正確性を証明する。<br>・すべての使用条件で同じ削減率や排水率が得られる。<br>・AIが初めて基本原理を発見した。<br>・従来は同様の形状が存在しなかった。<br>・学習条件での最適化が未知の条件での性能を保証する。<br><br>🟠 Likely false<br><br>・問題が完全に解決された。<br>・120組の試験は実物を用いた実験だった。<br>・97.98％の削減率が実験で実証された。<br>・Spline #45はあらゆる形状の中で最適である。<br><br>⚪ Indeterminate<br><br>・開発の完全自律性<br>・独立した科学的検証<br>・工業製品としての実用性<br>・全シミュレーションの実行<br>・異なる数値の測定条件<br><br>※投稿から生じ得る誤解の評価であり、投稿者の明示的な主張とは区別しています。<br><br>■ 結論<br><br>既存の科学的研究は、今回のAI開発の物理的妥当性を強く支持しています。<br><br>AIの成果は、新しい物理法則の発見ではなく、既知の物理原理を利用した独自の形状最適化にある可能性があります。<br><br>それ自体が技術的に価値のある成果です。<br><br>■ 科学的参考文献<br><br>PNAS Nexus（2025）<br>Splash-free urinals for global sustainability and accessibility<br><a href="https://doi.org/10.1093/pnasnexus/pgaf087" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://doi.org/10.1093/pnasnexus/pgaf087</a><br><br>━━━━━━━━━━━━━━<br>AI Fact-Check 2.0<br>2026.12.20<br><br>Overall Verdict：Unverified<br>Logical Conclusion：Partially supported<br>Logical-Causal Verdict：Likely true<br>Analytical Confidence：Medium<br><br>制約：具体的な計算コード、実験データ、性能数値は未検証。<br>━━━━━━━━━━━━━━<br><br>#ファクトチェック #生成AI #流体力学<br>#工学 #シミュレーション #科学</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Alexey Fateev <span style="font-size:12px;color:#999999;font-weight:400;">@superalesha</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">GPT-6.3 Astra 可能刚刚解决了小便池溅回问题<br><br>我让它对 6 种不同的小便池建模，让它想出 48 种新曲线，然后它在 C 语言中运行了 13,854 次流体模拟！<br><br>胜出者（Spline #45）在 120 组配对测试中，将浅灰色短裤和鞋子上的飞溅减少了 97.98%，地面飞溅减少了 92.56%（99.87% 流入了排水口）<br><br>所以如果你一直穿着浅灰色短裤，那不是你的错！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">GPT-6.3 Astra may have just solved urinal splash back<br><br>I asked it to model 6 different urinals, had it come up with 48 new curves, then it ran 13,854 fluid simulations in C!<br><br>The winner (Spline #45) reduced splash on light grey shorts &amp; shoes by 97.98% and floor splash by 92.56% across 120 paired tests (99.87% went to the drain)<br><br>So if you've been wearing light grey shorts, it wasn't your fault!</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b174b6452f3e4c6fa5c8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Grok Bot 云上月产两千 PR</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @szw666888 · 2026-12-20 09:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">你还在盯着屏幕给单个 Agent 当保姆，土豆姐（@poteto ）已经合上电脑，让 Grok Bot 在云端一个月干出 2,000+ 个 PR 了！！！<br><br>100% 代码由 Agent 交付，这套别人拿来割韭菜的“软件工厂”实战，她直接录了 30 分钟免费摊开讲。<br><br>SpaceXAI 工程师 Lauren Tan 刚放了一个 30 分钟的免费实战分享，拆解她怎么用 Grok Bot 搭出“软件工厂”：100% 的代码交给 Agent 交付，一个月 2,000+ PR，合上电脑照样在云端自己跑。<br><br>整套方法拆下来，核心就一条演进路径：<br><br>烂闭环 → 高信任闭环 → 加触发器 → 跑成工厂 → 合上电脑放手跑<br><br>按内容逻辑重新整理了时间轴，方便跳着看：<br><br>一、先把闭环修稳，别急着上自动化<br>00:00 工程师的职责正在向技术栈下层移动<br>01:12 为什么大家突然都在建“软件工厂”<br>03:04 别拿烂流程去做自动化<br>08:15 工厂的本质就是自动化<br>08:58 只对高信任度的闭环做自动化<br><br>二、靠验证和可观测性把规模撑起来<br>09:52 大规模验证怎么搞：模糊测试（Fuzzing）+ 属性测试（Property Tests）<br>13:38 Poteto 金字塔：为什么纯靠自然语言（Prose）驱动贵得离谱<br>20:39 工厂的本质 = 循环里接一个触发器（Trigger）<br>21:08 可观测性本身就是最好的触发器<br><br>三、落地别本末倒置<br>24:44 别盲目堆工具（Don't be a buy-hard）<br>26:10 先把产品做出来<br><br>半小时全是实操里的硬问题，比市面上堆概念的付费课实在得多。<br>#GrokBot #AIAgent #软件工程</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bebdec5f7801e731033b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>长程 Agent 上下文控制的四种方法</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @antiAIvo · 2026-12-20 12:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">对照 Anthropic 的这篇工程文章：<br>Effective context engineering for AI agents<br>总结了一下长程任务里防止上下文失控的 4 种方法：<br><br>1. 上下文压缩（Compaction）：快满窗口时浓缩成快照<br>关键是先保召回不漏点，再抠精简去废话<br><br>2. 工具结果清理（Tool Result Clearing）：轻量化减负<br>像窗口里的 LRU 缓存，留热数据、超水位线踢掉最旧结果<br><br>3. 外部结构化笔记：跳出窗口把核心状态落盘到文件<br>运行时随时可读写，和离线只读的传统 RAG 不一样<br><br>4. 子代理隔离（Sub-agent）：单开干净窗口干探索脏活<br>干完只把精炼结论交回主线，把噪音关在子窗口里<br><br>学完回头看，这 4 招全都能在后端开发里找到熟人：<br>压缩的取舍像打 error log 和控 debug log<br>工具清理是缓存 LRU，外部笔记是状态持久化落盘<br>子代理隔离则像单开独立子进程干重活，主线只收结果。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Orca 后台轮询致 Claude Code 限流</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Jeree12408242 · 2026-12-20 08:19</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">装了 Orca 并行跑 Claude Code，代码还没写几行，先莫名其妙撞了一串 429。<br><br>翻了一圈才发现，这玩意儿后台默认开着 Claude usage polling：直接从本地钥匙串读你的 OAuth 凭证，启动、切窗口、每 15 分钟自己去查一次额度。<br><br>最坑的是它走 Electron 自己的网络栈，不吃终端里配好的代理环境变量。<br><br>等于你在终端里小心翼翼守着固定节点、生怕触发风控，旁边一个后台进程隔一刻钟就走裸连 IP 揣着你的 token 去敲一次门。<br><br>赶紧进 Settings 把 usage polling 关了。实时进度条晚看几秒死不了，把号搭进去才真冤。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>svgdiagram 本地离线生成架构图</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitHub_Daily · 2026-12-19 18:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">svgdiagram 把 1073 套图表模板分成了 27 类，画系统架构图、项目路线图、思维导图，甚至对比几套方案用的矩阵图，都有现成的样式。<br><br>接上 Claude Code 或 Codex，直接让它读项目代码画一张架构图，或者把更新日志整理成一张深色背景的时间线。<br><br>GitHub：<a href="https://github.com/tonyzedginidze/svgdiagram" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/tonyzedginidze/svgdiagram</a><br><br>本地程序按字体量出文字宽度，排好版再把用到的字形嵌入 SVG 文件。出图这一步不用联网，也不需要 API 密钥。<br><br>只想给 PPT 配张图，打开作者的网页就能挑模板，自己改文字、导出图片，无需账号。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1090da372e0292a33a80.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>hexstrike-ai 将渗透工具接入 MCP</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zhangwj3115 · 2026-12-20 12:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">AI 红队这块，GitHub 上已经有能直接跑的底座了。我核了三个：<br>1. hexstrike-ai（15,748 星，日增 299）——把渗透测试的常见动作包成 MCP 工具，让 agent 自己调扫描、提权、取证<br>2. openhaystack（14,957 星，日增 128）——借苹果的查找网络做自己的蓝牙追踪器，硬件只要一块开发板<br>3. knolo-core（460 星，日增 21）——让 agent 之间交换可验证的知识包，取证方向刚开的新框架<br>共同点都是让 agent 动手，不是让 agent 聊天。前两个星数上万、日增还在几百，说明不是收藏夹项目；第三个才 460 星、日增 21，属于没人验证过的阶段，文档还只有框架说明。<br>要马上能用拿第一个，想赌框架先看第三个，三个别一起上，红队工具叠多了只会互相打架，日志也对不齐。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1312eb5889ec97f4665b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
