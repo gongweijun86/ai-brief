@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月21日 05:31">
+<title>AI技术雷达 · 12月21日 05:31 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;OpenWorker 开源可部署 AI 数字员工</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Meta 开源 Astryx 设计系统与 MCP</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;PostgreSQL 插件覆盖常见数据库场景</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Anti-Defensive Writing 修正论文防御性措辞</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GPT-6.3 Astra 提示词去冗余指南</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ggboy16888 · 2026-12-20 12:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">和 GPT-6.3 Astra 处了一周，我总算明白：模型没变笨，是我没把它调到满血！😱<br><br>做法：把 OpenAI 官方转发过的那篇文章链接丢给 GPT，再说：<br><br>「按这份指南，审查我现有的自定义指令、提示词和工作流。删掉所有限制你发挥的冗余规则，围绕目标、交付成果和验收标准重建。持续执行、自主纠错、结果验证默认开启。」<br><br>改完体验确实不一样。<br><br>但还是想吐槽：<br><br>OpenAI 明知错误指令会压住模型能力，为什么不直接内置这套最佳实践？<br><br>非得让用户自己摸索才能解锁满血？🤔<br><br><a href="https://x.com/0xCodez/status/2131667061084446925" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/0xCodez/status/2131667061084446925</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Codez <span style="font-size:12px;color:#999999;font-weight:400;">@0xCodez</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">GPT-6.3 Astra 是 OpenAI 迄今发布的最好的模型，而大多数人却像对待 6.2 那样给它写提示词<br><br>- 旧的 AGENTS.md 规则会让它表现更差<br>- 如果“完成”无法衡量，Persistent mode 会烧光额度<br><br>我写了完整的提示词指南，让你发挥出 GPT 6.3 Astra 101% 的能力：<a href="https://x.com/i/article/2131645813109460992" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2131645813109460992</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">GPT-6.3 Astra is the best model OpenAI has shipped, and most people are prompting it like 6.2<br><br>- old AGENTS.md rules make it worse<br>- Persistent mode burns limits if &quot;done&quot; isn't measurable<br><br>i wrote the full prompting guide, to get 101% of GPT 6.3 Astra: <a href="https://x.com/i/article/2131645813109460992" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2131645813109460992</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MCP 无状态化拆分三层工程边界</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-20 11:33</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">MCP 协议无状态化。<br><br>真正卡死生产环境的，是把 3 层东西混成一锅粥：<br>• Native FC 是神经反射（死守前缀缓存）<br>• 动态网关才是配电箱+漏保（路由/防投毒/OBO/幂等）<br>• 无状态 MCP 是标准插座<br><br>拆透 3 条硬边界与团队对号入座表 👇 <a href="https://x.com/i/article/2133730987280609281" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2133730987280609281</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenWorker 开源可部署 AI 数字员工</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @EeAkkzdtv · 2026-12-20 22:54</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">吴恩达也下场做 AI Agent 了！！！🤯<br><br>GitHub 2.4 万 Star 的开源项目 OpenWorker，一个可以部署在自己电脑上的 AI 数字员工。<br><br>它不只是聊天，还能直接帮你干活：<br><br>▪️ 阅读本地文件，整理资料、生成报告 <br>▪️ 连接 GitHub、Slack、邮件和日历 <br>▪️ 执行定时任务，自动生成日报和周报 <br>▪️ 支持 MCP 扩展，自定义工具 <br>▪️ 接入云端模型，也可以通过 Ollama 运行本地模型<br><br>最值得关注的是，它还开源了自己的 Agent Harness SDK。<br><br>开发者可以直接基于这套框架开发自己的 AI 应用，不用从零搭建 Agent 循环、工具调用、权限管理和多智能体协作系统。<br><br>MIT 开源，支持 Windows 和 macOS，目前处于公开测试阶段。<br><br>仓库：<a href="https://github.com/andrewyng/openworker⁠" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/andrewyng/openworker⁠</a><br><br>官网：<a href="https://openworker.com⁠" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://openworker.com⁠</a><br><br>想打造自己的 AI 数字员工，或者开发 Agent 类产品的，建议收藏。🔥<br><br>andrewyng/openworker · GitHub</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>抖音兴趣卡向 CLI 开放推荐流量</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @RachidSettas · 2026-12-20 14:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">卧槽！抖音又出了一个涨粉神器！不用拍视频、不用露脸、不用剪辑，直接用Codex做一个互动小游戏，就有机会获得百万曝光，甚至给一个新账号带来上万粉丝！<br><br>而且这个数据是抖音官方自己公布的！<br><br>12月2日，抖音正式全面开放了一种全新的AI内容玩法，叫「兴趣卡」。<br><br>不管你是做AI编程、AI小游戏、自媒体、独立开发，还是想通过AI搞钱的，这个新玩法一定要认真研究一下！<br><br>简单来说，以前用户刷抖音只能看视频，现在还可以直接玩小游戏、做性格测试、参与知识问答、使用各种实用工具。<br><br>而这些东西，你完全可以通过Codex、Claude Code、WorkBuddy等AI工具，利用自然语言进行开发。<br><br>相当于抖音直接给Vibe Coding开发出来的产品，开放了一个巨大的流量入口！<br><br>以前普通人用AI开发一个小游戏，最头疼的是什么？<br><br>产品半小时就能做出来，搞流量却可能搞三个月，最后连一个真实用户都没有。<br><br>现在你可以直接把产品发布到抖音推荐信息流里，让平台帮你完成分发和获客。<br><br>具体怎么做？<br><br>第一步：安装抖音官方兴趣卡CLI和Skill。<br><br>打开Codex或者其他支持命令行操作的AI Agent，把下面这段提示词直接发给它：<br><br>「请参考以下抖音官方兴趣卡CLI安装指南，帮我完成CLI和Skill的安装、环境配置，并引导我完成抖音账号授权。」<br><br>官方安装文档：<br><br><a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/nuptubqnuhbo/interest-card-cli-installation-guide.md" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://lf3-static.bytednsdoc.com/obj/eden-cn/nuptubqnuhbo/interest-card-cli-installation-guide.md</a><br><br>第二步：完成抖音账号授权。<br><br>按照AI提供的授权链接或者二维码完成登录。<br><br>第一次使用的，可以先进入抖音创作者中心的AI工坊创建一个兴趣卡项目，再让Codex拉取项目进行开发。<br><br>第三步：直接告诉AI你想做什么。<br><br>比如：<br><br>MBTI性格测试<br>狗狗性格匹配测评<br>情侣默契度挑战<br>历史人物匹配测试<br>模拟经营奶茶店小游戏<br>儿童知识答题闯关<br>装修预算计算器<br>创业成本与利润测算工具<br><br>AI可以辅助完成页面设计、功能开发、交互逻辑、游戏机制以及项目上传。<br><br>第四步：进入抖音创作者中心发布。<br><br>完成预览、测试和审核后，作品就有机会进入抖音推荐信息流。<br><br>如果嫌安装CLI麻烦，也可以直接进入电脑版抖音创作者中心，找到「AI工坊」，通过自然语言对话制作兴趣卡。<br><br><a href="https://creator.douyin.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://creator.douyin.com/</a><br><br>但我认为，这个功能真正值得研究的，远远不只是涨粉，而是自媒体的内容形态正在发生变化。<br><br>以前做自媒体，大家拼的是谁的文案好、视频拍得好、剪辑能力强。<br><br>现在又多了一种玩法：通过开发有趣、有用的互动产品获取精准流量。<br><br>做宠物自媒体的，可以开发宠物性格测评。<br>做儿童教育的，可以开发古诗词闯关、数学小游戏。<br>做汽车自媒体的，可以开发车型匹配和购车预算工具。<br>做装修的，可以开发装修预算计算器，通过工具获取精准装修客资。<br>做电商的，可以围绕产品开发互动测试、趣味挑战，吸引潜在消费者。<br><br>别人通过视频获取流量，你通过产品获取流量。<br><br>而且围绕这个新玩法，我认为至少会产生三种商业模式。<br><br>① 自己运营垂直兴趣卡账号，通过精准涨粉、广告、带货和服务变现。<br><br>② 给企业、品牌、自媒体博主提供兴趣卡定制开发和互动营销服务。<br><br>③ 批量开发原创小游戏、互动测试、实用工具，提前布局平台创作者经济，等待更多商业化功能开放。<br><br>抖音官方已经明确表示，用户赞赏等商业变现方式正在开发中。<br><br>其实这个趋势早就有迹象了。<br><br>小红书已经开放了AI小工具，李飞飞参与创办的Astrocade正在探索像刷短视频一样刷小游戏，现在抖音也开始布局AI互动内容。<br><br>几家平台都在做同一件事：把AI开发出来的产品变成一种可以被推荐、传播和消费的内容。<br><br>过去短视频平台孵化出了一大批网红、短剧制作团队和MCN机构。<br><br>未来同样有可能孵化出一批AI小游戏开发者、互动内容创作者，以及专门做AI互动营销的服务商。<br><br>这也是为什么我非常看好2027年的AI小游戏、AI互动娱乐和个人AI产品开发。<br><br>以前用AI写代码，最难的是做完产品以后去哪找用户。现在连抖音都开始给你的代码作品分发流量了！<br><br>这个变化，做AI创业和自媒体的人一定要重视！<br><br>抖音AI兴趣卡官方公告、安装文档及创作入口汇总：<br><br>抖音官方公告：《抖音兴趣卡全面开放——做兴趣卡获百万流量》<br><br><a href="https://developer.open-douyin.com/forum/question/post/6b0fedaf450f296f40a78f02" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://developer.open-douyin.com/forum/question/post/6b0fedaf450f296f40a78f02</a><br><br>抖音官方兴趣卡CLI及Skill安装指南<br><br><a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/nuptubqnuhbo/interest-card-cli-installation-guide.md" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://lf3-static.bytednsdoc.com/obj/eden-cn/nuptubqnuhbo/interest-card-cli-installation-guide.md</a><br><br>抖音开放平台官方兴趣卡创作教程<br><br><a href="https://developer.open-douyin.com/forum/share/post/6b13dc612b26efaf3dc88984" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://developer.open-douyin.com/forum/share/post/6b13dc612b26efaf3dc88984</a><br><br>抖音创作者中心<br><br><a href="https://creator.douyin.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://creator.douyin.com/</a><br><br>抖音AI工坊直接创作入口<br><br><a href="https://creator.douyin.com/creator-micro/ai-application/creator?_withType=true&amp;space=%22ai_ext_personal%22" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://creator.douyin.com/creator-micro/ai-application/creator?_withType=true&amp;space=%22ai_ext_personal%22</a><br><br>Codex官方下载安装入口<br><br><a href="https://chatgpt.com/zh-Hans-CN/features/codex-get-started/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://chatgpt.com/zh-Hans-CN/features/codex-get-started/</a><br><br>做AI编程、AI小游戏、独立开发和自媒体的朋友，建议收藏研究！</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0de047e2bbc5fcab9d39.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Meta 开源 Astryx 设计系统与 MCP</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yiyirats · 2026-12-20 15:52</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Meta 这一回算是把压箱底的东西搬了出来。<br><br>在内部打磨了整整 8 年、撑着 13,000 多个应用的设计系统，直接开源了，取名 Astryx。<br><br>150 多个现成 UI 组件，按钮、表单、弹窗、深色模式、品牌主题全都齐了。<br><br>最有意思的是，它连 AI Agent 都想到了。靠 CLI 和 MCP，AI 能直接调组件文档和模板，不必每回写前端都从零造轮子。<br><br>从前让 AI 写界面，出来成什么样基本看运气。如今可以叫它沿着一套成熟的设计规范去搭建。<br><a href="https://github.com/meta/astryx" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/meta/astryx</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PostgreSQL 插件覆盖常见数据库场景</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Suercha007 · 2026-12-20 19:18</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">PostgreSQL 现在真的太夸张了。本身是关系型数据库，插件一装，几乎把常见库都包圆了：<br><br>1. MySQL / MariaDB → PostgreSQL 本体直接替<br>2. Oracle / SQL Server → PostgreSQL + PL/pgSQL + FDW<br>3. MongoDB → JSONB + FerretDB / DocumentDB<br>4. Elasticsearch / OpenSearch → pg_search / pg_textsearch / pgroonga<br>5. Pinecone / Milvus / Qdrant → pgvector / pgvectorscale / VectorChord<br>6. Neo4j → Apache AGE<br>7. InfluxDB / TDengine → TimescaleDB<br>8. ClickHouse / Snowflake → pg_duckdb / pg_lake / pg_mooncake<br>9. Redis 简单缓存 → UNLOGGED 表 + pg_cron<br>10. RabbitMQ / SQS → pgmq + SKIP LOCKED + LISTEN/NOTIFY<br>11. GIS / 地理空间数据库 → PostGIS + pgRouting<br>12. Firebase / BaaS → PostgREST + pg_graphql + RLS<br>13. Airflow / Quartz → pg_cron / pg_timetable<br>14. 分布式扩展 → Citus<br><br>以前是一个系统配一堆数据库，现在很多项目一个 PostgreSQL 就全包了。夸张点说，PostgreSQL 已经不是数据库了，它是数据库界的操作系统。<br><br>#PostgreSQL #数据库 #开源 #后端开发</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anti-Defensive Writing 修正论文防御性措辞</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @2363yzzy · 2026-12-21 00:49</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">大学生写毕业论文，这个 Skill 真得给 Codex 装上！<br><br>AI 润色论文有个通病：结论越改越怂，明明有研究成果，非得加上一堆「可能」「初步」「尚待验证」。<br><br>GitHub 开源项目 Anti-Defensive Writing，专治这种防御性写作。<br><br>✅ 删掉多余的免责声明 <br>✅ 减少自我否定和过度保守的措辞 <br>✅ 强化研究成果与创新贡献 <br>✅ 保留学术严谨性和真实研究局限 <br>✅ 防止夸大结论<br><br>🔥 直接上传论文，再把这段提示词发给 Codex：<br><br>「安装并调用 Anti-Defensive Writing Skill，逐章检查我的论文，修改过度保守、重复限定和自我弱化的表达。不得篡改实验数据、参考文献及研究结论，保留必要的学术限定和真实局限。保持原有排版，将所有修改内容标红，最后附上修改前后对照表及修改理由，供我人工审核。」<br><br>GitHub：<a href="https://github.com/Kiterlin/anti-defensive-writing⁠" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Kiterlin/anti-defensive-writing⁠</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/00eb7f8be76a2e82cb2c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/6801540cdd7b152f2e4b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
