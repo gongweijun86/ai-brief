@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月20日 11:12">
+<title>AI技术雷达 · 12月20日 11:12 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;3uFPSync 实现下架 App 永久签名</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;tsrs 7.1.0：Rust 重写 TS 检查器快 5.3 倍</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Immich 4.0 支持通行密钥与 HDR 预览</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Bun 1.5 可编译含依赖的原生可执行文件</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">15</span>&nbsp;&nbsp;Anthropic 限制 Opus 参与 LLM 训练研究</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>3uFPSync 实现下架 App 永久签名</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @qwerty__cs · 2026-12-19 21:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">牛逼了这次！不用开发者账号，不用越狱，能给 iPhone 永久签名已下架 App！<br><br>有人逆向了 3uTools 的 FairPlay 凭证同步协议，做了一个 Python 脚本 3uFPSync，可以把 3uTools 的签名凭证写到你的 iPhone 上，然后装上重签过的 IPA，签名永久有效，不会 7 天过期。<br><br>仓库里自带了重签好的 LocalDevVPN（改 iPhone 定位用的），克隆下来直接装。如果你想签其他已下架的 App，配合 unfairplay 的新功能把 IPA 的许可转到 3uTools 的凭证下就行。<br><br>下面分两条路线讲。<br><br>—— 路线一：只装 LocalDevVPN ——<br><br>这条最简单，不需要 Mac，Windows/Linux 都行。<br><br>准备：<br>· Python 3.10 或更高版本<br>· iPhone 用 USB 线连电脑<br>· git<br><br>步骤：<br><br>1. 克隆仓库<br>git clone <a href="https://github.com/khanhduytran0/3uFPSync.git" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/khanhduytran0/3uFPSync.git</a><br>cd 3uFPSync<br><br>2. 建虚拟环境并安装依赖<br>python -m venv .venv<br>（Windows）.venv\Scripts\activate<br>（macOS/Linux）source .venv/bin/activate<br>pip install -r requirements.txt<br><br>依赖只有两个：pymobiledevice3 和 requests。<br><br>3. iPhone 用 USB 连电脑，手机上点&quot;信任&quot;<br><br>4. 运行<br>python <a href="http://run.py" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://run.py</a><br><br>如果连了多台设备，指定 UDID：<br>python <a href="http://run.py" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://run.py</a> 00008110-xxxxxxxxxxxx<br><br>脚本会自动连接 3uTools 的服务器完成凭证同步，然后把仓库里自带的 LocalDevVPN 1.3.0 装到手机上。<br><br>装完就能用了，不会过期，重启也不影响。<br><br>—— 路线二：签其他已下架的 App ——<br><br>这条需要多一个工具 unfairplay，用来把 App 的 FairPlay 许可从你的 Apple 账号转到 3uTools 的凭证下。<br><br>额外准备：<br>· 一台 Apple Silicon Mac（Intel Mac 不行）<br>· Mac 上登录了 App Store 的 Apple 账号<br>· 你要签的那个 App 的 IPA 文件（用 ipatool 等工具下载）<br>· Go 编译环境（装 Go 然后编译 unfairplay）<br><br>第一步：在 Mac 上建 unfairplay 的解密模型<br><br>1. 在 Mac App Store 里安装目标 App 的 iPhone 版（Apple Silicon Mac 支持装 iPhone App）<br>2. 打开这个 App 一次<br>3. 编译 unfairplay：<br>git clone <a href="https://github.com/DrWhax/unfairplay.git" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/DrWhax/unfairplay.git</a><br>cd unfairplay<br>go build -o unfairplay ./cmd/unfairplay<br>4. 建模型：<br>sudo ./unfairplay setup --app /Applications/目标<a href="http://App.app" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://App.app</a><br>这会从已安装的 App 里提取你这台 Mac 的 FairPlay 解密模型，保存到本地。这个模型文件是私密的，不要分享。<br><br>第二步：把 IPA 的许可转到 3uTools 凭证下<br><br>1. 用你的模型解密 IPA 并保留恢复信息：<br>./unfairplay decrypt-recoverable --input 目标App.ipa --model 你的模型.bin<br>输出：目标App.decrypted-recoverable.ipa<br><br>2. 用 3uTools 的凭证重新加密：<br>./unfairplay encrypt --input 目标App.decrypted-recoverable.ipa --model 3utools凭证.bin<br>输出：目标App.encrypted.ipa<br><br>这里的 3utools凭证.bin 需要从 3uFPSync 仓库文档里记录的 c1f2 凭证信息构建。3uFPSync 的 README 里有这个凭证的具体格式和 selector 对（e3cfae50/00000002），需要按 unfairplay 的模型格式组装。<br><br>第三步：同步凭证并安装<br><br>和路线一一样：<br>1. python <a href="http://run.py" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://run.py</a> 把 3uTools 的 keybag 同步到手机<br>2. 用 pymobiledevice3 手动安装重签好的 IPA：<br>pymobiledevice3 apps install 目标App.encrypted.ipa<br><br>—— 原理简述 ——<br><br>3uTools 作为一个 iOS 管理工具，有自己在苹果 FairPlay 体系里注册的凭证（内部编号 c1f2）。正常情况下这个凭证是 3uTools 软件内部用的。<br><br>3uFPSync 做的事情是：通过逆向 3uTools 的 libidm 库，重放它和自家服务器（<a href="http://a1-s.3u.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://a1-s.3u.com</a> / <a href="http://a2-s.3u.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://a2-s.3u.com</a>）之间的认证握手流程，把 3uTools 的 FairPlay keybag 条目写到你 iPhone 的 /AirFair/sync/ 下。写完之后，你的 iPhone 就能验证用 3uTools 凭证签名的 IPA 了。<br><br>unfairplay 那边，新加的 decrypt-recoverable 和 encrypt 命令可以把一个 IPA 的 SINF 许可记录从一个账号的加密&quot;拆&quot;出来，再用另一个账号的凭证重新&quot;封&quot;回去。两个工具接力，就完成了&quot;永久签名&quot;。<br><br>—— 注意事项 ——<br><br>· 整个流程依赖 3uTools 的服务器，如果他们改了接口或者关了服务就不行了<br>· 仅在作者的测试设备上验证过（iOS 27.0，iPhone 18,2）<br>· 路线二的第二步（构建 3uTools 凭证的 unfairplay 模型文件）目前没有现成的一键工具，需要对着 3uFPSync 的文档手动处理<br>· 签名是永久的，但如果苹果吊销了 3uTools 的 FairPlay 凭证，已装的 App 可能会受影响<br><br><a href="https://github.com/khanhduytran0/3uFPSync" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/khanhduytran0/3uFPSync</a><br><a href="https://github.com/DrWhax/unfairplay" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/DrWhax/unfairplay</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>tsrs 7.1.0：Rust 重写 TS 检查器快 5.3 倍</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @lencx_ · 2026-12-20 11:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">tsrs@7.1.0 是用 Rust 重写的 TypeScript 7 类型检查器，作为 drop-in 替代，在 22 个项目上用 `--fast` 模式平均比官方 tsgo 快 5.3 倍、比 bun check 快 1.65 倍，同时峰值内存比 tsgo 少约 1.7 倍；它已集成进 Oxlint 和 Vite+，被 SpaceX SI、OpenAI Codex、OpenClaw、DeepSeek Harness 等大型项目采用，并支持一条命令同时完成类型感知 lint 与类型检查。<br><a href="https://oxc.rs/blog/2026-12-18-tsrs-7-1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://oxc.rs/blog/2026-12-18-tsrs-7-1</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Max Schwenk <span style="font-size:12px;color:#999999;font-weight:400;">@max_schwenk</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">tsrs@7.1.0 发布了 🎉<br><br>--fast 在 22 个项目上：<br>比 tsgo 快 5.3 倍，全部 22 个项目内存占用减少 1.7 倍<br>平均比 bun check 快 1.65 倍<br><br>被 SpaceXSI（@bradzacher @poteto）和 OpenAI（@steipete）使用<br><br>很荣幸能与才华横溢的 @Cameron_C2 @AndaristRake @boshen_c @yusuktan 一起工作 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">tsrs@7.1.0 is out 🎉<br><br>--fast on 22 projects:<br>5.3x faster than tsgo, 1.7x less memory on all 22<br>1.65x faster than bun check on average<br><br>used by SpaceXSI (@bradzacher @poteto) and OpenAI (@steipete)<br><br>Humbled to work with the brilliant @Cameron_C2 @AndaristRake @boshen_c @yusuktan </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/70d75ff0c0b6ffbdceae.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/5a01bdc8916bd51bb32b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3c55859820585fb386c3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>h3-fight 开源去颗粒 LoRA 配方</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @servasyy_ai · 2026-12-20 11:07</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我的神呐，MiniMax H3 拍高速运动全是颗粒的老毛病，终于给治好了！<br><br>给大疆 FPV 全套重做了条 30 秒 2K 概念片：<br><br>1、去颗粒：用 h3-fight 里「产品广告」的去颗粒 LoRA 配方，11 镜里4 个高速穿越颗粒平均降了约 43%，穿拱桥和松林穿树差不多砍半。用 H3 一定要配 Skill 里的 LoRA！！！<br>2、踩鼓点：Google Lyria 4 定制配乐，18 个切点和结尾「破界凌空。」准星落锁全踩鼓点，最大误差 20 毫秒。<br>3、一分钱都不用：初版跑 Google Colab G4 显卡，配乐走 Gemini API，全是 Google 送的套餐额度；<br>去颗粒重拍和 2K 放大跑自己 4090或者用Google送的Colab额度。<br><br>做法已开源（也能换别的模型），先收藏👇<br><a href="https://github.com/huangserva/h3-fight" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/huangserva/h3-fight</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8f11a48a5aa8571268ad.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">huangserva <span style="font-size:12px;color:#999999;font-weight:400;">@servasyy_ai</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">同样深度不讲理的提示词，Seedance 2.6 对比 2.6 Flash。显然我可以通过 ChatGPT 里的 CapCut 插件两个都试试。那就这么办吧。<br><a href="https://www.capcut.com/tools/chatgpt-for-marketi" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.capcut.com/tools/chatgpt-for-marketi</a><br>#Seedance26 #CapCutWeb #capcutwebedit #CapCutDidThat</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">same deeply unreasonable prompt, Seedance 2.6 vs 2.6 Flash. apparently i can try both through the CapCut plugin in ChatGPT. that’s the plan then.<br><a href="https://www.capcut.com/tools/chatgpt-for-marketi" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.capcut.com/tools/chatgpt-for-marketi</a><br>#Seedance26 #CapCutWeb #capcutwebedit #CapCutDidThat</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Btrfs 默认启用异步数据校验和</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-20 11:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Btrfs 将在 Linux 7.5 中默认开启数据写入的异步校验和，这一改动旨在加快写入速度。<br><br>Btrfs 维护者 David Sterba 于 12 月 19 日 06:54 UTC 在 Linux 7.5 合并窗口之前提交了下一个内核的拉取请求。该功能由 SUSE 工程师 Qu Wenruo 编写，在数据写入提交时计算校验和。自 Linux 6.19 起，它一直隐藏在 Btrfs 的实验性构建选项之后，Qu 写道，现在是“时候为最终用户默认启用它了”。Sterba 表示“性能影响取决于工作负载和 CPU 速度”。<br><br>该拉取请求还加快了可降级读写挂载时的挂载检查速度，为碎片整理带来小幅提速，并在重写严重碎片化的文件后更快地回收空闲空间位图。在分区存储上，新文件可以被放置到独立的区域，以帮助并行写入。<br><br>Btrfs 现在可以在 idmapped 挂载上对文件进行碎片整理，并新增了对标准 FS_IOC_GETFSUUID 调用的支持，用于读取文件系统的 UUID。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Btrfs is set to turn on asynchronous checksums for data writes by default in Linux 7.5, a change meant to speed up writes.<br><br>Btrfs maintainer David Sterba sent the pull request for the next kernel at 06:54 UTC on 19 December, ahead of the Linux 7.5 merge window. The feature, written by SUSE engineer Qu Wenruo, calculates checksums for data writes while those writes are submitted. It has sat behind Btrfs' experimental build option since Linux 6.19, and Qu wrote that it was &quot;time to enable it by default for end users.&quot; Sterba says &quot;the performance impact depends on workload and CPU speed.&quot;<br><br>The pull also speeds up mount-time checks for degradable read-write mounts, gives defrag a small speedup, and reclaims free-space bitmaps faster after rewriting a heavily fragmented file. On zoned storage, new files can be placed in separate zones to help parallel writers.<br><br>Btrfs can now defrag files on idmapped mounts, and it adds support for the standard FS_IOC_GETFSUUID call that reads a filesystem's UUID.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/67e38d50cb8fa31821ad.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/c0d9f87be9103e7fba7a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Immich 4.0 支持通行密钥与 HDR 预览</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-19 16:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Immich 4.0 发布了，这款自托管照片应用现在支持通行密钥、HDR 预览以及 200 多种通知服务。<br><br>你现在可以在用户设置中使用通行密钥登录，与密码和 OAuth 并列，并通过 Apprise 将相册或系统警报路由到 Signal、Discord、Telegram、ntfy 等。<br><br>该版本还开放了 Immich 内 FUTO Backups 的公开测试版，现在可以免费试用，之后将在 1 月中下旬切换到付费方案，500 GB 起价为每月 3 美元。<br><br>现在所有系统设置都可以通过环境变量进行配置，默认的 Docker 安装也获得了通往 PostgreSQL 19 的简便升级路径。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Immich 4.0 is out, and the self-hosted photo app now supports passkeys, HDR previews, and 200+ notification services.<br><br>You can now sign in with passkeys under User Settings alongside passwords and OAuth, and route album or system alerts through Apprise to Signal, Discord, Telegram, ntfy, and more.<br><br>The release also opens the public beta of FUTO Backups inside Immich, which is free to test now before switching to paid plans starting at $3/month for 500 GB in mid-to-late January.<br><br>Every system setting can now be configured via environment variables, and default Docker installs get an easy upgrade path to PostgreSQL 19.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2e43d7a09c1745e85f17.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/9affaadc821f9513c9e2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Bun 1.5 可编译含依赖的原生可执行文件</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-19 18:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Bun 1.5 可以将 JavaScript 和 TypeScript 编译为原生可执行文件，包括 npm 依赖。<br><br>Claude Code 已经在使用它。Bun 创造者 Jarred Sumner 报告称，在 Linux 上，切换后内存使用中位数下降了 41%，CPU 使用下降了 44%。<br><br>新的 `bun compile` 命令构建单个可执行文件，无需安装 Bun 即可运行。编译器仍处于实验阶段，目前只能为你运行它的平台构建。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Bun 1.5 can compile JavaScript and TypeScript into native executables, npm dependencies included.<br><br>Claude Code already uses it. Bun creator Jarred Sumner reported that on Linux, median memory use fell 41% and CPU use fell 44% after the switch.<br><br>The new `bun compile` command builds a single executable that runs without Bun installed. The compiler is still experimental and currently builds for the platform you run it on.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7f45d60ee530bdeee08b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/2c9dbb06e8b66e798252.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>KDE Plasma 6.9 内置加密 DNS 开关</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-19 18:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">KDE Plasma 6.9 将让你可以直接从系统设置中开启加密 DNS。<br><br>Wi-Fi 与网络页面新增了 DNS over TLS 设置，了结了 2022 年首次提交的请求。它加密你计算机与其 DNS 解析器之间的 DNS 查询。<br><br>在多 GPU 设置中，KWin 还将使用驱动每块屏幕的 GPU 来渲染该屏幕，避免显卡之间不必要的复制。<br><br>稳定版计划于 2027 年 2 月 23 日发布。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">KDE Plasma 6.9 will let you turn on encrypted DNS right from System Settings.<br><br>The Wi-Fi &amp; Networking page gets a DNS over TLS setting, closing a request first filed in 2022. It encrypts DNS lookups between your computer and its DNS resolver.<br><br>On multi-GPU setups, KWin will also render each screen on the GPU driving it, avoiding unnecessary copies between graphics cards.<br><br>The stable release is scheduled for 23 February 2027.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/cf5d5509a0cb2ad74a2d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/662017ec8a96d11bec03.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/35d684b70f08d4c90bf0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Mars 1.0 Beta：浏览器可直接体验</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-19 19:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Mars，一个基于 Arch 和 Hyprland 的新 Linux 桌面，可以直接在浏览器中试用，无需安装任何东西。<br><br>开发者 Spandan Barve 于 12 月 12 日发布了 Mars 1.0 Beta，称其为“第一个面向所有人的版本”。他将其描述为“不是一套美化配置。而是一个操作系统”，是一个整体设计的桌面，而不是“你自己拼凑的一堆零件”。<br><br>在 <a href="http://getmars.dev" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://getmars.dev</a> 上，演示运行的是“为 Web 编译的真实 shell”，其中的终端是“一个运行在你浏览器中模拟 PC 上的真实 Linux”。你可以在标签页中滑动切换工作区、更改配色方案并打开商店。<br><br>完整的 2.5 GB 安装包增加了 Android 手机连接、离线语音听写，以及面向 Arch 和 AUR 的图形化商店。它在 GPL-3.0 下免费开源，网站称“Mars 没有遥测，也没有账户”。它仍处于测试阶段：VirtualBox“尚不可用”，NVIDIA 显卡“已为其编写，但尚未验证”。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Mars, a new Linux desktop built on Arch and Hyprland, can be tried right in your browser without installing anything.<br><br>Developer Spandan Barve released Mars 1.0 Beta on 12 December, calling it &quot;the first one for everybody.&quot; He describes it as &quot;Not a rice. An operating system,&quot; one desktop designed as a whole instead of &quot;a pile of parts you put together yourself.&quot;<br><br>On <a href="http://getmars.dev," target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://getmars.dev,</a> the demo runs &quot;the real shell, compiled for the web,&quot; and the terminal inside it is &quot;a real Linux, running in your browser on an emulated PC.&quot; You can swipe between workspaces, change colour schemes and open the Store in the tab.<br><br>The full 2.5 GB install adds Android phone linking, offline voice dictation and a graphical Store for Arch and the AUR. It is free and open source under GPL-3.0, and the site says &quot;Mars has no telemetry and no accounts.&quot; It is still a beta: VirtualBox &quot;doesn't work yet,&quot; and NVIDIA graphics are &quot;written for, not yet proven.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5f40ebec0a43bdb78172.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/1c99603ebf583619df02.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>CapivaOS 让 Android 变身桌面系统</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-19 20:33</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">CapivaOS 将 Android 变成面向普通 PC 的桌面操作系统，并在独立窗口中运行 Linux 应用。<br><br>它是由开发者 Mateus Seiboth 制作的 LineageOS 24 非官方构建版，基于 Android 17，面向 x86_64 PC。他称之为 PC 版 LineageOS，其桌面仿照谷歌的 Googlebook 设计，带有窗口、任务栏、开始菜单和多用户登录屏幕。它安装到现有分区上的一个文件夹中，因此你可以保留旁边的 Windows 或 Linux。<br><br>它的终端应用可以在容器中安装 Debian、Ubuntu、Fedora 和 Arch 等 Linux 发行版，类似于 distrobox。图形化 Linux 应用，无论 Wayland 还是 X11，都作为普通 Android 窗口打开，你可以用 Flatpak 安装它们。<br><br>它仍处于实验阶段。SELinux 以宽容模式运行，硬件支持因 PC 而异。你可以在安装前从 live USB 试用它。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">CapivaOS turns Android into a desktop OS for regular PCs, and it runs Linux apps in their own windows.<br><br>It's an unofficial build of LineageOS 24, based on Android 17, for x86_64 PCs, made by developer Mateus Seiboth. He calls it LineageOS for PCs and models its desktop on Google's Googlebook, with windows, a taskbar, a Start menu and a multi-user login screen. It installs into a folder on an existing partition, so you can keep Windows or Linux next to it.<br><br>Its Terminal app installs Linux distributions like Debian, Ubuntu, Fedora and Arch in containers, similar to distrobox. Graphical Linux apps, both Wayland and X11, open as normal Android windows, and you can install them with Flatpak.<br><br>It's still experimental. SELinux runs in permissive mode, and hardware support varies from PC to PC. You can try it from a live USB before installing.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0a4644ce81362281624d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/53687d449de8ca080b1c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GNOME 52 恢复默认终端选择</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-19 20:34</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">GNOME 设置终于可以让你选择默认终端了。<br><br>GNOME 2 曾有这个选项，但在 GNOME 3 到来时被去掉了。现在它回到了默认应用页面，你可以在那里选择由哪个终端打开终端应用。<br><br>GNOME 开发者 Ignacy Kuchciński 将其作为主权技术基金 Flatpak 工作的一部分构建，并于 12 月 7 日合并。它使用了新的 Terminal Intent 规范，为桌面提供了一种查找和启动终端应用的标准方式。<br><br>该选项将在 GNOME 52 中提供，预计于 2027 年 3 月 17 日发布。只有当至少安装了一个支持新标准的终端时，终端一行才会出现。GNOME Console 的支持仍在等待审查。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">GNOME Settings finally lets you choose your default terminal.<br><br>GNOME 2 had this option, but it was dropped when GNOME 3 arrived. It's now back on the Default Apps page, where you can pick which terminal opens terminal apps.<br><br>GNOME developer Ignacy Kuchciński built it as part of the Sovereign Tech Fund work on Flatpak, and it was merged on 7 December. It uses the new Terminal Intent specification, which gives desktops a standard way to find and launch terminal apps.<br><br>The option will ship in GNOME 52, due on 17 March 2027. The Terminal row only appears if at least one installed terminal supports the new standard. GNOME Console's support is still waiting for review.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/afcd44b1f5a752603779.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/19319a629da250633e40.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Linux 7.5 支持 Zen 6 ECC 报错</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-20 11:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Linux 7.5 将能够报告 AMD 即将推出的 Zen 6 桌面芯片上的 ECC 内存错误。<br><br>EDAC 维护者 Borislav Petkov（AMD）于 12 月 19 日 03:20 UTC 向 Linus Torvalds 提交了 Linux 7.5 的内存错误驱动更新。AMD 工程师 Vishal Badole 添加了 Family 1Ah 型号 0x88 至 0x8f，即 AMD 即将推出的 Zen 6 客户端芯片，使 AMD64 EDAC 驱动能够“解码并报告它们的内存错误”。<br><br>这些芯片使用该系列的默认配置，即两个内存控制器。同一系列还阻止了驱动在它不认识的 Family 1Ah 型号上加载，而此前这些型号可能“看起来受支持，但实际上并非如此”。<br><br>该驱动只报告内存错误。Zen 6 桌面能否真正使用 ECC 内存仍取决于主板。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Linux 7.5 is set to report ECC memory errors on AMD's upcoming Zen 6 desktop chips.<br><br>EDAC maintainer Borislav Petkov (AMD) sent the memory-error driver updates for Linux 7.5 to Linus Torvalds at 03:20 UTC on 19 December. AMD engineer Vishal Badole added Family 1Ah models 0x88 to 0x8f, AMD's upcoming Zen 6 client chips, so the AMD64 EDAC driver can &quot;decode and report memory errors on them.&quot;<br><br>Those chips use the family's default setup of two memory controllers. The same series also stops the driver from loading on Family 1Ah models it doesn't know, which before could &quot;look supported when they are not.&quot;<br><br>The driver only reports memory errors. Whether a Zen 6 desktop can actually use ECC memory still depends on the motherboard.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c46be47ccfe081c0a1aa.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/223f28061591510fd94c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>FreeRDP 3.35 中继 NVDA 屏幕阅读器</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-20 11:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">FreeRDP 3.35 发布了，Linux 上的盲人用户现在可以听到和读到运行在远程 Windows 会话中的 NVDA 屏幕阅读器。<br><br>在此之前，“在 Linux 客户端上，远程屏幕阅读器是无声的。”新的 rdaccess 通道解决了这个问题，它将 NVDA 的语音和盲文转发给本地程序，如 nvda-rdp-linux，后者通过 Speech Dispatcher 朗读并通过 BRLTTY 输出到盲文显示器。该通道默认关闭，需要编译时启用。<br><br>FreeRDP 3.35.0，这款开源远程桌面客户端，于 12 月 18 日 14:10 UTC 发布。它还增加了一个可选的 lsa4posix 守护进程用于远程凭据保护，在客户端之外处理 Kerberos 登录，以便“FreeRDP 进程不再持有 Kerberos TGT 和 CredSSP 密钥”。该守护进程默认也处于关闭状态。<br><br>该版本还加快了编码和解码速度，在 Windows 上增加了剪贴板文件复制和粘贴，为 SDL 客户端带来了触控笔输入，并将 Azure Virtual Desktop 和 Windows 365 上的键盘、鼠标和指针更新迁移到了 UDP。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">FreeRDP 3.35 is out, and blind users on Linux can now hear and read the NVDA screen reader running inside a remote Windows session.<br><br>Until now, &quot;On Linux clients, the remote screen reader is silent.&quot; A new rdaccess channel fixes that by relaying NVDA's speech and braille to a local program like nvda-rdp-linux, which speaks it through Speech Dispatcher and outputs to a braille display through BRLTTY. The channel is off by default and has to be built in.<br><br>FreeRDP 3.35.0, the open-source Remote Desktop client, was released at 14:10 UTC on 18 December. It also adds an optional lsa4posix daemon for Remote Credential Guard, handling Kerberos logins outside the client so &quot;The FreeRDP process then holds no Kerberos TGT and no CredSSP key.&quot; The daemon is off by default too.<br><br>The release also speeds up encoding and decoding, adds clipboard file copy and paste on Windows, brings pen input to the SDL client, and moves keyboard, mouse and pointer updates onto UDP for Azure Virtual Desktop and Windows 365.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/59e32a56c14a33224e28.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/883541f79d0c3fba0baa.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenBattlenet 提供原生 Linux 战网客户端</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-20 10:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">GloriousEggroll，GE-Proton 背后的开发者，构建了 OpenBattlenet，一个面向暴雪 Battle net 的开源原生 Linux 客户端。<br><br>他在 12 月 18 日 22:37 UTC 将其作为生日礼物宣布，称他过去一周都在构建一个近乎 1:1 的原生 Linux Battle net 客户端，使用 umu 和 GE-Proton 启动游戏。它用 Rust 从零编写，无需官方 Windows 客户端即可下载、安装和更新 Battle net 游戏。游戏仍然通过 umu-launcher 和 Proton 运行。<br><br>他解释了为什么不只是通过 Wine 运行 Battle net：“通过 bnet 安装的每个游戏都被塞进同一个 prefix，而不同的游戏需要不同的 protonfixes/winefixes，可能会影响或破坏其他游戏。”OpenBattlenet 让每个游戏使用自己的 Proton 版本。它还可以安装原版 Diablo II 和 Lord of Destruction，这是“官方客户端不提供的”，前提是账户拥有它们的 CD key。<br><br>好友、聊天、群组以及自动登录 World of Warcraft 和 Diablo IV 默认关闭。它们需要连接到暴雪的登录服务器，而暴雪的许可协议禁止“使用未经暴雪明确授权的第三方程序或工具进行任何连接”。该项目警告说，开启这些服务后，“你的账户可能因使用它而被暂停或关闭”。<br><br>语音聊天于 12 月 19 日通过 Unity 的 Vivox Linux 库添加，该库不是自由软件，只有在你开启语音时才会下载。OpenBattlenet 仍处于早期阶段，尚无打包发布版，因此必须从源码构建。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">GloriousEggroll, the developer behind GE-Proton, has built OpenBattlenet, an open-source native Linux client for Blizzard's Battle net.<br><br>He announced it as a birthday gift at 22:37 UTC on 18 December, saying he spent the past week building a near 1:1 native Linux Battle net client that launches games using umu and GE-Proton. Written from scratch in Rust, it downloads, installs and updates Battle net games without the official Windows client. The games still run through umu-launcher and Proton.<br><br>He explained why he didn't just run Battle net through Wine: &quot;every game installed through bnet gets crammed into the same prefix, and different games require different protonfixes/winefixes that can affect or break other games.&quot; OpenBattlenet lets each game use its own Proton version. It can also install the original Diablo II and Lord of Destruction, which &quot;the official client does not offer,&quot; if the account has a CD key for them.<br><br>Friends, chat, groups and automatic sign-in to World of Warcraft and Diablo IV are off by default. They need a connection to Blizzard's login server, and Blizzard's license agreement prohibits &quot;any connection using third-party programs or tools not expressly authorized by Blizzard.&quot; The project warns that with those services on, &quot;your account could be suspended or closed for using it.&quot;<br><br>Voice chat was added on 19 December through Unity's Vivox library for Linux, which isn't free software and is downloaded only if you turn voice on. OpenBattlenet is still early, and there's no packaged release yet, so it has to be built from source.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5a3c1ed7b2f18f132277.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3831473d23ea6810a9c6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Codex 自定义指令提升独立判断</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-20 10:52</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">用 GPT-6.3 Astra 的朋友，建议把这两段 Prompt 加入自定义指令，尤其是经常用 Codex 写代码、做科研的朋友。<br><br>专门针对两个很烦人的问题：一质疑就改口，任务做一半就停下来问你要不要继续。特别是每次反问的时候，就光速滑跪，我都不知道该信不信。<br><br>这两段指令整理自 OpenAI 官方指南公开的 Codex System Prompt 片段。<br><br>1. 让模型保持独立判断<br><br>「当我质疑你的结论时，重新评估我的反馈。如果你的推理依然成立，请坚持并解释理由。如果存在不确定性，进一步调查。如果确实犯了错误，明确指出并纠正。」<br><br>2. 提高长程任务的完成度<br><br>「如果当前方案遇到障碍，在任务范围内主动尝试其他方案。部分任务受阻时，继续完成其余部分，并说明未完成的内容及原因。未经确认，不得用其他交付物替代原定目标。交付前验证结果。」<br><br>另外，官方还建议升级模型后，逐条尝试删除旧 Prompt 中宽泛的格式、编码风格和设计指令，用相同任务验证效果。<br><br>模型升级了，之前为了弥补模型能力不足而积累的 Prompt，也该定期清理了。<br><br>📎 <a href="https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.3-astra#gpt-6.3-astra-prompting-best-practices" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.3-astra#gpt-6.3-astra-prompting-best-practices</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">15</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 限制 Opus 参与 LLM 训练研究</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-20 05:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Anthropic 将阻止其下一代 Claude Opus 模型帮助用户研究如何训练大语言模型，而其内部研究模型则继续不受这些限制地工作。<br><br>这一变化由 Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 于 12 月 18 日宣布。下一代 Opus 模型将阻止涉及“所有模型规模下的 LLM 预训练数据、分词器、模型架构、优化器和扩展”的工作。这些阻止“将默认适用于所有用户”。它们将是可见的，被阻止的工作在 Anthropic 的应用中会自动回退到较早的 Claude 模型。<br><br>自 Claude Fable 5.2 起，Anthropic 还改变了其公开模型的训练方式，“以减缓每个新模型在 LLM 研究与开发方面提升的速度”。McCandlish 表示，这两项措施都是为了防止公开模型在该领域大幅超越 Claude Opus 5.5。日常编程和非 LLM 的机器学习不在针对范围内，不过他承认这些阻止“可能会误标一些我们本不想阻止的工作”。<br><br>McCandlish 写道：“我们的内部研究模型没有这些限制。”他还承认，6 月份 Anthropic“推出了一项保障措施，在影响用户请求时不告知用户就削弱了 Claude 的回复”，并补充说“无形地触发该保障措施是错误的决定”。<br><br>“我们预计这种做法不会受欢迎，我们知道它已经让一些客户感到不满。”</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Anthropic will stop its next Claude Opus model from helping users research how to train large language models, while its own internal research models keep working without those limits.<br><br>The change was announced on 18 December by Sam McCandlish, Anthropic's co-founder and Responsible Scaling Officer. The next Opus model will block work on &quot;LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes.&quot; The blocks &quot;will apply to all users by default.&quot; They will be visible, and blocked work will fall back to an earlier Claude model automatically in Anthropic's apps.<br><br>Since Claude Fable 5.2, Anthropic has also changed how it trains its publicly released models &quot;in order to slow how quickly each new model improves at LLM research and development.&quot; McCandlish says both measures are meant to keep public models from advancing substantially beyond Claude Opus 5.5 in this area. Everyday coding and non-LLM machine learning aren't targeted, though he admits the blocks &quot;may flag some work we didn't mean to block.&quot;<br><br>McCandlish wrote: &quot;Our internal research models do not have these limits.&quot; He also admitted that in June Anthropic &quot;launched a safeguard that weakened Claude's responses without telling users when it affected their requests,&quot; adding that &quot;triggering the safeguard invisibly was the wrong choice.&quot;<br><br>&quot;We expect this approach to be unpopular, and we know it's already frustrated some of our customers.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b9f6e25983f5a3e4e456.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/638b1df3b706731643dc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">16</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Astra 6.3 形式化凸五边形铺砌定理</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @txyyss · 2026-12-20 10:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">因为今天要重置所以我昨晚让 Astra 6.3 把 Rao 的关于凸五边形铺砌的分类定理论文 <a href="https://arxiv.org/abs/1708.00274" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/1708.00274</a> 在 Lean 中形式化：<br><br>能铺满平面的严格凸五边形恰好有 15 族，且都有双周期铺法。<br><br>过程中发现了原论文的两处错误。两处错误都不影响最终的分类结论。<br><br>全部做完只花了 Pro 订阅 4% 的周额度。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e1308dfa1a7a432cd976.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">17</span><span style="color:#b5bbc2;font-weight:400;">｜</span>只读 SQL 工具需拦截全表扫描</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-20 10:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">给 Agent 接只读 SQL 工具，别只防 DROP TABLE：生产里最常拖垮主库的是没走索引的全表扫。老 DBA 铁律：只读从库 + statement_timeout + EXPLAIN 预估行数硬拦截，超标直接拒跑让模型加过滤条件。</section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
