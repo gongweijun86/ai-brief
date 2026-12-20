@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月20日 17:24">
+<title>AI技术雷达 · 12月20日 17:24 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Superlinked 实现 76ms 模型服务</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Grok Build 云端 Agent 支持 macOS</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;英伟达开源 NOCA 桌面智能体底座</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;大模型切流应复用微服务灰度流程</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Superlinked 实现 76ms 模型服务</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @superlinked · 2026-12-20 07:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Superlinked 在法兰克福测得模型服务延迟为 76 ms。在欧洲区域部署决策模型，或在您自己的 VPC 中运行训练和服务。获取抢先体验。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Superlinked measured 76 ms model serving in Frankfurt. Deploy a decision model in a European region or run training and serving in your own VPC. Get early access.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Grok Build 云端 Agent 支持 macOS</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @vincemask · 2026-12-20 16:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">想试云端 Xcode，不用先连 GitHub。Grok Build 开个空白 Agent 就行。<br><br>浏览器打开 <a href="https://cursor.com/agents" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://cursor.com/agents</a>，新建 Agent 时选 Start from scratch，运行位置选 Cloud，再把默认的 Ubuntu 换成 macOS。发一句「看看这台机器的芯片、内存、磁盘、macOS 和 Xcode 版本」，等它把配置报回来。<br><br>已经装了桌面版的，直接用 ⌘⇧P（Windows 用 Ctrl+Shift+P）搜 Open Agents Window。下载入口：<a href="https://cursor.com/download" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://cursor.com/download</a><br><br> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/eed0095b6a4548a41298.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Grok Build <span style="font-size:12px;color:#999999;font-weight:400;">@build</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们给了 Grok Build 一台 Mac。<br><br>Cloud Agents 现在可以在所有操作系统上并行运行。它们可以在 Xcode 中构建 iOS 应用，在 Simulator 中测试，并为你的 PR 录制演示。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We gave Grok Build a Mac.<br><br>Cloud Agents can now run in parallel across every OS. They can build iOS apps in Xcode, test them in the Simulator, and record demos for your PRs. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d7c47c3deb62d480f32f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>C++ 代码生成 3D 视频逼近 Sora</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-20 14:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">看这条 C++ 3D 做的视频和当年 Sora 的官方宣传视频的对比，已经很接近了。如果最终通过代码也能做出高质量的视频而不需要抽卡，那么可以解锁很多视频制作场景。<br><br>C++ 3D 视频，就是让 AI 写一段 C++ 代码，用数学公式直接算出 3D 场景的每一帧画面和配乐，再拼成一段 MP4 视频。<br><br>整个过程不用打开 Blender 这类专业 3D 建模软件，也不靠视频大模型去逐像素生成画面。<br><br>这种纯代码做 3D 视频现阶段也有明显局限。它不擅长表现高度写实的人脸、细微情绪和复杂的毛发衣物。<br><br>人物效果不行也是当前 AI 做 3D 视频的通病，感觉随着模型进化可以很快解决这个问题。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Peter Gostev <span style="font-size:12px;color:#999999;font-weight:400;">@petergostev</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">他们试图杀死它，但我们把它带回来了——借助 Astra 6.3 &amp;amp; C++，我们现在在家里就有了 Sora </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">They tried to kill it but we brought it back - with Astra 6.3 &amp;amp; C++ we now have Sora at home </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7a8691c7e2bd4e0b0020.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ATor 为安娜档案种子池搭建急救分诊</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Curingieul · 2026-12-19 22:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">安娜的档案停摆刚三天半，近 1400TB 的图书文献种子池正以肉眼可见的速度失血。<br><br>志愿者刚刚搭起了一座叫 ATor 的全球种子急救分诊台，每半小时巡检一遍两万五千多个书库分包的存活脉搏。最新跳出来的数字看得人心头发紧：已有 288TB 彻底断种归零，另有 351TB 处于命悬一线的危急状态，全世界只剩最后一台或两台电脑还在开机硬撑。<br><br>看板第一行挂着一个两百七十九 G 的期刊分包，最后两名做种者刚掉线，六十台赶来抢救的客户端卡在半路干等，状态栏直接亮起了「正在失血」和「仅剩残片」。危急名单里除了外文论文，连中文读秀书库的分卷也在成片告警。<br><br>为了防大家扎堆去下热门包，页面专门配了一个急救分配器：填进闲置硬盘能腾出的容量，系统会自动挑出全球只剩一两个火种的濒危分包导出磁力清单，靠全球散户把最后这点火种接力续上。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7b82e84b096b0bc0f8a1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>英伟达开源 NOCA 桌面智能体底座</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @AYi_AInotes · 2026-12-19 21:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">天呐，全体起立！！老黄这次太大方了，如果你收藏夹里还攒着几十个玩具级 Computer-Use 教程，现在基本可以一键清空了。<br>英伟达刚用最宽松的 Apache 2.0 协议把工业级电脑操作底座 NOCA 全量开源，连自家模型都不绑定，<br>随便你插哪家大模型直接白嫖，相当于白送你一套生产级底座，顺手把你的桌面 Agent 从单开屏幕拉到 8 台沙箱并发跑满哈哈。<br><br>兴奋的我忍不住想说个暴论，过去一年刷屏的电脑操作 Agent 演示基本都在演杂技过家家，<br><br>今天英伟达用 Apache 2.0 直接开源了工业级底座 NOCA，明明白白告诉全行业，<br><br>别再拿自己的主力电脑给 AI 裸奔练手了，真正的桌面智能体生来就该关进沙箱集群并发干活。<br><br>真动手搭过 Computer-Use 的人都懂，之前网上那些订机票、点网页的演示看着热闹，<br><br>真往团队业务里塞几乎没人敢用，核心就卡在三件事上，权限全交出去怕宿主机遭殃，密钥塞在系统里怕被顺走，<br><br>一次还只能干瞪眼盯着一个光标慢慢挪。<br>英伟达这次干脆绕开了模型眼睛够不够尖的嘴仗，直接从工程底座下了四把狠刀。<br><br>第一把刀是依托 NVIDIA OpenShell 做硬隔离，把 Agent 的大脑运行环境和干活的目标虚拟机彻底解耦，<br><br>宿主机被牢牢护在墙外，就算任务跑飞了把虚拟机折腾烂，你的本地环境依然毫发无损。<br><br>第二把刀是钥匙和临时工分家，所有模型凭证统一走 CLI 路由在外部托管，<br><br>根本不放进目标虚拟机里裸奔，Agent 照样能调用顶级大脑干活，却连偷看或泄露你密钥的物理机会都没有。<br>第三把刀是把单机看光标升级成工业车间调度，<br><br>一条终端能同时拉起 8 台隔离沙箱并发干活，原生接入 MCP 工具把图形界面操作和代码工具打通，遇到关键节点自动停下来等人工审批，全程保留录像回放，干没干好直接看录像验货，彻底堵死 AI 嘴上汇报完成、底层早已烂尾的黑箱坑。<br><br>第四把刀直接拉高了任务天花板，跳过订酒店、点外卖这种过家家，直接上街景地理定位、调 SolveSpace 重建 3D 零件、进 KiCad 放芯片做 PCB 布线这种硬核桌面工程，<br><br>更绝的是整套框架完全模型中立，不绑架你用英伟达自家模型，你顺手接哪家大模型都能跑。<br><br>说到这其实能看明白一个很反直觉的事实，过去大家总以为桌面智能体落不了地，是视觉模型还不够聪明、点不准按钮，真跑进生产环境才发现，卡死全行业的其实是隔离、密钥和并发这三件最朴素的脏活累活。<br><br>再往深看一层，就能懂老黄为什么大方到用 Apache 2.0 开源还不绑定自家模型，只要桌面 Agent 走出个人笔记本、从单开屏幕变成 8 台沙箱并发跑 3D 建模和电路布线，不管你里面插的是哪家大模型，算力和 Token 消耗都会瞬间翻上几倍，卖铲子的人永远坐收渔利。<br><br>以前看 AI 操作电脑，总像围观杂技团走钢丝，生怕下一秒手滑把文件删光，等它真正搬进隔离集群、锁死钥匙、配上审批和录像回放，电脑操作智能体才算熬过玩具期，变成一支团队真敢发工牌上产线的工程小队。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b7d5d7b67b3948dca8e7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">AYi <span style="font-size:12px;color:#999999;font-weight:400;">@AYi_AInotes</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">NVIDIA 刚刚发了一篇做 Agent 的人都该认真读的论文：<br>它挑战的是今天几乎所有 Agent 框架的一条默认规则——<br>上下文该记什么、该忘什么，不该由框架替模型决定，而应该交给模型自己！<br>论文叫《Letting Models Manage Their Own Context》，<br>开篇就指出了长任务 Agent 里一个又笨又贵的设计：<br>今天的 harness 基本都是「窗口快满了，就把历史一股脑总结一遍」，<br>什么时候压缩、压缩什么，全由一条写死的规则决定，模型自己说了不算。<br>跑过长任务 Agent 的人都懂：<br>工具调用、输出、对话越堆越多，模型越来越抓不住重点（context rot），<br>一到阈值就被强制总结，真正重要的细节往往就在这一步丢了。<br>NVIDIA 团队这次做的事很简单，但方向很关键——把「记忆管理权」还给模型：<br>1️⃣ 给模型一个上下文 API：<br>在 NVIDIA 开源的 Agent harness NOOA 里，模型可以自己挑一段历史写成摘要，再把原文按标签归档，<br>什么时候压缩、压缩什么，都由它自己决定；<br>2️⃣ 公平对比：<br>在文档研究和机器学习工程两类任务上，从 8K 到 512K 的上下文预算，逐档对比「框架管」和「模型自己管」；<br>3️⃣ 结果：<br>• 32K 预算下，GPT 6.1 在 OfficeQA Pro v2 上从 21% 提到 56%，接近 3 倍；<br>• Kimi 准确率提高的同时，输入 token 最多少用 41%；<br>• 最妙的是：推理引擎复用编辑后没变那部分的 KV cache，每次请求的 prefill 算力最多省 15%，准确率没有可测的变化。<br>这篇论文最值得想一想的地方在于：<br>我们总以为 Agent 的瓶颈是「记不住」，<br>真正的能力，可能是「知道该忘什么」。<br>人是这样，<br>团队是这样，<br>现在 AI 也是这样。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2bf2e465b2ad49c5b568.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d8a3ccfd0f0c6c6ca922.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>大模型切流应复用微服务灰度流程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-19 21:15</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">传统微服务发版，没人敢不经灰度直接一把 100% 全量切流，标配是先做流量镜像（Shadow Traffic）跑一晚对比错误率和 RT。<br><br>奇怪的是很多团队切大模型基座（比如想把主力任务降档到 Flash 省成本，或者升级新版本），居然靠人工手测 20 条问题就敢连夜全量上线。<br><br>靠谱的做法直接照搬：捞取最近 7 天脱敏真实生产 Trace，用新老两个模型离线同输入盲跑一遍——对比工具参数合法率、业务断言通过率、P95 延迟、单任务真实成本四个硬指标，全绿才允许按租户灰度先切 5%。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Pi Coding Agent 生态插件速览</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitTrend0x · 2026-12-20 15:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Pi Coding Agent 生态插件又燃爆了 🔥<br><br>can1357 把 IDE 直接焊进 Agent 的 4.1 万星超级工作台、zhudatou630 的本地浏览器无缝续聊面板、LangChain 官方的 LangSmith 全链路监控扩展、ismailsaleekh 的后台异步任务引擎、getpipher 的智能截图视觉插件……全网玩家把 Pi 玩成了下一代「IDE 级编码战舰 + 浏览器工作台 + 黑盒透视仪 + 后台多线程管家 + 视觉慧眼」:<br><br>1️⃣ can1357/oh-my-pi（<a href="https://github.com/can1357/oh-my-pi" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/can1357/oh-my-pi</a>）<br>高达 41,478 星的 Pi 超级增强版，把 IDE 能力直接焊进编码 Agent，开箱即用且持续按真实开发场景打磨，中英文文档齐全。<br>“给 Pi 装上全套 IDE 装甲，直接变身主力编码战舰”！<br><br>2️⃣ zhudatou630/pi-web（<a href="https://github.com/zhudatou630/pi-web" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/zhudatou630/pi-web</a>）<br>Pi Coding Agent 的本地浏览器工作台，直接共用本机配置和会话记录，终端里敲一半的对话切到网页还能无缝接着聊。<br>“命令行和网页端双向接力，写代码再也不用憋在小黑框里”！<br><br>3️⃣ langchain-ai/langsmith-pi-extension（<a href="https://github.com/langchain-ai/langsmith-pi-extension" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/langchain-ai/langsmith-pi-extension</a>）<br>LangChain 官方出品的 Pi 追踪扩展，自动把每轮对话、工具调用、Token 消耗与单次 LLM 请求同步进 LangSmith，排错调优一目了然。<br>“终于能看清 Pi 每一步到底怎么想、钱花在哪了”！<br><br>4️⃣ ismailsaleekh/pi-background-tasks（<a href="https://github.com/ismailsaleekh/pi-background-tasks" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/ismailsaleekh/pi-background-tasks</a>）<br>让 Pi 具备持久化后台 Shell 任务与只读子 Agent 委派能力，长耗时构建和调研全扔后台跑，主对话丝滑不卡顿。<br>“一边让后台疯狂跑任务，一边主线程继续写新需求”！<br><br>5️⃣ getpipher/vision（<a href="https://github.com/getpipher/vision" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/getpipher/vision</a>）<br>Pi 的能力感知型视觉粘贴扩展，贴入报错截图或设计稿时自动判断并委派给视觉模型解析，让纯文本编码模型也秒懂画面。<br>“截图一粘贴就看懂 UI 和报错，Pi 终于睁开眼睛写代码了”！</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Mac mini 本地渲染 3D 动画实测</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Specialdad98 · 2026-12-20 16:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">从终端机到成片：Mac mini 上用 AI Agent + Blender 做出 5,000 Followers 动画<br><br>这支 15 秒的 5,000 Followers 3D 动画，全程在 Mac mini 本机用免费开源工具完成，零云端费用：<br>1一句话交给 AI 写程式：没开 Blender 介面，直接用 AI Agent 写 Python 脚本＋JSON 规格，背景 Headless 跑 Blender 5.2 LTS。<br>23,600 颗碎石聚合成「5,000」：用 Geometry Nodes 驱动 3,600 颗太空碎石沿无撞镜螺旋汇聚，靠近定位时由冰蓝点火转成 24K 金，在 10.5 秒触发磁吸回弹脉冲与冲击波；背景搭配自转蓝色星球、4D 流动云层、差速星环，以及 400 颗避开字体的外围金尘。<br>3本机原创配乐：用 ACE Music v1 Flash（MLX） 生成 E 大调纯器乐，再以 Python 在 10.5 秒锁定瞬间叠加低频重击与水晶泛音。<br>4实测速度：Mac mini M6（32 GB）开 Apple Metal GPU + GPU 降噪，1080p 24fps 共 360 帧，全片渲染耗时 7 分 56 秒（1.32 秒／帧），最后用 FFmpeg 封装并以 Cinetic Studio 检查节奏。<br>从安装 Blender、写共用 Skill、三版迭代修图到成片，全部在终端机里自动完成。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b824d9c03db689adce11.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Darkline 开源 Rust 原生 PDF 编辑器</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dingyi · 2026-12-20 09:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">OpenCode 的母公司 Anomaly 刚开源了一个叫 Darkline 的免费 PDF 阅读和编辑器，用 Rust 写的原生应用，支持 macOS、Windows、Linux，甚至能直接在网页里打开用。<br><br><a href="https://anoma.ly/darkline/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://anoma.ly/darkline/</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>论文提出由模型自主演化 Agent Harness</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @damkina7 · 2026-12-19 21:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">这篇论文绝对令人震撼！<br><br>中国研究人员发表了一篇 6 页的论文，其标题应该让每一位 AI agent 构建者停下来深思：<br><br>《Harness 工程的终结》<br><br>核心论点非常残酷：<br>手写的 harness 只是某个人在某个下午的一次猜测，被部署到生产环境后几个月无人问津。<br><br>论文提出了一种架构反转：<br>大模型保持 100% 冻结。harness 围绕它自主演化。<br><br>以下是确切的 4 步循环：<br><br>→ 第 1 步：运行时执行失败被捕获为结构化追踪<br>→ 第 2 步：一个轻量级 4B 编辑器读取出错内容并生成 8 个候选 harness diff<br>→ 第 3 步：所有 8 个候选方案都在一个留出的评估套件上执行<br>→ 第 4 步：得分最高的那一个编辑存活进入 v(n+1)；其余 7 个被删除<br><br>为什么这颠覆了软件工程：<br><br>1. 框架变成一次性的<br>你不再维护脆弱的编排框架。harness 每一轮都由一个 4B 参数的编译器重写。<br><br>2. 人类的工作缩减为一个产物<br>你不再编写 agent 逻辑或调整提示词。你唯一的输出是评分集：基准真值问题。<br><br>3. 考试就是工作<br>如果你无法衡量差异，你就无法构建 harness。竞争优势从你写 agent 代码的水平转移到你设计评估门控的严谨程度。<br><br>一句话总结：<br>停止为 agent 写代码。先写考试，让循环来写 harness。<br><br>阅读下方的完整论文拆解 ↓</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">this paper is absolutely mind-blowing!<br><br>Chinese researchers have published a 6-page paper with a title that should give every AI agent builder pause:<br><br>&quot;The End of Harness Engineering&quot;<br><br>the core thesis is brutal:<br>a hand-written harness is just one human guess on one afternoon, shipped to production and left unread for months.<br><br>the paper proposes an architectural inversion:<br>the big model stays 100% frozen. the harness evolves around it autonomously.<br><br>here is the exact 4-step loop:<br><br>→ step 1: runtime execution failures get captured into structured traces<br>→ step 2: a lightweight 4B editor reads what broke and generates 8 candidate harness diffs<br>→ step 3: all 8 candidates are executed against a held-out evaluation suite<br>→ step 4: the single highest-scoring edit survives into v(n+1); the other 7 are deleted<br><br>why this flips software engineering upside-down:<br><br>1. frameworks become disposable<br>you stop maintaining brittle orchestration frameworks. the harness is rewritten every round by a 4B parameter compiler.<br><br>2. the human job shrinks to one artifact<br>you no longer write agent logic or tweak prompts. your only output is the scoring set: the ground-truth benchmark questions.<br><br>3. the exam is the job<br>if you can't measure the delta, you can't build the harness. competitive advantage shifts from how well you write agent code to how rigorously you design evaluation gates.<br><br>the takeaway in one sentence:<br>stop writing code for the agent. write the exam first, let the loop write the harness.<br><br>read the full paper teardown below ↓</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4f2430589a5778c6e40c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">damkin <span style="font-size:12px;color:#999999;font-weight:400;">@damkina7</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2115779443717193728" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2115779443717193728</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2115779443717193728" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2115779443717193728</a></p>
+  </section></section>
+  
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
