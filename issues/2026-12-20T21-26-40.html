@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月21日 05:26">
+<title>AI技术雷达 · 12月21日 05:26 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Obscura用Rust打造轻量Agent浏览器引擎</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;PARRY同源攻防训练降低多轮越狱成功率</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;住宅代理ASN数据集与筛选工具链开源</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;AI写码需补齐五类测试防线</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Obscura用Rust打造轻量Agent浏览器引擎</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiege2288 · 2026-12-20 18:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">GitHub 上飙到 40.8K Star 的纯 Rust 浏览器引擎 Obscura，这回真把 AI Agent 跑网页自动化的底层卡脖子问题给捅破了！！<br><br>先掰扯明白，它不是替你日常刷视频看网页的桌面 Chrome——而是专给 AI Agent 和大规模数据抓取从零攒的无头浏览器引擎（Rust + V8），连 Cloudflare 自家 Agent 浏览器 Kitesurf 的头版原型都是照着它移植的：<br><br>- 轻到极致、秒开：单实例内存约 30MB（不到无头 Chrome 十分之一），冷启动压到 50ms 内，Docker 镜像才 57MB<br>- 加载快一个量级：静态 HTML 只要 51ms（Chrome 约 500ms），动态 JS + XHR 页面 84ms（Chrome 约 800ms），小服务器就能并发跑上千个零状态隔离会话<br>- 原生反检测加净网：开了 --stealth 底层走 BoringSSL，每个会话自动随机化 GPU、Canvas、音频和屏幕指纹，顺手拦掉 3,520 个追踪与广告域名<br>- 迁移零成本：原生支持 CDP 协议和 MCP Server，现成 Playwright、Puppeteer 代码不用重写，改个连接地址就能截图、录屏、导 PDF，还能把网页直出成 Markdown<br><br>Apache 2.0 协议完全免费开源，跑并发爬虫和多 Agent 网页任务的可以直接换上了：<br>开源仓库：<a href="https://github.com/h4ckf0r0day/obscura" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/h4ckf0r0day/obscura</a><br>官网：<a href="http://obscura.sh" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://obscura.sh</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f4bd20da1216c418511a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PARRY同源攻防训练降低多轮越狱成功率</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @chenYijl · 2026-12-21 05:08</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">多轮越狱防不住，问题多半出在第一轮就松了口。PARRY这篇12月15日提交arXiv的论文，专治这种把有害目标拆到多轮对话里慢慢套的打法。<br><br>它让攻击者和防御者同源共训，攻击者是挂在防御者权重上的低秩适配器。说白了就是一小块可拆卸的附加参数，攻击者的梯度不改防御者本体，练完拆掉就行。<br><br>对X-Teaming这种自适应多轮攻击，攻击成功率降了31到47个百分点。测在Qwen3-8B等三个模型上，通用能力和正常回答率都保持住了，没靠装傻过关。<br><br>早期让步要罚，是因为第一轮松口后面就顺着滑，越晚拦代价越大。难的是罚多重才不误伤正常对话，罚轻了没用，罚重了模型见谁都拒绝。<br><br>这个思路我觉得比事后打补丁强，等于让模型自己跟自己练攻防。能不能推广到更大的模型，还得看后续复现！</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f0fd3136b1c763017008.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>住宅代理ASN数据集与筛选工具链开源</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jackluos3lpo · 2026-12-20 17:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">玩 VPS 和折腾代理的赶紧存下来！GitHub 上有人把全球 33 个国家、1390 家住宅运营商的 ASN 全扒出来开源了 🤯<br><br>配合免费代理池，自己就能筛家宽 IP，条件够的话还能顺手搭个海外住宅出口。<br><br>挑了 6 个最顺手的 GitHub 仓库，按顺序配合着用很爽 👇<br><br>1. residential-asn-dataset<br><br>核心就是这套 33 国 1390 家家宽 ASN 库（光巴西 461 个、美国 302 个、英国 58 个），CSV 和 JSON 都能直接下，作者还附了 Python 验证脚本<br><br><a href="https://github.com/nanoip-org/residential-asn-dataset" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/nanoip-org/residential-asn-dataset</a><br><br>2. proxy-list<br><br>懒得自己到处扒源的直接拿来用，每小时自动刷新，HTTP / SOCKS4 / SOCKS5 都有，地区、延迟和 ASN 全提前标得明明白白<br><br><a href="https://github.com/monosans/proxy-list" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/monosans/proxy-list</a><br><br>3. proxy-scraper-checker<br><br>觉得公共池太挤、活节点不够用？干脆自己挂一套跑，自动抓源、批量测活，把废节点全踢掉<br><br><a href="https://github.com/monosans/proxy-scraper-checker" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/monosans/proxy-scraper-checker</a><br><br>4. OpenASN<br><br>直接在本地批量把住宅、移动、机房、VPN、Tor 给分出来，再也不用一个个往检测站里粘 IP 了<br><br><a href="https://github.com/openasn/openasn" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/openasn/openasn</a><br><br>5. IPQuality<br><br>折腾 VPS 的应该都跑过，纯净度、风险分、流媒体解锁、黑名单一次测透<br><br><a href="https://github.com/xykt/IPQuality" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/xykt/IPQuality</a><br><br>6. residential-egress<br><br>要是在海外刚好有熟人愿意授权家庭宽带，配一台 VPS，就能拉出一条自己的海外家宽出口<br><br><a href="https://github.com/wookoinc/residential-egress" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/wookoinc/residential-egress</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI写码需补齐五类测试防线</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @szw666888 · 2026-12-20 13:22</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">用 AI 写代码最容易翻车的不是代码写不出来，是测试全绿，上线直接炸。<br><br>真想把项目稳住，单靠跑单测根本兜不住。软件工程里这 5 种测试，其实是 5 道不同的防线：<br><br>1. 单元测试（Unit Test）<br><br>只测一个函数。输入 A，看是不是吐出 B。<br>跑得快、成本低，但盲区极大——就像质检员只顾着看每颗螺丝钉合不合格，根本不管这辆车拼起来能不能开。AI 最爱写这个，但也最容易照着自己的错逻辑“自圆其说”。<br><br>2. 集成测试（Integration Test）<br><br>测模块拼在一起能不能转。<br>接口字段对不对得上、数据落库有没有丢状态、上下游服务能不能正常对话。以前天天吵“我本地跑得好好的，怎么一联调就报错”，缺的就是这一层。<br><br>3. E2E 测试（端到端测试）<br><br>直接拿 Playwright 这种工具打开浏览器，像真用户一样点登录、加购、下单。<br>底层代码写得再花里胡哨都没用，只要按钮点不动、流程卡死，E2E 当场就能给你揪出来。这也是打破 AI 幻觉最直接的一层。<br><br>4. 属性测试（Property-based Testing）<br><br>不手动写死用例，直接定规矩。<br>比如定一条死线：“不管叠加多少优惠券，最终价格绝不能小于 0。”然后让工具自动生成几千种奇葩边界数据疯狂去撞代码。专门抓人脑和 AI 都想不到的极端情况。<br><br>5. TLA+（形式化验证）<br><br>写代码前，先用数学把设计验一遍。<br>它不测代码，直接把系统抽象成状态机，提前穷举所有并发和异常路径。普通业务用不上，但碰上分布式、资金交易这种系统，那些“上线半年才偶发一次”的致命并发 Bug，靠它能提前掐死。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ab3d250871798e7bc55f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Visualize将复杂知识生成交互式演示</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dking_ai · 2026-12-20 19:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">GitHub 上发现一个很强的开源 Skill：Visualize，只需要输入一句，就能把复杂知识变成可交互的动态演示。<br>比如喷气发动机、V6 引擎、锂电池工作原理，甚至 TCP 握手、算法和数据结构，都能生成可视化讲解。<br>最厉害的是，支持 3D 拆解、自由旋转、语音讲解、参数调节，还能通过互动练习检验理解程度。<br>最终生成独立 HTML 文件，离线也能打开。<br><a href="https://github.com/Aaryan1524/Visualize" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Aaryan1524/Visualize</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>泄露数据一键查询工具暴露隐私风险</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Huahuazo · 2026-12-20 15:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">人肉搜索都做成一键查询工具了😱<br><br><a href="https://github.com/garinasset/leak-check" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/garinasset/leak-check</a><br><br>收录了 14 亿多条泄露数据，别人的隐私就这么摆在网上。<br><br>越看越觉得，互联网哪还有什么隐私可言…… </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0ad06ea970ddbe543567.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
