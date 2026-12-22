@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月22日 17:13">
+<title>AI技术雷达 · 12月22日 17:13 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Earendil 开源 Pi Roam Agent 操作系统</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;World Labs 发布 Martel 生成真实尺度 3D 世界</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;OpenAI 用多 Agent 集群做马自达汽车设计</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;斯坦福公开 Coding Agent 开发课程</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent 记忆需按业务定制 schema 与召回</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Suercha007 · 2026-12-22 11:32</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Agent 记忆不是接个 Mem0 或向量库就完事。 真正决定你记忆效果的，是记忆 schema、写入/召回策略、更新/遗忘机制，以及和业务流程怎么绑定，这些都要去定制，别再只会往向量库里塞聊天记录，当然，一些开源库可以去做部分集成，Agent 记忆管理开源盘点。<br><br>1. Mem0｜70.8k⭐<br>通用 Memory Layer，支持 User / Session / Agent 多级记忆，自动抽取、实体关联、多路检索，SDK、Server、云服务齐全。<a href="https://github.com/mem0ai/mem0" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/mem0ai/mem0</a><br><br>2. Hindsight｜75.7k⭐<br>主打“会学习”的 Agent Memory，retain / recall / reflect 闭环，形成 observations、mental models 和 memory banks。 <a href="https://github.com/hindsightai/hindsight" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/hindsightai/hindsight</a><br><br>3. OpenViking｜43.9k⭐<br>把 Memory、知识库 RAG 和 Skills 统一成 viking:// 文件系统，L0/L1/L2 分层摘要，可浏览、可编辑、可审计。<br><a href="https://github.com/volcengine/OpenViking" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/volcengine/OpenViking</a><br><br>4. TencentDB Agent Memory｜31.6k⭐<br>腾讯云开源的团队级 Memory Hub；短期工具日志符号化压缩，长期按 L0→L3 分层沉淀画像和场景，支持 Skills、LLM-Wiki、Code-Graph。<a href="https://github.com/TencentCloud/TencentDB-Agent-Memory" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/TencentCloud/TencentDB-Agent-Memory</a><br><br>5. Cognee｜34.1k⭐<br>Memory SDK + 知识图谱/本体引擎，支持 remember / recall / forget / improve，把对话、文档、代码变成可推理的关系数据。<a href="https://github.com/topoteretes/cognee" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/topoteretes/cognee</a><br><br>6. Supermemory｜32.3k⭐<br>Memory &amp; Context Engine，自动事实抽取、用户画像、冲突更新、过期遗忘和 RAG/Connectors，支持 API、MCP、插件和本地运行。<a href="https://github.com/supermemoryai/supermemory" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/supermemoryai/supermemory</a><br><br>7. MemOS｜12.7k⭐<br>Memory Operating System，统一存储/检索/管理，支持图记忆、多模态、知识库 Cube、Tool Memory 和 Skills。<a href="https://github.com/MemTensor/MemOS" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MemTensor/MemOS</a><br><br>8. Honcho｜8.6k⭐<br>以 Peer 为中心给用户和 Agent 建模，输出 observations、conclusions、peer cards，适合多 Agent 长期个性化。<a href="https://github.com/plastic-labs/honcho" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/plastic-labs/honcho</a><br><br>9. Memori｜18.8k⭐<br>Agent-native Memory Infrastructure，包装 OpenAI 等客户端自动捕获和召回记忆，LLM-agnostic；当前主推云服务。<a href="https://github.com/MemoriLabs/Memori" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MemoriLabs/Memori</a><br><br>10. Letta（原 MemGPT）｜25.8k⭐<br>有状态 Agent + 可自编辑记忆；当前活跃源码已迁到 letta-code<br><a href="https://github.com/letta-ai/letta" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/letta-ai/letta</a><br><a href="https://github.com/letta-ai/letta-code" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/letta-ai/letta-code</a><br><br>🕸️ 时序知识图谱 / 关系记忆<br>1. Graphiti｜33.7k⭐<br>实时时序知识图谱，事实带有效期，支持增量写入、历史回溯和图/向量/关键词混合检索，是 Zep 的开源图谱内核。<a href="https://github.com/getzep/graphiti" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/getzep/graphiti</a><br><br>2. MemoryBear｜10.8k⭐<br>红熊 AI 开源，感知→抽取→关联→遗忘全生命周期，Neo4j 图谱 + 时间锚。<a href="https://github.com/SuanmoSuanyangTechnology/MemoryBear" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/SuanmoSuanyangTechnology/MemoryBear</a><br><br>💻 Coding Agent 跨会话记忆<br>1. Claude-Mem｜123.7k⭐<br>后台记录 Coding Agent 会话，用 AI 压缩后下次自动注入，支持 Claude Code、Codex、Cursor、OpenCode 等十余种 Agent。<a href="https://github.com/thedotmack/claude-mem" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/thedotmack/claude-mem</a><br><br>2. MemPalace｜61.1k⭐<br>本地优先、逐字保留原文的记忆库，wings/rooms/drawers 分层，ChromaDB + MCP + Skills；增长极快，建议先验证成熟度。<a href="https://github.com/MemPalace/mempalace" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MemPalace/mempalace</a><br><br>3. ai-memory｜17.2k⭐<br>20+ Coding Agent 共享长期记忆和 handoff，支持跨 Agent、跨项目、跨机器继续任务和完整会话交接。<a href="https://github.com/akitaonrails/ai-memory" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/akitaonrails/ai-memory</a><br><br>4. memU｜14.7k⭐<br>个人记忆 Wiki，跨 Agent/设备共享，自动把历史会话提炼成可复用 Markdown Skills。<a href="https://github.com/NevaMind-AI/memU" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/NevaMind-AI/memU</a><br>5. EverOS｜14.1k⭐<br>本地优先的 Markdown 共享记忆，SQLite + LanceDB 索引，管理用户画像、情节、Skills 和知识库，兼容 30+ Agent。 <a href="https://github.com/EverMind-AI/EverOS" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/EverMind-AI/EverOS</a><br><br>📝 本地 Markdown / 便携记忆<br>1. Memvid｜17.5k⭐<br>把记忆、向量、索引和元数据封装进单个 .mv2 文件，无数据库无服务端，支持版本化和时间旅行；近期更新有所放缓。<a href="https://github.com/memvid/memvid" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/memvid/memvid</a><br><br>2. Basic Memory｜5.0k⭐<br>本地 Markdown + 双向知识图谱 + 语义搜索，MCP-native；特别适合 Obsidian 用户，以及 Claude、Codex、Cursor 共享知识库。<a href="https://github.com/basicmachines-co/basic-memory" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/basicmachines-co/basic-memory</a><br><br>选型前必须想清楚：记忆要和业务绑定，不是把聊天记录存起来就叫记忆管理，至少要定清楚：<br>1. 记谁：用户、Agent、项目还是团队？作用域和权限先划清<br>2. 记什么：偏好、事实、事件、任务状态还是 SOP/Skills？不是所有对话都值得存<br>3. 何时写：每轮抽取、任务结束、人工确认，还是后台整理？<br>4. 何时召回：直接塞进 system prompt、按需检索，还是暴露成工具？<br>5. 怎么更新：冲突覆盖、时间有效期、遗忘删除、跨 Agent 共享怎么做？<br>6. 怎么衡量：看任务成功率、重复询问率、错误记忆率，不是只看检索命中率。<br><br>#AIAgent #AgentMemory #开源项目 #RAG</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Codex 配合 Obsidian 搭建增量知识库</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ai_suxiaole · 2026-12-22 12:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">AI 时代，真该用 Codex 给自己搭一个 AI 知识库了。<br><br>有没有个人知识库，用 AI 的差距完全是两个世界：<br>- 没有库：每次开新对话都得从零喂背景，AI 给的永远是泛泛而谈的通用答案。<br>- 有了库：它直接基于你沉淀的资料和历史结论干活，越用越懂你的语境，输出直接贴着你的需求走。<br><br>不用写脚本、不用折腾复杂插件，用 Codex + Obsidian 照着下面搭就行。做法很简单：把新资料扔进 raw/，让 Codex 对照旧知识做增量整理，自动更新 Wiki、索引和变更日志。<br><br>01｜三层目录结构<br>在 Obsidian 新建一个 Vault，根目录直接按这个结构建：<br><br>My-Wiki/<br>├── AGENTS.md       # Codex 的工作规则<br>├── index.md        # 知识地图与入口<br>├── log.md          # 追加式变更记录<br>├── raw/            # 原始资料（只读证据）：articles / books / meetings / notes<br>├── wiki/           # 加工后的知识（增量维护）：sources / concepts / entities / topics<br>└── assets/         # 图片与附件<br><br>raw/ 是原始证据，wiki/ 是整理后的知识，顶层三个 Markdown 文件负责立规矩、指路和记账。<br><br>02｜写进 AGENTS.md 的 4 条底线规则<br>在根目录新建 AGENTS.md 约束 Codex，分类可以按习惯改，但这 4 条铁律一定要留着：<br>- raw/ 绝对只读：绝不改写、移动或删除原始资料，保证证据原样留存。<br>- 先查旧页、增量更新：处理新资料前先读 index.md 和已有 Wiki，已有概念就补充，不重复建页，也不批量重写整个库。<br>- 全程可追溯：每份重要资料在 wiki/sources/ 建来源摘要并链回原文；关键结论必须用 Obsidian [[双链]] 链回来源页。<br>- 如实保留冲突：区分事实、观点和推断；不同来源说法矛盾时并列呈现并标明出处，拿不准的直接标“待核实”，绝不编造出处。<br><br>03｜日常维护，就用这 3 句提示词<br>在 Vault 根目录启动 codex，平时反复用这 3 句指令就行：<br><br>1）导入新资料（增量整理）<br>把文章放进 raw/articles/ 后发给 Codex：<br>“按根目录 AGENTS.md 处理 raw/articles/文章标题.md。先查 index.md 和相关 wiki 页面再读原文，创建来源摘要并提取概念、实体和主题。已有页面增量补充，新建页面加双链和来源引用，不修改 raw/ 原文。完成后更新 index.md 和 log.md，并汇报改动路径和待核实项。”<br><br>2）向知识库提问（只读溯源）<br>“先搜索 wiki/ 并沿双链查看相关来源摘要，回答关于‘某主题’目前有哪些稳定结论、不同观点和未解决问题。每个关键结论附 Obsidian 源链接，证据不足处明确说明。只回答，不修改任何文件。”<br><br>3）每周轻量巡检（防失控）<br>“检查近一周新增的来源摘要和 Wiki 更新，找出重复页面、断链、无来源结论和可能过期的信息。只给我一份待处理清单，不要自动删除、合并或重写。”<br><br>做“LLM Wiki”别一上来就想建百科全书。先挑一个常用主题，攒够 5–10 篇资料，让结构从真实材料里慢慢长出来，比提前建几十个空文件夹好维护得多。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ca3f9ab99a1f65e067e6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">苏乐 <span style="font-size:12px;color:#999999;font-weight:400;">@ai_suxiaole</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="http://x.com/i/article/2079980500668841984" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://x.com/i/article/2079980500668841984</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="http://x.com/i/article/2079980500668841984" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://x.com/i/article/2079980500668841984</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent Harness 设计核心是脑手分离</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xuwenhao · 2026-12-22 13:49</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">可以说我今年看过的写的最好的关于 Agent Harness 应该如何设计的文章。虽然不能说 100% 赞同，但是核心思路其实是一样的。 Agent Loop 本身并不复杂，但是无论是一股脑什么都塞到 Agent Loop 里面，或者把一切变成自带工具是不对的，简单认为就是 Loop + Read/Write/Edit/Bash 四个工具也是不对的。脑手分离把 Sandbox 作为工具，把 Agent 变成一个声明式的对象，以及仔细设计工具的粒度和每一层的消息（包括出错信息），才是 Agent Harness 的真谛。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">yan5xu <span style="font-size:12px;color:#999999;font-weight:400;">@yan5xu</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">年初被小龙虾🦞嫌弃的 MCP，为什么现在生态反而越做越好了？今天我们该如何理解并设计给 Agent 用的工具。 <a href="https://x.com/i/article/2134962092793114624" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2134962092793114624</a></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>NVIDIA NOCA 开源桌面接管 Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitTrend0x · 2026-12-22 08:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今天 GitHub 被「英伟达电脑接管 + 谷歌递归 Agent 框架 + 万物逆向 API」屠榜了！<br><br>5 个星标暴增最狠的项目，专业拆解下！<br><br>1. NVIDIA/NOCA<br><br>英伟达开源电脑接管 Agent，一条命令行让 AI 直接操控你的桌面、浏览器和终端。<br><br>🔗 直达：<a href="https://github.com/NVIDIA/NOCA" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/NVIDIA/NOCA</a><br><br>英伟达亲自下场卷 Computer Use，把桌面自动化做成开箱即用的 CLI。单日狂飙 3,053 星，AI 替人敲键盘的时代彻底打响！<br><br>🟢<br><br>2. google-research/harness2<br><br>谷歌研究院开源的「递归 Agent 调度框架」，面向开放世界任务的下一代 Harness 架构。<br><br>🔗 直达：<a href="https://github.com/google-research/harness2" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/google-research/harness2</a><br><br>不再是写死单步脚本，而是让 Agent 像套娃一样递归拆解、验证、接力执行。总星已破 3.1 万，今日再涨 935 星，硬核含金量拉满！<br><br>🟢🟢<br><br>3. NVIDIA/garak<br><br>大模型专属「漏洞扫描器」，堪称 AI 时代的 nmap 红队安全工具箱。<br><br>🔗 直达：<a href="https://github.com/NVIDIA/garak" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/NVIDIA/garak</a><br><br>一键扫描提示词注入、越狱、幻觉和隐私泄露，上线 Agent 前先用它跑一轮体检。今日暴涨 647 星，安全合规刚需直接爆表！<br><br>🟢🟢🟢<br><br>4. deepseek-ai/3FS<br><br>DeepSeek 开源的萤火虫高性能分布式文件系统，专治大模型训练与推理的存储 I/O 瓶颈。<br><br>🔗 直达：<a href="https://github.com/deepseek-ai/3FS" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/deepseek-ai/3FS</a><br><br>把现代 SSD 和 RDMA 网络的吞吐榨到极限，KV Cache 和海量数据集读取飞起。今日劲增 482 星，国产底层基建天花板！<br><br>🟢🟢🟢🟢<br><br>5. kalil0321/reverse-api-engineer<br><br>把任意网站一键逆向成强类型 API 客户端，原生对接 Claude Code、Codex 和 Cursor。<br><br>🔗 直达：<a href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/kalil0321/reverse-api-engineer</a><br><br>以后不用苦哈哈写脆弱爬虫，直接把网页接口扒成干净 SDK 喂给 AI 调用。今日再涨 337 星，效率黑科技名不虚传！<br><br>⚠️⚠️<br>总结：<br>从电脑接管、递归框架、红队安检到高速存储和接口逆向，2026 年底的 GitHub 已经把 AI 生产力的上下游彻底打通。先把这 5 把武器装进工具箱，你就跑赢了 99% 的人。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Earendil 开源 Pi Roam Agent 操作系统</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @cxjwin · 2026-12-22 01:26</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">开源 Harness 圈终于把桌子掀到下一层了。<br>Pi 背后的团队 Earendil 刚发布开源 Agent 操作系统 Pi Roam，顺手宣布 2,500 万美元种子轮（USV、Accel、Balderton 领投），并上线付费推理服务 Radius（Pi 本身继续开源免费）。<br><br>最让人眼前一亮的不是融资额，而是它干的事终于跳出了“单人敲终端”：<br>1. 把长时运行 Agent 搬进多人远程协作空间，带角色权限。<br>2. 界面不再是写死的 SaaS 页面，而是用完即毁的按需动态 UI，团队直接拿它临时搭字形编辑器多人共编。<br>3. TechCrunch 还引用对比数据：同一模型跑相同编码任务，Pi 花费只有 Claude Code 的一半，成功率还没明显差异。<br><br>早上刚看 OpenAI 给 9 位数大客户卖 GPT-Ada 邀约制，中午开源 Harness 就拿着 2,500 万美元把多人协作和省一半成本甩出来了。<br>模型会越来越贵、越闭源，但真正决定你干活顺不顺手的壳和工作空间，正在迅速开源化。<br><br>报道：<a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google 建议 Agent 从单 Agent 起步</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @UPing123zzz · 2026-12-21 23:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">很多人构建 AI Agent 的第一步，就是选择一个框架、接入大量 MCP 和 Tools，再设计一套复杂的 Multi-Agent 架构。<br><br>但 Google 给出的建议恰恰相反：从最简单的系统开始，只有当业务复杂度真正需要时，再逐步增加架构复杂度。<br><br>这篇文章将 Google 的 Agent 架构指南整理成了 20 条工程实践。其中有几个观点，我认为特别值得做 AI 应用开发的人理解。<br><br>01. 首先判断，你到底需不需要 Agent？<br><br>如果一次 LLM 调用就能解决问题，就不需要 Agent。<br><br>如果业务流程能够提前确定，就优先使用 Workflow。<br><br>只有当任务需要根据环境反馈动态规划、选择工具和调整执行路径时，Agent 的自主决策能力才真正具有价值。<br><br>02. 从 Single-Agent 开始，不要过度设计 Multi-Agent。<br><br>一个 Agent 配合清晰的 System Prompt、必要的 Tools、Memory 和 ReAct Loop，已经能够解决很多复杂任务。<br><br>过早引入多智能体协作，会增加通信成本、上下文传递损耗、延迟以及故障定位的难度。<br><br>只有单个 Agent 出现明显的能力瓶颈时，才考虑拆分职责。<br><br>03. Context Engineering 比堆叠工具更重要。<br><br>不是接入的 MCP 越多，Agent 就越强。<br><br>工具过多反而容易造成上下文膨胀、工具选择错误和推理成本上升。<br><br>更合理的方式是按需加载工具、隔离不同 Agent 的上下文、区分短期任务状态与长期记忆，并在不同任务之间进行模型路由。<br><br>简单任务用低成本模型，复杂规划交给强推理模型。<br><br>04. 根据业务特点选择编排模式。<br><br>• Sequential：按照固定顺序执行<br>• Parallel：并行处理独立任务<br>• Evaluator-Critic：生成、评估、修正<br>• Coordinator：动态分配任务<br>• Human-in-the-Loop：高风险操作由人类审批<br>Swarm 等复杂协作架构应该是最后的选择，而不是系统设计的起点。<br>特别是存在循环执行的 Agent，必须设置退出条件、最大迭代次数和成本预算，否则很容易陷入无效循环。<br>05. 生产级 Agent 的核心是可靠性。<br>除了最终输出，还要评估整个执行轨迹（Trajectory）。<br><br>模型调用了什么工具？为什么失败？能否恢复？有没有越权？是否受到 Prompt Injection 的影响？<br><br>真正上线的系统必须具备权限隔离、Tracing、Evals、异常处理和人工介入机制。<br><br>我越来越觉得，AI 工程师真正需要掌握的不是如何让 Agent 拥有无限的自主性，而是如何在自主性、可靠性、延迟和成本之间做出合理的工程取舍。<br><br>能用代码确定的事情，就不要交给概率模型决定。<br><br>优秀的 Agent 架构，往往不是最复杂的，而是能够以最低的必要复杂度，稳定解决真实业务问题的。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Alex Prompter <span style="font-size:12px;color:#999999;font-weight:400;">@alex_prompter</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Google 关于如何构建 AI 智能体的介绍 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Google on how to build AI agents </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/aa99d5e1fcfd37a812ca.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/f580ae710a0e07a02259.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/598de6cea28dbe06ae2f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/9ea0c899d6e74e121126.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d4ff2b0fbc412101f8b5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/c6ec35cb52f1bf0a6934.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/090933c56b687ff9252f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>World Labs 发布 Martel 生成真实尺度 3D 世界</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dd6267368 · 2026-12-22 16:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">老师们，李飞飞的World Labs又整新活了。12月21日发布研究模型Martel，给它一张照片或一张俯视地图，它直接生成真实尺度的3D世界，10米见方的街区约一分钟生成，从一个街区能拼到一座城市。关键是所有视角都从同一个底层场景渲染，物体不会走着走着就变样、消失。<br><br>输出有两种：3D高斯泼溅，或者带PBR材质的三角网格，能重新打光、能进标准3D工具编辑，物体可以复制、移动、旋转、缩放。几何和外观各是一个140亿参数扩散模型，从Atlas权重微调。训练用了原生3D资产和游戏世界重建，合作方游戏Pax Dei的视觉素材也在内，官方说没用玩家数据。目前只是研究探索，没API没价格，官网有七个可逛的演示世界。<br><br>一张图长出能走能改的3D城市，游戏和影视建模要变天了。你们觉得这种世界模型先火在游戏，还是先火在机器人训练？</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/00b08e6ed9c82d4511fb.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenAI 用多 Agent 集群做马自达汽车设计</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @alacheng · 2026-12-22 16:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">OpenAI 与马自达的这个合作，可以看到前沿Lab，如何使用Multi-agent（4x4代理集群）以及结合构建领域仿真环境，以及通过这些数据再后训练模型来解决一些垂直领域的问题。<br><br>这本身也是openai落地FDE领域的一个客户案例。既有业务知识可以学习，也有他们怎么用Multi-agent集群，构建垂直仿真环境，解决问题的实际落地案例可以学习。<br><a href="https://openai.com/index/mazda-openai-automotive-design-astra/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://openai.com/index/mazda-openai-automotive-design-astra/</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>斯坦福公开 Coding Agent 开发课程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-22 10:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">斯坦福大学又一门优质课程内容完全公开！<br><br>「CS146S: The Modern Software Developer」来自 @mihail_eric 老师的现代软件开发课程，共 10 周 20 次课，课程大纲、PPT、部分课堂文字稿和作业都公开在课程网站上。和 Fall 2025 相比，这一期几乎重做了课程：重点从「怎么用好 AI 编程工具」转向「怎么围绕 Coding Agent 设计开发流程」，新增了 Agent Skills、面向 Agent 的代码库、后台 Agent、软件工厂等主题，并加入开源项目贡献。<br><br>课程主页：<a href="https://themodernsoftware.dev/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://themodernsoftware.dev/</a><br><br>这门课程除本身教学内容很值得学习，在很多节课程中还邀请了在 Coding Agent 方向非常有实战经验的顶级团队成员客座，咱们一起看看每周课程内容和客座亮点！<br><br>第 1 周 / 第 1–2 讲：Coding Agent 的内部原理<br>LLM 底层原理与 Agent 循环；核心工具集（读、写、编辑、bash）及任务流转；生产级编程 Agent 的系统提示词与工具定义。<br><br>第 2 周 / 第 3–4 讲：高级上下文工程<br>高级提示技巧、RePPIT（调研、提案、规划、实现、测试）与规格驱动开发、MCP 基础与工具设计。<br><br>第 3 周 / 第 5–6 讲：Agent Skills 与命令行<br>SKILL.md 加脚本固化工作流、面向网页的 Skills、高效使用 CLI。<br>嘉宾讲座 Lee Robinson「How always-on agents work」，讲如何把关掉终端就停止的 Agent 变成在服务器上持续运行的 Agent。<br><br>第 4 周 / 第 7–8 讲：定制你的 Agent 与代码仓库<br>CLAUDE.md 与 AGENTS.md 写法、Hooks 确定性关卡、子 Agent 模式（规划者、实现者、审查者）。<br>嘉宾讲座 Boris Cherny（Claude Code 作者）<br><br>第 5 周 / 第 9–10 讲：适合 Agent 工作的代码库<br>仓库的 Agent 就绪程度（结构、文档、测试、检查）、就绪度打分与常见障碍。<br>嘉宾讲座 Eno Reyes（CTO @ Factory）「If you can verify it, an agent can solve it」<br><br>第 6 周 / 第 11–12 讲：Agent 代码审查<br>AI 审查的强项与盲区、审查系统架构与自定义规则、嵌入团队 PR 流程。<br>嘉宾讲座 Silas Alberti（Chief Research Officer @ Cognition)<br><br>第 7 周 / 第 13–14 讲：安全<br>SAST、SCA、依赖漏洞与密钥泄露、提示词注入与 Agent 特有攻击面、借助 Agent 分级修复漏洞。<br>嘉宾讲座 Isaac Evans（CEO @ Semgrep）<br><br>第 8 周 / 第 15–16 讲：后台 Agent<br>异步云端执行、并行管理一批 Agent、从 issue 到 PR 的流水线及 Slack / Linear / GitHub 触发方式。<br>嘉宾讲座 Rajesh Bhatia（Senior Director @ Cloudflare）「Off the Laptop: Architecting Background Agents at Cloudflare」<br><br>第 9 周 / 第 17–18 讲：软件工厂<br>软件工厂运作模式、自我改进的软件系统、部署后 Agent 运行与安全保障。<br>嘉宾讲座 Michele Catasta（President @ Replit）<br><br>第 10 周 / 第 19–20 讲：AI 原生团队与未来<br>MCP 门户、LLM 网关与模型路由、成本治理、全公司推广，以及软件品味与人的不可替代性。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ae66af79a69eae121f38.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Mihail Eric <span style="font-size:12px;color:#999999;font-weight:400;">@mihail_eric</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">斯坦福大学 𝗧𝗵𝗲 𝗠𝗼𝗱𝗲𝗿𝗻 𝗦𝗼𝗳𝘁𝘄𝗮𝗿𝗲 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 课程的所有幻灯片和阅读材料现已上线。<br><br>该课程旨在成为目前最全面的 AI 软件开发课程。<br><br>希望对你有所帮助。<br><br><a href="https://themodernsoftware.dev/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://themodernsoftware.dev/</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">All the slides and readings for Stanford's 𝗧𝗵𝗲 𝗠𝗼𝗱𝗲𝗿𝗻 𝗦𝗼𝗳𝘁𝘄𝗮𝗿𝗲 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 are now available online. <br><br>The course was designed to be the most comprehensive curriculum on AI software development out there. <br><br>Hope you find it useful.<br><br><a href="https://themodernsoftware.dev/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://themodernsoftware.dev/</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5c9e16d78b6ece17eac5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
