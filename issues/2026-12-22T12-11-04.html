@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月22日 20:11">
+<title>AI技术雷达 · 12月22日 20:11 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Data Agent 用四层架构落地 NL2SQL</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;GPT-Ada 手工填权重构建 1 亿参数模型</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Zword 18 秒反编译 3.4 万函数</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;ChatGPT Intelligent UI 动态生成交互界面</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Data Agent 用四层架构落地 NL2SQL</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-22 19:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Data Agent 的 NL2SQL 的问题根本不是模型不够强，而是让模型干了它不该干的活。<br><br>结合目前的Data Agent 主流的设计思路，整理了 4 张生产级 NL2DSL2SQL 落地架构图，把完整链路拆透了<br><br>具体的流程：<br>1，职责切分：LLM 只出 DSL（只说“要什么”），网关做校验/时间翻译/权限注入，Cube + OSI Schema 编译底层 SQL（只说“怎么算”）。模型不是不会写错，是没有地方写错。 <br>2，闭集映射：9 个 DSL 字段精准对应 9 个 SQL 片段，词表里根本没有 JOIN/WHERE/GROUP BY。metrics[0] 1:1 绑死模型，ungrouped 一键切换聚合与明细。 <br>3，网关防线：时间区间统一在 Java 侧用日历库收敛，不做时区转换防月末偏移；同一布尔块严禁混用维度过滤（WHERE）与度量过滤（HAVING）。 <br>4，排障红线：按 stage 错误码精准定位断点，上线前死守三条红线（时间成对、跨模型首位对齐、明细自动补主键）。<br><br>建议先马后看，相信你看了下面的图架构落成，详细你一定对于Data Agent 落地SQL 的场景有更深一层的理解。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e1a5db133809a38c096c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/11d16d1aed34c481e968.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/961c5b341997994d1c24.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ef4e750e16a55fe9fd8f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GPT-Ada 手工填权重构建 1 亿参数模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @antiAIvo · 2026-12-22 09:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">昨天 OpenAI 刚发了新模型 GPT-Ada，就出现了一个挺离谱的实验<br>200 个实例跑了 73 小时，没训练，没用梯度下降<br>连 PyTorch 都没装，纯手工填权重，搭出个 1 亿参数的语言模型<br><br>一开始我也懵，没训练怎么填权重，跟 Gemini 聊了一会才想明白<br>正常训练是先填随机数，算完误差再靠反向传播做梯度下降<br>但这次不走反向，而是直接顺着前向传播的公式把权重算出来<br>因为 Transformer 推理时的数学公式是固定的<br>Attention 里的 Wq、Wk、Wv 加上 FFN，每一步怎么算都明明白白<br>好比算 1+1=2，根本不用填随机数一遍遍试<br>知道公式，直接把对应的矩阵数字写死填进去，第一遍跑就对了<br><br>其实这种方式本质上还是一种变相蒸馏<br>其实我之前学 Transformer 的时候，也思考过这个问题<br>当时就觉得理论上确实可行，只是以前 Agent 规划能力不够<br>中间这么多层，算这么多东西太容易出错<br>以前根本没法做这么长的任务。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Vals AI <span style="font-size:12px;color:#999999;font-weight:400;">@ValsAI</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">2023年，Google DeepMind 的研究人员写道：“我们很可能永远无法编译出功能完备的语言模型。”<br><br>200 个 GPT-Ada 实例在 73 小时内手工构建了一个 1 亿参数的语言模型。没有训练。没有梯度。甚至没有安装 PyTorch。它手动设置每一个权重。其在 enwik8 上的字节级困惑度为 2.91（1.54 比特/字节），优于 gzip、PPMd 和一个 2013 年的固定权重 LSTM。<br><br>这些智能体将模型的语言回路接入其数学求解器。它在 GSM8K 上得分 28.4%，在 HumanEval 上得分 39%。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">In 2023, Google DeepMind researchers wrote that “we will likely never compile full-fledged language models.”<br><br>200 instances of GPT-Ada built a 100M-parameter language model by hand in 73 hours. No training. No gradients. PyTorch wasn’t even installed. It manually set each weight. Its byte-level perplexity on enwik8 was 2.91 (1.54 bits/byte), beating gzip, PPMd and a fixed-weight 2013 LSTM.<br><br>The agents wired the model’s language circuits into its math solvers. It scored 28.4% on GSM8K and 39% on HumanEval.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6fa1cf33dbd114b0ebe1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Zword 18 秒反编译 3.4 万函数</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Chendafu0 · 2026-12-22 04:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Zword 是一款专为 AI Agent 打造的逆向工程引擎，18 秒就能反编译 34000 多个函数，把传统工具耗时很久的分析直接压缩到秒级。想让大模型真正读懂二进制、固件或 App 包，它正好合用。<br><br>高速全量反编译、类型化 C 伪代码、MCP 原生支持、调用链分析、重新编译验证、低内存运行……这些能力都做全了。输出会明确区分直接读取与推断，函数带完整或部分标注，验证环节也齐全，拿到手就能直接接入 Agent。<br><br>基准测试里它比 Ghidra 快几十倍，内存不到 60MB，伪代码可读性也更好。<br><br>🔗：<a href="https://github.com/sai2fast/zword" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/sai2fast/zword</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bab4e3a8a56db54fb037.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ChatGPT Intelligent UI 动态生成交互界面</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @lujunneng · 2026-12-22 00:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">OpenAI 发布了一篇工程文章中介绍了 ChatGPT 的 Intelligent UI（智能界面），以及它如何让模型根据用户的问题，动态生成更适合当前任务的交互式界面，而不再局限于纯文本、Markdown 或固定格式的卡片。<br><br>为什么需要 Intelligent UI<br>过去，ChatGPT 主要通过文字回答问题。Markdown 适合快速生成文本，但在解释复杂概念、展示数据关系或帮助用户完成操作时存在局限。<br><br>例如：<br>解释天文现象时，图示可能比文字更直观<br>比较两个城市天气时，并排对比界面比两张独立卡片更有用<br>教用户练习节奏时，交互式步骤和按钮比一段说明更容易操作<br>修改文档时，差异视图比简单列出修改内容更清晰<br>OpenAI 希望同时实现三点：<br>HTML 级别的表达能力<br>预制卡片的美观和稳定<br>ChatGPT 对话式体验的速度与流畅度<br>Intelligent UI 就是为此设计的新响应系统。<br>从 Markdown、HTML 到动态界面<br><br>OpenAI 过去尝试过几种方案。<br><br>Markdown<br>Markdown 生成速度快、token 效率高，并且模型已经非常熟悉。但它主要适合文本、标题和表格，无法自然表达复杂的视觉内容和交互逻辑。<br><br>直接生成 HTML<br>HTML 具有较强的表达能力，可以生成图表、交互控件和小型应用。但它需要生成大量布局、样式和行为代码，响应速度较慢；在移动端还需要通过 WebView 渲染，容易产生卡顿、崩溃或“网页嵌在聊天窗口里”的割裂感。<br><br>预制答案卡片<br>预制卡片速度快，视觉效果稳定，也可以使用原生 UI。但卡片只能覆盖开发者提前想到的场景。当用户的需求稍有变化，例如从“查看一个城市天气”变成“比较两个城市的天气”，固定卡片就不够灵活。<br><br>Intelligent UI 试图在三种方案之间取得平衡：允许模型动态组合界面，同时通过预设组件、默认样式和原生渲染，维持速度与产品一致性。<br><br>Intelligent UI 的响应格式<br>Intelligent UI 使用一种类似 MDX 的格式，主要由以下部分组成：<br>Markdown：用于普通文本和结构化内容<br>JSX：用于组合界面组件<br>JavaScript：用于状态管理和交互逻辑<br>模型可以使用一组由 OpenAI 提供的底层组件，例如容器、文本、按钮、滑块和其他交互元素，自由组合出此前没有预先设计过的界面。<br><br>这种组件的抽象程度需要取得平衡：<br>如果组件过于底层，模型每次都要重新编写大量布局和样式<br>如果组件过于固定，模型就无法针对不同问题设计新的界面<br>因此，OpenAI 选择了足够灵活、但仍带有产品级默认行为的组件系统。<br><br>为什么采用熟悉的语法<br>OpenAI 曾尝试过更专门的语言和格式，但最终更多采用 Markdown、JSX 和 JavaScript 等模型已经熟悉的语法。<br><br>这样做的好处是，训练模型时不必把大量精力放在学习一套全新的表达方式上，而可以更多训练模型的：<br>界面设计判断<br>内容组织能力<br>交互方式选择<br>信息层级和视觉表达<br>什么时候应该使用界面，什么时候只需返回文本<br>换句话说，OpenAI 更希望模型学会“如何设计合适的界面”，而不是只学会一套新的 UI 语法。<br><br>默认样式减少模型负担<br>Intelligent UI 的组件都带有较强的默认样式。即使模型没有设置很多属性，组件单独使用或组合起来也应该具备较好的视觉效果。<br><br>这减少了模型需要处理的细节，包括：<br>间距<br>排版<br>颜色<br>组件布局<br>交互控件的基础行为<br>默认样式不仅有助于保持 ChatGPT 的统一视觉风格，也能减少模型生成的 token 数量，让它把更多计算和输出空间用于真正独特的布局或交互逻辑。<br>支持边生成边使用<br>Intelligent UI 的一个重点是：界面不必等模型完全生成后才出现。<br><br>系统会自动补全尚未写完的 JSX 标签和 Markdown 结构，让部分内容能够尽早显示。JavaScript 也可以通过特殊分隔符分段生成，使某个控件在相关代码完成后立即可用，而不必等待整个回答结束。<br><br>例如，模型正在生成一个带滑块的模拟器时，用户可能已经可以操作前面的滑块，而模型还在继续生成后面的说明和图表。<br><br>当界面继续流式更新时，运行时还会保留已经存在的组件身份和状态，避免用户刚刚移动的滑块突然跳回初始位置。<br><br>Intelligent UI 的技术架构<br>为了支持这种动态响应，OpenAI 对 ChatGPT 的响应系统增加了三个关键部分。<br><br>1. 服务端编译器<br>服务端编译器会将模型生成的响应转换成可以在客户端运行的 JavaScript 程序。<br><br>它可以：<br>随着模型输出逐步编译内容<br>在 JSX 尚未完整生成时提前补齐结构<br>让界面更早开始渲染<br>在模型请求图片等资源时提前启动服务端异步任务<br>在后续内容生成期间并行获取数据<br>例如，模型决定在回答中插入埃菲尔铁塔图片后，服务端可以立即开始搜索和获取图片，而不必等待整段回答完成。<br><br>2. 客户端运行时<br>客户端运行时负责执行编译后的程序、维护界面局部状态并处理用户交互。<br><br>当程序或状态发生变化时，运行时会计算哪些界面部分需要更新，再把变化发送给渲染器。<br><br>由于执行的是模型生成的代码，运行时采用隔离沙箱。模型代码不能直接获得 ChatGPT 页面本身的全部权限，而只能通过受控 API 进行操作和提交安全的 UI 更新。<br><br>3. 平台原生渲染器<br>不同平台会使用相应的渲染器显示同一个 Intelligent UI 响应。<br><br>在移动端，组件可以渲染为原生视图，从而更好地适配：<br>系统手势<br>动画<br>导航<br>弹层<br>地图<br>图片查看器<br><br>其他系统级交互<br>这样生成的界面不会像嵌入 WebView 的网页，而是更像 ChatGPT 原生产品的一部分。<br>HTML 仍然是“逃生通道”<br>虽然 Intelligent UI 主要使用受控组件和运行时，但 OpenAI 仍保留了直接生成内联 HTML 的能力。<br><br>对于复杂游戏、需要 3D 库的交互体验，或者需要 Web Audio API 的和弦工具等场景，模型可以使用 HTML 作为扩展方式。系统会将 ChatGPT 的共享样式传入这些内容，使其尽量保持整体视觉一致。<br><br>安全设计<br>因为 Intelligent UI 会执行模型生成的代码，系统面临的安全风险比单纯渲染文本更高。<br><br>OpenAI 采取了多层防护：<br>在隔离沙箱中运行模型代码<br>通过受限 API 访问外部能力<br>防止模型代码修改回答之外的页面内容<br>防止运行时随意向外部发送数据<br>使用自动化红队测试寻找数据外泄路径<br>通过诱导模型向受控蜜罐端点发送合成数据来测试防护能力<br>OpenAI 表示，尽管 Intelligent UI 扩大了系统的能力范围，但这也促使相关代码库成为经过大量安全测试的系统之一。<br><br>工程性能优化<br>Intelligent UI 将编译器、运行时和渲染器加入了 ChatGPT 请求的关键路径，早期负载测试显示，系统可能使服务器 CPU 使用量增加一倍以上。<br><br>OpenAI 随后使用 Codex Agent 并行分析不同模块的性能瓶颈，进行了多项优化。文章称，在正式发布时，新增的 CPU 成本已经降低到较低的个位数百分比。<br><br>这说明 Intelligent UI 不只是模型训练问题，也涉及编译、流式传输、客户端运行时、跨平台渲染和服务器性能等完整工程系统。<br><br>总结<br>Intelligent UI 的核心变化，是让 ChatGPT 的回答从“模型生成一段文本”扩展为“模型根据任务生成一套合适的交互界面”。<br><br>它结合了：<br>Markdown 的高效表达<br>JSX 和 JavaScript 的灵活组合<br>组件默认样式的产品一致性<br>服务端渐进式编译<br>客户端状态管理<br>平台原生渲染<br>沙箱和安全隔离<br>流式生成与即时交互<br><br>OpenAI 认为，未来的软件界面不一定需要由开发者提前逐个设计。模型在理解用户意图后，可以即时创建针对特定任务的界面，并随着模型能力提升而不断改进。<br><br>Intelligent UI 被 OpenAI 视为 ChatGPT 向“能够理解用户目标并动态设计工具”迈出的重要一步，也是其探索更自然的人机交互和“通往 AGI 的界面”的基础技术。<br><br><a href="https://openai.com/index/how-we-built-intelligent-ui/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://openai.com/index/how-we-built-intelligent-ui/</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PiDone 多 Agent 隔离并行编程工作台</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @pphgee · 2026-12-21 22:19</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">折腾了一阵子的本地开源多 Agent 编程工作台 PiDone 正式发出来了。<br><br>核心就是想解决两个痛点：单 Agent 写复杂需求容易失控，全用顶级模型跑又太烧钱。现在走的是 PDD 原型 → SDD 规格 → Git Worktree 多 Agent 隔离并行 → 证据导向 Review，不同角色可以混搭模型（实测 17.48M Token 缓存命中率 97.6%）。<br><br>本地一行 npx @pphboy/pidone 就能跑起来，Memory 和 Eval 全白盒可导出。欢迎各位拍砖、提 Issue，觉得设计顺手的话可以点个 Star。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/599d518d951ee47476e1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax H3 的 ncnn Vulkan 本地推理</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Chenfacai0 · 2026-12-22 00:41</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我滴妈啊！AI视频生成这道坎儿，这算是被彻底踏平了！！<br><br>4GB内存搭6GB显存，就能在自己电脑上把非量化版MiniMax H3给跑起来，视频画面和立体声音频一次性同时产出！<br><br>开源圈里的国内大佬nihui，正式放出了MiniMax H3的ncnn Vulkan推理版本。<br><br>量化不做、蒸馏也不碰，纯靠本地算力运行，英伟达的显卡不是必需品，AMD、Intel那些兼容Vulkan的显卡照样能顶上去。<br><br>▸ 关键亮点：<br><br>・基础模型保持BF16精度，量化这一步直接省了<br><br>・只要4GB RAM加6GB VRAM，就能上手试一试<br><br>・靠Vulkan GPU做加速，不用被CUDA生态套牢<br><br>・额外推理框架一个都不要，CUDA、PyTorch、Python、FFmpeg都不用装<br><br>・文生视频加音频、首尾帧、多模态参考输入全都在支持范围内<br><br>・LoRA、Pika Turbo、pi-H3 2/4步加速推理也能玩转<br><br>▸ 快速上手，三步走完：<br><br>1、到GitHub Releases里，把适合自己系统的便携包下载好。<br><br>2、按照README说明下载模型文件，然后丢进models/h3目录。<br><br>3、开个终端，把这条命令直接敲进去：<br><br>h3-ncnn-vulkan -p &quot;你的提示词&quot; -s 640,352 -f 124 -o output.webm<br><br>Windows、Linux、macOS都能用，推理全程在本机完成，视频生成积分省得一分不花。<br><br>有一点得说清楚：基础模型文件差不多要占128GB磁盘，显存低能跑起来，可不代表出片速度就快。<br><br>搁以前低配电脑连AI生图都直喘气，现在视频加音频居然能一块儿整出来！<br><br>爱鼓捣本地AI的兄弟们，麻利儿收藏起来！<br><br>仓库链接：<a href="https://github.com/nihui/h3-ncnn-vulkan" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/nihui/h3-ncnn-vulkan</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/152b0489e205216b8ac2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ce6d746bcaf2b3e1b322.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Auday 1.3.0 降低全天录音 AI 成本</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @auday_ai · 2026-12-22 09:32</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Auday 1.3.0 现已在 App Store 上线！我们还推出了 Auday Desktop，这是我们全新的免费 Mac 应用。<br><br>Auday 将你的 Apple Watch 变成全天候 AI 记录器。通过本次更新，你的 iPhone 连接电脑的速度是之前的 10 倍。你现在可以使用快捷指令一键连接，并在 Auday 于后台运行时保持连接。<br><br>全天候 AI 分析变得更加实惠！<br><br>我们重新设计了缓存策略，使 AI 在挑选每小时亮点、总结每个小时以及撰写你的每日反思时，能够复用更多它已经读过的内容。根据我们使用 DeepSeek 的测试，我们估计每日 token 成本下降了约 30%，降至每天不到 0.15 美元。<br><br>推出极简记录模式<br><br>你们中有些人希望 Auday 专注于一件事——在你的 Apple Watch 上全天记录。然后你将录音同步到电脑，或批量导出到你喜欢的工具中，以便使用更强大的 AI 模型进行更深入的分析。<br><br>我们正是为你打造了极简记录模式。在 Labs 中开启它，Auday 只保留三项功能——全天记录、音频导出和电脑访问。如果你之后想让 Auday 处理这些录音，切换回标准模式，逐天处理即可。<br><br>全新的转录词典<br><br>只需添加一次人名、公司名和技术术语。设备端、云端和自托管转录共享同一词典，帮助 Auday 更频繁地正确识别这些词。<br><br>在 App Store 更新或下载 Auday<br><a href="https://apps.apple.com/app/id6814210373" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://apps.apple.com/app/id6814210373</a><br><br> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Auday 1.3.0 is now live on the App Store! We’re also introducing Auday Desktop, our new free app for Mac.<br><br>Auday turns your Apple Watch into an all-day AI recorder. With this update, your iPhone connects to your computer 10× as fast as before. You can now connect with one tap using Shortcuts and stay connected while Auday runs in the background.<br><br>All-day AI analysis just got more affordable!<br><br>We reworked our caching strategy so the AI can reuse more of what it’s already read when picking out hourly highlights, summarizing each hour and writing your Daily Reflection. Based on our tests with DeepSeek, we estimate that daily token costs dropped by about 30%, to under US$0.15 a day.<br><br>Introducing Minimal recording mode<br><br>Some of you want Auday to focus on one thing — recording all day on your Apple Watch. Then you sync your recordings to your computer or export them in batches to your favorite tools so you can use more powerful AI models to dig deeper.<br><br>We built Minimal recording mode with you in mind. Turn it on in Labs and Auday keeps just three features — all-day recording, audio export and computer access. If you ever want Auday to process those recordings, switch back to standard mode and work through them one day at a time.<br><br>A new transcription dictionary<br><br>Add people’s names, company names and technical terms just once. On-device, cloud and self-hosted transcription all share the same dictionary, helping Auday get those words right more often.<br><br>Update or download Auday on the App Store<br><a href="https://apps.apple.com/app/id6814210373" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://apps.apple.com/app/id6814210373</a><br><br> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2b5481235c70c2357950.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
