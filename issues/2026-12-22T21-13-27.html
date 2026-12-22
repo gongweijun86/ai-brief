@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月23日 05:13">
+<title>AI技术雷达 · 12月23日 05:13 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Harness 决定编程 Agent 实际能力</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;开源界用防火墙规则拉黑 Anthropic</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;后端转 AI 工程的三项能力迁移</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Harness 决定编程 Agent 实际能力</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @savvy_luvvvv · 2026-12-22 17:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这是我读过的关于 harness engineering 最好的论文之一，读完你看 agent 的眼光会彻底变掉<br><br>它把 Grok 4.7、Claude Code、Codex、Gemini CLI、Hermes 等 11 个生产级编程 agent 的源码一个个拆开，约 400 万行代码，最后归结成一句话：<br><br>agent = 模型 + harness<br><br>同一个模型，换一套 harness，能干的活可以完全是两个级别<br>LangChain 的编程 agent 模型一个参数都没动，只改 harness，Terminal Bench 2.0 从 52.8% 涨到 66.5%，从 30 名开外冲进前 5<br><br>大家都盯着模型，钱却漏在 harness 上<br>有人估算过，Claude Code 的代码里只有约 1.6% 是 AI 决策逻辑，剩下 98.4% 全是 harness<br><br>读完你能拿到：<br>&gt; 用大白话讲清楚 harness 到底是什么：循环、LLM 集成、工具、上下文、安全、编排、扩展，7 个子系统，5 分钟就能给同事讲明白<br>&gt; 现代编程 agent 的底层是怎么搭起来的：11 个全是手写循环，找代码全靠 ripgrep、glob、tree-sitter 这类确定性搜索<br>&gt; 这些 agent 共有的 29 个设计模式，照着抄就能用，11 个里有 9 个用 SKILL 技能文件，8 个接了 MCP<br>&gt; 整个领域接下来往哪走：行为规则正从提示词搬进配置，harness 正在变成平台，让你提前半步布局<br>&gt; 18 条设计建议，外加一个 90 行的最小 harness 骨架，拿来就能开工<br><br>模型决定上限，harness 决定你每天能用到多少<br><br>你烧掉的 token，大半都在给没搭好的 harness 交学费<br>读完这一篇，这笔学费你能省回一大半</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2f3cf186e827ce4b5e67.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Ling <span style="font-size:12px;color:#999999;font-weight:400;">@savvy_luvvvv</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2132081050713006080" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2132081050713006080</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2132081050713006080" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2132081050713006080</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>开源界用防火墙规则拉黑 Anthropic</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @bangbuilds · 2026-12-21 09:07</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">对 Anthropic 的反噬彻底失控了，48 小时内连升三级，堪称 2026 年最魔幻的开发者起义。<br><br>导火索是 Anthropic 刚发的新安全政策（Expanding our safeguards on AI research）：<br>宣布从下一代 Opus 开始，公开版直接封杀所有大模型预训练研究（数据、tokenizer、架构、优化器、scaling law，无论参数大小一律拒绝），并刻意给公开模型的 AI 研发能力封顶——同时坦白自己内部研究模型完全不受限。<br><br>翻译成大白话：靠全网开源代码和论文喂大之后，转头把梯子抽掉，只许自己关门搞科研，不许外面用它做研究。<br><br>开源圈直接炸锅，报复肉眼可见地步步升级：<br>1. 先是 MITNC-1.0（MIT + NO CLAUDE）协议刷屏：代码对全世界免费开源，唯独点名禁止 Anthropic 和 Claude 抓取、训练、评测。<br>2. 紧接着开源项目 Robotic 冲上 Hacker News 热榜第一：直接把 Anthropic 公开的 ASN、爬虫和服务 IP 段打包成 nftables 和 Cloudflare 一键规则，从防火墙层直接拔网线拉黑。<br>3. 更戏剧性的是，原仓库内容刚被移除，反而触发史翠珊效应，开发者直接把 Anthropic 的公开 IP 段和各类 Fork 满大街转发。<br><br>说句实在话，靠防火墙封公开 IP 肯定挡不住大厂套代理爬数据。但 Robotic 和 MITNC 冲上 HN 第一的意义根本不在技术拦截，而是开发者信任彻底破产的信号。<br><br>平日里天天无差别封用户账号，周末又拿「安全」当幌子过河拆桥。天天封别人号的公司，终于轮到全网一起封它 IP 了。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Obvious AutoMerge 为低风险 PR 自动审批</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @TTrimoreau · 2026-12-23 00:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">不受欢迎的观点：<br><br>既然AI写代码的能力不断提升，人工代码审查现在成了瓶颈。<br><br>Obvious刚刚推出了AutoMerge，对其批准的代码提供高达100万美元的Corgi保险。<br><br>这是改变这一现状的第一步真正的尝试。<br><br>你会放心把它用在你的SaaS上吗？</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Unpopular opinion:<br><br>Human code reviews are the bottleneck now that AI keeps getting better at writing code.<br><br>Obvious just introduced AutoMerge, with up to $1M in insurance from Corgi for the code it approves.<br><br>This is the first real step towards changing that.<br><br>Would you trust it with your own SaaS?</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">David Boskovic <span style="font-size:12px;color:#999999;font-weight:400;">@dboskovic</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">大家真的不想整天审查PR<br><br>我们发布时的主要诉求是让任何PR都能获得100万美元🐕保修（甚至来自其他智能体的PR）<br><br>今天我们推出了AutoMerge！<br><a href="https://obvious.ai/automerge" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://obvious.ai/automerge</a><br><br>现在任何低风险PR都能获得100万美元的自动批准<br><br>圣诞快乐！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">people really don't want to be reviewing prs all day<br><br>the main ask from our launch was to get the $1m 🐕 warranty on ANY pr (even from other agents)<br><br>TODAY we launched AutoMerge!<br><a href="https://obvious.ai/automerge" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://obvious.ai/automerge</a><br><br>any low risk pr can now get a $1M auto-approval<br><br>merry christmas! </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4ee7e03c8f243e2f77ee.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OleoducZetaflop 用存量网络组超算</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @IntelligenceNa2 · 2026-12-23 02:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 如果人类建造过的最强大的超级计算机其实早就在你家里呢？<br><br>隆重推出OleoducZetaflop。<br><br>100万台计算机。<br>1000万台。<br>1亿台。<br><br>三种现有基础设施。<br><br>• 光纤网络。<br>• 通过电力线通信的电力网络。<br>• 地面无线网络。<br><br>一种分布式计算架构。<br><br>每台机器可用10 TFLOPS，1亿台计算机理论上可提供1 zettaFLOPS。<br><br>让我们比较一下理论FP32性能。<br><br>Colossus 1：15.8 exaFLOPS。<br>Colossus 2：44 exaFLOPS。<br>合计：59.8 exaFLOPS。<br><br>OleoducZetaflop的目标：1,000 exaFLOPS。<br><br>根据埃隆·马斯克于2026年9月公布的配置，这几乎是其合计理论算力的17倍。<br><br>仅凭原始算力并不能保证现实世界中的AI性能。<br><br>同步、通信、安全和工作负载分配正是需要解决的架构难题。<br><br>当一些人投入数千亿美元建设未来的基础设施时，我正在开发一种旨在利用现有基础设施的架构。<br><br>无需专用卫星星座。<br><br>如果人类已经在不知不觉中建造了世界上最大的超级计算机呢？<br><br>OleoducZetaflop。<br>项目开发中。🚀<br><br>#ArtificialIntelligence #Supercomputing #OleoducZetaflop</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 What if the most powerful supercomputer ever built was already inside your home?<br><br>Introducing OleoducZetaflop.<br><br>1 million computers.<br>10 million.<br>100 million.<br><br>Three existing infrastructures.<br><br>• Fiber-optic networks.<br>• Electrical networks through powerline communications.<br>• Terrestrial wireless networks.<br><br>One distributed computing architecture.<br><br>With 10 TFLOPS available per machine, 100 million computers could theoretically deliver 1 zettaFLOPS.<br><br>Let's compare theoretical FP32 performance.<br><br>Colossus 1: 15.8 exaFLOPS.<br>Colossus 2: 44 exaFLOPS.<br>Combined: 59.8 exaFLOPS.<br><br>OleoducZetaflop's target: 1,000 exaFLOPS.<br><br>Nearly 17 times their combined theoretical computing power, based on the configurations announced by Elon Musk in September 2026.<br><br>Raw computing power alone does not guarantee real-world AI performance.<br><br>Synchronization, communication, security and workload distribution are precisely the architectural challenges to solve.<br><br>While some are committing hundreds of billions of dollars to building tomorrow's infrastructure, I am developing an architecture designed to harness the infrastructure that already exists.<br><br>No dedicated satellite constellation required.<br><br>What if humanity has already built the world's largest supercomputer without realizing it?<br><br>OleoducZetaflop.<br>Project under development. 🚀<br><br>#ArtificialIntelligence #Supercomputing #OleoducZetaflop</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8adf9bc4b164a1effc04.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>后端转 AI 工程的三项能力迁移</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-22 11:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">给 5 年以上传统 Java/Go 后端转 AI 工程的建议：别丢掉你最值钱的“稳”字，跑去和刚毕业的同学卷框架 API。今年拿高薪 Offer 的老后端，简历里最打动面试官的往往是这三件事的迁移：用分布式限流做 Token 预算控制、用状态机保证异步工具补偿回滚、用灰度发布做 Prompt 与模型版本 AB 实验。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>html-canvas 把多版原型摆上画布批注</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @QingQ77 · 2026-12-22 08:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">让 Agent 一次出好几版 HTML 原型后，不用在十几个浏览器标签页里来回切，摆到一张画布上对比、钉批注，再把精确位置交回给 Agent 改。<br><br><a href="https://github.com/tt-a1i/html-canvas" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/tt-a1i/html-canvas</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c811ecbd62c502db4caf.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PRIME 用 100 步 RL 后训练机器人 VLM</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @QinhongZhou · 2026-12-22 23:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">很高兴看到GPT-Ada的机器人演示。<br><br>在从事多年LLM后训练和具身仿真工作之后，我一直在思考一个问题：在机器人领域扩展通用VLM后训练的良好起点是什么？<br><br>我倾向于给智能体尽可能多的自由，让GPU完成其余的工作。<br>- 感知自由：让智能体自行摸索如何处理原始感官输入，而不规定感知工具。<br>- 行动自由：让智能体编写任意代码来进行推理、计算并与物理世界交互。<br>- 训练自由：让另一个编码智能体大规模生成环境、任务、目标和验证器。<br><br>隆重推出PRIME。<br><br>无需标注数据，无需外部感知工具，无需任务特定技能。仅在一个通用27B VLM上进行100步仿真RL训练，我们就在多个基准测试中看到了数倍的提升、对未见任务的强泛化能力，以及对现实世界的迁移。<br><br>项目：<a href="https://umass-embodied-agi.github.io/PRIME/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://umass-embodied-agi.github.io/PRIME/</a><br>arXiv：<a href="https://arxiv.org/abs/2612.33800" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.33800</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Happy to see the GPT-Ada robotics demos.<br><br>After years of working on LLM post-training and embodied simulation, I've been thinking about one question: what's a good starting point for scaling general VLM post-training in robotics?<br><br>I'm leaning toward giving agents as much freedom as possible and letting the GPUs do the rest.<br>- Freedom in perception: let agents figure out how to process raw sensory inputs without prescribing perception tools.<br>- Freedom in action: let agents write arbitrary code to reason, compute, and interact with the physical world.<br>- Freedom in training: let another coding agent generate environments, tasks, objectives, and verifiers at scale.<br><br>Introducing PRIME.<br><br>No labeled data, no external perception tools, no task-specific skills. With just 100 steps of RL in simulation on a general-purpose 27B VLM, we see several-fold improvements across multiple benchmarks, strong generalization to unseen tasks, and transfer to the real world.<br><br>Project: <a href="https://umass-embodied-agi.github.io/PRIME/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://umass-embodied-agi.github.io/PRIME/</a><br>arXiv: <a href="https://arxiv.org/abs/2612.33800" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.33800</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/07f764fbd4feb6cf3454.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
