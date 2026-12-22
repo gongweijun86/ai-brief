@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月22日 23:14">
+<title>AI技术雷达 · 12月22日 23:14 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Graphify 将代码与文档转为知识图谱</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;MiniMax 用 Tool Search 降低输入 Token</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;CodeGraph 实测：CLI 冷启动与增量同步瓶颈</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Strata 0.2.37 提升千问4本地推理速度</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AIChat 多租户部署支撑多站点客服</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Lui366 · 2026-12-22 22:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">一人公司同时维护好几个出海站点最头疼的就是客服和询盘跟不过来，MIT 协议开源的 AIChat（3.3 万浏览、六百多收藏）刚好补上这块短板：一套部署支持多站点多租户，遇到访客自动在答疑和套取线索间切换，给成交意向打分并支持一键切人工接管，高频问题还能自动沉淀成官网帮助页，靠命令行就能零停机热更新。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Graphify 将代码与文档转为知识图谱</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Suercha007 · 2026-12-22 20:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">一个很猛的开源项目：Graphify，目前 163.8k⭐<br><br>它把代码库、Markdown、PDF、截图、图表，变成一张可查询的知识图谱。 以后 Coding Agent 不再每次重新翻文件，而是先看项目地图。，它不是又一个 RAG，也没有向量库。<br><br>✨ 亮点<br>• /graphify . 一条命令跑完，产出交互式图谱、graph.json、分析报告、Obsidian Vault 和 Wiki<br>• 代码用 tree-sitter 做 AST 解析 + call graph，确定性更强；文档和图片用 Claude Vision 提取概念和关系<br>• 每条边标明 EXTRACTED / INFERRED / AMBIGUOUS，哪些是原文提取、哪些是模型推断，一目了然<br>• 支持增量更新、watch、git hook、MCP Server，还能导出 GraphML / Neo4j Cypher<br>• 纯本地 Python 工具，不需要 Neo4j、向量库或常驻服务端<br>• 主要作为 Claude Code Skill 使用，也兼容 Cursor、Codex、Gemini CLI 等工作流<br>• 很适合大型代码库、论文/文档资料库、Obsidian 知识管理<br>• README 自报混合语料查询的 token 消耗降低约 71.5x，建议用自己的项目再实测<br><br>Graphify 给 Agent 的不是更多上下文，而是一张可追溯、可浏览、可复用的知识地图。它更偏知识图谱和上下文构建工具，不是 Mem0 那种实时、强一致的业务记忆层。<br><br>GitHub：<a href="https://github.com/Graphify-Labs/graphify" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Graphify-Labs/graphify</a><br><br> #AIAgent #KnowledgeGraph #RAG #ClaudeCode</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax 用 Tool Search 降低输入 Token</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Shijie_MiniMax · 2026-12-22 16:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">同样的模型，同样的 40 个任务，模型调用次数增加了 26%，输入 Token 消耗反而减少了 46.4%，预估成本降低了 43.8%。<br><br>101.6 万 vs 54.5 万。<br><br>上一篇聊 PTC（Programmatic Tool Calling），我们在想办法减少模型的调用次数。<br><br>这一次，我们反而主动给模型增加了一步工具调用。<br><br>今天聊聊另一个非常有意思的方向，Tool Search，以及我们在 @MiniMax_Code 里做的一些工程实践。<br><br>1️⃣ 一个从来没用过的工具，要花多少 Token？<br><br>假设你给 Agent 接入了 GitHub、Notion、Figma、飞书等一系列 MCP Server。<br><br>现在你只想问一句「明天下午有空开会吗？」<br><br>明明只需要查日历，但如果把工具全部加载进来，模型每轮都得带上其他工具的名称、描述和参数定义（JSON Schema）。<br><br>我们在评测里接入了 32 个 MCP Server，共 162 个工具。<br><br>模型还没开始干活，光工具定义就占了约 46,168 个 Token。<br><br>那命中 Prefix Cache 不就好了吗？<br><br>在全量加载的实验里，工具定义占了约 60% 的输入 Token。即使把命中缓存的输入按原价的两折算，工具定义仍占预估总成本的约 40%，是最大的一笔开销。<br><br>2️⃣ 既然大部分工具用不上，为什么不让模型自己搜？<br><br>这就是 Tool Search 的思路。<br><br>我们把这 162 个工具的完整定义留在本地，再根据工具名、描述和参数建立本地搜索索引。<br><br>模型通过两个入口使用这些工具。<br><br>- tool_search 在本地索引里搜索，返回匹配工具的完整定义。<br>- mcp_invoke 根据工具名和参数，执行调用。<br><br>还是刚才查日历的例子。<br><br>模型先用 tool_search 找到日历工具，看一眼参数定义，再用 mcp_invoke 传入起止时间，查明天下午的日程。<br><br>多了一步搜索，每轮却能少带几万 Token。<br><br>前提是，模型得搜得到。<br><br>比如模型搜「查询日程」，工具却叫 mcp__calendar__list_events，描述也是英文。BM25 靠关键词匹配，意思再接近，也可能搜不到。<br><br>我们做过一组离线测试。<br><br>- 使用中文关键词搜索英文工具定义，Recall@5 只有 11.1%。<br>- 使用精确工具名搜索，24 次全部命中。<br><br>问题来了。<br><br>我都没告诉模型有哪些工具，它怎么知道工具叫什么？<br><br>3️⃣ 所以，我们又往上下文里加了一份 Tool Catalog（工具目录）。<br><br>这份目录按 MCP Server 分组，列出工具名和简短说明，省去最占空间的参数定义。<br><br>本地索引给 tool_search 用，目录给模型看。<br><br>比如模型在目录里看到了日历工具的名字，就可以直接按全名获取它的参数定义。<br><br>tool_search(query=&quot;mcp__calendar__list_events&quot;)<br><br>这里甚至连目录怎么截断都有讲究。<br><br>我们给目录留了 2,000 Token 的预算。<br><br>假设 GitHub 有 40 个工具，剩下的空间只够列 10 个。直接截断，模型可能以为就这 10 个，偏偏它要用的排在第 11 个。<br><br>所以，同一个 Server 下的工具，要么全部列出，要么只写一行「GitHub（40 个工具）」。<br><br>想看完整列表，再用 tool_search(query=&quot;mcp__github&quot;) 分页查看。<br><br>4️⃣ 多了一步搜索，又多了一份目录，最后到底省了多少？<br><br>同样使用 MiniMax-M4，40 个可判分任务，200 组配对运行。<br><br>平均每个会话的数据如下。<br><br>① 全量加载工具<br><br>- 模型请求次数：13.3<br>- 输入 Token：1,016K<br>- 任务通过率：88.5%<br><br>② 只开 Tool Search<br><br>- 模型请求次数：18.0<br>- 输入 Token：613K<br>- 任务通过率：92.0%<br><br>③ Tool Search + Tool Catalog<br><br>- 模型请求次数：16.8<br>- 输入 Token：545K<br>- 任务通过率：93.0%<br><br>这里面有两次非常有意思的反转。<br><br>第一次，为了少带工具定义，我们让模型自己搜。<br><br>平均多了 4.7 次模型请求，却少读了 40.3 万 Token。<br><br>第二次，为了让模型少猜几次，我们又主动往上下文里加了一份工具目录。<br><br>平均少了 1.2 次模型请求，又省了 6.8 万 Token。<br><br>最终，相比全量加载工具，输入 Token 减少了 46.4%，预估成本降低了 43.8%，任务通过率满足非劣性检验。<br><br>做 Agent Harness 越久，越觉得 Context Engineering 是一件非常有意思的事情。<br><br>上下文给得太多，模型每一轮都要为大量无关信息付费。<br><br>上下文给得太少，模型又得多跑几轮，去找那些本可以提前告诉它的信息。<br><br>有时候，为了节省 Token，恰恰需要给模型更多的 Token。<br><br>每次给 Agent 增加一个新工具的时候，我觉得有两笔账非常值得算清楚。<br><br>1. 当这个工具被使用的时候，它能帮模型节省多少成本？<br><br>2. 当这个工具不被使用的时候，模型又需要为它支付多少成本？</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3431ec759da932deb6a5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3ede4f92f19462771d19.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/4c59ded0c0803009ef9e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>CodeGraph 实测：CLI 冷启动与增量同步瓶颈</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @daisyojv · 2026-12-22 19:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">把 CodeGraph、rg 和 grep 放在一个 1.3 万文件的 Java 项目里跑完一轮<br>顺手翻了翻 codegraph v1.5.0 的源码<br><br>结果挺离谱的：<br>1.87 MB 的后端源码 建出来 25.19 MB 的库 70.8% 的引用全是 failed<br>它甚至把仓库里 jquery-1.10.2.js 的 .fail() 跨语言连到了我 Java Spring 的 Service 方法上<br><br>很多人说 CodeGraph 越用越慢 也有人拿它直接替代 grep 做重构<br>实测完（Spring Boot + LangChain4j + Apache Jena + Vue，约 1.3 万文件）原因其实很清楚<br><br>1/ 速度：rg 还是基线<br><br>每个符号跑 5 轮取中位数：<br>- rg：搜后端 Java 15-24 ms，搜全仓（自动走 .gitignore）22-28 ms<br>- grep：搜后端 31-49 ms，排掉目录搜全仓 2.0-2.6 s，裸跑全仓 15.0 s<br>- CodeGraph：首次 init（267 文件）12.0 s，CLI 单次查询 303-516 ms<br><br>但直接查 SQLite 只要 0.011 ms（11 微秒）<br>CLI 慢到 400 ms，99% 以上全是 Node 冷启动<br>所以它只适合常驻 MCP Server，零散敲 CLI 比 rg 慢十几倍<br><br>2/ 为什么越用越慢？源码里卡在四处<br><br>拿 100 个 Java 文件建隔离副本，连续压 25 轮、每轮改 5 个文件跑 sync：<br><br>① 增量 sync 几乎和全量一样慢：首次 init 6.1 s，只改 5 个文件跑 sync 仍要 4.5-5.0 s。翻源码只有首次建库会删掉 19 个二级索引和 FTS 触发器批量灌库，增量 sync 只能逐行维护 B-Tree。<br>② 碎片只涨不缩：默认 auto_vacuum 关闭，25 轮后节点只多 4.6%，DB 体积涨 11.1%（5.81 -&gt; 6.45 MB），FTS 索引块直接涨 90.2%（61 -&gt; 116 块）。手动跑一次 FTS optimize + VACUUM 只花 160 ms，DB 缩回 5.21 MB、FTS 块降回 64 块。<br>③ WASM 内存和 WAL 写放大：web-tree-sitter 扩容不归还内存，每 250 文件就得销毁重建 worker；源码注释还记过 340 MB 库膨胀出 5.9 GB WAL 的极端情况。<br>④ 未忽略目录污染：1.87 MB 源码建出 25.19 MB 的库，未进 .gitignore 的 apache jena 目录把 codemirror.js、jquery.min.js 全扫了进去，29,645 条引用里 20,980 条（70.8%）以 failed 滞留在表里。<br><br>3/ 准确率：静默漏报 + 同名污染<br><br>底层 Tree-sitter 是语法树近似，推不出完整运行时类型，对照人工核对：<br>- 唯一业务名（uploadAndProcess）：6/6，精确率召回率 100%<br>- 多态与单测（searchWithScore）：18 处真实调用只找到 10 处（召回 55.6%），Mockito mock 的 8 处静默丢弃<br>- 标准库撞名：private isBlank() 5 处报 21 处（混入 16 处 String.isBlank()），Storage.put 8 处报 38 处（30 处是 Map.put()）<br>- 跨语言误连：<a href="http://Service.fail" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://Service.fail</a> 5 处报 25 处，20 处来自 jquery-1.10.2.js 的 .fail()，还漏 1 处单测<br>- 第三方库撞名：LangChain4j 的 embed() 全错挂到我自己的接口上，实现类还被判成了递归调自己<br><br>4/ 实操分工<br><br>rg 误报最多多扫两眼，CodeGraph 漏报会直接让你改签名时漏掉调用点，错误代价不对称。<br><br>- 陌生仓库摸链路、按唯一业务名查调用、帮 Agent 压探索轮次：用常驻 MCP 的 CodeGraph，第三方目录写进 .gitignore，慢了跑一次 VACUUM<br>- 改签名、重命名、确认全量引用的重构：一律拿 rg 兜底<br>- 传统 grep 除了老环境，基本没必要用了<br><br>慢了跑这一句 160 ms 瘦身：<br>sqlite3 .codegraph/codegraph.db &quot;INSERT INTO nodes_fts(nodes_fts) VALUES('optimize'); VACUUM; PRAGMA wal_checkpoint(TRUNCATE);&quot;</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Harness² 让 Agent 优化自身运行架构</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Huahuazo · 2026-12-22 14:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">谷歌让AI Agent学会自我进化了？<br><br>Google Research 开源的 Harness²，GitHub 31.7万 Star。<br><br>它的核心思想非常超前：<br><br>不改模型本身，而是让 Agent 不断优化自己的运行架构。<br><br>普通 Agent 执行任务失败，往往只能重新尝试。<br><br>Harness² 则能根据执行结果，反过来优化自己的八个组成部分：<br><br>▪️ 系统提示词<br>▪️ 安全规则<br>▪️ 记忆系统<br>▪️ 工具调用策略<br>▪️ 子智能体<br>▪️ Skills<br>▪️ Scripts<br>▪️ Plugins<br>整个过程分为两层递归：<br>一层负责改善当前任务的执行方式，另一层负责沉淀经验，让未来的任务执行得更好。<br>在官方测试中，WorkBuddy-Bench 最高提升 11.5 分，LAB 部分通过率最高提升 11.8 个百分点。<br>支持 Codex、OpenCode，Apache 2.0 开源。<br>仓库：<a href="https://github.com/google-research/harness2⁠" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/google-research/harness2⁠</a><br>论文：<a href="https://arxiv.org/abs/2610.14224⁠" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2610.14224⁠</a><br>未来 Agent 的能力差距，可能不只取决于底层模型，更取决于它有没有一套能够持续自我优化的 Harness。<br><br>这是研究型框架，不是开箱即用的个人助手。以上提升来自官方实验，并非所有任务都能达到相同效果。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ac0c3a0298e701fe3d50.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Strata 0.2.37 提升千问4本地推理速度</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiangxiang103 · 2026-12-22 09:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">蹲千问 4（Qwen4-35B-A3B）本地满血提速的朋友，这波真的等到了！<br><br>6.7 万星开源引擎 Strata 今天凌晨发了 0.2.37，一口气合入 178 位贡献者的 340 个社区 PR，专门把千问 4 的速度、长上下文和 Mac / A 卡 / I 卡体验全线重做了一遍。<br><br>不用配任何环境变量，开箱直接吃满：RTX 5090 结构化输出冲到 1,210.2 tok/s，RTX 5070 12 GB Windows 读速暴涨 6.41 倍、写速翻 2.36 倍，连之前一直吃不到 DFlash 2 的 Mac 也正式默认开启！<br><br>翻完官方 14 款真机显卡的完整发布说明，挑最干的升级、各设备实测速度和 4 个容易看岔的细节整理好了：<br><br>🔥 这波最硬的 3 个突破<br><br>1. 显存装不下不再掉速断崖，CPU 并发补位 + 自动 KV 溢出<br>新加全平台通用 CPU 缺页专家并发池：显存够时零线程零开销；显存溢出一部分时自动拉 CPU 并发算漏掉的专家，同时长上下文冷 KV 自动流式卸进内存保热专家。官方实测 25%–40% 显存溢出场景下，单流冷解码最高飙升 4.90 倍，连 4 GB 笔记本显卡 0 槽位卡死硬盘的老问题也修掉了。<br><br>2. Apple Silicon Mac 终于过年：默认开 DFlash 2 + 启动快 16.7 倍<br>之前 0.2.31 时 Mac 还用不了 DFlash 2，这版直接在 Mac 上默认开启 DFlash 2 + LOOK（官方 17 项测试全胜旧 MTP），同时加入磁盘管线缓存，冷启动从 9.4 秒压到 0.56 秒（快 16.7 倍），还顺手修掉了 16 GB M2 Pro 爆显存吐 NaN、M1 崩溃和 M4 长提示词卡死。<br><br>3. 零环境变量跨 4 厂商全系调优，稳定扛住 1,184 万 token 压测<br>官方这次把 NVIDIA（从 6 GB GTX 1660 Ti 到 96 GB PRO 6000）、AMD、Intel Arc 和 Apple Silicon 全都按代写死了默认最优参数，所有 DFlash 2 模式验证 100% 逐词无损对齐。RTX 5090 连续多小时跑完 1,184 万 token Agentic 写代码压测，0 MiB 显存泄漏，993K 近百万上下文大海捞针一次过。<br><br>📌 你的设备能涨多少？官方 0.2.37 零参数实测速查<br><br>RTX 5090 32 GB<br>GSQ-RCO-Q4_K_S + BF16 PLE：日常对话 500.8 tok/s、写代码 812.7 tok/s、长结构化输出峰值 1,210.2 tok/s（+34.4%），32K 读速飙到 24,575.5 tok/s。<br><br>RTX 5070 12 GB（Windows）<br>Compact-v3 读速从 223.4 暴涨 6.41 倍到 1,431.2 tok/s，写速从 47.2 翻 2.36 倍到 111.5 tok/s（服务模式 145.2），UD-Q4_K_XL 冲到 174.8 tok/s，12 GB 显卡还能跑通 256K 和 8 并发零爆显存。<br><br>RTX 4090 24 GB / RTX 3060 12 GB<br>4090 Compact-v3 读速翻 2.24 倍（5,265 tok/s），Decode@4K 达 396.8 tok/s；3060 读速涨超 30%，写速涨 23% 到 42.5 tok/s（Decode@4K 54.1）。<br><br>Apple M5 Max 128 GB<br>GSQ-RCO-Q4_K_S 改代码飙到 295.0 tok/s（+34.3%）、结构化输出 246.3 tok/s（+46%），512K 长上下文稳在 262.6 tok/s，新解锁 GSQ-RCO-IQ3_S（275.0 tok/s）。<br><br>AMD &amp; Intel 显卡同样大翻身<br>AMD R9700 32 GB 128K 16 并发暴涨 12.3 倍到 297.3 tok/s、256K 跑 571.4 tok/s，RX 6700 XT 12 GB 读速翻倍；Intel Arc Pro B70 读速涨 3.8 倍、28 GB Ultra 竟能 100% 塞进显存，Windows Arc B580 也正式解锁。<br><br>⚠️ 升级前先看清这 4 个容易看岔的点<br><br>1. 和昨天的 0.2.36 刚好互补，别搞混范围<br>昨天 0.2.36 只更了 NemoChonk-95B，今天 0.2.37 只更新千问 4（Qwen4-35B-A3B 引擎 0.1.89），NemoChonk 等其余 5 个模型引擎本次零改动。直接升到 0.2.37，两拨红利一次全收。<br><br>2. 看清 1,210 tok/s 的测试口径<br>1,210.2 tok/s 是 5090 在长结构化输出开 DF2+LOOK 的峰值；普通多轮聊天是 500.8 tok/s、写代码 812.7 tok/s，同样离谱，但别拿结构化峰值去硬对比聊天场景。<br><br>3. 8–16 GB 独显 N 卡默认改 CPU 识图了<br>为了让 4060 / 3060 / 5070 / 5060 Ti 这类低于 23 GB 显存的卡多腾出约 1.5 GiB 显存留给热专家，新版默认把千问 4 视觉模块放 CPU 跑（0 显存）。经常传大图嫌慢的，手动加 --vision-mode gpu 就能切回显卡。<br><br>4. 终端升级老规矩：连敲两遍 strata update<br>第一遍升级 Control 到 0.1.89，第二遍才会拉千问 4 新引擎 0.1.89。升级会自动刷新未改过的默认配置、零重下模型，你自己写过的参数会原样保留。<br><br>用 N 卡、A 卡、I 卡或 Mac 本地跑千问 4 的，建议先收藏，回头直接点更新就能白捡这波大提速！<br><br>Strata 0.2.37 官方发布页（Win / Mac / Linux 全端）：<br><a href="https://github.com/Niko1221/Strata/releases/tag/v0.2.37" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Niko1221/Strata/releases/tag/v0.2.37</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e25b9b07509cdf92e117.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/89de2bfbd2e2dfb7d735.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
