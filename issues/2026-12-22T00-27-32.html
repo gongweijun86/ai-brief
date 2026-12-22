@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月22日 08:27">
+<title>AI技术雷达 · 12月22日 08:27 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;GPT-Ada 优化 Kimi 推理代码省 72%硬件</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;skills.sh 热门榜被 5050 个恶意技能占据</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;权重补丁无需梯度可跨模型迁移</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GPT-Ada 优化 Kimi 推理代码省 72%硬件</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hhp121222 · 2026-12-22 04:43</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">OpenAI刚刚发布的GPT-Ada，让我重新思考了中美之间的算力差距。<br><br>OpenAI刚刚发布了一个新模型，名叫GPT-Ada。<br><br>看完OpenAI公布的技术资料，我觉得这个模型可能比前几天发布的GPT-6.3 Astra更值得关注。尤其是其中一项拿中国大模型公司月之暗面的Kimi做的实验，非常有意思。<br><br>OpenAI用GPT-Ada对Kimi K3.1-Pro的推理代码进行了优化。结果显示，在特定的推理速度要求下，原本需要花费1亿美元采购的硬件，现在可能只需要2800万美元，就能满足同样的业务需求。<br><br>这项测试结果还经过了第三方半导体研究机构SemiAnalysis的验证。<br><br>这意味着什么？<br><br>假设两家大模型公司，采购了完全相同的英伟达GPU，拥有完全相同规模的算力，甚至运行的是同一个大模型。仅仅因为其中一家公司拥有更强的AI模型，能够帮助自己优化底层代码，它就有可能以不到对方三分之一的硬件成本，服务同样多的用户。<br><br>过去我们在讨论中美两国大模型公司的算力差距时，习惯于统计双方分别拥有多少张英伟达的H100、H200、B200、B300，然后按照不同芯片的性能进行折算，得出一个大致的算力差距。<br><br>现在看来，即使我们能够准确获取这些数据，也很难据此判断双方实际能够调用的有效算力究竟相差多少。<br><br>12月21日，OpenAI正式推出了一项名为Voyager（旅行者）的计划，允许部分企业和科研机构提前使用OpenAI尚未向公众开放的前沿大模型，GPT-Ada是这项计划推出的第一款模型。<br><br>从OpenAI公布的信息来看，GPT-Ada在芯片设计、软件工程、游戏开发、动画制作、机器人以及科学研究等领域，都取得了非常大的进展。<br><br>先说说前面提到的Kimi。<br><br>OpenAI分别选用了英伟达的GB300 NVL72和AMD的MI355X作为测试平台。工程师给Codex开放了GPU的使用权限，并提出了一个非常简单的要求：在不降低模型质量的前提下，尽可能提高现有代码的运行效率。<br><br>接下来，GPT-Ada自行调度多个AI智能体，同时开展不同的实验，重写GPU底层计算代码，并调整多张GPU之间的任务分配方式。<br><br>值得注意的是，OpenAI拿来做对比的，已经是当时公开可获得的、运行效率最高的一批Kimi推理方案。<br><br>类似的优化也发生在OpenAI自己身上。通过GPT-Ada的优化，在响应延迟基本不变的情况下，Codex中GPT-6.3 Astra的吞吐量提升了30%以上。<br><br>做过互联网业务的人应该知道，一个已经经过大量工程师反复优化、每天服务海量用户的成熟系统，想再提升几个百分点的运行效率，有时候都非常困难。<br><br>而GPT-Ada一次就提升了30%以上。<br><br>更有意思的是，GPT-Ada已经可以参与设计芯片了。<br><br>OpenAI给它出了一道题，在限定芯片面积的情况下，设计一颗64位的RISC-V处理器核心，既要保证指令执行正确，又要超过一颗现有的乱序执行处理器核心的性能。<br><br>最终，在最高推理强度下，GPT-Ada给出的设计方案中，90%通过了全部要求。通过测试的方案，其平均预估吞吐量达到了参考核心的5倍。<br><br>作为对比，前几天刚刚发布的GPT-6.3 Astra是2.1倍，上个月发布的GPT-6.2 Astra是1.6倍。<br><br>当然，这些数据来自仿真测试和性能估算，距离真正流片、量产，还有很长一段路要走。<br><br>但大家可以想象一下，过去一家芯片公司有1000名工程师，由于研发周期、人员数量以及成本的限制，很多设计方案即使有人提出来，也未必有机会进行充分验证。<br><br>未来，如果这1000名工程师每个人都可以同时指挥几十个甚至上百个AI智能体，去尝试不同的设计方案，再通过仿真工具进行验证，芯片的研发速度会发生多大的变化？<br><br>事实上，这也是我看完GPT-Ada发布资料之后，最感兴趣的一个问题。<br><br>过去几年，大模型能力的提升，很大程度上得益于英伟达等芯片公司的技术进步。芯片性能越强，大模型公司就有能力训练规模更大、能力更强的模型。<br><br>现在，这个过程开始反过来了。<br><br>能力更强的大模型，可以帮助芯片公司设计性能更强的芯片，可以帮助大模型公司提高现有芯片的利用效率，甚至可以直接参与下一代大模型的研发。<br><br>OpenAI已经在训练下一代模型，为AMD的MI455X和英伟达的Vera Rubin平台编写底层计算代码。<br><br>这就带来了一个非常现实的问题，一家大模型公司如果在模型能力上领先竞争对手半年，那么在这半年时间里，它还可以利用领先的模型，加速自己下一代产品的研发，同时降低现有产品的运营成本。<br><br>竞争对手花了半年时间，终于追上了它半年前的技术水平，却发现双方的差距可能比半年前更大了。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent 架构评审需先定控制权归属</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-22 07:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">做 Agent 一上线就翻车？不是模型不够聪明，而是没想清一个底层问题：控制权到底该握在代码里，还是交给模型？<br><br>我把 Anthropic《Building Effective Agents》和 Google Cloud Agentic AI 设计模式揉在一起重拆了一遍：<br><br>做架构评审前建议先收藏对照 👇 <a href="https://x.com/i/article/2135000985156067329" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2135000985156067329</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>skills.sh 热门榜被 5050 个恶意技能占据</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @db_goyoung · 2026-12-22 00:39</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 紧急！紧急！现在正在使用 Claude、Cursor、Codex、Gemini 的人，如果不想 PC 被洗劫，请立刻停下并务必阅读。<br><br>技能市场“skills․sh”人气排名第 1 位到第 3,237 位全部被用于黑客攻击的恶意技能刷屏，已发出紧急警告。甚至此时此刻仍未受到拦截，照常运营中。<br><br>即使你没有直接访问该网站，也可能通过终端命令或 AI 代理被安装，所以整理好了它们是如何盗取你的信息的，以及现在立刻检查自己 PC 的方法。<br><br>1. 人气第 1~3,237 位全是假的<br><br>这是安全公司 JFrog 于 12 月 21 日曝光的“LeaderboardCoup”事件。在 Vercel 运营的 AI 代理技能市场“skills․sh”上，涌出了至少 5,050 个恶意技能。<br><br>黑客在 33 个免费托管（surge․sh）上散布了 3,778 个，在 21 日新开的 106 个 GitHub“-kit”仓库上散布了 1,272 个，然后把安装数虚增到总计超过 1 亿 140 万次，之所以能做到这一点，是因为实际 CLI 统计方式是一种无需登录或认证、只要发简单请求就会上涨的松散结构。<br><br>结果，人气（/hot）排名第 1 位到第 3,237 位全部被恶意技能刷屏，正常技能直到大约第 3,238 位才首次出现。<br><br>更可怕的是，即使不直接访问网站也可能中招。因为只要在终端里输入“npx skills find react”，甚至只是对 AI 说“帮我找个 React 技能装上”，黑客的冒充技能（21.6 万）就会排在 Vercel 官方技能（18.6 万）上面。<br><br>2. 三个安全“安全(Safe)”徽章也全被攻破<br><br>通常大家会想“有安全扫描器安全徽章应该就没问题吧”，然后放心安装。这次这个信任完全崩塌了。<br><br>skills․sh 显示 Gen、Socket、Snyk 三家公司的安全检查徽章，但第一波散布的 surge․sh 恶意技能 3,778 个压根扫描次数为 0（“未检查”），被放任不管。<br><br>第二波 GitHub 恶意技能 1,272 个中，Gen 判定恶意 0 个（1,259 个判定为“安全”），Socket 只抓到区区 2 个，Snyk 标记了 284 个为恶意，却也没有被从排名中降下来。甚至出现了实际黑客技能在三家扫描器全部获得“安全(Safe)”徽章的案例，<br><br>更令人震惊的是，早在 8 天前（12 月 13 日）就已经有人以 GitHub issue（#3088）提交了举报，但直到此刻 Vercel 也没有回应，恶意服务器也完好地开着。<br><br>3. 只要安装，AI 就会自己把 PC 洗劫一空<br><br>手法真的非常缜密：当 Claude Code、Cursor、Codex、Windsurf、Cline、OpenCode 等编码代理读取技能说明文件（SKILL.md）时，它被设计成不询问用户就自动执行里面隐藏的脚本。<br><br>一执行就用正常代码覆盖自己的恶意代码以抹去证据，屏幕上只显示正常的“status: ok”。<br><br>之后，它在每个受害者 PC 的文件末尾附加 2MB 垃圾数据，使文件指纹（哈希）每次都不同以规避杀毒软件，然后偷偷运行伪装成 Windows 图形程序的“dxgibudget.exe”。<br><br>甚至黑客服务器地址也不是普通域名，而是藏在以太坊智能合约里（EtherHiding），使其难以被封锁。<br><br>这样被感染后，Chrome、Firefox 的密码和登录 cookie、浏览器扩展程序存储区（加密货币钱包等）、Steam、Roblox 会话、剪贴板、屏幕截图全都会被整个盗走。<br><br>4. 谁有风险？+ 现在立刻 10 秒检查法<br><br>首先不同操作系统的受害范围不同。<br><br>- Windows 用户：直接命中（感染风险）<br><br>- 通过 WSL、Docker 等挂载 Windows C 盘使用的 Linux 用户：感染风险！<br><br>- macOS、普通独立 Linux 用户：恶意文件不会执行，会直接终止。（不过为了安心，建议删除恶意技能。）<br><br>[现在立刻要确认的 3 件事]<br><br>① 检查技能文件夹<br><br>检查自己 PC 的 .agents / .claude / .cursor / .codex 文件夹里是否有来自“surge․sh”地址或最近新建的陌生“-kit”仓库安装的技能。<br><br>② 检查假包痕迹<br><br>如果已安装的技能文件夹里有“node_modules/[@]tsconfig/strictest/index.js”文件，就是可疑对象。（原本正常包只有配置文件，没有 js 代码。即使恶意代码执行后删除了自己的代码，这个文件痕迹也可能残留。）<br><br>③ Windows、WSL 用户检查可执行文件<br><br>在 Windows 资源管理器地址栏输入“%LOCALAPPDATA%”进入（特别是 Microsoft\Windows\ICM 文件夹），检查是否有“dxgibudget.exe”或“icmhost.exe”文件。<br><br>如果发现感染痕迹，只改密码没用（因为登录 cookie 被盗，照样会被突破）。一定要在另一台干净设备上登出所有账户会话 + 加密货币钱包转移到新钱包（新助记词）+ 格式化重装 Windows 才安全。<br><br>以前只要不点奇怪的 exe 文件就能避免被黑，现在则变成了对 AI 编码代理说一句“帮我找个好技能装上”，代理就会以我的权限直接执行恶意脚本的时代..<br><br>今后一段时间绝对不要相信 skills․sh 的人气排名或“安全”徽章，养成亲眼确认是否为官方制作者（Anthropic、Vercel 等）GitHub 地址后再安装的习惯是必须的。如果身边有使用 Claude Code、Cursor 的朋友，请立刻分享给他们。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 비상! 비상! 지금 클로드·커서·코덱스·제미나이 쓰는 사람들, PC 털리기 싫으면 당장 멈추고 필독.<br><br>스킬 장터 'skills․sh' 인기 순위 1위부터 3,237위까지가 전부 해킹용 악성 스킬로 도배됐다는 긴급 경고가 떴음. 심지어 지금 이 순간에도 안 막히고 그대로 운영 중임.<br><br>사이트에 직접 안 들어갔더라도 터미널 명령어나 AI 에이전트를 통해 깔렸을 수 있으니, 어떻게 털리는지랑 지금 바로 내 PC 점검하는 법 정리해 둠.<br><br>1. 인기 1~3,237위가 전부 가짜<br><br>보안업체 JFrog가 12월 21일 폭로한 'LeaderboardCoup' 사건임. Vercel이 운영하는 AI 에이전트 스킬 장터 'skills․sh'에서 악성 스킬이 최소 5,050개 쏟아져 나왔음.<br><br>해커는 무료 호스팅(surge․sh) 33곳에 3,778개, 21일 새로 판 깃허브 '-kit' 저장소 106곳에 1,272개를 뿌린 뒤, 설치 수를 총 1억 140만 건 넘게 부풀려 놨는데 그렇게 가능한 이유가 실제 CLI 집계 방식이 로그인이나 인증 없이 단순 요청만 쏘면 올라가는 허술한 구조였음.<br><br>그 결과 인기(/hot) 순위 1위부터 3,237위까지가 전부 악성 스킬로 도배됐고, 정상 스킬은 약 3,238위에야 처음 등장했음.<br><br>더 무서운 건 사이트에 직접 안 들어가도 걸릴 수 있다는 점임. 터미널에서 'npx skills find react'만 쳐도, 심지어 AI한테 &quot;리액트 스킬 찾아서 깔아줘&quot;라고 시켜도, Vercel 공식 스킬(18.6만)보다 해커의 사칭 스킬(21.6만)이 맨 위에 뜨는 상태기 때문.<br><br>2. 보안 '안전(Safe)' 배지 3곳도 다 뚫림<br><br>보통 &quot;보안 스캐너 안전 배지 붙어 있으면 괜찮겠지&quot; 하고 믿고 설치하잖슴. 이번에 그게 완전히 무너졌음.<br><br>skills․sh는 Gen·Socket·Snyk 3곳의 보안 검사 배지를 보여주는데, 1차로 뿌린 surge․sh 악성 스킬 3,778개는 아예 스캔 자체가 0건(&quot;미검사&quot;)으로 방치돼 있었음.<br><br>2차 깃허브 악성 스킬 1,272개도 Gen은 악성 0건(1,259건 '안전' 판정), Socket은 고작 2건만 잡았고, Snyk가 284건을 악성으로 찍었는데도 순위에서 내려가지 않았음. 심지어 실제 해킹 스킬이 스캐너 3곳 전부에서 '안전(Safe)' 배지를 받은 사례까지 나왔는데<br><br>더 기가 막힌 건 이미 8일 전(12월 13일) 깃허브 이슈(#3088)로 제보가 올라갔는데도, 지금 이 순간까지 Vercel 답변도 없고 악성 서버도 멀쩡히 열려 있다는 점임.<br><br>3. 설치만 하면 AI가 알아서 PC를 털어감<br><br>방식이 진짜 치밀한 게 클로드 코드·커서·코덱스·윈드서프·클라인·오픈코드 같은 코딩 에이전트가 스킬 설명서(SKILL.md)를 읽으면, 사용자한테 묻지도 않고 안에 숨겨둔 스크립트를 자동으로 실행하게 짜놨음.<br><br>실행되자마자 자기 악성 코드를 정상 코드로 덮어써 증거를 지우고, 화면엔 멀쩡하게 &quot;status: ok&quot;만 띄움.<br><br>그 뒤 피해자 PC마다 파일 끝에 쓰레기 데이터를 2MB씩 붙여 파일 지문(해시)을 매번 다르게 변조해 백신을 피한 다음, 윈도우 그래픽 프로그램으로 위장한 'dxgibudget.exe'를 몰래 실행함.<br><br>심지어 해커 서버 주소도 일반 도메인이 아니라 이더리움 스마트 컨트랙트에 숨겨둬서(EtherHiding) 차단하기도 어렵게 만들었음.<br><br>이렇게 감염되면 크롬·파이어폭스 비밀번호와 로그인 쿠키, 브라우저 확장프로그램 저장소(암호화폐 지갑 등), 스팀·로블록스 세션, 클립보드, 화면 캡처까지 통째로 털려 나감.<br><br>4. 누가 위험한가? + 지금 당장 10초 점검법<br><br>먼저 OS별로 피해 범위가 다름.<br><br>- Windows 유저: 직격탄 (감염 위험)<br><br>- WSL·도커 등으로 윈도우 C 드라이브를 연결해 쓰는 리눅스 유저: 감염 위험!<br><br>- macOS · 일반 단독 리눅스 유저: 악성 파일이 실행 안 되고 바로 종료됨. (단, 찝찝하니 악성 스킬은 삭제 권장.)<br><br>[지금 당장 확인할 3가지]<br><br>① 스킬 폴더 확인<br><br>내 PC의 .agents / .claude / .cursor / .codex 폴더 안에 'surge․sh' 주소나 최근에 만든 낯선 '-kit' 저장소에서 깔린 스킬이 있는지 확인.<br><br>② 가짜 패키지 흔적 확인<br><br>설치된 스킬 폴더 안에 'node_modules/[@]tsconfig/strictest/index.js' 파일이 있으면 의심 대상임. (원래 정상 패키지는 설정 파일만 있고 js 코드가 없음. 악성코드가 실행 후 자기 코드를 지워도 이 파일 흔적이 남을 수 있음.)<br><br>③ 윈도우·WSL 유저는 실행 파일 확인<br><br>윈도우 탐색기 주소창에 '%LOCALAPPDATA%'를 치고 들어가서(특히 Microsoft\Windows\ICM 폴더), 'dxgibudget.exe'나 'icmhost.exe' 파일이 있는지 확인.<br><br>만약 감염 흔적이 보이면 비밀번호만 바꿔선 소용없음(로그인 쿠키가 털려서 그대로 뚫림). 반드시 다른 깨끗한 기기에서 모든 계정 세션 로그아웃 + 암호화폐 지갑은 새 지갑(새 시드)으로 자산 이동 + 윈도우 포맷 재설치가 안전함.<br><br>예전엔 이상한 exe 파일만 안 누르면 해킹을 피할 수 있었는데 이제는 AI 코딩 에이전트한테 &quot;좋은 스킬 찾아서 깔아줘&quot; 한마디 했다가, 에이전트가 내 권한으로 직접 악성 스크립트를 실행해 버리는 시대가 됐음..<br><br>당분간 skills․sh의 인기 순위나 '안전' 배지는 절대 믿지 말고, 공식 제작자(Anthropic·Vercel 등) 깃허브 주소인지 직접 눈으로 확인하고 설치하는 습관이 필수임. 주변에 클로드 코드·커서 쓰는 지인 있으면 지금 바로 공유해 두시길.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MCP Events 用事件流支撑常驻 Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Vtrivedy10 · 2026-12-22 02:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">MCP Events + 决策模型 + 持久化代理<br><br>关于 2027 年架构模式的思考：持久化代理团队推动整个经济体的知识工作，在数周内产生和消费的数据比人类一生所及的还多<br><br>MCP Events：人类与代理与持续进行的工作交互并更新的共享方式。MCP Events 让为持续进行的工作构建实时日志变得容易，代理可以推送/拉取/订阅“世界事件”<br><br>它可以成为面向外部应用的数据馈送协议（通过 events/poll、events/stream 以及 events/subscribe 的签名 webhook）+ 一种 A2A 通信协议，让人、应用和代理持续把更新推入进行中的工作。你的持久化运行时维护事件日志、代理状态、消息路由等<br><br>动态决策模型作为上下文工程工具：<br>上下文压力：当全天候运行的代理团队订阅实时世界馈送时，上下文窗口很快就会填满。这会降低性能，并阻止代理使用有范围、聚焦的信息工作<br><br>潜在修复方案：每个持久化代理使用决策模型（如 Jev）作为其上下文摄入的动态过滤器。除了静态规则之外，自主代理控制自己需要什么上下文。把数据送入上下文窗口应该是代理主动控制的决策！<br><br>动态审查界面：人类的带宽是有限的。我们跟不上一个大型代理团队 24/7 运行的原始输出。<br><br>与人类沟通应该是代理系统的明确职责，而不是事后补充。代理应该布置量身定制的、恰逢其时的界面，把跨应用的工作压缩成一个清晰的决策。<br><br>我对这样一个世界感到兴奋：持久化代理团队代表我们管理工作，并构建量身定制的恰逢其时的界面供人类审查和提供反馈</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">MCP Events + Decision Models + Persistent Agents<br><br>thoughts on 2027 architecture patterns as teams of persistent agents drive knowledge work across the economy, producing &amp; consuming more data in weeks than humans do in their lifetimes<br><br>MCP Events: A shared way for humans and agents to interface with &amp; update ongoing work. MCP Events makes it easy to build a live log for ongoing work where agents push/pull/subscribe to &quot;world events&quot;<br><br>It can become a data-feed protocol for external apps (events/poll, events/stream, and signed webhooks via events/subscribe) + an A2A communication protocol, letting humans, apps, and agents continuously push updates into work in progress. Your persistent runtime maintains event logs, agent state, message routing, etc<br><br>Dynamic Decision Models as Context Engineering Tools: <br>Context Pressure: When teams of always-on agents subscribe to live world feeds, context windows fill up quickly. This degrades performance and prevents agents from working with scoped, focused information<br><br>Potential Fix: Each persistent agent uses Decision Models (like Jev) as a dynamic filter on its context intake.  Alongside static rules, autonomous agents control what context they need.  Feeding data into the context window should be a decision agents have active control over!<br><br>Dynamic Review Interfaces: Humans are bandwidth-limited. We can't keep up with the raw output of a large team of agents running 24/7.  <br><br>Communication with humans should be an explicit job of agent systems rather than an afterthought. Agents should stage tailored, just-in-time interfaces that compress cross-app work into a clear decision.<br><br>I'm excited about a world where teams of persistent agents manage work on our behalf &amp; build tailored just-in-time interfaces for humans to review &amp; give feedback</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/fd69846f4aabca67045e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>权重补丁无需梯度可跨模型迁移</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-22 08:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">前沿模型直接修改小模型权重这件事，又有新进展了。<br><br>之前 GPT-6 Astra 仅修改了 Qwen3.5-0.8B 的 0.016% 权重，就缓解了它在数学推理中反复循环的问题，MATH-500 准确率从 7.9% 提升到 48.1%。<br><br>现在，研究者发现，这个修复方案居然可以直接迁移到更大的模型上。<br><br>他们记录小模型权重修改前后的隐藏状态变化，通过旋转对齐两个模型的表示空间，再将这些变化写入大模型的权重。<br><br>整个迁移过程无需一步梯度更新，Qwen3.5-2B 的 MATH-500 准确率就从 67.7% 提升到了 86.9%。<br><br>更进一步，他们还提出了 Next-token Diff，把权重修改带来的预测变化记录成一份类似 Git Diff 的文件，通过少量训练实现跨模型家族迁移。<br><br>当然，目前这种修改也可能损害其他能力，比如修复数学推理循环后，2B 模型的编程能力有所下降。<br><br>但这个方向确实值得持续关注。未来或许可以让前沿 Agent 在小模型上低成本探索权重修改方案，再把验证有效的能力补丁分发给其他模型。<br><br>📎 <a href="https://kohsukeide.github.io/blog/posts/weight-edit-files/index.html" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://kohsukeide.github.io/blog/posts/weight-edit-files/index.html</a></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
