@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月22日 20:29">
+<title>AI技术雷达 · 12月22日 20:29 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Voice_Agent 重构音频与识别热路径</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;英伟达芯片供应转向只租不卖</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Anthropic 禁止 Claude 协助预训练</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Qoder 上线 Kimi K3.2 Flash 模型</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Voice_Agent 重构音频与识别热路径</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @C7Txx · 2026-12-22 19:52</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">下午把开源的实时语音问答工具 Voice_Agent 重构完推上去了，这轮重点扣了三处性能瓶颈，顺手做了完整的本地基准。<br><br>1. 音频热路径换 Rust WASM SIMD<br>之前在 JS 里算 50ms 双路帧的音量、尾部静音和回声判断，2000 次计时中位数 0.245ms。挪进内嵌 WebAssembly SIMD 后降到 0.117ms，P95 从 0.271ms 降到 0.131ms，2048 组输入的回声判断结果和原版完全一致。这步主要给渲染线程减负，算不上直接省几秒。<br><br>2. 本地识别进独立工作线程，双声道共用一份模型<br>打包环境下双路 Paraformer 模型准备时间中位数从 2203.5ms 压到了 376ms（冷启动最慢还要 1956ms）。在 6 条本地可解样本的离线回放里，云端转写叠加本地预答后，从停说到悬浮窗首段可见的中位数从 350ms 降到了 155.5ms，等主识别器定稿确认中位数 1485.5ms。<br><br>3. 查询向量缓存从整文件 JSON 换 SQLite 逐行写<br>500 条 1536 维向量缓存做 20 次更新，整文件重写 JSON 中位数 33.556ms，改 SQLite 逐行写降到 0.275ms，并发相同查询顺带复用一次计算。<br><br>顺便老实交代边界。这轮 20 条合成语音里，本地识别逐句完全对上的只有 13 条，还把“石子”听成了“十字”。所以我没让本地预答去改写主转写，只在界面提示核对，真实麦克风噪声和多人交叠的场景后面还得继续测。<br><br>仓库和完整基准文档放评论区，做桌面端实时语音或 Electron 性能优化的朋友可以参考踩坑。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Grok Bot 接入 iMessage 短信发送</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @abskoop · 2026-12-22 20:15</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Grok Bot 也接入iMessage了 <br><br>把手机号或 Apple ID 邮箱和grok bot关联起来<br><br>关联后就可以直接在iOS 的短信app 给grok bot 发信了 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/89da47db0a5c1023e245.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/35fe45d78815be164594.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/b47ae7d2efbc8987e899.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>英伟达芯片供应转向只租不卖</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @MrPingChecks · 2026-12-22 20:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">“我对妻子不忠，我为自己的婚外情感到羞耻。”黄仁勋在回归首秀里当众低头认错，但吃瓜群众刚听完这两分钟道歉，他接下来抛出的三个大动作，才真正让整个AI产业链震动。$NVDA<br><br>第一个动作：存疑链条的芯片不再一卖了之，改成“只租不卖”终身控盘。<br><br>在今天刚放出的No Priors播客专访里，宣布100%回归的黄仁勋直指行业漏洞：英伟达芯片供应链牵涉上千家企业，过去只卖给合规客户，但高端算力太值钱，一旦卖断脱手、往下游层层流转，难免出现漏网之鱼。<br><br>现在老黄直接改了规矩：只有极度受信任的美国本土和全球伙伴还能照旧买断；凡是存疑的去向，英伟达在整个供应链里保留硬件所有权，从卖产品改成租产品。<br><br>以前下游建大型数据中心得先砸重金买断硬件，现在英伟达自己持有资产，客户只付租金用算力，前期资金门槛大幅降低。<br><br>而英伟达只要不交出产权，每台设备物理上在哪、在干什么，从出厂到几十年后报废回收都能全程盯着，不用再听客户一句“机器报废了”就断了线索。加上靠软件持续升级延寿，同一批算力能拉长周期反复收租，老黄直言这有望做成全球最大的经常性收入生意之一。<br><br>第二个动作：首次招美国情报界老兵入职，彻底绑上国家安全战车。<br><br>黄仁勋这次把英伟达重新定义为“关键基础设施公司”，当场亮出野心：美国的AI芯片技术栈要占全球80%到90%，AI云、数据中心和开源闭源模型都要占全球90%，把美国重新带回制造业大国。<br><br>为了用行动重建信任，董事会新设横跨所有部门的首席合规官并直通董事会，从个人行为规范一直管到出口管制；实体安保也提到台前，跨几十年盯死在外资产与员工安全。<br><br>更罕见的是，英伟达历史上第一次招募了美国情报界资深老兵当正式员工，组队与美国政府共享信息，一旦发现终端用途有异常立刻上报政府处置。<br><br>第三个动作：坦言最近像“被公交车撞了一回”，首次补上接班漏洞。<br><br>过去30天，外界追问最多的就是接班人。很多人想不通，黄仁勋手下直接管着60名高管，为什么死活不肯立一个“太子”？<br><br>老黄这次摊牌了：这60人分管技术、行业和供应链财务，全员平起平坐，跨部门干活不用找各自老板传话。一旦钦点1个人当接班人，不叫提拔了1个人，而是瞬间贬低了另外59个人，被选中的人往往留不住，平起平坐的架构当场就散了。<br><br>但他也承认，最近这趟变故感觉就像自己突然被公交车撞了一回，暴露出公司缺少突发兜底机制。为此他刚和董事会敲定，提前指定由芯片与系统供应链负责人、销售负责人和CFO组成的“临时首席运营团队”，万一再出意外，不用磨合就能无缝顶上每个季度的交付和业绩。<br><br>老黄说这次站到局外看了一圈英伟达，才发现它在地缘与政治格局里的分量比以前想的还要重。<br><br>皮衣已经脱下，但杀回来的已不再是那家只管埋头卖显卡的芯片厂，而是把下游硬件产权、华盛顿情报网和内部接班预案全安排好的巨头。一年后的英伟达会变成什么样，现在才刚刚开始。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/460ecc033394e8f3d4e4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic 禁止 Claude 协助预训练</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @alacheng · 2026-12-22 19:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic从各种论文和社会资源那里把自己蒸馏成了一个万亿美金的独角兽，这之前有多少开源的论文，各种开源代码，给他们抬举上去的，今天他们却变成了一个为所欲为的制定各种规则的恶魔。<br><br>这不Arthur Mensch（Mistral AI 联合创始人兼CEO）转发Anthropic的Sam McCandlish公告，批评其从下一版Opus起禁止Claude协助LLM预训练研究，以防止模型发现“算力乘数”导致智能爆炸等风险；<br><br>他讽刺这是“对从他人那里学到的东西的糟糕回报”，并链接自己作为共同作者的2022年DeepMind经典论文《Training Compute-Optimal Large Language Models》（Chinchilla缩放定律）。<br><br> <a href="http://arxiv.org/abs/2203.15556⁠" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://arxiv.org/abs/2203.15556⁠</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Arthur Mensch <span style="font-size:12px;color:#999999;font-weight:400;">@arthurmensch</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">用这种方式回报你从别人那里学到的东西可不太好 <a href="https://arxiv.org/abs/2203.15556" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2203.15556</a><br><br>我们会培育猫来对抗你的神 #lechat #DeClaude</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Not a great way for paying back what you learned from others <a href="https://arxiv.org/abs/2203.15556" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2203.15556</a><br><br>We'll breed cats against your god #lechat #DeClaude</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qoder 上线 Kimi K3.2 Flash 模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @LgyLight · 2026-12-22 19:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Qoder 上新模型的速度比我看到新闻的速度还快！<br>话说Kimi k3.2 flash 这应该是 Kimi 第一个 flash 模型吧，价格倒是不错，不知道性能怎么样，速度又怎么样～</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Qoder <span style="font-size:12px;color:#999999;font-weight:400;">@qoder_ai_ide</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Kimi K3.2 Flash（@Kimi_Moonshot ）刚刚登陆 Qoder。<br><br>1M 上下文。原生图像与视频支持。<br>以及 0.1× 的额度倍率。<br><br>探索新代码库、消灭一个 bug、写些测试。反复进行，无需为额度担忧。<br><br>首日支持。祝编程愉快 🫡 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Kimi K3.2 Flash (@Kimi_Moonshot ) just landed in Qoder. <br><br>1M context. Native image &amp;amp; video support.<br>And a 0.1× credit multiplier.<br><br>Explore a new codebase, squash a bug, write some tests. Repeat without sweating your credits.<br><br>Day 0 support. Happy hacking 🫡 </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/dc86a7d136c6647cd630.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>KiwiPix 集成 20 个离线图片工具</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-22 19:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>KiwiPix：一款集成了 20 个工具与本地 AI 模型的离线图片处理桌面端，内置 MCP 服务<br><a href="https://meta.appinn.net/t/topic/99612" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/99612</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI Agent Skills 爆款技能库盘点</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitTrend0x · 2026-12-22 19:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AI Agent Skills 爆款技能库又燃爆了 🔥<br><br>alirezarezvani的3.1万星435套全能职场技能包、wheresryan22的3.2万星机械解剖图生成器Anatomy、phuryn的2.8万星产品经理百项技能市场、op7418的2.5万星中文去AI味神器Humanizer-zh、teng-lin的2万星NotebookLM自动化技能……全网玩家把SKILL文件玩成了下一代「全岗位职场外挂 + 交互结构画师 + 产品总监智囊 + 中文润色编辑 + 自动播客研究员」:<br><br>1️⃣ alirezarezvani/claude-skills（<a href="https://github.com/alirezarezvani/claude-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/alirezarezvani/claude-skills</a>）<br><br>31,521 星巨无霸！一口气打包 435 个生产级 SKILL 文件与 120+ 专职 Agent，横跨工程、产品、营销、财务与合规，兼容 Claude Code 等 13 款主流编程 Agent。<br>“装完这一个仓库，直接给AI配齐整家公司的部门手册”！<br><br>2️⃣ wheresryan22/anatomy（<a href="https://github.com/wheresryan22/anatomy" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/wheresryan22/anatomy</a>）<br><br>32,320 星视觉神技！让 Agent 把任何复杂机器或系统原理解构画成可交互的精密等轴测解剖图，支持 Claude、Codex 与 OpenCode。<br>“千言万语讲不清的架构，让AI一键画成可拆解的立体模型”！<br><br>3️⃣ phuryn/pm-skills（<a href="https://github.com/phuryn/pm-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/phuryn/pm-skills</a>）<br><br>28,888 星产品人必收！100+ 产品经理专属 Agent 技能与命令，从需求发现、竞品策略、PRD 拆解到上线复盘全链路覆盖。<br>“一个独立开发者也能拥有硅谷资深PM的思考框架”！<br><br>4️⃣ op7418/Humanizer-zh（<a href="https://github.com/op7418/Humanizer-zh" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/op7418/Humanizer-zh</a>）<br><br>25,348 星写作刚需！宝玉汉化打磨的中文去 AI 味编辑 SKILL 文件，精准剔除空话、套话和翻译腔，同时完整保留事实与作者原声。<br>“发帖发文章前过一遍，彻底告别一眼假的AI味”！<br><br>5️⃣ teng-lin/notebooklm-py（<a href="https://github.com/teng-lin/notebooklm-py" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/teng-lin/notebooklm-py</a>）<br><br>20,632 星研究利器！Google NotebookLM 非官方 Python API 加 Agent 技能，让 AI 自动喂资料、提炼研究笔记甚至批量生成音频播客。<br>“把NotebookLM彻底接入自动化流水线，资料进、播客出”！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">AI Agent Skills 爆款技能库又燃爆了 🔥<br><br>alirezarezvani的3.1万星435套全能职场技能包、wheresryan22的3.2万星机械解剖图生成器Anatomy、phuryn的2.8万星产品经理百项技能市场、op7418的2.5万星中文去AI味神器Humanizer-zh、teng-lin的2万星NotebookLM自动化技能……全网玩家把SKILL文件玩成了下一代「全岗位职场外挂 + 交互结构画师 + 产品总监智囊 + 中文润色编辑 + 自动播客研究员」:<br><br>1️⃣ alirezarezvani/claude-skills（<a href="https://github.com/alirezarezvani/claude-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/alirezarezvani/claude-skills</a>）<br><br>31,521 星巨无霸！一口气打包 435 个生产级 SKILL 文件与 120+ 专职 Agent，横跨工程、产品、营销、财务与合规，兼容 Claude Code 等 13 款主流编程 Agent。<br>“装完这一个仓库，直接给AI配齐整家公司的部门手册”！<br><br>2️⃣ wheresryan22/anatomy（<a href="https://github.com/wheresryan22/anatomy" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/wheresryan22/anatomy</a>）<br><br>32,320 星视觉神技！让 Agent 把任何复杂机器或系统原理解构画成可交互的精密等轴测解剖图，支持 Claude、Codex 与 OpenCode。<br>“千言万语讲不清的架构，让AI一键画成可拆解的立体模型”！<br><br>3️⃣ phuryn/pm-skills（<a href="https://github.com/phuryn/pm-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/phuryn/pm-skills</a>）<br><br>28,888 星产品人必收！100+ 产品经理专属 Agent 技能与命令，从需求发现、竞品策略、PRD 拆解到上线复盘全链路覆盖。<br>“一个独立开发者也能拥有硅谷资深PM的思考框架”！<br><br>4️⃣ op7418/Humanizer-zh（<a href="https://github.com/op7418/Humanizer-zh" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/op7418/Humanizer-zh</a>）<br><br>25,348 星写作刚需！宝玉汉化打磨的中文去 AI 味编辑 SKILL 文件，精准剔除空话、套话和翻译腔，同时完整保留事实与作者原声。<br>“发帖发文章前过一遍，彻底告别一眼假的AI味”！<br><br>5️⃣ teng-lin/notebooklm-py（<a href="https://github.com/teng-lin/notebooklm-py" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/teng-lin/notebooklm-py</a>）<br><br>20,632 星研究利器！Google NotebookLM 非官方 Python API 加 Agent 技能，让 AI 自动喂资料、提炼研究笔记甚至批量生成音频播客。<br>“把NotebookLM彻底接入自动化流水线，资料进、播客出”！</p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
