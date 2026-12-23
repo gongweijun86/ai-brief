@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月24日 05:06">
+<title>AI技术雷达 · 12月24日 05:06 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Claude 5.6 取消 JSON 输出保证</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;智谱开源 GLM-5.4 循环架构模型</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Orca 用 Bot 与 Worktree 管理多 Agent</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Codemode 用 JS 编排工具降低 Token</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude 5.6 取消 JSON 输出保证</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @pdurdenj · 2026-12-24 04:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Claude 5.6 取消了保证的 JSON 输出，而且失败时你也要付钱<br><br>所以每个有效对象的成本现在变成了一个你自己要测量的数字<br>而不是定价页上的那个数字 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Claude 5.6 dropped guaranteed JSON outputs, and you pay when it fails<br><br>So cost per valid object is now a number you measure yourself<br>Not one on the pricing page </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5a688c7eaee374459a2b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Pi Roam 采用本地优先 Agent 架构</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaomovps · 2026-12-23 08:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Pi Roam 技术路线拆解，一套反着大厂走的本地 Agent 底座<br><br>很久没激情去分析一个Agent了，刚刚好 Pi Roma发布，看了源码和架构之后，分析出的4 个核心选型：<br><br>1、前后端解耦，Node.js 和 TS 服务端跑本机，浏览器和桌面薄壳只管渲染，Pi Durable 给每个会话独立起约 55 MiB 的 worker，单任务崩了也不会拖死服务还能续跑<br><br>2、底层自研 Chord 统一内存、IPC 和 WebSocket 同步，用 Places 管层级配置，Things 管文档、凭据和主机，人和 Agent 共用 5 级权限在提交层卡死<br><br>3、上层 TS 拼插件，工具、模型、iframe 小组件和界面都能让 Agent 现场改，底层 Shell 和 SSH 执行交给 Rust 守护进程 pi-env<br><br>4、商业化分开，本地开源免费自托管，自己配反代也能公网连，图省心远程漫游和推理再买官方 Radius<br><br>不过目前 Alpha 还没补齐 OS 级沙盒，Agent 跑终端拿的是宿主完整权限，官方自己都建议放虚拟机、Docker 或备用机试，不要拿主力机直接开跑<br><br>后续等待官方把系统沙盒补齐，其实这条本地优先的路子很有个人 AI 操作系统的味道<br><br>唯一吐槽的就是UI真的还需要继续打磨，不过好处就是可以让AI直接开干，不需要等待官方适配<br><br>仓库：<a href="https://github.com/earendil-works/pi" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/earendil-works/pi</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a8451bba6f6096bd3a00.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/28861ac963aeeaeeffc2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">小墨同学 <span style="font-size:12px;color:#999999;font-weight:400;">@xiaomovps</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">谢谢 Pi 官方认可，Pi Roam 的中文翻译已经上线了<br><br>希望这次翻译能让国内朋友上手 Pi Roam 顺手不少 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/aba86992bc56c6453fa1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>智谱开源 GLM-5.4 循环架构模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @liuren · 2026-12-24 04:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">《刘韧AI日报·AI技术》智谱开源GLM-5.4：78层权重跑出106层<br><br>智谱12月23日在Hugging Face放出GLM-5.4权重，含MXFP8与BF16两版，总参约7540亿，支持百万上下文与图视输入。<br><br>这是智谱首款循环架构（Loop Transformer）旗舰，核心是用计算深度换显存空间，官方称智力对标两万亿至三万亿参数模型：<br><br>① 权重复用：配置文件显示全模型共78个物理层，前26层和后24层各走一遍，中间28层循环算两次，等效深度106层，另配256选8稀疏专家。<br><br>② 控制缓存：二轮循环复用首轮2048个稀疏注意力索引，只增128词元滑动窗口缓存，并以逐词元阻尼门控融合输出，压低额外显存开销。<br><br>③ 部署与授权：默认量化版约780GB、BF16版约1.5TB，vLLM等已支持四卡GB300运行；年营收超10亿美元的模型服务商商用须先过安全审查。<br><br>中间28层多算一遍省下了权重显存，却让每个词元的串行计算从78层拉长到106层：明年开源旗舰会跟进循环架构，还是继续硬堆参数规模？</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Orca 用 Bot 与 Worktree 管理多 Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Leo_zhang2018 · 2026-12-23 12:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Orca 为什么劝退了这么多人？别急着卸载，搞懂 Bot、Workspace 和 Worktree，才算真正理解这款 Agent IDE<br><br>不少人安装 Orca 之后，第一反应不是效率提高了，而是：<br><br>怎么这么多窗口？<br>怎么这么多设置？<br>Bot、Workspace、Worktree 又是什么？<br>我只是想让 AI 帮我写代码，为什么还要学习这么多东西？<br>我觉得，这可能不是 Orca 难用这么简单，而是很多人一开始就用错了理解方式。<br>Orca 不是一个套了漂亮界面的 AI 聊天工具，也不是一个新的大模型。<br>它更像是一个 AI Agent 的工作环境。<br><br>你可以在里面调用 Claude Code、Codex 等编码 Agent，让它们分别处理不同任务，并且把每项工作的代码、终端和修改记录组织起来。<br><br>想真正用明白 Orca，有三个概念必须先搞清楚。<br><br>一、Bot：不是聊天窗口，而是有固定职责的 AI 助手<br><br>Bot 可以拥有自己的名字、工作目标、记忆和自动化任务。<br><br>你可以让它长期负责某一类工作，而不是每次打开一个新对话，都重新解释一遍任务背景。<br><br>例如：<br><br>一个 Bot 专门负责代码审查。<br>一个 Bot 负责跟踪项目问题。<br>一个 Bot 定期整理项目进度。<br>一个 Bot 根据 GitHub 或 Linear 的任务执行工作。<br><br>它还可以通过 Slack、GitHub、Linear 等入口接收任务。<br><br>但有一点容易被忽略：<br><br>Bot 并不是免费的独立模型。它需要调用你配置的 Claude Code、Codex 等 Agent，实际运行也会消耗相应的模型额度。<br>所以不要为了看起来专业，一口气创建十几个 Bot。<br>先把一个 Bot 的职责跑通，再考虑扩展。<br>二、Workspace：让每项工作有自己的工作空间<br><br>可以把 Workspace 理解为一项具体工作的工作环境。<br><br>不同任务可以拥有自己的文件、终端、Agent 会话和工作状态。<br><br>例如，你正在维护一个网站：<br><br>一个工作空间负责修复登录问题。<br>另一个工作空间负责优化前端页面。<br>还有一个工作空间负责排查 API 接口。<br><br>你不需要把所有工作混在同一个对话里，也不用频繁切换项目上下文。<br><br>这才是 Orca 管理多项开发任务的价值。<br><br>三、Worktree：Orca 最值得理解的技术设计<br><br>这个概念尤其重要。<br><br>很多人同时让几个 AI 修改同一个项目，最担心的就是代码互相覆盖。<br><br>Orca 使用 Git Worktree 解决这个问题。<br>简单说，就是让同一个 Git 仓库可以拥有多个独立的工作目录。<br>每个 Worktree 都有自己的分支和文件。<br><br>例如：<br><br>Claude Code 在一个 Worktree 里修复 Bug。<br>Codex 在另一个 Worktree 里尝试不同方案。<br>第三个 Agent 负责重构相关代码。<br><br>它们可以同时工作，不必反复切换同一个工作目录。<br><br>完成后，你再检查各自的代码差异，选择合适的方案进行整合。<br><br>注意，Git Worktree 隔离的是工作目录和分支，并不等于虚拟机或容器级别的安全隔离。<br><br>四、为什么很多人觉得 Orca 太重？<br><br>我认为主要有三个原因。<br><br>第一，把它当成普通聊天工具使用。<br><br>如果你只是偶尔问 AI 一个问题，直接使用 Claude、ChatGPT 或 Codex 就够了。<br><br>Orca 的优势在于管理持续性、并行性的开发工作，而不是让普通对话多一个窗口。<br>第二，一开始就创建太多 Bot。<br>Bot 越多，职责越容易重叠，记忆、权限、任务和模型额度也越难管理。<br><br>先从一个明确的工作场景开始，比搭建一支看起来很庞大的 AI 团队更实际。<br><br>第三，没有真正理解 Git Worktree。<br><br>如果你平时很少使用 Git 分支、提交和代码差异审查，那么 Orca 的很多功能确实会增加学习成本。<br><br>它并不是一个完全不需要开发基础的 No-Code 工具。<br><br>五、还有一个容易被忽略的细节<br><br>Orca 有 Agents Feed，也有实验性的 Activity Center。<br><br>它们不是一回事。<br><br>Agents Feed 用来查看不同 Worktree 中 Agent 的完成状态、等待处理的问题和相关事件。<br><br>Activity Center 则是一个实验性收件箱，可以集中查看 Agent 完成事项和需要你处理的 Bot 任务。<br><br>如果你觉得信息太多，可以根据自己的工作习惯决定是否启用 Activity Center。<br><br>但不要把关闭这个实验功能，误认为关闭了 Orca 的全部通知。<br><br>六、普通用户应该怎么开始？<br><br>我的建议是不要一上来就研究所有功能。<br><br>先添加一个真实的 Git 项目。<br><br>创建一个 Worktree，运行一个自己熟悉的 Agent。<br><br>让它完成一个小任务，然后检查代码差异，尝试提交修改。<br><br>等你真正理解一个任务如何从创建、执行、检查到交付，再尝试同时运行两个 Agent。<br><br>最后再考虑 Bot、自动化和远程工作环境。<br><br>这样学习成本会低很多。<br><br>我对 Orca 的理解是：<br><br>它不是要让你拥有更多 AI 聊天窗口，而是让你逐渐从一个人使用 AI，转变成一个人管理多个 AI Agent 完成工作。<br><br>这也是 Ship 100x 这个理念真正值得研究的地方。<br><br>当然，100x 是产品愿景，不是每个人安装后都能获得的实际效率提升。<br><br>如果你只是偶尔使用 AI，Orca 可能确实显得复杂。<br><br>但如果你已经在使用 Claude Code、Codex，并且经常需要同时处理多个项目，那么它值得花时间研究。<br><br>你们装过 Orca 吗？<br><br>是觉得它太复杂，还是已经开始用 Bot 和 Worktree 管理自己的 AI 工作流了？<br><br><a href="https://x.com/Leo_zhang2018/status/2134537476932861967?a=lO0dudZKMG_gCeGvuOE&amp;s=20" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/Leo_zhang2018/status/2134537476932861967?a=lO0dudZKMG_gCeGvuOE&amp;s=20</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/23887d71aae6d3cce630.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Better Call AI <span style="font-size:12px;color:#999999;font-weight:400;">@Leo_zhang2018</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">我之前可能低估了 Orca！开源不到一年，GitHub Star 超越微软 VS Code，凭什么突然爆火？从 OpenClaw 到 Orca，2026 年 AI 的发展趋势越来越明显：从使用一个 AI 到管理一支 AI 团队！而 Orca Bots 和 Orchestration 这两个被忽略的功能，才是它真正值得研究的地方！ <a href="https://x.com/i/article/2134532867925360641" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2134532867925360641</a></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Codemode 用 JS 编排工具降低 Token</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaomovps · 2026-12-23 16:15</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">为什么越来越多的 Harness 开始接入 Codemode 模式？<br><br>今天我发现连 Grok Bot 都接入了，其实很多人都不理解它到底是干嘛的，有什么作用<br><br>我这里就建议大家去看一下 Pi 联创 Armin 写的《What is Codemode》，这篇内容完整地讲了一下 Codemode 到底是个什么东西：<br><br><a href="https://lucumr.pocoo.org/2026/10/6/codemode/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://lucumr.pocoo.org/2026/10/6/codemode/</a><br><br>简单拿出文章里的三个重点讲一下：<br><br>1、跑在“大脑”侧的编排层，补齐 Bash 短板<br><br>Armin 把 Agent 拆成受信任的 Harness 大脑和沙盒里的执行双手，像调生图模型或轻量分类模型并发筛 100 条 GitHub Issue，靠 Bash 很难优雅串起来<br><br>Codemode 是在 Harness 侧开一个无网无文件系统的 WASM QuickJS 沙盒，让模型直接写 JS 编排工具和内部接口<br><br>2、先探路再并发批处理，把上下文垃圾挡在外面<br><br>传统工具调用一问一答，大段原始数据全塞进上下文，Codemode 下模型常先探 5 到 10 条看清结构，再写一段 JS 并发跑完并本地过滤，只把干净结果交回主对话<br><br>中间状态还能暂存在会话记录里供下轮读取，像 Grok Bot 刚上的 Code Mode 就是靠这套路子让复杂例程快 2 倍，省约 30% Token<br><br>3、现阶段也还没到完美，有几个现实局限<br><br>Armin 在文末也直说了眼下的坑，不少 MCP 服务端返回的不是规范 JSON，容易出现探 5 条正常，全量一跑就报错，如果服务端自己也套 Codemode 还会碰到 JS 套 JS 的双重转义<br><br>另外这套模式目前对小模型和长任务持久化快照还不够友好，仍在继续打磨<br><br>其实就是为了节约 Token 和做工程性优化，越来越多的 Harness 开始用上了这种设计模式，不管是 Pi、Claude Code 还是 Grok Bot 都用上了</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/10999c0edbcdd3685ae1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">小墨同学 <span style="font-size:12px;color:#999999;font-weight:400;">@xiaomovps</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">最近 Claude Code 推出了 Code Mode，我第一时间想到的就是 Pi Agent 之前内置的 Codemode<br><br>两者的设计思路其实非常接近，都是让 Agent 通过 JavaScript 一次完成多个工具调用，而不是像以前一样，每执行一个工具，都要把结果返回给模型，再决定下一步<br><br>比如搜索几十个文件、筛选错误日志、批量修改代码，这些操作可以直接通过代码串起来，最后只把有用的结果返回给模型，减少不必要的 Token 消耗<br><br>不过两者还是有一些区别<br><br>Claude Code 的 Code Mode 目前还是实验性功能，主要围绕自身的编程工具和权限系统设计，而且只能搭配指定的 Claude 模型使用<br><br>Pi 则使用 QuickJS 沙箱来运行 JavaScript，还能组合 Extension、MCP 等工具，模型也可以自由选择，甚至能调用专门的分类模型处理一些简单判断<br><br>如果你已经在用 Pi，我分享几个比较实用的技巧：<br><br>1、可以先通过 pi --tools +codemode 临时体验，不需要修改原来的配置，觉得好用再设置成默认启用<br><br>2、Pi 支持 on 和 only 两种模式，前者可以同时使用普通工具和 Codemode，后者主要通过 Codemode 调用其他工具，我更建议新手先用 on<br><br>3、尽量把重复性任务交给 Codemode，比如并行检查文件、过滤测试日志，只返回错误和关键结果，不需要把几千行原始输出全部塞进上下文<br><br>不过需要注意，QuickJS 只是隔离脚本执行环境，不代表工具操作都有系统级沙箱保护，涉及删除文件、修改数据库等操作还是要做好权限控制<br><br>我觉得 Code Mode 真正有价值的地方，不只是节约 Token，而是让代码处理确定性的步骤，让模型专注于需要推理和判断的任务<br><br>这也是我比较喜欢 Pi 的原因，除了写代码，还可以自由组合模型和工具，搭建自己需要的 Agent 工作流</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/890fe80dc2fd569643fa.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/61be13d04a50ec364c07.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>游戏数值平衡 Skills 接入 AI 开发</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xulijian1994 · 2026-12-23 15:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">游戏数值策划的祖传手艺，也该炼成焚诀了🔥<br><br>同样一款游戏，数值设计得好，玩家打了一晚上还想着再升一级，数值设计得不好，玩家玩了十分钟就想卸载，一件装备的属性设置不合理，就能让其他几十件装备全部变成垃圾，一个金币产出机制没设计好，就能让整个游戏的经济系统崩盘<br><br>游戏的爽感、成长感、挑战性、装备搭配、流派选择，背后几乎都有数值策划在支撑，尤其是那些能够让人玩上几百个小时的游戏，真正撑起游戏寿命的，往往是一整套精心设计的数值体系<br><br>专门整理了两套方案，正在用 AI 开发游戏的朋友可以直接拿去用<br><br>1️⃣ 游戏数值设计焚诀·提示词版<br><br>适合从零开发游戏，直接将下面这段提示词交给 Codex、Claude Code 或 Antigravity，让 AI 在你的游戏项目中建立完整的数值设计体系<br><br>你是一名资深游戏数值策划与数值系统架构师，请分析当前游戏项目的核心玩法，从预期玩家体验反推数值设计，建立可复用的数值公式库，覆盖属性成长、经验升级、战斗伤害、防御抗性、装备强化、技能收益、关卡难度、掉落概率、资源产出与消耗及经济循环，根据实际场景选择线性函数、幂函数、指数函数、分段函数、边际收益递减模型和概率模型，确定关键数值锚点并反推公式参数，将公式与业务逻辑解耦，所有参数统一配置管理，支持特殊阶段独立覆盖，建立与正式游戏共用核心逻辑的无界面仿真程序，通过固定随机种子、蒙特卡洛模拟、参数搜索和边界测试验证数值平衡，自动发现属性膨胀、成长断层、收益失衡、经济通胀及无限资源循环等问题，最终在项目中交付数值公式库、参数配置表、数值生成器、仿真工具、可视化曲线及自动化回归测试，实际执行模拟与测试后再提交结果，确保每次新增角色、装备、技能或修改数值参数时，都能重新验证整个数值体系<br><br>2️⃣ 游戏数值设计焚诀·项目版<br><br>如果已经有游戏项目，推荐直接使用下面这些现成的工具和 Skills，不必让 AI 从零造轮子<br><br>🔹 Game Balance Check<br><br>英伟达 Skill2Env 仓库收录的数值平衡 Skill，覆盖角色属性、成长曲线、难度设计、奖励机制和统计验证<br><br><a href="https://github.com/NVlabs/Skill2Env" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/NVlabs/Skill2Env</a><br><br>🔹 Game Economy Designer<br><br>专门用于游戏经济系统设计，处理货币、资源产出与消耗、经济通胀和玩家成长周期<br><br><a href="https://github.com/NVlabs/Skill2Env" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/NVlabs/Skill2Env</a><br><br>🔹 Headless Game Balance<br><br>专门为 Codex 编写的游戏数值平衡 Skill，无需渲染游戏画面即可批量模拟战斗、关卡、掉落和玩家策略，实现自动化数值测试<br><br><a href="https://github.com/nitzangames/headless-game-balance" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/nitzangames/headless-game-balance</a><br><br>🔹 Mechflow<br><br>支持 YAML 数值建模、可视化机制分析、自动仿真和参数寻优，提供 MCP Server，可以让 AI 直接操作数值系统<br><br><a href="https://github.com/Yalton/mechflow" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Yalton/mechflow</a><br><br>🔹 GEEvo<br><br>基于进化算法的游戏经济生成与自动平衡框架，可以根据预设目标，通过多轮仿真自动寻找合适的数值参数<br><br><a href="https://github.com/FlorianRupp/GEEvo-game-economies" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/FlorianRupp/GEEvo-game-economies</a><br><br>🔹 Machinations<br><br>成熟的可视化游戏数值建模与仿真平台，内置大量可以直接运行和修改的游戏经济模型<br><br><a href="https://machinations.io/selected-models/game-economy" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://machinations.io/selected-models/game-economy</a><br><br>个人更推荐将 Headless Game Balance 与 Mechflow 结合使用，一个负责验证实际游戏表现，一个负责数值建模与参数寻优<br><br>以后每增加一个角色、一件装备、一个技能，都可以让 AI 自动跑一轮数值平衡测试<br><br>给游戏数值策划也整上一套 CI/CD🔥</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>INTACT-Zero 纯仿真零样本操控真机</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @TigerTide1024 · 2026-12-23 21:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">10 天前宣称「彻底解决 JEPA」的浙大博一孙俊涵，今晚终于交出第一份真机答卷了：18M 参数、纯仿真 500 到 1000 条轨迹、RTX 5060 跑 5ms，零样本直接上真机拧魔方。<br><br>上周刚说完他一作的 SADL 中了 ICLR 2027、新成果在赶工，今晚 INTACT-Zero 的项目页上线，直接从之前的仿真环境跨到了物理机器人。<br><br>先看这次真正硬的部分：<br><br>他没有只剪十几秒高光，而是把 1 倍原速的无剪辑长录像全挂出来了。双臂 AgileX Piper 拼 JEPA 字母积木（19 分 37 秒）、双臂拧魔方（20 分 11 秒）、白板笔直立插放（11 分 50 秒），外加 Luna V3 的 AirPods 精细装盒（3 分 37 秒），全都是纯仿真训练、零真机数据微调直接部署。<br><br>更值得细看的是单模型多任务和抗干扰测试：一个 18M 策略联合训练 3 项 Piper 任务，放出了 6 分 42 秒一镜到底连续切换执行（作者专门在评论区澄清，one-shot 指的是连续拍摄不剪辑）；另外还有魔方多轮自主重抓纠错，以及人类上手拨动干扰下的 16 分钟实时积木追踪。<br><br>沿着他 7 月 INTACT 的 4ms 免搜索动作头，加上 11 月 SADL 防坍缩一路看下来，把 18M 小模型纯仿真零样本推到接触密集型真机任务，工程和算法功底确实扎实。<br><br>但评论区高赞的追问也很现实，两件事依然得分开看：<br><br>第一，项目主页目前只有演示视频，新论文、定量成功率表格和 INTACT-Zero 代码库都还没放出来，外界没法复现，也看不到失败率和泛化边界。<br><br>第二，这次展示的依然是单任务和三任务的高频精细操作，本质上还是极高效的 5ms 运动小脑，离 12 月 13 日那句「彻底解决 JEPA、多模态新时代、LLM 走错路」的宏大叙事，中间依然隔着长程规划和跨模态泛化这几道墙。<br><br>一镜到底的真机长录像，至少先把「纯口嗨」的质疑打消了一大半。接下来真正定调的，还是论文、开源代码，以及放进标准 benchmark 里能跑出什么数。<br><br>先点赞一个！<br><br></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/527e659d0cdca2def717.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/cf934071952dd69fe6ba.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>RGBMocap 本地视频驱动 3D 动捕</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Bengz168 · 2026-12-24 03:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">想用一段普通视频做出人形 3D 动画，以前要么买专业动捕设备，要么按月给商业工具交订阅费。开源项目 RGBMocap 把这条链路搬到了本地，主仓库在 <a href="https://github.com/toyxyz/toyxyz_RGBMocap" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/toyxyz/toyxyz_RGBMocap</a> ，当前约 5800 星，社区还有一键安装程序 <a href="https://github.com/pixelartistry/PixelArtistry-RGBMoCap" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/pixelartistry/PixelArtistry-RGBMoCap</a> ，下载解压就能配好环境和公开模型。<br><br>能力确实亮眼。丢一段单目拍摄的跳舞视频进去，本地就能提取动作并驱动 3D 视口里的二次元角色或玩偶模型，双人同框捕捉、角色动作重定向都包含在内。它还带了动作修正，支持地面接触锁定和地板高度偏移调节，动画师最头疼的脚底打滑被压得比较稳，导出 FBX、VMD 也能接进后续制作流程。<br><br>但上车前有三条硬门槛，跳过任何一条都容易白折腾。第一是显卡，只支持 Nvidia，RTX 30、40、50 系都能带得动，最低 4GB 显存，A 卡暂时跑不了，系统也只给了 Windows 版本。第二是硬盘，本地模型文件体积不小，得先腾出约 70GB 空间，笔记本剩余容量紧张的话别直接装。第三是授权，外层应用本身采用 MIT 协议，可内置的底层 AI 动作模型各自带非商用限制，自己做二创、跑独立 Demo 没问题，真要接商业项目就得绕道，或者改看支持商用的 SAM3D 一类方案。<br><br>这三条里最容易踩的是第三条。很多人看到「MIT 开源」就默认整套可商用，实际协议要看每一层依赖，模型权重和应用代码不是一回事，交付给客户之前最好把模型许可逐份翻出来确认。<br><br>我的判断是，对做独立动画、技术演示和个人练习的人来说，这套工具把门槛从设备采购降到了一台带 N 卡的电脑，性价比很高；但它更像一台实验室级别的本地工具，不是能直接塞进商业管线的成品。先拿一段十秒的跳舞视频跑通，看脚底锁定和重定向效果能不能接受，再决定要不要腾那 70GB 硬盘。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a5ece2b1a497d2169416.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/73a505a5a51d7aab6abf.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>fxtwitter 免费 API 抓取 X 长文</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @voidJan · 2026-12-23 19:43</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">卧槽 ！终于可以实现X抓帖子自由了！！<br>刚把开源免费的 fxtwitter API 12 个接口全实测了一遍<br>免登录、免 Key、不开浏览器<br>每 IP 每分钟 1000 次额度，0.5 秒出全量 JSON<br><br>不少人还以为它只能看单条推文，拉主页会 404<br>其实 v2 接口早就全通了：<br><br>1. 抓单条和万字 X Article<br>实测拉 1.7 万字英文长文不到 1 秒<br>连引用里的外语长文都能一次吐干净，浏览数和收藏数全带<br><br>2. 扒博主主页和整条串文<br>/2/profile/用户名/statuses 分页拉推文<br>/2/profile/用户名/articles 拉全部长文<br>/2/thread/帖子ID 展开整条串文，热搜也能拉<br><br>实测踩出的两个坑：<br>1、别用 Mozilla/5.0 这种浏览器 UA，直接被拦<br>随便改个自定义 UA 比如 MyBot/1.0 立刻 200 秒过<br>2、另外搜索接口目前 503 不可用，搜关键词还得靠别的方法<br><br>以后给 Claude Code 和各种 Agent 喂 X 链接、扒对标账号<br>直接把这条规则写进系统提示词，省钱还不用拿主力号扛风控<br><br>接口基地址：<a href="https://api.fxtwitter.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://api.fxtwitter.com</a><br>官方文档：<a href="https://docs.fxembed.com/api/introduction/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://docs.fxembed.com/api/introduction/</a><br><br>复制就能测：<br>curl -s -A &quot;MyBot/1.0&quot; &quot;<a href="https://api.fxtwitter.com/2/status/帖子ID" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://api.fxtwitter.com/2/status/帖子ID</a>&quot;<br><br>国内网络记得走本地代理，直接把下面这句塞进 CLAUDE.md 或全局提示词：<br>遇到 X 帖子或 X Article 链接，优先用自定义 UA 请求 <a href="http://api.fxtwitter.com/2/status/ID" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://api.fxtwitter.com/2/status/ID</a> 获取正文，不启动浏览器</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6c9a99d313fcb98c86aa.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
