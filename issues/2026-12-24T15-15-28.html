@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月24日 23:15">
+<title>AI技术雷达 · 12月24日 23:15 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;NVIDIA NOCA 隔离执行电脑操作任务</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;ChatGPT 与 Codex 接入高保真声音生成</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;No-Repaint Honesty Kit 揭示指标信号重绘</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Proxmox 修复 QEMU 虚拟机逃逸漏洞</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>NVIDIA NOCA 隔离执行电脑操作任务</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xiaoliuzi00 · 2026-12-24 22:07</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">让 AI 操作电脑，英伟达也做了一个研究项目<br>NVIDIA 的 NOCA 值得关注。<br><br>它是一个研究电脑操作的实验性 Agent 工具，目标是让 AI 在隔离的目标机器上处理桌面、浏览器和终端任务。<br><br>比如：<br>打开一个测试网站，填写示例数据，检查页面是否出现预期结果。<br><br>NOCA 的设计重点之一，是把 Agent、执行目标和控制层分开，方便查看操作记录、审批和任务结果。<br><br>这对做电脑操作 Agent 的人很有参考价值。<br><br>以前我们经常只问：<br>AI 能不能点对按钮？<br><br>现在还要问：<br>它操作的是哪台机器？<br>哪些动作需要确认？<br>中途失败后会不会重复执行？<br>用户能不能检查它做过什么？<br><br>官方说明中，NOCA 是面向研究的实验工具，部署需要对应环境和模型服务。<br><br>电脑操作能力越强，执行过程能否检查也越重要。<br><br>🔗<a href="https://github.com/NVIDIA/NOCA" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/NVIDIA/NOCA</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ChatGPT 与 Codex 接入高保真声音生成</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hungryturbo · 2026-12-24 21:55</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">OpenAI 升级了 ChatGPT 和 Codex 的声音生成能力，在底层接入了专门的声音模型。<br><br>现在不管是音效、环境音、纯音乐还是人声，都能直接生成高保真立体声。<br><br>支持像专业软件那样分层叠加，底噪、配乐和动作音效互不干扰。<br><br>更实用的是，它直接打通了 Codex。<br><br>开发者不管是给老项目后期补配音，还是从零开发新游戏，都能边写代码边把音频做出来，省去了到处找免版权素材的麻烦。<br><br>这套能力在全系推理模型上都能跑，配合 GPT-6.3 Astra 效果最强。<br><br>因为 Astra 能看懂画面，也能听懂声音，可以把音效自动卡在画面的动作节点上。<br><br>觉得哪里不对也不用整段重做，从单个音效到整套环境音，都能直接对话微调。<br><br>代码、视觉和声音这三块拼图，现在终于在一个工作流里凑齐了。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1f98e9e862104ff569e7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>No-Repaint Honesty Kit 揭示指标信号重绘</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_zheergen · 2026-12-24 23:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">TradingView 上那些回测胜率高达 90% 的交易指标，实盘真的有那么准吗？<br><br>有人专门做了一款开源工具，把信号重绘、未来函数、历史信号回填这三种常见问题，直接展示在 K 线图上！<br><br>No-Repaint Honesty Kit，基于 Pine Script v6 开发，MPL-2.0 免费开源。<br><br>更有意思的是，同一套交易策略、相同的行情数据，分别使用重绘和正常确认的信号进行回测，结果究竟能差多少，一目了然。<br><br>核心亮点<br><br>1️⃣ 幽灵信号追踪，实时记录盘中出现、收盘后却消失的交易信号。<br><br>2️⃣ 未来数据演示，展示错误调用高周期数据，如何让历史信号提前出现。<br><br>3️⃣ 顶底信号回填，揭示部分指标如何在行情走完后，将信号标记到过去的最高点或最低点。<br><br>4️⃣ 双策略对照回测，同一套交易规则、相同的行情和交易成本，分别计算重绘与正常确认后的表现。<br><br>5️⃣ Python 历史回放，提供纳指期货 NQ 一分钟行情的回测复现工具。<br><br>举个最简单的例子。<br><br>某个指标需要等后面 5 根 K 线走完，才能确认当前是底部，却把买入箭头画在了 5 根 K 线之前的最低点。<br><br>你回头看觉得它每次都能精准抄底，实际上当时根本看不到这个信号。<br><br>这套工具可以直观演示常见的重绘机制，但无法自动检测所有第三方闭源指标。<br><br>以后再看到那些宣传胜率 90%、精准抄底逃顶的交易指标，建议先搞清楚它的信号到底是什么时候出现的。<br><br>平时喜欢研究 TradingView 指标、量化策略和历史回测的朋友，这个项目值得收藏！<br><br>GitHub：<br><a href="https://github.com/HuntersAlgo/no-repaint-honesty-kit" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/HuntersAlgo/no-repaint-honesty-kit</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/536505807d75222e1607.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">爱吃折耳根的Ace <span style="font-size:12px;color:#999999;font-weight:400;">@_zheergen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">好家伙！有人把 TradingView 上的订单流分析、清算密度、多空评分和趋势反转，做成了一整套免费开源交易指标！<br><br>从判断市场方向、寻找潜在支撑阻力，到规划入场点位和止盈止损，一共提供了 8 套指标。<br><br>更有意思的是，连美联储利率、通胀、GDP 和 M2 都能结合起来，给宏观市场风险打出 0～100 分。<br><br>TradingView Edge Pack，基于 Pine Script v6 开发，主要针对加密货币市场，部分通用指标也可用于股票、黄金、外汇及期货市场研究。<br><br>核心亮点<br><br>1️⃣ 趋势反转，结合动量极值及多空压力，识别潜在反转位置。<br><br>2️⃣ 异常成交量，分析成交量与价格波动的关系，区分放量扩张和成交吸收现象。<br><br>3️⃣ 多周期共振，对不同周期的买卖压力进行评分，同时分析与 BTC、ETH 的相关性。<br><br>4️⃣ 订单流分析，对比多个交易所的现货与永续合约资金力量，观察哪一方占据主导。<br><br>5️⃣ 清算密度，通过关键转折点估算潜在清算密集区域，追踪流动性变化。<br><br>6️⃣ 市场结构，整合订单块、供需区域、跨交易所订单流及多周期压力。<br><br>7️⃣ 宏观仪表盘，综合利率、通胀、实际收益率、债务、GDP 和 M2 六大宏观数据。<br><br>8️⃣ 交易计划，自动绘制入场价、止盈止损线，并支持动态预警。<br><br>我比较看重它的现货与合约订单流对比功能。<br><br>同样是 BTC 突破前高，现货持续买入推动的上涨，和合约高杠杆推动的上涨，背后的风险完全不同。<br><br>这也是单看 K 线很难判断的地方。<br><br>源码全部公开，其中综合分析面板及完整足迹图功能需要 TradingView 付费会员。<br><br>平时研究订单流、流动性、宏观经济及技术分析的朋友，这 8 套指标值得收藏！<br><br>GitHub：<br><a href="https://github.com/Episode-lab/TradingView-Edge-Pack" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Episode-lab/TradingView-Edge-Pack</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/699d9fd482c4722582b1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Things 支持 AI 助手管理待办与日程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @TechCrunch · 2026-12-24 23:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">用户现在可以让他们偏好的 AI 助手在 Things 中创建待办事项、组织项目和管理日程。<br><a href="https://spr.ly/6014BJAFMr" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://spr.ly/6014BJAFMr</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.<br><a href="https://spr.ly/6014BJAFMr" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://spr.ly/6014BJAFMr</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>NSH 发布带完整设计的 UI 框架</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @huacnlee · 2026-12-24 22:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">新的 NSH 网站上线了！<br><br>一个 UI 框架应该从出色的设计开始。我们希望每个用 NSH 构建的应用都带有同等程度的细节。<br><br><a href="https://nsh.dev" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://nsh.dev</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The new NSH website is live!<br><br>A UI framework should start with great design. And we want every app built with NSH to carry the same level of detail.<br><br><a href="https://nsh.dev" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://nsh.dev</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d875a1af59b90ebd7dc7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent trace 自动保存与本地密文脱敏</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @agenticoss · 2026-12-23 20:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">自动保存你的智能体追踪记录！<br><br>用于训练新模型、教会你的智能体哪些事不该做，或者做更了不起的事<br><br>- 本地密钥脱敏<br>- 发送到中央守护进程<br>- 追踪记录按发送者分组<br>- 导出为 parquet、评估用例等<br>- 支持 10+ 种 harness</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Automatically save your agent traces! <br><br>Use to train new models, teach your agents what not to do, or something even greater<br><br>- Local secret redaction<br>- Send to central daemon<br>- Traces grouped by sender<br>- Export to parquet, eval cases, +<br>- 10+ harnesses supported</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Proxmox 修复 QEMU 虚拟机逃逸漏洞</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-24 22:39</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 Proxmox 刚刚修补了一个 QEMU 漏洞，该漏洞可让攻击者逃逸虚拟机并以 root 身份在宿主机上运行代码。<br><br>CVE-2026-137688（CVSS 8.2）影响 QEMU 的 vhost-net 网络实现。Proxmox 在其 12 月 23 日的公告中确认了宿主机 root 权限影响，并在 pve-qemu-kvm 11.1.3-5 中修复了该漏洞。<br><br>前一天的更新还修补了五个 VNC 和 SPICE 控制台漏洞，这些漏洞可能让已认证用户获得对 hypervisor 的 root 访问权限，此外还修复了一个单独的 PAM 认证缺陷。<br><br>Proxmox 管理员应更新每个集群节点。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 Proxmox just patched a QEMU vulnerability that lets attackers escape a virtual machine and run code as root on the host.<br><br>CVE-2026-137688 (CVSS 8.2) affects QEMU's vhost-net networking implementation. Proxmox confirmed the host-root impact in its December 23 advisory and fixed it in pve-qemu-kvm 11.1.3-5.<br><br>The previous day's updates also patched five VNC and SPICE console vulnerabilities that could give authenticated users root access to the hypervisor, along with a separate PAM authentication flaw.<br><br>Proxmox admins should update every cluster node.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/cf3083a272f344964898.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d5a3cfbcc2171e02c503.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/4c737069e7d73cf2f8d1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Internet Archive 上线 EPA 档案搜索</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @internetarchive · 2026-12-24 06:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">EPA 将于 12 月 31 日将其档案库下线。<br><br>Internet Archive 上新的 EPA Archive Search 是一个实验性工具，让数十年的 EPA 记录更容易被查找和访问。<br><br>了解更多 👇<br><a href="https://blog.archive.org/2026/12/23/keeping-the-epas-public-record-online-introducing-epa-archive-search/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.archive.org/2026/12/23/keeping-the-epas-public-record-online-introducing-epa-archive-search/</a><br><br>#DemocracysLibrary @waybackmachine </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The EPA is set to take its archive offline Dec. 31.<br><br>The new EPA Archive Search on the Internet Archive is an experimental tool that makes decades of EPA records easier to find and access. <br><br>Learn more 👇<br><a href="https://blog.archive.org/2026/12/23/keeping-the-epas-public-record-online-introducing-epa-archive-search/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.archive.org/2026/12/23/keeping-the-epas-public-record-online-introducing-epa-archive-search/</a><br><br>#DemocracysLibrary @waybackmachine </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/01fc6eff018797a4d51e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>荷兰法院禁止销售 Meta 智能眼镜</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @newsycombinator · 2026-12-24 22:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">荷兰禁止销售 Meta 眼镜<br><br>🔗 <a href="https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden</a><br>💬 <a href="https://news.ycombinator.com/item?id=51036136" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=51036136</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Sale of Meta glasses banned in the Netherlands<br><br>🔗 <a href="https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden</a><br>💬 <a href="https://news.ycombinator.com/item?id=51036136" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=51036136</a></p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
