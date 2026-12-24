@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月24日 14:24">
+<title>AI技术雷达 · 12月24日 14:24 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;MiniMax 构建常驻 AI 工作管家 Bunny</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;vHarness 用同步微内核治理 Agent 竞态</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Uber 超过九成 PR 由 Agent 完成</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Claude Code 多模型分工降低 token 消耗</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax 构建常驻 AI 工作管家 Bunny</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Shijie_MiniMax · 2026-12-24 12:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">模型可以无限扩展，人的注意力不能。<br><br>介绍下我们在 @MiniMax_Code 构建 Always-On 的 AI 工作管家 Bunny 的背景和核心机制：<br>1.  Inbox / Outbox 的事件驱动常驻底座<br>2. 异步软线压缩 + 持久状态层解耦<br>3. 协调模型与两步交付验收<br>4. 克制的主动性 <a href="https://x.com/i/article/2135738238363181056" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2135738238363181056</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>vHarness 用同步微内核治理 Agent 竞态</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @mylifcc · 2026-12-24 05:54</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">把两个主流开源编码 Agent 框架（Pi 与 DeepSeek Harness）的全部 22,346 次非合并提交翻个底朝天，上海交大 IPADS 实验室（张恒斌、杜东、夏虞斌、陈海波等）联合华为 Fields Lab 在新论文 vHarness（arXiv:2612․20556）里捅破了一个扎心事实：剔除无状态 UI 改动后，846 个有状态控制面 Bug 修复里有 99․4%（占全部 1,093 个核心修复的 88․8%）全栽在同一类异步竞态上，其中 52 个核心文件每个被反复打补丁超过 10 次。<br><br>病根出在现有 Agent Harness 全拿 JS/TS 异步事件循环一把梭管理共享可变状态。Pi 和 DSH 核心模块里分别散落着 229 处与 150 处 await 挂起点，单轮多工具调用要交出控制权 100～180 次，哪怕模型零延迟也有 88․7%～98․8% 的运行时间处于半改写状态裸奔：<br>• 上下文错配炸会话：用户按 Ctrl-C 中断并输入新问题后，底层刚退出的子进程迟到回调把上一轮工具结果硬塞到新提问后面，破坏调用配对直接触发 API HTTP 400 锁死会话。<br>• 撤权后越权执行：工具调用刚过完初始权限检查挂起在插件 Hook，用户按下取消并未吊销局部许可，恢复执行的协程照样调起子进程改写本地工作区文件。<br>• 热重载悬空崩溃：依赖方插件正挂起等待，热重载提前销毁了上游 Provider，恢复后直接撞进已释放状态。<br><br>面对 54․5 万行根本没法原地证明的 TypeScript 代码，团队直接搬来了操作系统微内核的剥离思路：把 UI、网络流、插件执行全留在外围非授信服务层，只把管状态与权限仲裁的核心抽成 14,320 行由 Rust 与 Verus 零公理形式化证明的会话级同步微内核（编译成进程内 WebAssembly，宿主垫片仅占 3․2% 代码量）。<br><br>内核用四个类 OS 原语锁死异步边界：用 AgentTask 维护单调递增的 epoch 版本号，遇到取消或崩溃时 O(1) 递增直接把所有旧轮次迟到回调降级为空操作；用类页表的 ContextSpace 隔离只追加历史与活动 Prompt 视图；每次调系统工具前必须先过 Schema 与 Hook 校验领一枚绑定参数字节与当前 epoch 的一次性令牌 ActionCap，真正落盘执行前核销。<br><br>接进原框架造出的 veriPi 与 veriDSH 跑通全部 17,719 项上游测试，63 类并发故障注入全部拦死，回溯覆盖 52․0%（440/846）的历史状态 Bug；而内核单轮控制路径耗时仅 12․7 微秒，端到端中位延迟只多出约 1 毫秒（开销不到 0․5%）。<br><br>平时自己写多工具 Agent 循环最烦的就是 Ctrl-C 之后子进程回调还在往上下文里乱塞脏数据。把单调递增的 epoch 版本号和一次性执行令牌收进同步状态机，确实比在满屏 await 里打补丁稳太多。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/eb103c5aed18da81146c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Uber 超过九成 PR 由 Agent 完成</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-24 09:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Uber CTO 复盘 2026 年 Uber 从「用 AI 辅助写代码」到「AI Native 企业」的转型<br><br>Praveen Neppalli  用七个阶段的演进，给出了大量罕见的一手内部数据（90%+ PR 由 Agent 完成、7000+ Skills 与 3.4 万内部应用 ...），并透露了 2027 年对外产品化的计划。<br><br># 成本稳住、软件工厂成型<br><br>1. 自下而上普及，再把烧钱变成工程题。年初 Agent Coding 在一线工程师间自发铺开，到 4 月就已经打穿了 AI 预算。Uber 没有收紧使用权限，选择把成本当作复杂系统经济学问题攻关。到 11 月交出的成绩单是：周活用户增长 9.6 倍、每周 Agent 请求量暴涨 30 倍、同模型单次会话成本下降 52%，自 4 月以来的整体 AI 支出反而基本稳住。<br><br>2. 90%+ PR 来自 Agent，全面转向软件工厂。如今 Uber 超过 90% 的 PR 归因于本地或云端 Agent。团队正把托管 Agent、Uber 专属 SWE 评测基准、上下文图谱、可复用 Skills 和高效推理拼成一座「软件工厂」，让 Agent 覆盖设计、实现、测试、部署到维护的全流程。<br><br># 安全与组织知识沉淀<br><br>3. 每天 15 万+ 会话倒逼开源 ADR。传统终端安全工具根本看不见 Agent 行为。Uber 自研并开源了 [ADR (Agentic Detection and Response)](<a href="https://github.com/uber/ADR" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/uber/ADR</a>)，最大的实战体会是：安全防护必须以整条 Agent 工作流为单位，单盯某一次工具调用远远不够。<br><br>4. Skills 把团队经验变成复利资产。2025 年 10 月 Uber 创建了第一个 Agent Skill，如今数千名员工共建了 7000+ 个 Skills，月调用量超过 130 万次。员工日常沉淀的隐性经验，正通过 Skills 变成 Agent 可执行、全员可复用且持续迭代的组织智能。<br><br># 走出研发：重构业务与全员造工具<br><br>5. Agentic Pods 两周重塑核心业务流。Uber 把最懂 AI 的工程师和各业务线专家组成「Agentic Pods」，只给两周时间彻底理解并重构流程。典型成果包括：覆盖 150 个城市的出行资金分配从 15 小时缩到 30 分钟，财务进度报告从 2 天缩到 10 分钟。他的核心总结是，单纯给旧流程加速天花板很低，真正的大幅收益来自从零重想工作方式。<br><br>6. Vibe 平台让非工程师也造出 3.4 万+ 应用。Uber 上线了内部平台 Vibe，任何员工用自然语言说出需求，Agent 就会在本人数据权限内直接生成可运行应用，迄今已在公司内产出超过 3.4 万个工具。<br><br># 2027 展望：从自用走向对外输出<br><br>Praveen 表示，目前公开的只是 Uber 底层平台的一小部分，2027 年会披露更多支撑超大规模企业转型的核心基建。更值得留意的是，他明确提出：既然这些都是大型企业迟早要解决的共性难题，Uber 正在评估把部分内部 AI 平台产品化，对外帮助其他公司加速成为 AI 原生企业。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/144e680133d6153c6eef.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Praveen Neppalli <span style="font-size:12px;color:#999999;font-weight:400;">@praveenTweets</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2135803169859121153" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2135803169859121153</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2135803169859121153" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2135803169859121153</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Code 多模型分工降低 token 消耗</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ai_suxiaole · 2026-12-24 14:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic刚刚分享了一个使用Claude Code的绝技技巧！<br><br>核心思路：同时运行 Sonnet、Haiku 5.5 和 Opus 5.5，让每个模型只做它最擅长的事。每项任务交给最合适的模型，效果更好，消耗的 token 也少得多。<br><br>启动命令就一行：<br>claude --model sonnet --advisor opus<br><br>具体分工：<br>- Sonnet 5.5：跑主会话、写代码、应用修复<br>- Haiku 5.5：以集群方式并行处理仓库杂活——搜索、grep、diff 审查<br>- Opus 5.6：随时待命当顾问，负责重大决策和最终确认 diff，不再把上下文浪费在不需要它的活上<br><br>Opus 只在 3 个时机介入：<br>1、计划敲定之前<br>2、同一个错误出现两次时<br>3、宣布完成之前<br><br>一句话：Sonnet 负责构建，Haiku 负责集群协作，Opus 负责审查。<br><br>JEV 工程化则是把这套思路再往下推一层：选哪个文件、用哪个工具、重试还是停止这类不需要思考的确定性分支，交给 JEV 毫秒级处理，大模型只留给真正需要分叉决策的情况。<br><br>完整配置树放评论区。想直接套用的，把配置树和下面这段提示词一起贴进 Claude Code 就行：<br><br>&quot;围绕这棵树重新配置我的 Claude Code 设置：<br>1. 用 Sonnet 5.5 运行主会话，以 Opus 5.6 担任顾问。<br>2. 在 .claude/agents 中创建三个 Haiku 5.5 子代理：search（梳理代码仓库）、grep（查找调用点）、audit（检查 diff）。<br>3. 设置隔离：为 audit 启用 worktree，确保它的检查不会影响我的工作分支。<br>4. 在 CLAUDE.md 中添加一条规则：将所有代码仓库搜索和测试运行都交给 Haiku 5.5 子代理，以保持主上下文精简。<br>5. 通过 JEV 为快速、确定性的分支选择路径（工具选择、路径选择、重试）。<br>先把每一项更改以 diff 形式展示给我。在我说可以动手之前，不要做任何修改。&quot;</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/50fea62b6f088b69a639.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>SunshineGLM V1.0-Flash 优化藏语分词</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_iryssss · 2026-12-24 12:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">西藏大学团队推出藏语大模型 SunshineGLM V1.0-Flash<br><br>西藏大学一个团队宣布推出 SunshineGLM V1.0-Flash，并与智谱 AI 合作重构了模型对藏语的分词方式。团队表示，四音节的问候语“扎西德勒”在通用模型中被拆分为 13 至 48 个 token，而新版本仅用 4 个。<br><br>团队称，在其测试中，生成一篇 1000 字符的藏语文章耗时从 32.7 秒降至 6.8 秒，推理算力成本下降 79.1%。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3d73e6723d90c240752e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Meta Muse 在日本接入生活服务</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xiaoliuzi00 · 2026-12-24 13:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Muse 在日本，开始连接更多生活服务<br><br>Meta 的 Muse 在日本宣布了新一批服务合作，涉及日历、旅行、预订和财务等场景。<br><br>合作方包括共享日历 TimeTree、旅行服务 HIS、会计软件 freee 等。<br><br>这意味着什么？<br>以后用户给 Muse 的任务，可能不再只是：<br>帮我想一个旅行计划。<br><br>而是进一步变成：<br>看看我和家人什么时候都有空，再整理适合那个时间段的旅行方案。<br><br>不过，目前公布的是合作和接入计划。各项服务什么时候可用、能操作到哪一步，并不完全一样。例如 TimeTree 的相关功能计划于 2027 年初提供测试。<br><br>我比较期待的是：这些连接能不能真正减少用户反复切换 App 的次数。<br><br>也想看一个细节：涉及预约、付款或修改日程时，确认步骤是否清楚。<br><br>🔗<a href="https://www.watch.impress.co.jp/docs/news/2167361.html" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.watch.impress.co.jp/docs/news/2167361.html</a></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
