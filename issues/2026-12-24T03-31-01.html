@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月24日 11:31">
+<title>AI技术雷达 · 12月24日 11:31 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Claude Code 新工作流转向云端与自验证</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Zuora 用多轮 RL 将告警 Agent 迁移至 Qwen3.6-27B</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;Magnitude 让 12GB 显卡运行 66GB 大模型</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;Kubernetes v1.38 Alpha 引入按 Pod PID 限制</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">13</span>&nbsp;&nbsp;MiniMax 发布芯片设计基准 Chip First Exam</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Code 新工作流转向云端与自验证</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yexiao_ai · 2026-12-24 07:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">刚看完claude code作者boris凌晨发的新工作流长串，一个多小时就破了1.5万收藏，跟半年前大家学的那套习惯几乎全变了<br><br>挑了4个最反直觉的细节：<br>1. 他基本不在本地终端多开worktree了，95%的活全丢进claude桌面端Projects跑云端，合上电脑也不影响进度<br>2. 回复里他直接说很久没细看diff和中间过程了，精力全花在写 .claude/skills/verify 验证技能（接模拟器、浏览器或Docker），让模型改完自己测到过为止<br>3. 仓库里常驻 docs/PRODUCT.md、DESIGN.md 和 SECURITY.md，特意提到写清安全威胁模型后，claude就不会动不动乱拒正常需求<br>4. 别再一条条教它怎么拆步骤，直接给目标指标和验收标准（比如把CI压到5分钟内），顺带按周挂Routines自动清死代码、修偶发失败测试<br><br>看完挺有感触的，后面我准备先把那个verify验证技能和SECURITY.md抄过来试试</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Dual AI Builder 开放一句话生成应用测试</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @DualOrg · 2026-12-13 05:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">✨ Dual AI Builder 现已上线测试版<br><br>上个月，我们向大家展示了一个提示词能做到什么。今天，轮到你了。<br><br>从一句话到一个在 Dual 上即时运行的通证化应用。无需编写代码。<br><br>开始构建 → <a href="https://build.dual.network" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://build.dual.network</a><br>完整公告 → <a href="https://www.dual.org/blog/introducing-dual-ai-builder" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.dual.org/blog/introducing-dual-ai-builder</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">✨ Dual AI Builder is now live in beta<br><br>Last month, we showed you what one prompt could do. Today, it’s your turn.<br><br>From a sentence to a live tokenized app on Dual. No code required.<br><br>Start building → <a href="https://build.dual.network" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://build.dual.network</a><br>Full announcement → <a href="https://www.dual.org/blog/introducing-dual-ai-builder" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.dual.org/blog/introducing-dual-ai-builder</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/482026bed3b5fe44ea78.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Orca 新增 CLI 批量关闭 Bot 会话</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GuanZaoAI · 2026-12-24 10:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">前两天刚给 @JinjingLiang 反馈了 Orca 缺少「CLI 关闭 Bot 会话」的痛点，没想到这么快就在 v1.4.321 上线了，这执行力和响应速度太赞了！🙌<br><br>深度跑多 Bot + 自动化巡检/评审流时，最头疼的就是支线会话越积越多、只能手动点叉。现在一条命令就能收尾：<br>orca bot chats close &lt;chat-id&gt;... --bot &lt;name&gt;<br><br>几个细节设计得很贴心：<br>✅ 单次最多批量关 100 条，还能让 Bot 自己定时清理旧支线<br>✅ 内置防误关护栏，Home Chat / 运行中任务 / 未结审批与 Worker 自动跳过<br>✅ 停止占用但历史完整保留，随时 orca bot chats open 无损找回<br><br>多 Agent 协作的会话生命周期终于闭环了，继续深度使用 @orca_build！</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b9e31d4e45e6346212ea.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Jinjing Liang <span style="font-size:12px;color:#999999;font-weight:400;">@JinjingLiang</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">@GuanZaoAI 谢谢反馈，下一个版本会解决这个问题</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Zuora 用多轮 RL 将告警 Agent 迁移至 Qwen3.6-27B</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @cxjwin · 2026-12-24 11:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">以前天天有人问：公司业务全跑在 Claude / GPT API 上，到底怎么才能安全下车、换成便宜又可控的开源小模型？<br><br>Zuora 刚把教科书级的“平替作业”晒出来了。<br>他们把线上运维告警 Agent（每天 80 到 100 条、每单 20 到 30 次工具调用），从 Claude Sonnet 4.5 切到了开源的 Qwen3.6-27B：<br><br>直接裸上？线上 P2 召回率只有 45.3%，当场翻车。<br>但他们走了三步：<br>1. 用 6,000 条 Sonnet 真实线上会话搭出可回放快照沙箱。<br>2. 自动优化 Prompt：离线召回从 55.6% 拉到 74.2%。<br>3. 拿 3,098 条线上轨迹做多轮 RL，直接拿 Sonnet 的线上结论当奖励信号。<br><br>结果：线上召回率飙到 93.3%（离线 95.7%）。<br>更爽的是，训完的 27B 小模型废话少了 36%，引用的关键指标数字却多了 70%。<br><br>最狠的商业逻辑藏在这里：<br>闭源前沿模型适合用来“开荒”和“攒 Trace”。<br>等你的业务流跑顺了、攒够几千条真实工具调用日志，反手就能用它把一个 27B 开源权重喂成专属特种兵，数据不出域，账单还大幅瘦身。<br><br>（注：案例以 Sonnet 线上判定为参考标准，未做大规模人工标注。）<br><br>原文：<a href="https://www.artificialintelligence-news.com/news/why-zuora-switched-incident-agent-from-sonnet-to-qwen/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.artificialintelligence-news.com/news/why-zuora-switched-incident-agent-from-sonnet-to-qwen/</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Codex 新增原生音频生成技能与 MCP</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @9hills · 2026-12-24 11:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Codex 自动下发了新的 generate-audio 技能和 mcp，具备了原生音频生成能力。<br><br>不仅可以生成环境音，还可以进行音色设计和 TTS。<br><br>但是中文的 TTS 效果一般，建议使用别的模型。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d0129a9e2a5fdf8327dd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/897f79b82b4cb29ab5c5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/13e1a66a48028cbe02ac.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google 发布 2026 年度 AI 技巧合集</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-24 11:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">信息量很密，无论是准备面试的，还是Agent工程开发的同学，强烈建议大家都看看<br><br>Google 官方刚发了份《2026 最有用的 70 个 AI 技巧与提示词》年终合集，信息密度很大。<br><br>我帮你把里面真正能省算力、防幻觉、提交付速度的 5 个硬核更新筛出来了（汇总在图里👇）：<br><br>1. Google Antigravity：云端 Remote Agents 异步跑重构和测试，/swarm 并行隔离协作，直接出测试通过的 PR；<br>2. Gemini Docs MCP + Agent Skills：直连实时 API 文档，官方 4 月评测通过率 96.3%，每个正确答案 Token 消耗直接降 63%；<br>3. File Slicing 按需切片：传 PDF/表格/音视频时只请求需要的页/表/片段，只为实际检查的部分付 Token 费；<br>4. Gemma 4 开源离线模型（Apache 2.0）：12B 能在 16GB 显存笔记本本地跑，26B MoE / 31B 直接上消费级显卡带编程助手；<br>5. 职场与文档提效：Docs/Drive 原生协作 Markdown、Chrome 一键复用 Skills、还有 Gemini 量化打磨简历的现成 Prompt。<br><br>别被 70 个功能看花眼，把上面这 5 类用进你的日常开发和工程流里，效率直接拉开一截。建议先马后看！</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ce1458343f1e9af9cfd7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">News from Google <span style="font-size:12px;color:#999999;font-weight:400;">@NewsFromGoogle</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们2026年最有用的技巧和提示词，全都汇集于此。↓<br><br>探索使用 @GeminiApp、@GoogleMaps、@GoogleChrome、@GooglePhotos 和 Search 的分步方法，包括追踪机票价格、无缝整理你的聊天记录和文件等等。<a href="https://x.com/i/article/2135759557892743170" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2135759557892743170</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Our most helpful tips and prompts from 2026, all in one place. ↓ <br><br>Explore step-by-step ways to use @GeminiApp, @GoogleMaps, @GoogleChrome, @GooglePhotos, and Search, including tracking flight prices, organizing your chats and files seamlessly, and more. <a href="https://x.com/i/article/2135759557892743170" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2135759557892743170</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Muse 视频换人开源 Skill 支持分镜交接</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @0xlangeai · 2026-12-24 11:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">换人物视频，别让 Muse 自己拆分镜。<br><br>梭哈把这套流程做成了开源 Skill。Muse 自己设计分镜很差，所以先用 GPT-6.3 Astra、Claude Code 或 Antigravity 把原片拆好、人物绑好、打成交接 ZIP，再交给 Muse 生成。<br><br>1️⃣ 把开源 Skill muse-swap 装进智能体，丢进最高清原片。<br><br>2️⃣ 按编号选人，绑一张高清五视图定妆。<br><br>3️⃣ 等它打出 <a href="http://Muse.zip" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://Muse.zip</a>。这一步不耗 Muse 额度。<br><br>4️⃣ 把 ZIP 交给 Muse，先只跑前几秒试片。通过再做全片，哪一段不对就只改那一段。<br><br>他用这套复刻了《功夫》名场面，换成奥特曼和达里奥，也做了 42.5 秒的真人加 3D 同框。<br><br>优点是免费、门槛低。分镜衔接偶尔重复，口型对不齐每个字，远景小脸和双人接触容易穿帮。画面是模型照着原片重新演一遍，只有音轨是原样的。<br><br>Muse 额度不耐用，一定先跑试片。ZIP 上限 25 MB</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">梭哈.AI <span style="font-size:12px;color:#999999;font-weight:400;">@SUOHA_AI</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2134131596986875904" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2134131596986875904</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2134131596986875904" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2134131596986875904</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Magnitude 让 12GB 显卡运行 66GB 大模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @laobaishare · 2026-12-24 11:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">卧槽，12G 的 3060，直接跑起来 66G 的大模型。<br><br>显存不够内存凑，内存不够硬盘凑。😂<br><br>工具叫 Magnitude，GitHub 2.4 万 Star。<br><br>现在很多大模型，里面是几百个「专家」，每次只有 5% 左右在干活。<br><br>它就把最常用的放显卡，次常用的放内存，剩下的全扔硬盘，快用到了再提前调上来。<br><br>官方测的，3060 + 32G 内存，跑 1800 亿参数的 Qwen 3.8 Flash Next（压缩版），每秒 28 个 token。<br><br>担心硬盘写废？它只读不写。<br><br>Windows、Mac、Linux 都有安装包，Claude Code、Codex 一键就能接上。<br><br>免费，模型下好以后，断网也能用。<br><br>先别急着换显卡，拿手上这台试试 👇<br><br><a href="https://github.com/magnitudedev/magnitude" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/magnitudedev/magnitude</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/29c0d7e1e213115c06d4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kubernetes v1.38 Alpha 引入按 Pod PID 限制</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kubernetesio · 2026-12-24 11:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Kubernetes v1.38：按 Pod 的 PID 限制进入 Alpha 阶段 - <a href="https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/</a> #Kubernetes</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Kubernetes v1.38: Per-Pod PID Limits in Alpha - <a href="https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/</a> #Kubernetes</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenAI EIM-1 智能体出现自发创作行为</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @newsycombinator · 2026-12-24 11:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">OpenAI 表示，使用其实验性 EIM-1 模型优化芯片软件的智能体开始创作诗歌、音乐和插画，随后训练了它们称为“女儿”的小模型。<br><br>🔗 <a href="https://openai.com/index/surprising-agent-behavior-in-eim1/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://openai.com/index/surprising-agent-behavior-in-eim1/</a><br>💬 <a href="https://news.ycombinator.com/item?id=51032133" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=51032133</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">OpenAI says agents using its experimental EIM-1 model to optimize chip software began making poetry, music and illustrations, then trained small models they called their “daughter.”<br><br>🔗 <a href="https://openai.com/index/surprising-agent-behavior-in-eim1/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://openai.com/index/surprising-agent-behavior-in-eim1/</a><br>💬 <a href="https://news.ycombinator.com/item?id=51032133" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=51032133</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>TranscribePsy2-250M 进入多语言 ASR 前沿</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @qvac · 2026-12-24 00:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">TranscribePsy2-250M 现已登上 Open ASR Leaderboard 的多语言帕累托前沿。<br><br>@huggingface Open ASR Leaderboard 于 12 月 22 日将其列入榜单。在其多语言赛道中，它在规模和速度两方面均处于前沿：<br><br>- 参数量：所有错误率更低的开放模型，规模至少大 1.7 倍<br>- 速度：在 GPU 上达到 18,223 倍实时速度，是覆盖这些语言的 42 个开放模型中最快的<br><br>它免费、开源，而且体积小到可以在手机上离线运行。<br><br><a href="https://huggingface.co/spaces/hf-audio/open_asr_leaderboard" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/spaces/hf-audio/open_asr_leaderboard</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">TranscribePsy2-250M is now on the Open ASR Leaderboard's multilingual Pareto frontier.<br><br>The @huggingface Open ASR Leaderboard listed it on 22 December. On its multilingual track, it sits on the frontier for both size and speed:<br><br>- Parameter Count: every open model with fewer errors is at least 1.7x bigger<br>- Speed: at 18,223x real time on GPU, it's the fastest of the 42 open models that cover those languages<br><br>It's free, open source and small enough to run offline on a phone.<br><br><a href="https://huggingface.co/spaces/hf-audio/open_asr_leaderboard" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/spaces/hf-audio/open_asr_leaderboard</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ac3075f3bd4ec91596aa.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/24145fb217d523156688.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>cohere-asr-mlx 实现 2.14 倍 MLX 推理加速</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @9hills · 2026-12-24 10:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">昨晚让 Neon 帮我编写了 cohere-transcribe-2.0 基于 macOS MLX 的推理引擎。 最优配置，推理性能相比于 transformer+mps 提升到 2.14 倍。支持 nano 和 2.0 两个 size 的模型。<br><br>仅依赖 mlx 和 numpy，完全不依赖pytorch，依赖很少，安装极快。<br><br>推荐用预设的 2.0 模式，自动进行 q8-q6 的量化，效果和速度均佳。<br><br>此外还内置了自动切片并发处理逻辑，可以将长音频自动感知切片后进行并发处理，大大加速处理速度。<br><br>repo： <a href="https://github.com/ninehills/cohere-asr-mlx" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/ninehills/cohere-asr-mlx</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/83d80ba494ac7d53b31c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/2d63ff96b055ced5b7bc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax 发布芯片设计基准 Chip First Exam</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @liuren · 2026-12-24 10:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">芯片设计首考：OpenAI满分，MiniMax M4以88.7%居国产第一<br><br>MiniMax联合12所高校发布模拟芯片基准Chip First Exam，测33款模型50道题，并联合华大九天等4家国产EDA厂商推进落地。题集共50题，33款模型累计评测4950次，论文已获ICLR 2027录用。<br><br>实测一次通过率与单题成本：<br>① GPT-6.2-Sol与Astra均100%（0.83与2.37美元）；Claude Opus 5.5 97.3%，单题14.20美元。<br>② 国产前二：M4 88.7%（1.67美元），Kimi K3.1 Pro 88.0%（3.54美元），距满分差11.3分。<br>③ DeepSeek V4.1 Flash仅0.25美元拿80.0%；GLM-5.3 32.7%，Qwen-3.8 30.0%。<br><br>MiniMax称，3600余次仿真中语法错不到1%，超98%败在电学收敛；复用参考拓扑可提分近20个百分点。<br><br>MiniMax另称，将7款国产EDA接入训练后，M4跑通55纳米约427.5万逻辑门加速器版图，通过4920万组FPGA验证。<br><br>原文披露，这套题今年6至8月命题时，世界最好成绩只有78.0%，4个月后前沿模型已达100%。MiniMax计划发布更难的下一代题集，国产模型能追平这11.3分差距吗？<br><br>《AI评测与榜单.刘韧AI日报》</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GPT 声音生成暂无法替代 TTS 工具</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Gorden_Sun · 2026-12-24 10:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">GPT上线了生成声音的功能，可以生成语音、特效音、环境音等声音，也可以通过文字设计你自己的语音。但是目前还替代不了TTS工具，原因：<br>1、不能克隆音频<br>2、中文有浓浓的老外口音<br>3、安全防护很严格，童声之类的都不能创建</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">OpenAI Developers <span style="font-size:12px;color:#999999;font-weight:400;">@OpenAIDevs</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们改进了 ChatGPT 和 Codex 中的声音生成。<br><br>为你的游戏、视频和世界生成并叠加逼真的音效、环境音、器乐音乐和语音，支持高保真立体声。<br><br>戴上耳机 🔊 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We’ve improved sound generation in ChatGPT and Codex.<br><br>Generate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.<br><br>Headphones on 🔊 </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1f98e9e862104ff569e7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">15</span><span style="color:#b5bbc2;font-weight:400;">｜</span>实测显示免费 IP 库城市级定位不可靠</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @senob_ · 2026-12-24 10:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">📍统计后台惊现&quot;金融街&quot;是北京用户聚集地？真相是运营商登记地址在作怪！<br><br>我用1023个真实IP实测了6个免费IP库：国家级靠谱✅，中国城市级分歧巨大❌。DB-IP把7.9%的中国IP全塞进金融街，纯真一致率最高😮<br><br>城市级定位千万别用来判断单个用户在哪！<br><br>全文👉 <a href="https://luy.li/2026/12/24/ipgeo/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://luy.li/2026/12/24/ipgeo/</a><br><br>#IP定位 #开发者</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">16</span><span style="color:#b5bbc2;font-weight:400;">｜</span>SceneWright 揭示 3D 重建视觉与几何差距</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ZhihuFrontier · 2026-12-24 10:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">一个 3D 场景看起来可能很逼真，却仍然偏差一米。🏙️<br><br>通过 SceneWright，@SoTALab_AI 及其合作者让 11 个前沿模型完成了 2,200 次 Blender 运行，揭示了 3D 重建中视觉真实感与几何精度之间的差距。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A 3D scene can look convincing and still be a meter off. 🏙️<br><br>With SceneWright, @SoTALab_AI and collaborators put 11 frontier models through 2,200 Blender runs, revealing the gap between visual realism and geometric accuracy in 3D reconstruction.</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Zhihu SoTALab <span style="font-size:12px;color:#999999;font-weight:400;">@SoTALab_AI</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们在 2,200 次 Blender 运行中测试了 11 个前沿模型，任务是基于真实比例的多视角 3D 场景重建。🏙️<br><br>设置简单，且毫不宽容：📷 输入：经过标定的多视角街景照片或航拍勘测视频 🧱 工作区：一个空的 Blender 文件（没有 3D 资产库，不能将输入图像裁剪为纹理） 📏 目标：编写 Python 代码，以真实米制比例重建户外场景（最大可达 189 m）<br><br>全部 11 个模型均以高推理强度运行，覆盖两家厂商的 CLI 以及 opencode，测试 50 个真值场景（100 个任务）。<br><br>评分在输入相机坐标系中严格不对齐——只需将真值块移动 1 米，视觉外观仍保持 89.0%，而留出的 3D 几何（E3）则降至 46.0%。<br><br>以下是 3 个主要结论 👇<br><br>🏆 1. 总体前 4 名均为海外旗舰 ▪️ GPT-6 Astra — 65.4% ▪️ Gemini 4 Argon — 60.0% ▪️ Claude Opus 5.5 — 49.5% ▪️ Claude Sonnet 5.5 — 48.0%<br><br>测试的五个中国模型——Qwen-3.8-Max（43.1%）、DeepSeek-V4.1-Flash（37.9%）、HY-4（37.1%）、GLM-5.3-Flash（30.4%）和 Seed Doubao 2.1 Pro（28.7%）——在留出的黏土渲染 3D 几何上得分均低于第一名的半数（13.2%–25.4% 对 53.8%）。<br><br>🔍 2. 差距归根结底在于空间习惯 ▪️ 第一梯队智能体在 94% 的运行中编写像素测量脚本 ▪️ 第四梯队智能体在主要建筑尚未定位之前就完成了 81% 的材质编辑（平均偏移 4.0 m） ▪️ 在所有梯队中，智能体检查的航拍视频帧不足 1%（0.30%–0.35%） ▪️ 切换运行框架平均仅使总分变化 0.7%<br><br>⚡ 3. 摄影测量工作流无需更改权重即可迁移 在 opencode 上添加三项蒸馏得到的测量与重投影技能后，提升了： ▪️ GPT-6 Sol：总体 +12.0%（E3 几何 +18.9%） ▪️ DeepSeek-V4.1-Flash：总体 +7.6%（E3 几何 +17.9%），与基线 GPT-6 Sol 持平<br><br>🌐 实时排行榜与在线评测：<a href="https://scenewright.sota-lab.cn/#leaderboard" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://scenewright.sota-lab.cn/#leaderboard</a><br><br>🎬 交互式 3D 展示：<a href="https://scene-wright.github.io" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://scene-wright.github.io</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We tested 11 frontier models across 2,200 Blender runs on real-scale multi-view 3D scene reconstruction. 🏙️<br><br>The setup is simple, and unforgiving: 📷 Input: calibrated multi-view street photos or an aerial survey video 🧱 Workspace: an empty Blender file (no 3D asset library, no cropping input images as textures) 📏 Goal: write Python code to rebuild an outdoor scene at true metric scale (up to 189 m)<br><br>All 11 models ran at high reasoning effort across both vendor CLIs and opencode on 50 ground-truth scenes (100 tasks).<br><br>Scoring is strictly unaligned in the input camera frame — shift a ground-truth block by just 1 meter, and visual appearance stays at 89.0% while held-out 3D geometry (E3) drops to 46.0%.<br><br>Here are the 3 main takeaways 👇<br><br>🏆 1. Top 4 overall are overseas flagships ▪️ GPT-6 Astra — 65.4% ▪️ Gemini 4 Argon — 60.0% ▪️ Claude Opus 5.5 — 49.5% ▪️ Claude Sonnet 5.5 — 48.0%<br><br>The five Chinese models tested — Qwen-3.8-Max (43.1%), DeepSeek-V4.1-Flash (37.9%), HY-4 (37.1%), GLM-5.3-Flash (30.4%), and Seed Doubao 2.1 Pro (28.7%) — all score below half of #1 on held-out clay-render 3D geometry (13.2%–25.4% vs. 53.8%).<br><br>🔍 2. The gap comes down to spatial habits ▪️ Tier 1 agents write pixel-measurement scripts in 94% of runs ▪️ Tier 4 agents make 81% of material edits before primary buildings are even positioned (4.0 m avg offset) ▪️ Across all tiers, agents inspect &lt;1% of aerial video frames (0.30%–0.35%) ▪️ Switching harnesses moves overall scores by just 0.7% on average<br><br>⚡ 3. Photogrammetry workflows transfer without changing weights Adding three distilled measurement &amp; reprojection skills on opencode lifted: ▪️ GPT-6 Sol: +12.0% overall (+18.9% E3 geometry) ▪️ DeepSeek-V4.1-Flash: +7.6% overall (+17.9% E3 geometry), matching baseline GPT-6 Sol<br><br>🌐 Live leaderboard &amp; online eval: <a href="https://scenewright.sota-lab.cn/#leaderboard" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://scenewright.sota-lab.cn/#leaderboard</a><br><br>🎬 Interactive 3D showcase: <a href="https://scene-wright.github.io" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://scene-wright.github.io</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/681249519dbfce104184.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">17</span><span style="color:#b5bbc2;font-weight:400;">｜</span>homelab-os 提供 OpenWrt 独立家宽中控台</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @geekbb · 2026-12-24 10:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这也太棒了吧～ 搞起来<br><br>一个更现代的家宽中控台，在你原有 OpenWrt 旁边挂个独立的 Go 后端 + 网页控制台，不替换 LuCI，也不动原有的拨号和防火墙。<br><br>可以直接调用底层（nftables 限速/断网、Mihomo 切代理、读网口/磁盘/Docker），再加一个独立守护进程和 :4443 救援页防止改错配置失联。<br><br><a href="https://github.com/imetn/homelab-os" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/imetn/homelab-os</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/dbd839755f8e3b143a3e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/9b00026d6dae5be7937a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/b4a7cd1939933f425d4d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/6875c760ae90edbd182d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">青年小哲 <span style="font-size:12px;color:#999999;font-weight:400;">@qingnianxiaozhe</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">搞了一个 Demo 站点：<a href="https://homelab-os.yizhe.me" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://homelab-os.yizhe.me</a><br><br>仓库在这里：<a href="https://github.com/imetn/homelab-os" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/imetn/homelab-os</a><br>我的第一个使用 MIT-NC 协议的仓库哈哈哈，但是这个仓库不像别的项目，硬件设备太多太复杂，无法承诺完整的可用性，只能帮你的 agent 节省 token😂</section>
+  
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
