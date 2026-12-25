@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月25日 17:23">
+<title>AI技术雷达 · 12月25日 17:23 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;预训练末期中期训练缓解灾难性遗忘</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Claude Code 作者的全自动 Agent 工作法</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;安全 Rust 库 hyalite 在五代 NVIDIA 显卡上反超 CUDASW++</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Ombrine 以纯 Go 自研浏览器引擎</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>预训练末期中期训练缓解灾难性遗忘</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @gamiqaq · 2026-12-25 16:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">祝大家圣诞节🎄快乐<br><br>cs336笔记 #11<br><br>说说训练范式，大家都知道现在LLM有预训练还有后训练<br><br>实际上现在很多厂商在训练模型时还会引入一个中期训练<br><br>一种常见的做法就是在预训练的退火阶段（学习率逐渐变小的时候）引入一部分高质量数据，比如维基百科、学术论文、数学推理数据、代码指令数据以及多轮对话数据等<br><br>和后训练SFT的一大区别就是，这些SFT数据是连prompt都一起预测的（普通的SFT会对prompt做loss mask）<br><br>之所以放在预训练末期，是因为这是整个预训练过程中最接近部署的阶段，而且此时学习率也降到了最低。另外一个原因是高质量数据有限，撑不起整个预训练所需的 token 量<br><br>这样做的另一个好处是缓解灾难性遗忘。如果在后训练阶段仅使用大量指令数据进行微调，模型可能会丧失一部分预训练时习得的通用能力<br><br>所以你拿到一个 Base 模型，它可能早就见过各种指令-回答对、多轮对话数据、User/Assistant 之类的角色标记，甚至已经知道 AI 助手该用什么样的语气说话了<br><br>由于是在训练末期做的，所以可以复用之前的 checkpoint，反复尝试很多不同的数据配比，做大量的消融实验观察模型的性能变化<br><br>然而很少会有厂商公开这些配方🫠，毕竟这些配方是烧大量算力试错出来的<br><br>越学越感觉模型训练就是现代炼金术🫠<br><br>图为MiniCPM公布的训练配方供参考</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d4ff39d54f7878ccdaba.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Code 作者的全自动 Agent 工作法</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @vikingmute · 2026-12-24 21:52</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Claude Code 的创建者 Boris 这条长贴真的是太多 agent 技巧了啊，够写多少篇长文了都。<br><br>* 几乎所有工作都在 cloud agents 上，没有本地的的了<br>* 全部开启 Auto Mode<br>* 最重要的是让 agent 学会怎样 verify（测试最重要，这是多少个大牛的观点了）<br>* 大量使用定时任务<br>* 不用太细的指令，宏观的就可以，因为大模型已经非常强大了<br>* 把常用工具和数据都给 Claude 数据越多越好，能给的都给<br>* review 和 stewarding 全都自动化</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Boris Cherny <span style="font-size:12px;color:#999999;font-weight:400;">@bcherny</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我在2024年创建了Claude Code。从那时起，团队发布了非常多新功能，模型也变得能力强多了。<br><br>自从我上次分享我如何使用Claude Code以来，发生了很多变化。我现在使用它的方式与一年前不同。<br><br>那么，开始吧。这就是我今天如何使用Claude Code。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.<br><br>A lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.<br><br>So here goes. This is how I use Claude Code today.</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>安全 Rust 库 hyalite 在五代 NVIDIA 显卡上反超 CUDASW++</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ddny09 · 2026-12-24 23:44</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">昨晚 Hacker News 上一篇工程博客让不少搞 GPU 的程序员沉默了<br><br>创业公司 VectorWare 做了一组对照实验：拿一份本来给 CPU 写的普通安全 Rust 开源库（hyalite，做基因序列比对），几乎没写什么专用 GPU 代码，直接跟老牌手写优化的 CUDA 库 CUDASW++ 4.0 硬刚<br><br>测完五代英伟达显卡，结果全线反超：<br><br>- DGX Spark（GB10）：快 18%<br>- H100 和 B200：快 16%<br>- L40S：快 6%<br>- A100：快 4%<br><br>同频下功耗还低了 6% 到 14%<br><br>他们的思路其实挺巧：直接把 GPU 的 32 线程 warp 当成 CPU 向量单元来映射 Rust 线程和可移植 SIMD<br><br>当然目前还只是特定算子场景，离撼动整个 CUDA 生态还早得很，但至少证明了一件事：以后榨干算力未必非得人人去啃晦涩的底层 CUDA 核函数了</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Ombrine 以纯 Go 自研浏览器引擎</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-25 17:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Ombrine是一个用Go从零编写的新网页浏览器，拥有自己的HTML、CSS、JavaScript、PDF和媒体引擎。<br><br>0.1.0版本于12月24日发布，支持Linux、Windows和macOS。它并非基于Chromium、WebKit、Gecko或Ladybird构建，来自网络的一切内容都由内存安全的Go代码解析。<br><br>它从一开始就拦截广告和追踪器，不发送任何遥测数据，并且可以在你的终端里作为完整浏览器运行。<br><br>它还处于早期阶段。页面共享一个进程而不是操作系统沙箱，解释执行的JavaScript会让重型网页应用变慢，而且像Netflix这样的DRM流媒体无法播放。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Ombrine is a new web browser written from scratch in Go, with its own HTML, CSS, JavaScript, PDF and media engines.<br><br>Version 0.1.0 came out on December 24 for Linux, Windows and macOS. It isn't built on Chromium, WebKit, Gecko or Ladybird, and everything from the web is parsed by memory-safe Go code.<br><br>It blocks ads and trackers from the start, sends no telemetry, and can run as a full browser inside your terminal.<br><br>It's early. Pages share one process instead of an OS sandbox, interpreted JavaScript can make heavy web apps slower, and DRM streams like Netflix don't play.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/34f948dda5f071006d61.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3e98ccbce31e37f00b85.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/12d63f576fe8603437ca.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Eval 工程师简历的三项核心交付物</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-25 17:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">明年春招和社招最缺人、竞争又比纯开发小的细分岗，其实是「AI 评测与可观测 / Eval 工程师」。想投这个方向，简历别只写“会用某评测平台”，这周补齐 3 个硬核交付物：<br>1. 一份覆盖“正常/边界/对抗注入/拒答”四象限的 100 条版本化金标集（附标注口径文档）；2. 一套硬规则断言 + 成本/延迟联合打分脚本，写清 Judge 与人工评判的一致性相关性（如 Kappa）；<br>3. 一份对比两次变更的 Bad Case 聚类归因报告（分清漏召回、传错参还是推理漂移）。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>柏林开源 24 毫米 LED 音乐互动耳环</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @SawaizSyed · 2026-12-25 11:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">90个LED、一颗STM8、一个PDM低音麦克风和一个3轴加速度计——全都集成在一只24毫米的耳环上。实时响应音乐。开放硬件，柏林制造。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">90 LEDs, an STM8, a PDM bass mic, and a 3-axis accelerometer — all on a 24 mm earring. Reacts live to the music. Open hardware, made in Berlin.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>KarmaDomains MCP 在聊天中检索过期域名</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KarmaDomains · 2026-12-25 11:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">让Claude、ChatGPT或Cursor为你寻找干净的过期域名。连接KarmaDomains MCP，直接在聊天中搜索1700万+拍卖和掉落域名，检查反向链接和Wayback历史记录。Pro版包含此功能。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Let Claude, ChatGPT or Cursor find clean expired domains for you. Connect KarmaDomains MCP to search 17M+ auction and drop domains, check backlinks and Wayback history right inside your chat. Included in Pro.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Model on X 汇总近八万条推文构建模型口碑榜</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Justin1024go · 2026-12-25 16:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我收集了 79,741 条推文和回复（每日自动更新），做了个 AI 模型口碑榜<br><br>同一个模型，上一条推说封神了，下一条推说又降智了，刷了半天我还是不知道该用哪个 😅<br><br>索性把推友们的实测按场景整理到了一起<br><br>比如想做个游戏，就能直接看哪个模型口碑好，推友们用它做出了啥<br><br>Model on X <a href="https://modelonx.com/zh" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://modelonx.com/zh</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/cd4271578e34add755bb.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>WizTree 补齐 macOS 与 Linux 版本</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-25 16:08</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">老牌磁盘空间分析工具 WizTree，14年后终于凑齐了 Windows、macOS 和 Linux 版本 <a href="https://www.appinn.com/wiztree-26/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.appinn.com/wiztree-26/</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/cc71299774a817c097ef.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
