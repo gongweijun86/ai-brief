@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月25日 11:08">
+<title>AI技术雷达 · 12月25日 11:08 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Seed ASR 2.5转写错率1.59%但速度偏慢</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Symbolic Software审查Claude密码学笔记</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;NVIDIA Dory2.0 4B循环推理提升AIME</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Forgejo修复Actions严重漏洞</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Linux 7.5支持kexec保留PCIe设备</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">14</span>&nbsp;&nbsp;RoboPSer用模型到策略精炼实现转笔</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Seed ASR 2.5转写错率1.59%但速度偏慢</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @liuren · 2026-12-25 10:52</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">字节Seed ASR 2.5实测转写第一：错率1.59%，速度仅微软十分之一<br><br>该模型通过BytePlus音频文件ASR接口向海外开发者开放，开通赠20小时免费试用，按量计费每小时0.12美元，千小时年包115美元。<br><br>它专攻离线录音异步转写，不做通话实时字幕。BytePlus文档称，单文件上限5小时、512MB，兼容MP3、WAV、OPUS等8种格式，提交后轮询取稿。<br><br>Artificial Analysis在约8小时多口音及财经英文录音上实测69款非流式模型，Seed ASR 2.5呈现高精度、低吞吐的明显分化：<br><br>① 精度第一：词错率1.59%，低于阿里Fun-Realtime-ASR-preview（1.67%）、ElevenLabs Scribe v3（1.87%）、微软MAI-Transcribe-2.5（1.88%）与OpenAI GPT Transcribe（3.25%）。<br><br>② 速度偏慢：以10分钟音频计，中位速度仅28.1倍实时，只有微软（284.0倍）的约十分之一，远慢于Scribe v3（107.5倍）和Deepgram Nova-3（595.0倍）。<br><br>③ 价格居中：每千分钟2.00美元，低于阿里（2.82美元）、Scribe v3（3.33美元）与OpenAI（4.50美元），但贵过微软（1.67美元）和阶跃StepAudio 2.5 ASR（0.37美元、错率4.44%）。<br><br>它适合财报电话会、播客字幕与客服质检等重精度、不抢秒级出稿的场景。若批量转写更看重效率与成本，你会用0.29个百分点错率换微软约10倍提速和16.5%降价吗？<br><br>《AI产品.刘韧AI日报》</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Symbolic Software审查Claude密码学笔记</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @cxjwin · 2026-12-25 10:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这周 AI 圈最该被钉在墙上的科普事件，刚刚发生。<br><br>Anthropic 一口气甩出 222 篇 Claude 写的密码学笔记（虽然标了是粗糙草稿、不接受 PR）。<br>巴黎安全公司 Symbolic Software 硬着头皮全审了一遍，今天挑出 10 个最离谱的“夸大声明”案例挂了出来。<br><br>最值得敲黑板的真相是：Lean 验证器根本没报错，全是通过的。<br>真正翻车的是“标题吹得很大，证明的前提却缩得很小”：<br><br>1. 一篇声称给了后量子签名 ML-DSA 证明，结果自己报告里的归约成本比直接攻破还高。安全公司直球锐评：安全收益为零。<br>2. 两篇号称“已验证恒定时间”的加密代码，证明时把现代 CPU 的推测执行和预取给忽略掉了。结果它自己跑真机测试，在 Apple M2（开了 DIT）和 AMD Zen 5 上照样漏了。<br>3. 还有一篇新公钥方案，密钥大到现实世界根本存不下，Claude 自己在正文里悄悄写了一句“这方案没人会真去跑”。<br><br>当然公道地说，审查方也承认里面有些纯数学笔记算得挺干净，不是全盘垃圾。<br>但这件事戳破了 2026 年最危险的新迷信：<br>以前大家容易被“专家背书”唬住，现在开始被“proved in Lean”唬住。<br>机器验证只能保证“前提推导出结论没错”，它管不了你把现实世界简化掉了多少，也管不了你的界是不是比蛮力破解还拉胯。<br><br>报道：<a href="https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>NVIDIA Dory2.0 4B循环推理提升AIME</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-24 16:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">NVIDIA 刚刚发布了一款开放权重的 4B 模型，它通过为每个 token 最多运行同一层四次来变得更聪明。<br><br>Dory2.0 4B 复用自身权重，因此你可以在单个检查点的前提下按请求调高或调低循环次数，而无需额外参数。NVIDIA 表示，从一次循环增加到四次循环，其 AIME25 得分从 74.8 提升到 94.6，在四次循环时能与规模是其数倍的模型竞争。<br><br>它提供 BF16、NVFP4 和 GGUF 格式，因此可以在本地运行。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">NVIDIA just released an open-weights 4B model that gets smarter by running the same layers up to four times per token.<br><br>Dory2.0 4B reuses its own weights, so you can turn the loop count up or down per request from one checkpoint, with no extra parameters. NVIDIA says going from one to four loops lifts its AIME25 score from 74.8 to 94.6, and at four loops it competes with models several times its size.<br><br>It ships in BF16, NVFP4 and GGUF, so it can run locally.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4a9a8039a5f0fedf34d3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/1c4556041708e0ae1bae.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Windows SMB签名漏洞可伪造请求</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-24 16:54</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">‼️ 突发：微软警告称，Windows 11 和 Windows Server 中一个未修补的 SMB 签名漏洞，使拦截流量的攻击者无需在服务器上拥有账户即可读取、修改或删除文件。<br><br>该漏洞位于使用 AES-GMAC 的 SMB 3.1.1 签名中。当会话绑定到另一个连接时，签名 nonce 可能被重用，攻击者随后可以为该会话伪造签名请求。<br><br>Samba 已通过放弃 AES-GMAC 签名修复了同一协议漏洞。在微软发布补丁之前，微软表示管理员可以强制执行 SMB 加密、从签名中移除 AES-GMAC，或禁用 SMB Multichannel。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">‼️ BREAKING: Microsoft warns that an unpatched SMB signing flaw in Windows 11 and Windows Server lets an attacker who intercepts the traffic read, modify or delete files without an account on the server.<br><br>The bug is in SMB 3.1.1 signing with AES-GMAC. When a session binds to another connection, the signing nonce can be reused, and the attacker can then forge signed requests for that session.<br><br>Samba already fixed the same protocol flaw by dropping AES-GMAC signing. Until Microsoft ships a patch, it says admins can enforce SMB encryption, remove AES-GMAC from signing, or disable SMB Multichannel.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bcfdb6868e932526c3d8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/86d9fbc72f8afbbb3a74.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Forgejo修复Actions严重漏洞</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-24 20:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 更新：Forgejo 已修补攻击者用来针对其在 Codeberg 上自身仓库的关键漏洞。<br><br>该漏洞现被追踪为 CVE-2026-159194（CVSS 9.9），允许已登录的攻击者运行恶意 Actions 工作流，从而访问仓库机密。<br><br>Forgejo 17.0.5 和 15.0.15 已于 12 月 23 日发布。如果你在事件后禁用了 Actions，请在重新启用前先更新。Forgejo 16 已停止维护。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 UPDATE: Forgejo has patched the critical flaw attackers used against its own repository on Codeberg.<br><br>The bug, now tracked as CVE-2026-159194 (CVSS 9.9), allowed a signed-in attacker to run a malicious Actions workflow with access to repository secrets.<br><br>Forgejo 17.0.5 and 15.0.15 were released on December 23. If you disabled Actions following the incident, update before turning them back on. Forgejo 16 is already end-of-life.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/78e12bc5f6f4a1138279.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/7d7b2a720d6caaf0d5ee.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">sysxplore <span style="font-size:12px;color:#999999;font-weight:400;">@sysxplore</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 突发：一个未修补的 Forgejo Actions 漏洞被用来向 Forgejo 在 Codeberg 上的自身仓库推送了一个未经授权的“:3”提交，Codeberg 已临时禁用 Actions。<br><br>Forgejo 表示“存在一个影响 Forgejo 实例的未修补漏洞（恶意行为者必须登录才能利用），通过 Forgejo Actions 进行利用”。Codeberg 表示：“Codeberg 上没有其他组织或用户受到影响。”<br><br>Viktor Shchelochkov 声称对此负责，并对 Codeberg 将他描述为 Forgejo 贡献者的说法提出异议：“Forgejo 团队叫我小丑，基本上把我封禁了。”他说该漏洞“存在于每一个 Forgejo 版本中”，并且他“在上游修复之前或 2026-12-29 之前不会公布它”。<br><br>Forgejo 建议自托管实例在修复可用之前禁用 Actions，方法是在 [actions] 下设置 ENABLED=false。Codeberg 表示其建议适用于“开放注册/注册”的实例。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 BREAKING: An unpatched Forgejo Actions vulnerability was used to push an unauthorized &quot;:3&quot; commit to Forgejo's own repository on Codeberg, and Codeberg has temporarily disabled Actions.<br><br>Forgejo says there is &quot;an unpatched vulnerability affecting Forgejo instances (the malicious actor must sign-in to exploit) through Forgejo Actions.&quot; Codeberg said: &quot;No other organisations or users on Codeberg have been affected.&quot;<br><br>Viktor Shchelochkov claimed responsibility and disputed Codeberg's description of him as a Forgejo contributor: &quot;Forgejo team called me a clown and pretty much banned me.&quot; He said the vulnerability &quot;is present in every Forgejo version&quot; and that he is &quot;not publishing it until it's fixed in upstream or until 2026-12-29.&quot;<br><br>Forgejo recommends that self-hosted instances disable Actions until a fix is available by setting ENABLED=false under [actions]. Codeberg said its advice applies to instances &quot;open for registration/sign-up.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/203651fee5043802cc03.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/9775ad28afeeb11822c2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/32c42856108f9f7d6e28.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Linux 7.5支持kexec保留PCIe设备</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-24 20:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Linux 7.5 让服务器距离在不中断 PCIe 设备的情况下更新内核更近了一步。<br><br>谷歌开发者 David Matlack 为 Live Update Orchestrator 添加了 PCI 支持。驱动程序现在可以请求设备在基于 kexec 的内核转换期间保持活动，保留其总线编号、上游桥和总线主控。<br><br>首个预期用途是虚拟机的 VFIO 设备直通。各个驱动程序仍需要支持，且 PCI 虚拟功能目前尚无法保留。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Linux 7.5 is bringing servers a step closer to updating their kernel without interrupting PCIe devices.<br><br>Google developer David Matlack added PCI support to the Live Update Orchestrator. Drivers can now request that a device remain active across a kexec-based kernel transition, preserving its bus numbers, upstream bridges and bus mastering.<br><br>The first intended use is VFIO device passthrough for virtual machines. Individual drivers still need support, and PCI virtual functions cannot be preserved yet.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/37126db288ef7c45a765.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/327e373d4e49bdb2b121.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>CachyOS年下载超200万次ISO</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-24 20:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">CachyOS 刚刚在一年内突破了 200 万次直接 ISO 下载点击，并估计传输了 46.6 PB 的数据。<br><br>在其涵盖 2025 年 12 月 24 日至 2026 年 12 月 23 日的 2026 年回顾中，这个基于 Arch 的性能发行版表示，仅 CDN77 和 Cloudflare 就传输了 30.88 PB——约为去年流量的 2.7 倍——加上韩国 ROKFOSS 镜像后总量达到 46.6 PB。加上 SourceForge 后，总下载量接近 230 万次，其 subreddit 增长了 253%，达到约 106,000 名成员。<br><br>今年 CachyOS 发布了首批 Server Edition 镜像、Easy Anti-Cheat Linux v2 支持、无需 live-USB 的 Btrfs 恢复，以及在 Valkey 上 26%、nginx 上 16% 的配置文件引导优化收益，并将 OEM 预装合作列入其 2027 年愿望清单。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">CachyOS just crossed 2 million direct ISO download clicks in a single year and served an estimated 46.6 petabytes of data.<br><br>In its 2026 recap covering December 24, 2025 to December 23, 2026, the Arch-based performance distro says CDN77 and Cloudflare alone delivered 30.88 PB—about 2.7 times last year's traffic—with South Korean ROKFOSS mirrors pushing the total to 46.6 PB. Adding SourceForge brings total downloads to nearly 2.3 million, and its subreddit grew 253% to about 106,000 members.<br><br>This year CachyOS shipped its first Server Edition images, Easy Anti-Cheat Linux v2 support, live-USB-free Btrfs recovery, and profile-guided optimization gains of 26% on Valkey and 16% on nginx, with OEM preinstall partnerships on its 2027 wishlist.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1047cba07cea2c01bbd5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Irori开源启动器进入Flathub</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-24 21:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Irori，一款将 Steam、Epic、GOG、模组和模拟器整合到一个库中的开源 Rust 游戏启动器，已获准上架 Flathub。<br><br>它支持 14 个 PC 商店和启动器、跨 67 个主机的 34 个模拟器，以及超过 2,200 个原生 PC 移植游戏的目录。该项目报告在 CachyOS 上加载 1,431 款游戏时内存占用为 145.5 MiB。<br><br>1.6.8 版本还会在你安装游戏之前显示 ProtonDB 评分、反作弊状态和 Steam Deck 兼容性。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Irori, an open-source Rust game launcher that brings Steam, Epic, GOG, mods and emulators into one library, has been approved for Flathub.<br><br>It supports 14 PC stores and launchers, 34 emulators across 67 consoles, and a catalog of over 2,200 native PC ports. The project reports 145.5 MiB of RAM use with 1,431 games loaded on CachyOS.<br><br>Version 1.6.8 also shows ProtonDB ratings, anti-cheat status and Steam Deck compatibility before you install a game.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6c6e02211238e762c856.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d1a288dce778f365bc83.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Scylla Cloud凭据未失效致二次入侵</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-24 21:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">入侵 Scylla Cloud 的黑客在公司从其 Jenkins 服务器移除被盗凭据后一天又回来了，因为这些凭据仍然有效。<br><br>NebuSec 12 月 22 日的报告称，一个内部构建监控零日漏洞暴露了 Jenkins 凭据。攻击者在大约 17 小时内到达生产环境，窃取了数据库密码并访问了客户数据。<br><br>ScyllaDB 已通知 11 家客户此次入侵。自托管数据库软件未受影响。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Hackers who breached Scylla Cloud returned a day after the company removed stolen credentials from its Jenkins server, because the credentials were still valid.<br><br>NebuSec's December 22 report says an internal build-monitoring zero-day exposed Jenkins credentials. The attacker reached production in about 17 hours, stole database passwords and accessed customer data.<br><br>ScyllaDB notified 11 customers of the breach. The self-hosted database software was unaffected.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8bae975997bf6641664e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d2ce321db6228d8c0533.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kling 4.5 Preview登顶视频模型榜</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @oran_ge · 2026-12-25 11:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">seedance 今年把生态搞的乌烟瘴气，而且不思进取年底被各种超越<br>反观 Kling 4.5，团队都快走光了，硬是靠着一个老外训出了今年最强的视频模型<br>这只是预览版，下周正式版也要上了<br>我们也同步上线 <a href="https://labnana.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://labnana.com</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Artificial Analysis <span style="font-size:12px;color:#999999;font-weight:400;">@ArtificialAnlys</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Kling 4.5 Preview 是新的领先视频模型，在文本生成视频和图像生成视频两项中均排名第一<br><br>其领先优势在图像生成视频中最为明显，大幅领先于 PixVerse V7。文本生成视频竞争更激烈，Muse Video 2（720p）紧随其后<br><br>Kling 4.5 Preview 每分钟 14.76 美元，比 PixVerse V7 或 Muse Video 等可比模型更贵，但仍不到 Dreamina Seedance 2.5（34.12 美元）的一半<br><br>它可以在单次生成中最多生成 45 秒的视频，包含对话、音乐、音效和双声道立体声<br><br>预览版仅支持文本生成视频和图像生成视频，现已向 Kling AI 订阅用户以及通过第三方 API 提供商开放<br><br>祝贺 @Kling_ai 发布！<br><br>请参阅下方我们的分析 🧵</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Kling 4.5 Preview is the new leading video model, taking #1 in both Text to Video and Image to Video<br><br>Its lead is clearest in Image to Video, where it sits well ahead of PixVerse V7. Text to Video is a closer race, with Muse Video 2 (720p) just behind<br><br>At $14.76 per minute, Kling 4.5 Preview is more expensive than comparable models such as PixVerse V7 or Muse Video, but it still costs less than half as much as Dreamina Seedance 2.5 at $34.12<br><br>It can generate up to 45 seconds of video in a single pass, with dialogue, music, sound effects and two-channel stereo<br><br>The preview supports Text to Video and Image to Video only, and is available now to Kling AI subscribers, and through third party API providers<br><br>Congratulations to @Kling_ai on the release!<br><br>See below for our analysis 🧵</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/455762ca258e88f674df.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AHK脚本管理器支持托盘隐藏与菜单穿透</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-25 10:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>【开发者自荐】AHK 脚本管理器 带脚本托盘隐藏和脚本原生菜单穿透触发功能。<br><a href="https://meta.appinn.net/t/topic/99920" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/99920</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MTE轻量原生代码编辑器低内存占用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-25 10:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>【开发者自荐】MTE：VS Code 风格的轻量原生代码编辑器，主打低内存占用<br><a href="https://meta.appinn.net/t/topic/99918" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/99918</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Trimly360Kit开源全景视频GPU处理库</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zshbleaker · 2026-12-25 10:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">再开源一个播放和处理 Insta360/大疆/GoPro 全景视频的库，会解析对应的封装格式，并在 GPU 上处理两路视频流的投影计算 <a href="https://github.com/zshbleaker/Trimly360Kit" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/zshbleaker/Trimly360Kit</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>RoboPSer用模型到策略精炼实现转笔</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-12-25 10:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">当模拟器的接触动力学出错时，机械手如何能持续旋转一支笔？<br><br>清华大学和 Galbot 的研究人员在预印本中提出了 RoboPSer，使用引导式模型到策略的细化，将脆弱的模拟技能转化为可靠的物理行为。<br><br>瓶颈：快速、重复的手指接触会放大微小的建模误差。直接迁移模拟策略在报告的任务套件中产生了零次成功试验，因此仅靠更好的模拟器是不够的。<br><br>机制：人工引导的纠正优化首先建立成功的真实轨迹。然后混合模拟器从这些轨迹中学习共享的接触级补偿并细化策略。最后，结构化残差真实世界强化学习通过协调的动作序列提高可靠性，无需再进行一轮动力学细化。<br><br>回报：在两个手部实施例上的六个动态任务和四个较慢任务中，最终系统在每个任务 50 次试验中平均成功率为 98%。这一结果依赖于物理交互和策略细化；它不是零样本迁移，也不是每个手和物体都能同样奏效的证据。<br><br>通过引导式模型到策略细化实现可靠且多样的机器人转笔<br><br>论文：<a href="https://arxiv.org/abs/2611.41908" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.41908</a><br>我们的报道：<a href="https://www.jiqizhixin.com/articles/2026-12-03-8" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-03-8</a><br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">How can a robotic hand keep spinning a pen when its simulator gets contact dynamics wrong?<br><br>Researchers from Tsinghua University and Galbot present RoboPSer in a preprint, using guided model-to-policy refinement to turn fragile simulated skills into reliable physical behaviors.<br><br>The bottleneck: rapid, repeated finger contacts amplify small modeling errors. Directly transferring the simulated policies produced no successful trials in the reported task suite, so a better simulator alone was insufficient.<br><br>The mechanism: human-guided corrective optimization first establishes successful real trajectories. A hybrid simulator then learns shared contact-level compensation from those trajectories and refines the policy. Finally, structured residual real-world reinforcement learning improves reliability through coordinated action sequences, without another dynamics-refinement round.<br><br>The payoff: across six dynamic and four slower tasks on two hand embodiments, the final system averaged 98% success over 50 trials per task. This result depends on physical interaction and policy refinement; it is not zero-shot transfer or evidence that every hand and object will work equally well.<br><br>Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement<br><br>Paper: <a href="https://arxiv.org/abs/2611.41908" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.41908</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-12-03-8" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-03-8</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ef9608ea6d4456c197a5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">15</span><span style="color:#b5bbc2;font-weight:400;">｜</span>FC版恶魔城月下夜想曲复刻双城堡</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yoshinokentarou · 2026-12-25 07:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">久违地见识到了红白机的底力！！<br><br>PlayStation 的大名作《恶魔城X 月下夜想曲》，竟然被擅自移植到了“红白机”上！！<br><br>在将 32 位游戏移植到 8 位时，开发了独创的映射器，不仅再现了通常的城堡，连反转城也再现了，太燃了！！<br><br>本作的特点<br><br>● 收录通常城堡和反转城<br>● 实现了 Boss、武器、魔法、遗物、物品掉落等<br>● 搭载了可用里希特游玩的模式<br>● 采用独创的 Mapper 666（RC666）<br>● 支持组合 VRC6、FDS、N163、Sunsoft 5B、MMC5 等的 22 通道扩展音源<br>● 还收录了基于 12kHz 语音数据的语音<br>● 可在红白机模拟器、MiSTer FPGA、Mesen、FCEUX 等各种平台上运行<br><br>公开 URL<br><a href="https://sotn.thefirstboss.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://sotn.thefirstboss.com</a><br><br>我们所爱的红白机，如果运用最近开发的技术，或许能证明即使领先两代的游戏机也能再现出来呢！！<br><br>※ 关于本项目有很多故事，但真的太多太多了，所以这里做了相当多的删减来介绍，这话就我们之间说说。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">久しぶりにファミコンの底力を見た!!<br><br>プレステの大名作『悪魔城ドラキュラX 月下の夜想曲』が、なんと「ファミコン」に勝手移植!!<br><br>32ビットのゲームを8ビットに移植するにあたり、独自マッパーを開発し、通常の城だけでなく反転城まで再現しいるのが、激アツ!!<br><br>本作の特徴<br><br>●通常の城と反転城を収録<br>●ボス、武器、魔法、レリック、アイテムドロップなどを実装<br>●リヒターでプレイできるモードも搭載<br>●独自のMapper 666（RC666）を採用<br>●VRC6、FDS、N163、Sunsoft 5B、MMC5などを組み合わせた22チャンネル拡張音源に対応<br>●12kHzの音声データによるボイスも収録<br>●ファミコンエミュ、MiSTer FPGA、Mesen、FCEUXなど、様々な媒体で動作可能<br><br>公開URL<br><a href="https://sotn.thefirstboss.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://sotn.thefirstboss.com</a><br><br>僕らの愛したファミコンは、最近開発された技法を駆使すれば、2世代先のゲーム機でも再現できるという実証かもしれないぞッッ!!<br><br>※本プロジェクトは色々な話があるのだが、本当に色々ありすぎて相当カットして紹介しているのは、ココだけの話。</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/20fd2a614f37d0285188.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
