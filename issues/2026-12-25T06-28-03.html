@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月25日 14:28">
+<title>AI技术雷达 · 12月25日 14:28 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;PostgreSQL+DuckDB构建Agent数据底座</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Agent Harness五框架选型架构简报</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Kata 4.0默认采用内置rust-vmm</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Claude Code开源内核级隔离沙盒</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Muse编排Grok与Gemini多Agent分工</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PostgreSQL+DuckDB构建Agent数据底座</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @huihoo · 2026-12-24 16:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">AI/LLM/MCP/Agents 时代的新一代数据存储参考架构：<br>PostgreSQL（状态与记忆）+ DuckDB（本地算力沙盒）+ MotherDuck（云端弹性扩展）<br><br>传统数仓是为人类写固定 BI 报表设计的，而 Agent 时代需要的是成千上万个智能体高并发读写状态 + 随时随地的临时复杂数据探索。通过 pg_duckdb 和 MCP 已经形成了非常成熟的技术闭环。<br><br>1. pg_duckdb 打通 OLTP 与 OLAP 边界：PG 管好 ACID 事务、会话历史和 pgvector 混合检索。Agent 在执行任务时经常需要临时处理各种日志或者对刚拉取的数据做复杂聚合。DuckDB 零依赖、嵌入式、极快的向量化执行引擎，就像给每个 Agent 配了一个随用随弃的“内存级数据实验室”。<br><br>2. MCP 协议实现“数据即工具”：通过 mcp-server-motherduck 与 postgres-mcp，大模型可以直接将数据库表结构、视图、甚至本地文件暴露为标准化的 MCP Resources 和 Tools。Agent 可以自主探查 Schema、生成 SQL 并在只读或受控沙盒中执行验证，实现了极高内聚的自动化闭环。<br><br>简单、低耦合、零冗余（Zero-ETL），这是 Agent 原生时代的数据底座。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">灰狐 <span style="font-size:12px;color:#999999;font-weight:400;">@huihoo</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">自由图书 “DuckDB in Action” 315 pages pdf<br><a href="https://motherduck.com/duckdb-book-brief/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://motherduck.com/duckdb-book-brief/</a><br><br>DuckDB 是一款现代、快速、嵌入式分析型开源数据库<br>可以轻松处理来自各种来源的数 GB 数据<br>包括 JSON、CSV、Parquet、SQLite 和 PostgresSQL<br>DuckDB 与 Python 和 R 生态系统完美集成<br>允许你查询内存中的数据帧，而无需复制数据<br>你不再需要为日常数据处理搭建云数据仓库<br>只需在本地或云端运行 DuckDB 即可<br><br>借助 DuckDB，你可以轻松解决关系数据分析任务<br>你可以像使用 SQLite 一样，将其嵌入到您的 Python 环境和应用程序中<br>本书是了解 DuckDB 的最佳切入点，涵盖了其命令行嵌入式模式、Python 集成以及构建数据管道和处理数据的功能——同时还引导读者轻松深入地了解使用 DuckDB 的现代 SQL<br><br>AI &amp; Machine Learning at MotherDuck, 60 page slides<br><a href="https://blobs.duckdb.org/slides/till-doehmen-aiml-at-motherduck-duckdb-amsterdam-meetup.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blobs.duckdb.org/slides/till-doehmen-aiml-at-motherduck-duckdb-amsterdam-meetup.pdf</a><br>MotherDuck 是 DuckDB Labs 合作伙伴</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a670b1ba5bed57968730.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/1e8995e43bbf1e58ce3e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/c8b712ad9ebacc789735.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/6ffa68945ded68adc164.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent Harness五框架选型架构简报</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-25 12:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">同样一个模型，换套 Harness 外壳，基准得分能从 52.8% 跃升至 66.5%。<br><br>我把 Claude Code、Codex、DeepSeek Harness、pi、OpenCode 这 5 款主流框架的本质区别浓缩成了 4 页工程简报，看完就能直接拿去选型、定架构：<br>· P1：Agent = Model + Harness 定位与 10 项必备能力<br>· P2：三大设计路线（一体化 / 元插件化 / 极简）与全景对比<br>· P3：权限硬控、双防线压缩、并发隔离与失败路径治理<br>· P4：5 大场景选型矩阵与 4 阶段自建演进路径  先做扎实失败路径，再去加工具数量 👇</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/dc82cef7bd8536f32eda.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/efdd9e2c11c3f8422186.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3c31adf4390a1a7f8ca3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/cb3d05a4a480d4ea6b6f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">老Z · 后端与AI工程 <span style="font-size:12px;color:#999999;font-weight:400;">@zcswl7961</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">Agent Harness在不同的主流Agent 工具的本质区别是什么？<br><br>之前我拆解了Claude Code， Codex，和DeepSeek Harness 架构的区别：<a href="https://x.com/zcswl7961/status/2133014014699659589?EC=wkmhPpiWKRMQE30u1JU&amp;s=20" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/zcswl7961/status/2133014014699659589?EC=wkmhPpiWKRMQE30u1JU&amp;s=20</a><br>这次我会额外延伸到PI，OpenCode，进行深度分析这五个Agent 背后的Agent Harness 的底层区别，欢迎大家mark学习 <a href="https://x.com/i/article/2135971717315010561" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2135971717315010561</a></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kata 4.0默认采用内置rust-vmm</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @gnawux · 2026-12-25 11:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">基本赞同，作为 Kata Containers （@katacontainers ）的创立者之一，我想说， Kata 本身也是一个虚拟化的沙箱，它可以搭配Qemu, CloudHypervisor, 和 FireCracker 使用，但 Kata 4.0 已经默认使用内置的 rust-vmm 了，其实蚂蚁和阿里这么用已经很久了，只是 upstream 完成 merge 是今年的 4.0 版本。当然，不少目前和 Kata 的对比评测还是使用的 Kata 2 的配置，显得 Kata 的数据不占优。<br><br>至于「gVisor 能跑在没有 KVM 的云主机上」：实际上赖江山 @eag0628 发起写的 PVM 是一个不依赖 CPU 硬件虚拟化的 KVM 驱动，有了它，Kata 在普通云主机上也能跑，这个在蚂蚁、阿里之外，腾讯华为也都已经用上了，我再今年7月的 KubeCon JP 上也演示了。我们俩还会在1月底布鲁塞尔的 FOSDEM 2027 讲 PVM 和 Kata：<a href="http://fosdem.org/2027/schedule/event/fosdem-20" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://fosdem.org/2027/schedule/event/fosdem-20</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Larry说 🍀 <span style="font-size:12px;color:#999999;font-weight:400;">@xqliu</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">给 agent 选沙箱，现在基本就在 Firecracker 和 gVisor 之间挑。Firecracker 是用 Rust 写的 VMM，靠 Linux KVM 起 microVM，一个沙箱一份自己的 guest 内核，沙箱里的代码发系统调用只到 guest 内核，碰不到宿主机那一份；E2B 就是一个沙箱一个 Firecracker microVM，agent 进去自己装包、起一套 Docker Compose、跑测试套件、build 镜像都能干，任务做一半还能把沙箱暂停，之后恢复的时候内存原样带回来。<br><br>它的隔离是两层，设计文档里把每个 guest vCPU 从第一条指令就当敌意代码看：第一层是 KVM 加 Firecracker 的虚拟化边界，第二层是 Firecracker 进程自己，seccomp filter 默认就装上了，再加 cgroups 和 namespace，外面套一个 jailer 先做 chroot 再降权，把 Firecracker 当非特权进程拉起来。生产主机那份指南要求每个 microVM 都从 jailer 起，或者至少给一样严的进程限制，每个用户一个 Firecracker 进程。<br><br>gVisor 走的是另一条路，还是容器，只是内核换成 Go 写的一份用户态内核，系统调用由它代替宿主内核来答。工具链固定、提前测过的那类 agent 用它更合适，不用像 Firecracker 那样一个沙箱配一个内核，不过跑 Docker 得按 gVisor 的要求做额外配置；另外它能跑在没有 KVM 的云主机上，还能让沙箱摸到 NVIDIA 显卡。这份对比在 Hacker News 上被顶到 50 票。</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Code开源内核级隔离沙盒</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @qianjinavi6 · 2026-12-24 22:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic 悄悄开源了 Claude Code 底层跑在操作系统内核层的隔离沙盒 sandbox-runtime（冲上海外高收藏热榜）。<br><br>比起笨重耗内存的 Docker 容器，它直接走系统底层锁死文件和网络权限，零虚拟化开销，光在 Anthropic 内部就把 Claude Code 烦人的权限确认弹窗砍掉了 84%。前面刚出过本地代理写爆 U 盘的事故，给自家编程代理套上这套官方原生沙盒既省手又保命。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Muse编排Grok与Gemini多Agent分工</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @seanai0 · 2026-12-25 12:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我把 Muse、Grok、Gemini 打通了。<br><br>以前是我在中间复制粘贴：问完 Grok 粘给这个，改完再粘给那个，报错再粘回去。订阅了三个聪明的 AI，我的工作是当线缆。<br><br>现在换了个玩法：Muse 当主 agent，坐在中间指挥。<br><br>打通方式其实不复杂，也不是三家有什么直连。Muse 有自己的云电脑，我把 Grok 和 Antigravity 的官方 CLI 直接装进那台机器，登录好各自的账号。之后 Muse 用无头模式派活，`grok -p`、`agy -p`，结果以文本回来。不开标签页，不用剪贴板。<br><br>分工是这样定的：<br><br>Muse 管记忆、拆任务、写简报、验收。发帖、发送、付钱这种对外动作，还是我拍板。<br><br>Antigravity（背后是 Gemini）主力写代码，大型构建、长上下文读整个仓库都给它。顺带一提，它里面还能选 Claude Opus 和 Sonnet，等于多了一个入口。<br><br>Grok 负责 X 实时舆情、热点核查，还有唱反调。两个模型意见不一致的时候，那不是噪音，是信息。<br><br>说几个实测的坑：<br><br>一，Grok 烧 token 是真快。我派它去 X 上搜一次经验帖，回来 3 条带链接的结果，账单显示约 21 万 token。所以现在给它限轮次、只读模式，日常小活不派它。<br><br>二，Antigravity 无头模式下自己跑 shell 命令会被默认拦下。一开始觉得麻烦，后来想通了：它写代码，Muse 跑测试审 diff，这不就是现成的制衡。<br><br>三，一次只接一个。先把 Grok 跑通、用顺手，再接 Antigravity。第一天全接上，你调试的是管道，不是干活。<br><br>还有一条我觉得最值钱：干活的模型不给自己打分。它产出，另一个模型或者 Muse 来审，审完才到我手里。<br><br>这套分工的灵感来自 @mKLAPPEREN_ 那篇让 Muse 当编排者的长文，我按自己的订阅改了改。刚跑通第一天，已经开始派真活了，后面有数据再来对账。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9e5baf96549fc1791073.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>数仓老兵转Agent语义护栏四路径</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-25 13:55</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">工作 8–10 年的大数据 / 数仓 / ETL 老兵转 AI 工程，最亏的事就是丢掉十年治理功底跑去跟应届生卷 Prompt。真正能拿到高薪 Data Agent / FDE 架构师 Offer 的老兵，干的全是同一件事——把数仓底盘翻译成 Agent 语义护栏：<br>1. 指标口径与元数据血缘 → 本体论（Ontology）/ 语义层防幻觉；<br>2. 行列级权限与数据脱敏 → 查数网关动态谓词注入；<br>3. 任务重跑与回溯幂等 → 长周期 Agent 状态快照与断点恢复；<br>4. 数据质量稽核（DQC）→ 离线 Eval 回归集与线上漂移告警。</section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
