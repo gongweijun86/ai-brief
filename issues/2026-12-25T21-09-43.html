@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月26日 05:09">
+<title>AI技术雷达 · 12月26日 05:09 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;GeoMo 用几何信号识别镜头运动</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Presidio 自动脱敏大模型敏感数据</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;inDrive 优化 Go 服务至 300 万 QPS</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Horizon 聚合全网信源生成双语简报</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;Versal 开放跨机器人语言控制模型</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GeoMo 用几何信号识别镜头运动</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @paperFrontier · 2026-12-26 04:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">去掉语言模型，只用几何信号加一层时间卷积，镜头运动识别在四个基准上超过了十一个视觉语言模型。<br>【GeoMo：几何信息足以识别相机运动】<br>摘要：镜头运动最早靠运动恢复结构和SLAM测量，在CameraBench上最好的MegaSaM只有58.2 mAP。后来领域转向用镜头运动问答微调的视觉语言模型（VLM），但它们只是间接使用深度和相机位姿，仍会混淆靠视差区分的动作。在只有视差不同的渲染视频对上，比如摇镜和横移，VLM有34到41%的问题会答成相似的孪生动作。为此，GeoMo去掉语言模型，从冻结的3D模型DA3中提取光流、点轨迹和相机轨迹，再用一层时间卷积读取。对比十一个VLM，它在四个基准上最好：ShotBench镜头运动87.8，领先最佳VLM 15.6分；留出的CineTechBench 88.9，CameraBench 82.7 mAP，分别领先13.6和29.0。孪生动作混淆率为12.1%，参数量比VLM少9到22倍。<br>核心发现：<br>1. 在ShotBench镜头运动上得87.8，比最好的VLM高15.6分；在留出的CineTechBench得88.9，高13.6。<br>2. 在CameraBench上达到82.7 mAP，领先29.0；此前最好的几何方法MegaSaM只有58.2 mAP。<br>3. 在只有视差不同的渲染视频对上，GeoMo混淆孪生动作的比例为12.1%，VLM为34到41%。<br>这篇论文说明，镜头运动识别的瓶颈在输入信号而不在语言能力。前沿3D模型已经能给出深度和相机位姿，直接读这些几何量，比让VLM从像素里间接猜更准，模型还小得多，部署成本低。对做视频检索、影视分析和镜头标注的人比较有用。局限也清楚：结果依赖DA3这个冻结模型的质量，只在镜头运动这类任务上验证，孪生动作的测试用的是渲染数据，真实视频中的表现摘要没有说明；论文也未经同行评审。<br>论文链接：<a href="https://arxiv.org/abs/2612.41154" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.41154</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Presidio 自动脱敏大模型敏感数据</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @777iiikk · 2026-12-26 03:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">给大模型喂数据前，最好先给它加一道“自动打码”的安检门<br><br>现在给企业推 AI，最大的阻力早不是模型能力了，而是数据安全<br><br>推荐一个做企业 AI 项目大概率用得上的开源组件：Presidio（1.25 万+ Star，微软最初开源，现由独立社区维护）<br><br>它的核心能力就两步：<br>• 识别：抓出文本、结构化数据乃至图片里的敏感信息（姓名、地址、电话、银行卡等），支持自定义规则<br><br>• 处理：直接遮盖、替换、删除、哈希或加密，支持 Python / Docker / Kubernetes 部署<br><br>做 AI 客服、内部知识库，或者想包装出海隐私 SaaS 的朋友，拿它当底层安全模块挺合适的<br><br>唯一要注意的是别过度依赖自动脱敏，商用前记得做好充分的漏检测试<br><br><a href="https://github.com/data-privacy-stack/presidio" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/data-privacy-stack/presidio</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Polymarket 做市机器人策略拆解公开</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xmkpan · 2026-12-26 03:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Polymarket上头部BTC、ETH做市机器人的报价引擎，被人完整扒开。从底层定价公式，到盈亏明细全部公开，普通人照着资料就可以搭建专属做市脚本。<br><br>钱包地址：<a href="https://polymarket.com/zh/@0xdb5?via=YINGGE888" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://polymarket.com/zh/@0xdb5?via=YINGGE888</a><br><br>真实运行战绩：只做BTC、ETH每日行权合约双边报价，运行23个月，22个月录得正收益，扣完手续费净收益24.79万美元，稳定性很强。<br><br>拆解方导出全部23883个持仓，完整还原整套逻辑：行权价位基于数字期权怎么算公允价；“便宜腿”低价筹码怎么拿到超额收益；双边配对如何控制成本；做市返佣占比；哪些行情会亏钱，亏损出在什么环节，全部梳理清晰。<br><br>利润大头来自低价筹码仓位：投入本金11.8万美元，回款49.95万美元。<br><br>同时给到落地资料：两页数学推导公式，搭配策略回放视频，手把手给到复刻条件。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/05d24575fbd175b1064c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d367ec433b6da92e441f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">小埋看盘 <span style="font-size:12px;color:#999999;font-weight:400;">@xmkpan</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">很难不觉得反常。<br><br>七个小时前，马斯克说，最难的任务交给 Grok Bot。<br><br>十分钟之后，凌晨三点，我跟机器人说，在我吃早饭之前帮我赚到钱。<br><br>五个半小时睡眠期间，80 美元变成 3826 美元，32 笔交易，直接翻 47.8 倍。<br><br>完整代码 + 全部交易记录公开：<a href="https://github.com/0xAlbus777/grok-hard-jobs-desk" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/0xAlbus777/grok-hard-jobs-desk</a><br><br>凌晨五点半，机器人判断策略正向，主动抬升杠杆。后面 15 笔最高 20 倍，比特币给到 40 倍。<br><br>美东 3:00–8:37，覆盖 105 个市场，抓到 410 个信号，成交 32 单。<br><br>交易台入口：<a href="https://gmgn.ai/r/MjhhuWaq" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://gmgn.ai/r/MjhhuWaq</a><br><br>这套难题交易台，四个基础策略：<br><br>接飞刀：15 分钟跌 1%，恐慌抛售时买入<br>做空炒作：15 分钟涨 1%，市场抢筹时做空<br>追高买入：突破三小时高点，顺势做多<br>抄底做空：跌破三小时低点，顺势做空<br><br>硬性止损：反向波动 −1% 离场。40 倍杠杆，一次就亏 40% 账户资金。<br><br>涨跌幅公式：现价 ÷ 十五分钟前价格 − 1<br>常规标的 ±1% 触发，比特币波动更快，0.5% 就启动。<br>三小时新高、新低触发突破类交易。<br><br>仓位直接满余额。前期 17 笔最高 10 倍，后面最高 20 倍，比特币 40 倍。<br>双边手续费合计 0.13%，收益已经扣掉手续费。<br>复利结果：$80 × 1.12847³² ≈ $3,826，平均每单 8 分钟。<br><br>收益分布：<br>做空炒作 13 笔，+2153<br>接飞刀 14 笔，+1438<br>追高 4 笔，+85<br>破位做空 1 笔，+71<br><br>账户变化：<br>凌晨 4 点 142<br>5 点 280<br>6 点 638<br>7 点 854<br>8 点 2371<br>8:37 定格 3826<br><br>三笔印象深刻的单子：Worldcoin 空单盈利 910；USA Rare Earth 抄底 437；比特币 40 倍杠杆惊险盈利 145。<br><br>早点看懂这套玩法。<br><br>把 Grok Bot 绑定交易平台，这片金矿现在挖的人还不多。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2ad99cbfd96bb05ce46a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 代求职者完成企业初面</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @QuttKqgNsX91242 · 2026-12-26 03:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">AI 时代招聘行业的新范式真的来了。<br><br>刚看到某公司招人，根本不让你先海投简历，而是直接让你自己的 AI 来面试你。<br>流程特别丝滑：领个面试码，复制一段指令丢给你平时常用的 AI（Claude、Codex、Kimi、豆包都行）：<br><br>“请帮我完成某公司岗位的 AI 初面，先读取面试说明，我的面试码是 GEO-XXXXXX……请以面试官的名义和我一对一面试，一次只问一个问题。”<br><br>接下来，你的 AI 会结合你的背景问 10 个定制问题（打字语音都行，约 10 分钟）。<br><br>原始记忆和本地文件不上传，所有内容经你确认后再提交，后台真人看了合适直接约线下。<br><br>因为用的是自己的 Agent，它最懂你平时做过什么，聊完甚至能顺手帮你分析出岗位匹配度。<br><br>未来的招聘，大概就是两个 AI 先碰一碰，聊得来再约真人见面。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen-Image 无审查写实版本地运行</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @DailyAIObserver · 2026-12-25 11:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">少儿不宜，未成年人请绕道 🔞<br><br>卧槽😂Qwen-Image-2.1 的社区无审查衍生版，主打写实摄影，成人向能力已经做进权重。<br><br>它能干嘛：<br>- 不用额外 LoRA，直接出无审查写实图<br>- INT8 权重约 7.3GB，作者标称适合 8–12GB 显卡<br>- 附 ComfyUI 工作流，核心节点就能跑<br>- 同一套文件也能走 Qwen Image 2.1 的编辑模板<br><br>适合想本地测写实出图、又不想每次配 LoRA 的人。文本编码器和 VAE 要另外放齐，许可是 qwen-research，非商用。少儿不宜。<br><br><a href="https://huggingface.co/Noctaluna/Noct-Q-Uncensored-Qwen-Image-2.1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/Noctaluna/Noct-Q-Uncensored-Qwen-Image-2.1</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8c6ded9f07dc1b30d6e0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>inDrive 优化 Go 服务至 300 万 QPS</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hackernoon · 2026-12-22 23:44</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">你如何将一个 Go 服务从每秒 8 万次请求扩展到每秒 300 万次请求，同时不让内存使用量失控增长？@inDrive 的工程师分享了处理 1900 万条分层设置背后的优化：</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">How do you scale a Go service from 80K to 3 million requests per second without letting memory usage spiral? @inDrive engineers share the optimizations behind handling 19 million hierarchical settings:</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Horizon 聚合全网信源生成双语简报</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jackluos3lpo · 2026-12-25 21:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">直接把全网信息差干穿了，GitHub 狂飙 16.1K Stars、杀进日榜第 6<br><br>这个开源项目 Horizon 简直不讲武德，直接给你配了个 24 小时不睡觉的 AI 情报收割机。别人刷一天手机都追不完的全网热点，它每天 5 分钟嚼碎了直接喂你嘴里<br><br>市面上一堆总结工具只会无脑缩写，没营养的内容照样糊你一脸，Horizon 狠就狠在把“筛”和“拆”干到了极致：<br><br>1、全网 7 大顶流信源一锅端<br>X、Telegram、Reddit、GitHub、Hacker News、RSS 再加财经新闻全接进来，全网风吹草动一个不漏，再也不用七八个平台切到手软<br><br>2、按你的胃口暴力筛稿，跨平台直接合并<br>自己定死关注偏好和评分红线，不够格的全踢掉，不同平台上讲同一件事的报道直接合成一条，一眼不看重复内容<br><br>3、看碟下菜，把干货彻底榨干<br>不是敷衍的三行摘要，不同内容走完全不同的拆解逻辑：<br>行业新闻，直接点破“它凭什么重要”<br>工程技术深文，直接榨出“拿回去怎么落地”<br><br>4、每天定时吐出一份中英双语深度简报<br>留下的每条情报直接拉满四件套：来龙去脉、核心价值、全网网友的真实热议、加上 AI 的独立锐评，一篇就把全网风向和争议彻底摸透<br><br>5、主流大模型通吃，挂上就全自动跑<br>基于 Python（uv）构建，Claude、GPT、Gemini、DeepSeek、MiniMax 随便接，也能直接跑本地 Ollama<br><br>全网干货爆发得太快，靠肉眼一个个平台硬追早晚被甩开。不管是做账号找爆款选题、盯开源项目还是看财经，这套跑起来真能让你一个人顶一个情报团队<br><br>嫌配环境麻烦的，直接把仓库丢给 Claude Code 或 Muse，让它照着文档帮你把信源和定时任务全配好就行<br><br><a href="https://github.com/Thysrael/Horizon" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Thysrael/Horizon</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Versal 开放跨机器人语言控制模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Gu__Zhang · 2026-12-25 04:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">隆重推出 Versal，一个开源的、可通过语言引导的具身基础模型，专为智能体机器人时代打造。<br><br>随着 AI 智能体对物理世界的推理能力日益增强，它们需要一个可引导的、通用的动作接口来在其中行动。<br><br>𝗔𝗴𝗲𝗻𝘁𝘀 𝗿𝗲𝗮𝘀𝗼𝗻. 𝗟𝗮𝗻𝗴𝘂𝗮𝗴𝗲 𝘀𝘁𝗲𝗲𝗿𝘀. 𝗩𝗲𝗿𝘀𝗮𝗹 𝗮𝗰𝘁𝘀.<br><br>完全基于公开机器人数据构建，三大核心支柱使单个检查点可被引导并部署到未见过的机器人上：<br><br>• 𝗚𝗿𝗼𝘂𝗻𝗱𝗲𝗱 𝗣𝗿𝗲𝘁𝗿𝗮𝗶𝗻𝗶𝗻𝗴：21,446 小时的经校准、速度对齐的开放数据，被重新标注为原子化的语言–动作对。<br>• 𝗗𝘂𝗮𝗹-𝗖𝗮𝗺𝗲𝗿𝗮 𝗧𝗖𝗣 𝗖𝗼𝗻𝘁𝗿𝗼𝗹：在头部相机（全局语义）和腕部相机（安装不变的精度）的光学坐标系中联合训练 TCP 运动。<br>• 𝗔𝗴𝗲𝗻𝘁𝗶𝗰 𝗗𝘂𝗮𝗹 𝗦𝘆𝘀𝘁𝗲𝗺：异步 VLM 编排以自然语言引导 Versal + 经校准的 Fixed-TCP 精度后备保障。<br><br>开箱即用的能力：<br>• 同一套权重适用于未见过的机器人（52.5% 零样本，相比最佳基线 +19.1 个百分点）<br>• 通过自然语言进行细粒度控制——机器人如何抓取和移动<br>• 在 &lt;15 分钟的数据与纠正下获得新的精度技能<br>• 与 GPT-6.3-Astra 配对，在真实世界与仿真任务中：快 1.40×–1.59×（最多节省 37% 时间），VLM 调用减少 37%，并在 42 个仿真任务中成功率从 35.7% → 40.5%。<br><br>今天我们发布 Versal-4B、9B 和 16B，同时推出我们的免费 API（40+ 种具身形态）和 VersalScope 基准——这是迈向具身智能体可引导、通用动作接口的一步。<br><br>现已可用。圣诞快乐！🎄<br><br>🔗 博客：<a href="https://latentversetech.com/blog/versal.html" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://latentversetech.com/blog/versal.html</a><br>🤗 Hugging Face：<a href="https://huggingface.co/LatentVerseTech" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/LatentVerseTech</a><br>⚡ Versal API：<a href="https://versal.latentversetech.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://versal.latentversetech.com</a><br>💻 GitHub：<a href="https://github.com/LatentVerseTech/Versal" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/LatentVerseTech/Versal</a><br>📊 VersalScope：<a href="https://github.com/LatentVerseTech/VersalScope" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/LatentVerseTech/VersalScope</a><br>📄 技术报告：<a href="https://latentversetech.com/assets/docs/versal_technical_report.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://latentversetech.com/assets/docs/versal_technical_report.pdf</a><br>🧵👇</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing Versal, an open-source, language-steerable embodied foundation model built for the era of Agentic Robotics.<br><br>As AI agents become increasingly capable of reasoning about the physical world, they need a steerable, universal action interface to act in it.<br><br>𝗔𝗴𝗲𝗻𝘁𝘀 𝗿𝗲𝗮𝘀𝗼𝗻. 𝗟𝗮𝗻𝗴𝘂𝗮𝗴𝗲 𝘀𝘁𝗲𝗲𝗿𝘀. 𝗩𝗲𝗿𝘀𝗮𝗹 𝗮𝗰𝘁𝘀.<br><br>Built exclusively on public robot data, three core pillars make a single checkpoint steerable and deployable across unseen robots:<br><br>• 𝗚𝗿𝗼𝘂𝗻𝗱𝗲𝗱 𝗣𝗿𝗲𝘁𝗿𝗮𝗶𝗻𝗶𝗻𝗴: 21,446h of calibrated, speed-aligned open data re-captioned into atomic language–action pairs.<br>• 𝗗𝘂𝗮𝗹-𝗖𝗮𝗺𝗲𝗿𝗮 𝗧𝗖𝗣 𝗖𝗼𝗻𝘁𝗿𝗼𝗹: co-trains TCP motion in head-camera (global semantics) and wrist-camera (mount-invariant precision) optical frames.<br>• 𝗔𝗴𝗲𝗻𝘁𝗶𝗰 𝗗𝘂𝗮𝗹 𝗦𝘆𝘀𝘁𝗲𝗺: async VLM orchestration steering Versal in natural language + a calibrated Fixed-TCP precision backstop.<br><br>What this unlocks out of the box:<br>• Same weights across unseen robots (52.5% zero-shot, +19.1 pp vs. best baseline)<br>• Fine-grained control through natural language - how the robot grasps and moves<br>• New precision skills in &lt;15 min of data &amp; corrections<br>• Paired with GPT-6.3-Astra across real-world &amp; simulation tasks: 1.40×–1.59× faster (up to 37% less time), 37% fewer VLM calls, and 35.7% → 40.5% success across 42 sim tasks.<br><br>Today we're releasing Versal-4B, 9B, and 16B alongside our free API (40+ embodiments) and VersalScope benchmark — a step toward a steerable, universal action interface for embodied agents.<br><br>Available today. Merry Christmas! 🎄<br><br>🔗 Blog: <a href="https://latentversetech.com/blog/versal.html" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://latentversetech.com/blog/versal.html</a><br>🤗 Hugging Face: <a href="https://huggingface.co/LatentVerseTech" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/LatentVerseTech</a><br>⚡ Versal API: <a href="https://versal.latentversetech.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://versal.latentversetech.com</a><br>💻 GitHub: <a href="https://github.com/LatentVerseTech/Versal" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/LatentVerseTech/Versal</a><br>📊 VersalScope: <a href="https://github.com/LatentVerseTech/VersalScope" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/LatentVerseTech/VersalScope</a><br>📄 Tech Report: <a href="https://latentversetech.com/assets/docs/versal_technical_report.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://latentversetech.com/assets/docs/versal_technical_report.pdf</a><br>🧵👇</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/390d231fcff99516b0b1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Fireworks Nexus 提供高速 DeepSeek 接口</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @libukai · 2026-12-26 01:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我单方面宣布，Fireworks Nexus + OpenUncersored 就是当下最爽的 DeepSeek Flash 联合订阅方案。<br><br>由于 GPT 系列模型的道德感太强，拒绝为我执行 OPPO-Pad-Mini-macOS-Release 所需的各种破甲操作，迫不得已把市面上主流的几个 DeepSeek Flash 1214 供应商都付费体验了一遍。<br><br>参战的选手除了国内代表官方 API 之外，还包括了 OpenCode、Fireworks、OpenUncersored、Abliterator 四大海外选手。<br><br>我相中 Fireworks Nexus 的主要原因是它提供了一个 Ultra<br>版本的 DeepSeek Flash 模型，保底速度能有 1000 tok/s，极限高峰甚至能超过 2000 tok/s。<br><br>用惯了 200～300 tok/s 的小水管，然后突然再体验到 5～10 倍速的防洪渠，这种闪电提速带来的快感实在是太强烈，绝无可能再回到一个问题等到天荒地老的旧时代去。<br><br>如果要打个比方的话，你可以想象用惯了 Codex 的 Computer Use，然后突然用上了 Skydive，不得不用一句“卧槽”来表达赞许。<br><br>此外，Fireworks Nexus 中自部署的 DeepSeek Flash 版本应该是做了轻量级的权重处理，在进行常规的逆向处理时毫不迟疑，比官方 API 接口还是要宽松不少。<br><br>当然，涉及到更没底线的操作，还是得 OpenUncersored 顶上。不得不说，这哥们是真没底线啊，真的是什么问题都敢回答啊······<br><br>具体能回答什么问题就不细说了，强烈建议大家自己去体验体验。<br><br>在价格方面，其实 Fireworks Nexus 的 DeepSeek Flash Ultra 和 OpenUncensored 很有默契的保持了和官方 API 差不多的水平，那这同等情况下我肯定是要优先使用这两家了。<br><br>额度的话，Fireworks Nexus 订阅计划统一提供 5 倍额度，从实际使用感受来讲那是相当的经用。而 OpenUncensored 只有按量付费计划，甚至连账号机制都没有，倒是和他们的破甲身份保持了一致的神秘感。<br><br>至于另外两位外籍选手，OpenCode 其实也还挺不错的，订阅计划能给到 10 倍额度，就是表现太中规中矩了，过日子可以但很难激发热情。<br><br>而 Abliterator 虽然最便宜，但可以说纯属垃圾，配合 Rea 做逆向的时候完全不可用，先是正则命中了它家自己的规则，然后又是工具数量超过了 128 个继续报错。<br><br>便宜无好货，真是放之四海而皆准的准则啊。<br><br>从此之后，在 DeepSeek Harness 中干正事用 GPT-6.3-Astra ，干坏事用 DeepSeek Flash，这日子可是真舒坦啊～～～</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e46845dfae7bfb6a1e9a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/8a3caa0f0f5ba6f33282.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/4b5da0c46f40bb5f36e4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
