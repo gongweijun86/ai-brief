@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月25日 11:26">
+<title>AI技术雷达 · 12月25日 11:26 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Agent 决策优先级：代码优先于 LLM</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Dify Cloud 插件劫持事件及全额赔付</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Codex 云端优先的工作流实践</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent 决策优先级：代码优先于 LLM</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-25 11:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">给一个操作电脑的 Agent 配了专门的 GUI 模型，跑完 361 个任务，只有 5 个用上了它。<br><br>这篇论文提出了一套通用的 Agent 架构，核心思路是让大模型发挥自己的 Coding 能力，把原本需要反复推理的决策写成程序。<br><br>同一套 Harness 可以用来操作电脑、控制机械臂，甚至通关 Minecraft。<br><br>它给 Agent 的决策设计了一个优先级：<br><br>Code → Learned Policy → LLM<br><br>能用代码解决的，优先用代码。需要专业技能的，就调用训练好的动作模型。两者都处理不了的情况，再交给大模型。<br><br>比如修改一个 Excel 文件，能用 Python 直接改，就没必要看着截图一步步点鼠标。但要让机械臂抓起一个杯子，就可以交给专门训练过的 VLA 模型。<br><br>更有意思的是，Agent 还可以给自己写「条件反射」。<br><br>在 Minecraft 里，Agent 会把练习过程中积累的应急经验写成代码。遇到危险，代码立即接管，脱险后继续执行原来的任务。<br><br>作者专门设计了 50 次危险场景测试：<br><br>- 等大模型回复，存活 0 次<br>- 用人写的应急规则，存活 23 次<br>- 用 Agent 自己练出来的规则，存活 39 次<br><br>我觉得这里有个很值得借鉴的 Harness 设计思路。<br><br>每当我们往 System Prompt 里加一条「遇到某种情况，就应该怎么做」的指令时，或许都可以先想想，这条指令能不能直接让模型写成代码？<br><br>这样模型只需要想明白一次。<br><br>📎 arXiv: <a href="https://arxiv.org/abs/2612.39739" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.39739</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3b325722a5907bc2153f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Dify Cloud 插件劫持事件及全额赔付</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @goocarlos · 2026-12-25 03:44</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">正好这个月我们出了一次安全事件，我用这件事来回答。<br><br>有人利用 Dify Cloud 插件市场的机制，劫持了少数几个模型插件，盗刷用户的模型额度。插件市场是我们建的，用户信任它，才把 Key 放进来。这件事责任在我们。<br><br>发现问题后，我们在 48 小时内完成了定位和修复，随后通知了 2,560 个可能受影响的工作空间。邮件没读的，我们又补发了站内信。我们也联系了相关模型供应商，请他们协助处置还没更换的旧 Key。<br><br>截至 12 月 18 日，有 45 家客户报告被盗刷，我们正在逐一核对金额，目前上报的损失合计超过 12 万美元。<br><br>这笔钱，我们当天全额赔，赔现金。不发代金券，也不拿订阅费当赔付上限。<br><br>回到开头的问题。代码确实越来越好写，做一个像 Dify 的东西，门槛会越来越低，我不打算反驳这一点。<br><br>但客户把 Key 和业务放在你这里，要的不只是一套能跑的代码。出事的时候，得有人连夜去查，有人主动告诉他，有人替他去找厂商，最后有人把钱赔给他。<br><br>代码可以重写，责任得有人担。这就是企业软件厂商的本质，也是我们以后要继续挣的信任。<br><br>如果你收到过我们的通知，还没更换模型 Key，请现在就换，并检查近期账单。<a href="https://dify.ai/blog/dify-cloud-model-plugins-security-update" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dify.ai/blog/dify-cloud-model-plugins-security-update</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">高静宇 | AI 落地 <span style="font-size:12px;color:#999999;font-weight:400;">@gaojingyu</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">为什么背靠字节的 Coze 消失了，独立创业的 Dify 反而活得好好的？<br><br>12 月 11 日，扣子正式更名为 TRAE 轻量版。工作流还能跑，智能体还能用，Coze 这个品牌先没了。<br><br>今天收到 Dify 的年终总结，顺手查了一下它的经营情况。<br><br>100 人左右的团队，300 多家企业客户，ARR 做到了 1000 万美元，57% 的收入来自海外，今年初就已经实现了盈利。<br><br>我做的第一版企业智能平台，就是基于 Dify 搭建的。当时大家还在研究怎么拖节点、连线、搭工作流，现在 Agent 自己就能写代码、编排工具了。<br><br>那 Dify 靠什么赚钱？<br><br>全球航运巨头马士基，原本有一套自研的 AI 平台，经过对比测试后，直接换成了 Dify 企业版。到去年底，已经有大约 90 个 AI 应用跑在上面，活跃用户达到 2.5 万人。<br><br>这么多应用，权限怎么管？数据怎么隔离？版本怎么发布？成本怎么控制？出了问题怎么追责？<br><br>模型越聪明，搭建智能体越容易，企业需要管理的智能体反而可能越多。<br><br>这就是 Dify 正在做的生意。<br><br>但假如 Coze 也做到了 1000 万美元 ARR，甚至实现了盈利，字节就一定会保留 Coze 吗？<br><br>对于 Dify，1000 万美元 ARR，已经可以养活一家百人规模的公司。<br><br>对于字节，还得多算一笔账。<br><br>如果把 Coze 合并到其他产品里，这 1000 万美元的收入还能留下多少？又能省掉多少研发、运营和市场费用？<br><br>Coze 能赚钱，和 Coze 值得单独做，是两个问题。<br><br>一门足以养活一家创业公司的生意，放在大厂内部，可能连独立存在的必要性都没有。</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Box 插件增强 Claude 工作流</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Box · 2026-12-18 01:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">隆重推出增强版 Box 插件，适用于 Claude。<br><br>新工具让在 Box 与 @claudeai 之间移动富内容变得更加轻松，可在聊天旁 @ 提及并预览文件，然后将完成的工作保存回 Box。新的 Box 插件技能支持生命科学、金融服务和法律领域的工作流程。<br><br>你的 AI 工作空间与业务内容比以往任何时候都连接得更紧密，帮助减少日常工作流程中的摩擦。<br><br>了解更多。<a href="https://blog.box.com/box-and-claude-enabling-ai-agents-work-rich-enterprise-content" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.box.com/box-and-claude-enabling-ai-agents-work-rich-enterprise-content</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing the enhanced Box plugin for Claude.<br><br>New tools make it easier to move rich content between Box and @claudeai, @ mention and preview files alongside chat, then save finished work back to Box. New Box plugin skills support workflows in life sciences, financial services, and legal.<br><br>Your AI workspace and business content are more deeply connected than ever, helping reduce friction in everyday workflows.<br><br>Learn more. <a href="https://blog.box.com/box-and-claude-enabling-ai-agents-work-rich-enterprise-content" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.box.com/box-and-claude-enabling-ai-agents-work-rich-enterprise-content</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/28da52fbd6ed5f15330f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Codex 云端优先的工作流实践</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ErSan_23X · 2026-12-24 17:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">认识的字节seed大佬说，Boris Cherny这篇推文和他工作流几乎完全一致，很认可——我直接就是一个认真严肃学习。<br><br>原文是claude，我翻译一个codex版本<br><br>1. 95% 的工作放在 Codex Cloud / Projects ：<br>以前会开一堆本地终端、多个 checkout 来并行，注意力被切得很碎，大部分时间都在切换而不是做事情。现在把主要工作都放到 Codex 的 Cloud Projects 里，Codex 会自己编排子任务，只在需要我介入时才冒泡。剩下少量用 Slack 里的 @Codex 处理，本地 CLI 基本不用了。<br><br>2. 全部放在云端跑：<br>本地跑会碰到笔记本必须一直开着、多个构建把机器跑崩、还要手动清理 git worktree 等问题。现在把任务丢到 Codex Cloud（可复用 environment），关掉电脑它也能连续跑很久。本地只留给真正必须本机处理的事，比如调试本机网络或清理硬盘。<br><br>3. 尽量用自动审批模式：<br>不想一直点“允许运行这个命令”。开启自动审批（Approve for me）后，系统会自己判断哪些操作可以放行，Codex 就能长时间无人值守。如果被误拦，再用权限设置允许一次或永久允许即可，它会越用越准。<br><br>4. 给 Codex 端到端验证自己工作的能力：<br>这是最重要的一条。让它能自己跑测试、启动服务、用浏览器或模拟器验证 UI、跑 Docker 等。最好做成可复用的 Skill 放在项目里，Codex 会自动选用合适的验证方式。有验证反馈环后，结果质量会好很多。<br><br>5. 大量使用 Automations 做定期维护：<br>把这些维护类工作做成定时任务，不用每次手动触发：清理死代码、修复 flaky tests、优化 CI 速度、减小包体积、保持文档最新等。直接在 Codex App 里设置，或直接跟它说“每周做一次”即可。<br><br>6. 给高阶指令，不要规定每一步：<br>现在模型已经够强，像跟同事交代任务一样说结果就行。不好的提示是一步步规定“先扫所有测试、每个跑 5 次、记录到文件、再开 agent 检查”。好的提示是“找出并修复所有 flaky tests 的根本原因，用 CI 数据定位，要彻底，每周做一次”。<br><br>7. 把工作用的工具通过 MCP / Plugins 接进来：<br>当 Codex 判断失误或看不到全局时，通常是因为上下文不够。把 GitHub、Slack、Datadog、BigQuery 等平时用的工具接进来，让它看到和我一样的信息，决策就会准很多。<br><br>8. 把产品原则、设计原则、威胁模型写进仓库：<br>在仓库里放 docs/PRODUCT.md、docs/DESIGN.md、docs/SECURITY.md（或写进 AGENTS.md）。这样 Codex 会按团队的方式做事，而不是按它自己的默认假设。威胁模型尤其有用，能避免它过于保守。<br><br>9. 让 Codex 做代码审查、PR 维护和审批：<br>让它自动做 code review、修复失败的测试和构建、处理 review comment、推动 PR 落地。它的审查往往比人工更彻底，可以在 CI 里跑，也可以在会话里直接触发。<br><br>10. 用它做各种优化（配合验证）：<br>设定明确数字目标，让它持续迭代，比如“把 CI 90 分位时间压到 5 分钟以内，每周再调优”，或者“让这个按钮点击后页面加载小于 500ms，持续测试直到达标”。一定要配合第 4 条的验证能力。<br><br>11. 多让它生成解释性 artifacts 和视频：<br>面对新代码库或复杂系统时，让它生成交互式说明、架构图、视频演示。用来快速理解、做 code review 讨论、分享给同事都很好用，感觉像和同事在白板上一起画。<br><br>12. 给它越来越大的任务<br>不要还停留在修一个小 bug 的旧习惯。直接让它监控反馈队列并自动修复+验证所有 bug、设计并实现整个系统（关键决策再拉我确认）、持续保持所有测试通过和文档最新。做不到就过一两周再试，模型进步很快。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Boris Cherny <span style="font-size:12px;color:#999999;font-weight:400;">@bcherny</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我在 2024 年创建了 Claude Code。自那以后，团队发布了如此多的新功能，模型也变得强大了许多。<br><br>自从我上次分享我如何使用 Claude Code 以来，发生了很多变化。我现在使用它的方式与一年前不同。<br><br>那么，开始吧。这就是我今天如何使用 Claude Code。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.<br><br>A lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.<br><br>So here goes. This is how I use Claude Code today.</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>HappyWan-Prime 支持原生 4K 单次生成</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @alibaba_cloud · 2026-12-24 15:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">回到你长大的房子是一回事。和你曾经铭记于心的人一起回去则是另一回事。<br>观看《Heels Down》，一部由 HappyWan 在 @magnific 上与众五位 AI 艺术家共同制作的短片，讲述一对疏远的兄弟回到他们童年家园的故事。<br><br>HappyWan-Prime：原生 4K，单次生成最长 45 秒，角色一致且音频同步。<br>通过 API 访问开始创作：<br>🔹 阿里云百炼：<a href="https://click.alibabacloud.com/m/20000006588/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://click.alibabacloud.com/m/20000006588/</a> <br>🔹 QwenCloud：<a href="https://click.qwencloud.com/m/20000006596/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://click.qwencloud.com/m/20000006596/</a>    <br>#AlibabaCloud #HappyWan #Magnific #AIFilmmaking #4KHDR</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Going back to the house you grew up in is one thing. Going back with someone you used to know by heart is another. <br>Watch Heels Down, a short film made by HappyWan on @magnific and five AI artists, a short film about two estranged brothers returning to their childhood home.<br><br>HappyWan-Prime: native 4K, up to 45s in one pass, consistent characters and synced audio. <br>Start Create with API access:<br>🔹 Alibaba Cloud Model Studio: <a href="https://click.alibabacloud.com/m/20000006588/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://click.alibabacloud.com/m/20000006588/</a> <br>🔹 QwenCloud: <a href="https://click.qwencloud.com/m/20000006596/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://click.qwencloud.com/m/20000006596/</a>    <br>#AlibabaCloud #HappyWan #Magnific #AIFilmmaking #4KHDR</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5ff68aa4d33a8fa421b7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
