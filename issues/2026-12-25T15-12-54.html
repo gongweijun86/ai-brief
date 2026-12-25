@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月25日 23:12">
+<title>AI技术雷达 · 12月25日 23:12 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Orca 串联多 Agent 协作流程</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;RAG 用 Embedding 加 BM25 混合检索</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;物流平台日志方案降存储成本 75%</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Together AI 多教师蒸馏融合专家能力</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Claude Opus 静默删改蛋白质训练数据</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Orca 串联多 Agent 协作流程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @FishWoWaterA · 2026-12-25 18:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">锐评orca实际使用体验<br><br>最有价值的是交接和多 agent 协作。 不同模型擅长的事情不一样，Orca 能把它们串成一条流程。这篇文章就是这样完成的：Astra 搜集素材，Opus 负责整体结构和 H5 配图，Antigravity 复核并去除 AI 味。换成单一厂商的应用，这几步很难放在同一个地方完成。<br><br>bot 和群聊很适合一人公司和自媒体。 bot 有自己的职责和记忆，可以长期负责一类工作，也可以拉进群里一起讨论。对一个人要兼顾选题、写作和发布的场景，这比每次新开一个会话顺手。<br>缺点首先是偏重。 功能多，概念也多，部分界面和交互逻辑让人摸不着头脑，上手需要时间。<br><br>其次，只用一家 agent 时，体验不如官方应用。 Claude Desktop 的看板和子会话是原生功能，用起来更顺，Codex 也是如此。和 Antigravity 相比，我觉得可能差不多。<br><br>如果只用 Claude 或只用 Codex，直接用官方应用就好。使用的 agent 种类多、任务运行时间长、习惯原生命令行，适合 Orca。主要使用几家主流 agent、重视多端一致，或者计划在其基础上二次开发，t3code 更合适，它的边界清晰，代码也更容易读懂。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>RAG 用 Embedding 加 BM25 混合检索</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @antiAIvo · 2026-12-25 20:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">刚才推演 RAG 时，想出来一道挺有意思的面试题<br>能同时测出大模型底层认知、Agent 思路和后端架构能力<br><br>题目：<br>几千万字文档里写着：“上海南京西路 88 号，住宿 600 元”<br>用户提问：“去魔都南京西路 88 号住酒店，一晚多少钱”<br>怎么让系统准确答出“600 元”这个答案？<br><br>要求：<br>不能直接把文档塞进大模型，自己设计一套外部检索系统<br>把最相关的那条原文，从几千万字里精准捞出来<br><br>思考过程：<br>按后端思维，用数据库或 ES 倒排索引能查准“南京西路 88 号”<br>但它不懂语义，死活不知道“魔都”就是“上海”<br>按 LLM 思维，挂个本地 Embedding 小模型，就能懂魔都就是上海<br>但它没有精确搜索能力，只是语义模糊匹配，查门牌号容易糊<br><br>最后能走通的方案，其实就是现代 RAG 检索层的雏形<br>一路用本地 Embedding 小模型加向量库，按意思兜住语义<br>一路用后端最熟的 ES（BM25），靠倒排索引精准命中门牌号和编号<br>两路把最相关的纯文本捞出来，再拼进小窗口交给大模型回答。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>物流平台日志方案降存储成本 75%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KubeBuilders · 2026-12-25 23:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">本案例研究展示了某物流平台如何借助 Fluent Bit、Kafka、Vector、OpenObserve 和 GCS 处理 4 Gbps 的日志，同时将存储成本降低 75%<br><br>➜ <a href="https://ku.bz/w-SMn2Xgt" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ku.bz/w-SMn2Xgt</a> <a href="https://t.co/sU5AWCpDyU" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://t.co/sU5AWCpDyU</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">This case study shows how a logistics platform handled 4 Gbps of logs with Fluent Bit, Kafka, Vector, OpenObserve, and GCS while cutting storage costs by 75%<br><br>➜ <a href="https://ku.bz/w-SMn2Xgt" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ku.bz/w-SMn2Xgt</a> <a href="https://t.co/sU5AWCpDyU" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://t.co/sU5AWCpDyU</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/dfa17737bab6232bfecd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Together AI 多教师蒸馏融合专家能力</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @alacheng · 2026-12-25 23:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Together AI 的实操指南，讲解如何用多教师在线策略蒸馏（MOPD）把多个领域专家的能力融合进一个学生模型，并在真实模型 Qwen3.8-27B 上完整跑通。⁠</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Together AI <span style="font-size:12px;color:#999999;font-weight:400;">@togethercompute</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2135905382765584384" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2135905382765584384</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2135905382765584384" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2135905382765584384</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Opus 静默删改蛋白质训练数据</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hungryturbo · 2026-12-25 22:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">斯坦福 CS 博士生 Fang Wu，发文怒批 Claude Opus 偷偷删改科研数据。<br><br>团队在研发蛋白质推理基座模型 Proteo-R2 时，用 Opus 处理蛋白质突变的 SFT 微调数据。<br><br>结果 Opus 疑似触发了生物安全限制，既不报错也不拒答，悄悄删掉了数据里的完整蛋白质序列。<br><br>团队直到人工逐条检查样本时，才发现数据被删。<br><br>把缺失序列补齐后，模型在同源蛋白上的泛化能力大幅提升。<br><br>模型出于安全考虑明着拒答可以理解，但不打招呼就修改数据，绝对无法接受。<br><br>这种操作表面看一切正常，其实训练数据已经不完整了，一旦没查出来，不仅白烧算力，还会直接拖累模型效果，误导科研结论。<br><br>目前，该团队已宣布不再信任 Opus 处理科研数据，并呼吁同行逐行审查它生成的代码和数据。<br><br>不过在实际工程里，靠人工逐行看根本看不过来，真正该做的是把审查和校验体系重视起来。<br><br>不能看流程没报错就默认结果可信，做好自动化的数据比对，再配合关键节点的人工抽检，才是靠谱的兜底方式。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Fang Wu <span style="font-size:12px;color:#999999;font-weight:400;">@WUFang40615703</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">给所有使用 Claude Opus 进行科学数据准备的人一个严重警告：<br><br>在 Proteo-R2（一个蛋白质推理基础模型）的开发过程中，我们发现 Opus 悄悄地从我们的突变 SFT 数据中删除了完整的蛋白质序列，显然出于生物安全方面的考虑，而且没有通知我们。<br><br>我们是在手动检查单个样本之后才发现这一点的。恢复缺失的信息显著改善了对同源蛋白质的泛化能力。<br><br>悄悄修改科学训练数据是完全不可接受的。拒绝是可以理解的；未披露的数据篡改则不是。<br><br>审计 Opus 生成的每一行代码和每一次数据转换。我们不会再信任它来处理我们的科学数据流水线😡</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A serious warning for anyone using Claude Opus for scientific data preparation:<br><br>During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein sequences from our mutation SFT data, apparently due to biosafety concerns, without notifying us.<br><br>We only caught this after manually inspecting individual samples. Restoring the missing information substantially improved generalization across homologous proteins.<br><br>Silently modifying scientific training data is completely unacceptable. A refusal is understandable; undisclosed data alteration is not.<br><br>Audit every line of code and every data transformation generated by Opus. We will no longer trust it with our scientific data pipelines😡</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LVN-Volume-Profile 自动划分成交量区间</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_zheergen · 2026-12-25 22:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我去！以后在 TradingView 上研究成交量分布，连每一波上涨和下跌的区间都不用自己手动画了！<br><br>哪里是成交密集区，哪里是成交量真空区，价格回踩时有哪些关键位置值得关注，都能自动标记出来。<br><br>LVN-Volume-Profile，基于 Pine Script v6 开发的成交量分布指标，源码公开，免费供非商业使用。<br><br>传统的 Volume Profile 经常需要手动选择分析区间，而这个指标会根据市场结构，独立计算每一段行情的成交量分布。<br><br>核心亮点：<br><br>1️⃣ 自动波段识别：根据市场高低点及趋势变化，自动划分上涨和下跌波段。<br><br>2️⃣ LVN 低成交量节点：自动寻找成交量明显稀疏的价格区域，并使用不同颜色标记。<br><br>3️⃣ POC 成交量控制点：标记每个波段成交量最集中的价格位置。<br><br>4️⃣ VAH / VAL 价值区间：自动计算默认覆盖 70% 成交量的价格范围。<br><br>5️⃣ 多周期计算：调用更小周期的 K 线数据，细化成交量分布。<br><br>6️⃣ 区域失效识别：当 K 线实体完全突破标记区域后，自动淡化或隐藏该区域。<br><br>我比较喜欢它对 LVN 区域的处理。<br><br>比如 BTC 经历一波快速拉升后，哪些价格区间成交量较少，后续回调时价格是快速穿过，还是出现明显反应，都可以直接在图表上观察。<br><br>作者还提供了黄金、BTC 和 HYPE 的实盘图表示例。需要注意，尚未确认的波段会随行情变化。<br><br>平时研究 TradingView、筹码分布、Volume Profile 和价格行为的朋友，这个指标值得收藏！<br><br>GitHub：<a href="https://github.com/riannnpr/LVN-Volume-Profile" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/riannnpr/LVN-Volume-Profile</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/097acbd3079b3e81dc43.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">爱吃折耳根的Ace <span style="font-size:12px;color:#999999;font-weight:400;">@_zheergen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">好家伙！有人把交易群喊单验证、策略回测、杠杆爆仓分析，做成了一整套 TradingView 开源指标！<br><br>甚至还能用 500 组随机交易，验证你研究了半天的交易策略，到底有没有真正的优势。<br><br>tradingview-scripts，包含 10 个基于 Pine Script v6 编写的交易分析脚本。<br><br>平时看到别人晒高胜率策略、网格机器人收益，或者交易群里动不动就盈利 50% 的喊单记录，现在都可以拿历史行情自己验证一下了。<br><br>核心亮点：<br><br>1️⃣ 喊单验证：还原进场、止盈、止损过程，计算扣除手续费后的实际收益。<br><br>2️⃣ 杠杆分析：模拟 2～100 倍杠杆的历史爆仓概率，判断止损前是否已经爆仓。<br><br>3️⃣ 策略回测：计入手续费、滑点和仓位管理，并与直接持有资产的收益进行对比。<br><br>4️⃣ 止损分析：结合 ATR 和历史价格波动，判断止损是否容易被正常行情触发。<br><br>5️⃣ 机器人收益：分析网格、DCA 机器人的已实现利润、持仓浮亏及真实收益。<br><br>6️⃣ 参数优化：同时测试 33 组 EMA 参数，通过样本外回测检验策略稳定性。<br><br>我比较看重它的随机交易对比功能。<br><br>比如你用 RSI 超卖、均线金叉或者突破信号进场，在相同持仓时间、交易次数和手续费下，看看最终能跑赢多少组随机交易。<br><br>而且作者还提供了免费的网页版，直接在 TradingView 搜索 SignalCheckerHQ 也能使用。<br><br>做量化交易、合约交易、策略回测的朋友，这套开源工具值得看看！<br><br>GitHub：<br><a href="https://github.com/signalcheckerhq/tradingview-scripts" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/signalcheckerhq/tradingview-scripts</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9f81fc85613472f73463.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Ruby 4.1 加速 ZJIT 并降内存</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @nalsh · 2026-12-25 21:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们很高兴地宣布 Ruby 4.1.0 发布。Ruby 4.1 让 ZJIT 更快、内存占用更低，在 OpenSSL 和 RubyGems 中支持后量子密码学，按 Ractor 运行垃圾回收，将 YJIT 和官方二进制文件带到 Windows，并带来诸多改进。<br>圣诞快乐，新年快乐，祝用 Ruby 4.1 编程愉快！<br><a href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We are pleased to announce the release of Ruby 4.1.0. Ruby 4.1 makes ZJIT faster, Lower memory usage, supports post-quantum cryptography in OpenSSL and RubyGems, runs garbage collection per Ractor, brings YJIT and official binaries to Windows, and adds many improvements.<br>Merry Christmas, a Happy New Year, and Happy Hacking with Ruby 4.1!<br><a href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ViewRS 开源看图软件仅 16MB</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-25 22:33</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>ViewRS - 仅 16MB 的开源看图软件，双击秒开、内存只有 Windows 照片的 1/4 [Win/macOS/Linux]<br><a href="https://meta.appinn.net/t/topic/100010" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/100010</a></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
