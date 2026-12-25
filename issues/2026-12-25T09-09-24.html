@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月25日 17:09">
+<title>AI技术雷达 · 12月25日 17:09 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Nav2 开源移动机器人导航栈</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;garak 自动化扫描大模型安全漏洞</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Rabbit r1 取消免费 AI 功能</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;anacron 上游被植入后门并潜伏一年</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;Rust 1.101 Cargo 清洗绝对路径</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">13</span>&nbsp;&nbsp;ChatGPT Sound 上线后 Codex 拒绝作曲</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Nav2 开源移动机器人导航栈</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Ding2048 · 2026-12-25 16:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">好家伙！AMR 在仓库里自己找路、绕开人，这套导航底座是开源的！<br><br>Nav2 是 ROS 2 的移动机器人导航系统，定位、路径规划、避障、行为树任务编排一套齐全。AGV、AMR 落地绕不开的那层软件，它就是现成的底座，不用从零写。<br><br>最后你手里能拿到这些：<br>· 地图上的一条全局路径，从当前位置到目标点<br>· 实时避障的局部轨迹，人和叉车过来它会绕<br>· AMCL 定位结果，机器人知道自己在哪<br>· 行为树编排的任务流程，巡点、充电、恢复动作都能串<br><br>这不是给你一个只能在演示视频里走直线的玩具，是真的在大量移动机器人上跑的导航栈，规划器、控制器、代价地图都是可插拔的，换算法不用推倒重来。<br><br>以前做移动机器人，导航全靠自己拼，定位飘、避障抖，调半年。现在站在 Nav2 上改参数、换插件，精力花在车和场景本身。<br><br>搞 AMR、AGV、移动机器人，或者学 ROS 2 的，这个值得收藏一下。<br><br>授权要分开看：它代码开源，但不是单一许可证，Apache-2.0、BSD-3、LGPL-2.1 按包分，装进自己的产品前按用到的包逐个对，别一概而论。它是框架不是整车方案，传感器、底盘驱动、地图和安全策略要自己接，仿真跑通不等于现场能跑。要用到实际项目中，必须经过充分验证测试。<br><br>项目已开源，懒人上手方法在首评👇</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/176a6354f509c67e13bc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/eea47dcb4913b2072418.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>garak 自动化扫描大模型安全漏洞</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @EeAkkzdtv · 2026-12-25 09:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">英伟达居然开源了一套专门给 AI 找漏洞的工具！！🤯<br><br>NVIDIA 开源的 garak，GitHub 已经突破 1.29 万 Star。<br><br>不同于传统的网络安全检测工具，它专门针对大语言模型和 AI 应用进行自动化漏洞扫描，内置超过 190 种检测探针。<br><br>▪️ 检测 AI 幻觉和虚假信息<br><br>▪️ 检测提示词注入漏洞<br><br>▪️ 检测敏感数据泄露<br><br>▪️ 检测模型安全防护缺陷<br><br>▪️ 自动生成漏洞检测报告<br><br>▪️ 支持 OpenAI、Claude、Ollama 等模型<br><br>▪️ 支持 Agent 和 AI 应用安全测试<br><br>未来有不少值得探索的商业场景：<br><br>▪️ 企业 AI 安全审计服务<br><br>▪️ AI Agent 上线前的安全检测<br><br>▪️ 企业知识库数据泄露检测<br><br>▪️ AI 安全检测 SaaS<br><br>▪️ 大模型安全评估与咨询服务<br><br>现在越来越多人用 AI 开发产品，但绝大多数独立开发者更关注功能实现，容易忽略产品的安全性。<br><br>完全可以基于这套开源工具，开发面向企业和独立开发者的 AI 安全检测平台，通过单次检测、订阅制或企业私有化部署实现变现。<br><br>工具支持 Windows、macOS 和 Linux，通过 API 检测模型时不需要高性能显卡，但可能产生 Token 费用。<br><br>GitHub：<a href="https://github.com/NVIDIA/garak" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/NVIDIA/garak</a><br><br>官方网站：<a href="https://garak.ai/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://garak.ai/</a><br><br>官方文档：<a href="https://reference.garak.ai/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://reference.garak.ai/</a><br><br>项目采用 Apache-2.0 开源协议，允许商业使用，但仅应检测自己拥有或获得授权的 AI 系统。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Antigravity 桌面端支持 30 种语言</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @JustToFaith · 2026-12-25 16:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Antigravity 桌面端终于支持中文了。这次一口气上了 30 种语言，简繁体都在里面。<br><br>打开会自动跟系统语言走，也可以在 Settings → Appearance → Language 里直接切，不用重启。<br><br><a href="https://x.com/antigravity/status/2136339492994711864" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/antigravity/status/2136339492994711864</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Google Antigravity <span style="font-size:12px;color:#999999;font-weight:400;">@antigravity</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Antigravity 应用现已支持 30 种语言的本地化。<br><br>启动时，Antigravity 桌面应用会自动匹配你的系统语言，包括日语、韩语、西班牙语、葡萄牙语、简体中文和繁体中文、法语、德语、印地语、越南语等。<br><br>你可以随时在 Settings &gt; Appearance &gt; Language 下切换语言，无需重启。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The Antigravity app is now localized in 30 languages.<br><br>On startup, the Antigravity desktop app automatically matches your system language, including Japanese, Korean, Spanish, Portuguese, Simplified and Traditional Chinese, French, German, Hindi, Vietnamese, and more.<br><br>Switch languages anytime without restarting under Settings &gt; Appearance &gt; Language.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5d6539007fae18ca845b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Google AI Pro 推出圣诞折扣套餐</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ZhengHaoQVQ · 2026-12-24 20:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Google AI Pro 圣诞促销放出来了，最低 2.5 折：<br><br>· 月付前 3 个月 $4.99/月（原价 $19.99/月），总计 $14.97 体验一季度，到期前随时退<br>· 年付首年 $149.99/年（原价 $199.99/年），折合 $12.50/月<br><br>这版 AI Pro 给的东西比上半年厚道不少：Gemini 4 Neon + 100 万上下文 + Nano Banana 3 + Google Flow + Google Antigravity 更高限额 + 每月 $10 GCP 额度，外加 5 TB 云盘和 YouTube Premium Lite。<br><br>两点提醒：<br>1. 只打算用 3 个月 $4.99 的别把 5 TB 存超 15 GB，退订后影响 Gmail 收信；<br>2. 美区大学生 12 月 31 日前还能免费领 1 年，先去走学生通道。<br><br>具体有没有命中优惠，直接打开 Google One 升级页看一眼就行：<a href="http://one.google.com/about/google-ai-plans" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://one.google.com/about/google-ai-plans</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/acae226acbab0df351b7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GPT 6.3 与 Meshy 复刻广告小游戏</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @cnyzgkc · 2026-12-25 10:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">朋友圈的广告游戏被我用GPT 6.3 + Meshy 复刻出来了！这应该能上架微信游戏卖钱吧？<br><br>朋友圈里那种小人左右滑动、过一道门就变强的游戏广告，大家应该都刷到过吧？<br><br>最近GPT 6.3 很火，我就尝试复刻了一版，本来想给我儿子做的游戏，我自己玩上头了 😂<br><br>其实现在这种小游戏的开发门槛其实很低，用AI几分钟就能复刻，但是想做那种非常精致的比较难，特别是人物建模，3D场景构建，都是坑。<br><br>我这次做的时候也遇到不少问题，给大家分享一下我的制作流程：<br>分析需求，我先让 Codex 梳理需求，方法比较直接，把那个朋友圈的视频丢给他，让他帮我一比一复刻；<br>确认好需求先做第一版，当然，第一版确实有很多问题，游戏的人物和场景都比较粗糙；<br>优化场景和人物原型，我让Codex接上 @MeshyAI  的 MCP，用 T3 Preview 把里面的原画变成 3D 模型，Meshy 的T3 Preview 其实非常适合给这种3D游戏做实时管线，可以生成原生、以四边面为主的低模拓扑，适合编辑、绑定和动画；<br>把人物和场景融入游戏，优化里面的细节玩法等等。<br><br>这个游戏我迭代了10几次，从最开始的一架简陋的小飞机，到现在能召唤僚机、机甲合体、打 Boss<br><br>还好最终效果还不错，游戏已经上线了，感兴趣的朋友可以玩两把体验下<br>地址：<a href="https://foxshift.pages.dev/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://foxshift.pages.dev/</a><br><br>整个制作过程和最终效果都放在视频里了。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f1b3407b32b4d0756d11.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Rabbit r1 取消免费 AI 功能</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-25 16:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Rabbit 刚刚通过“r1 重生”把 r1 从抽屉里重新拿了出来，同时悄然结束了每一台已售设备上的免费 AI 功能。<br><br>在新的支持文档中，Rabbit 表示“没有任何 r1 AI 功能保持免费”，即使你从未安装更新也是如此。提问、翻译、Magic Camera 以及转录或总结录音现在都会消耗 OS3 用量。只有时钟、闹钟、本地音乐和原始音频录制等离线功能仍然免费。<br><br>此次大改围绕 rabbit OS3 重建了这款售价 199 美元的掌上 AI 设备，并加入了重要的新功能：你可以用语音描述一个游戏或工具，让 OS3 编写并安装到 r1 上，或者使用 rabbit agent 控制你的 Mac、Windows 或 Linux 机器。<br><br>在一次性免费试用额度用完后，用户必须付费订阅 OS3 方案，起价为每月 20 美元（搭配 r1 时首年 199 美元，之后每年 240 美元），或者自带 API key 或本地模型。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Rabbit just brought the r1 back from the drawer with &quot;r1 rebirth,&quot; and quietly ended free AI features on every unit ever sold.<br><br>In its new support docs, Rabbit says &quot;No r1 AI feature stays free,&quot; even if you never install the update. Asking questions, translating, Magic Camera, and transcribing or summarizing recordings now all consume OS3 usage. Only offline features like the clock, alarms, local music, and raw audio recording remain free.<br><br>The overhaul rebuilds the $199 pocket AI for rabbit OS3 and adds big new features: you can describe a game or tool by voice and have OS3 write and install it on the r1, or use the rabbit agent to control your Mac, Windows, or Linux machine.<br><br>After a one-time free starter allowance, owners have to pay for an OS3 plan starting at $20/month ($199 for the first year with an r1, then $240/year), or bring their own API key or local model.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b9b6fb2b833810462040.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/1e647a69f3ecba2954da.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>anacron 上游被植入后门并潜伏一年</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-25 16:54</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">XZ，只不过它真的发布了，还在未被发现的情况下潜伏了一年。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">XZ, except it shipped and sat undetected for a year.</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">sysxplore <span style="font-size:12px;color:#999999;font-weight:400;">@sysxplore</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">‼️ 突发：Google Security 发现自 2025 年 12 月起隐藏在 Linux 任务调度器上游 anacron 中的后门。<br><br>攻击者提交了一个 Debian bug，要求进行脚本哈希校验，然后自己提交了修复。其提交在一条错误消息字符串中隐藏了一个 SHA-256 哈希，使得 /tmp 中一个匹配的 4KB 文件可以以 root 身份静默运行。<br><br>Debian stable 不受影响，而 Debian testing 发布了一个受影响的构建。Debian 安全团队已向 unstable 上传了一个回退该功能的修复。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">‼️ BREAKING: Google Security discovered a backdoor hidden in upstream anacron, the Linux task scheduler, since December 2025.<br><br>The attacker filed a Debian bug requesting script hash checks, then submitted the fix themselves. Their commit hid a SHA-256 hash inside an error message string, letting a matching 4KB file in /tmp run silently as root.<br><br>Debian stable is not affected, while Debian testing ships an affected build. Debian's Security Team has already uploaded a fix to unstable reverting the feature.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bd7753f05b32ddbff8d6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/12a938e2c22be45ae3aa.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ad5b766081a4338edde0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Orca 用现有订阅并行运行多机器人</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yangleiocx3 · 2026-12-25 16:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Orca 直接用现有的 Claude Code、Codex 订阅就能跑一堆机器人，MIT 开源，开几个 worktree 并行干活不打架<br><br>电脑休眠也能挂远程继续跑，在 Slack 或 GitHub 里丢个 bug，需要确认时手机 App 弹消息，回来直接看测好的 PR<br><br>  </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f0f309b2984822fbb6da.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Rust 1.101 Cargo 清洗绝对路径</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-25 01:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Rust 1.101.0 发布了，“距离最初的请求将近十年之后，Cargo 现在可以在构建输出中对绝对路径进行净化处理。”<br><br>新的 trim-paths 配置文件设置可阻止编译后的 Rust 二进制文件泄露你的本地用户名或主目录，并使可复现构建更加容易。该版本还稳定了按函数优化属性，使你可以为单个函数标记速度、体积或不进行任何优化。<br><br>Cargo 现在在获取 git 依赖时默认使用你已安装的 git CLI，从而遵循你的 SSH 设置；同时还带来了可配置的默认编译配置文件，以及用于跨线程内部可变性的零成本 SyncView 包装器。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Rust 1.101.0 is out, and &quot;nearly a decade after the first request, Cargo can now sanitize absolute paths in your build outputs.&quot;<br><br>The new trim-paths profile setting stops compiled Rust binaries from leaking your local username or home directory and makes reproducible builds easier. The release also stabilizes per-function optimization attributes so you can mark individual functions for speed, size or no optimization at all.<br><br>Cargo now uses your installed git CLI by default when fetching git dependencies so it respects your SSH setup, alongside configurable default compilation profiles and a zero-cost SyncView wrapper for cross-thread interior mutability.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5b6117346ff05a62e4bb.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3574627c25041a8dde04.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Omarchy 4.6.2 支持 Surface 新机型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-25 03:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Omarchy 4.6.2 发布，支持 Microsoft 的 Surface Pro 第 12 代，并包含 100 多项修复。<br><br>该更新支持 OLED 和 LCD 两种 Surface 型号，包括在磁盘解锁前使用 Type Cover，并为 Radxa Orion O6 和 O6N 开发板带来了 Vulkan 图形和音频支持。<br><br>它还改善了笔记本电脑的电池续航，修正了 Apple Silicon 的显示色彩，并通过针对失控应用而非空闲浏览器来在内存压力下保持桌面响应。<br><br>现有用户可以通过 Update &gt; Omarchy 进行升级。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Omarchy 4.6.2 is out with support for Microsoft's Surface Pro 12th Edition and over 100 fixes.<br><br>The update supports both OLED and LCD Surface models, including the Type Cover before disk unlock, and brings Vulkan graphics and audio to Radxa Orion O6 and O6N boards.<br><br>It also improves laptop battery life, corrects Apple Silicon display colors and keeps the desktop responsive under memory pressure by targeting runaway apps instead of idle browsers.<br><br>Existing users can upgrade through Update &gt; Omarchy.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/27e1a2c5262cef679a5a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>mold 3.1 支持 macOS 与 Windows</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-25 05:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">基于 Rust 的 mold 链接器现已支持 macOS 和 Windows，并且在大型构建中已经击败了它们现有的链接器。<br><br>在 mold 3.1 的基准测试中，在 macOS 上链接 Chromium 比 Apple 的链接器快 1.7 倍，在 Windows 上比 LLVM 的 lld-link 快 4–5 倍。链接 Godot 比 Microsoft 的链接器快 4.5 倍。<br><br>Mold 还可以将调试信息缩小 33%（Godot）、31%（Clang）和 18%（Firefox）。macOS 和 Windows 链接器仍处于 beta 阶段。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The Rust-based mold linker now supports macOS and Windows, and it's already beating their existing linkers in large builds.<br><br>In mold 3.1's benchmarks, linking Chromium was 1.7x faster than Apple's linker on macOS and 4–5x faster than LLVM's lld-link on Windows. Linking Godot was 4.5x faster than Microsoft's linker.<br><br>Mold can also shrink debug information by 33% for Godot, 31% for Clang and 18% for Firefox. The macOS and Windows linkers are still in beta.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b19cd4e022f5c38ee8df.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/fa96cb86306183e0afff.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AMD 拟将 HIPIFY 合入上游 LLVM</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-25 06:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AMD 正在探索将其开源工具 HIPIFY 直接移入上游 LLVM，该工具可自动将 NVIDIA CUDA 代码转换为 AMD HIP。<br><br>目前 HIPIFY 位于 AMD 的下游 ROCm 分支中，每当上游 Clang API 发生变化时就经常出错。在一份新的 LLVM RFC 中，AMD 表示它“确实不确定纳入树内是否是正确的结果，还是像今天这样继续留在树外”，并请求社区给出坦诚的看法。<br><br>HIPIFY 已经为 PyTorch、TensorFlow 和 ONNX Runtime 的 ROCm 构建流水线提供支持。AMD 表示，如果 LLVM 接受该工具进入上游，它将自行承担 CI 和 buildbot 的职责。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">AMD is exploring moving HIPIFY, its open-source tool that automatically translates NVIDIA CUDA code into AMD HIP, directly into upstream LLVM.<br><br>Right now HIPIFY lives in AMD's downstream ROCm fork and breaks frequently whenever upstream Clang APIs change. In a new LLVM RFC, AMD says it is &quot;genuinely uncertain whether in-tree inclusion is the right outcome, versus continuing to live out-of-tree as it does today,&quot; and is asking the community for an honest take.<br><br>HIPIFY already powers ROCm build pipelines for PyTorch, TensorFlow and ONNX Runtime. AMD says it would carry the CI and buildbot duties itself if LLVM accepts the tool upstream.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/fee732eb593c7c448b9f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/c4282608517adbb00c54.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ChatGPT Sound 上线后 Codex 拒绝作曲</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-25 06:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">OpenAI 刚刚在 ChatGPT 和 Codex 中推出了 Sound generation，用户表示 Codex 现在拒绝以 MIDI、乐谱或代码形式创作原创音乐。<br><br>OpenAI 自家论坛上的开发者报告称，GPT-6.3 Astra 即使在他们移除 Sound skill 后仍会阻止可编辑的音乐工作流。一位用户分享了拒绝背后的指令：“绝不要自己创作音乐，包括乐谱、MIDI 或代码合成，即使是作为变通方案也不行。”<br><br>OpenAI 的 Sound System Card 表示，新的音频模型“不支持编辑现有音频录音”。OpenAI 发布了一个无法编辑录音的文本转音频模型，然后锁死了付费用户原本就拥有的可编辑 MIDI 工作流。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">OpenAI just launched Sound generation in ChatGPT and Codex, and users say Codex is now refusing to compose original music in MIDI, notation, or code.<br><br>Developers on OpenAI's own forum report that GPT-6.3 Astra blocks editable music workflows even after they remove the Sound skill. One user shared the instruction behind the refusal: &quot;Never compose music yourself, including notation, MIDI or synthesis in code, even as a workaround.&quot;<br><br>OpenAI's Sound System Card says the new audio model &quot;does not support editing existing audio recordings.&quot; OpenAI shipped a text-to-audio model that cannot edit recordings, then locked down the editable MIDI workflow paying users already had.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b81e31bb50dca052ff74.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ad2b1cdde3b3cf29307b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/42c8525b39bbc2c300b4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
