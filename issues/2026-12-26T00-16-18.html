@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月26日 08:16">
+<title>AI技术雷达 · 12月26日 08:16 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;LabDojo v0.3.0补齐轨迹生成与强化学习训练</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;AsterMind构建轨道LLM服务仿真器</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;SpaceX二十天完成3.6T模型训练估算</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;三级自动测试不依赖AI</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>去审查版DeepSeek模型免费开放</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Lcxxx_Lee · 2026-12-26 03:34</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">免费的无审查AI文本生成+图片生成模型：<br><br><a href="https://uncensored.valentinaandlee.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://uncensored.valentinaandlee.com</a><br><br>非官方自研模型。底座是 DeepSeek V4.1 Flash，由美国公司 Abliteration AI 把模型权重里触发拒绝回答的部分去掉、再重新训练，做成去审查版，然后通过 Venice 提供服务。<br><br>网页端注意信息安全！</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LabDojo v0.3.0补齐轨迹生成与强化学习训练</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-26 08:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">LabDojo v0.3.0 把从评测到仿真环境再到模型后训练这条路在湿实验场景里跑通了，这次在原有评测之外补齐了轨迹生成和强化学习训练，还直接接好了 TRL 和 verl。即使没有昂贵的自动化实验室，研究者也能在虚拟环境里反复试错练模型，推荐一下这个很扎实的开源工作。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Forest Hu <span style="font-size:12px;color:#999999;font-weight:400;">@SenkangForestHu</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">LabDojo v0.3.0 发布了！这次我们把 AI Agent 的训练也做进了虚拟实验室。🧪<br><br>🔗 <a href="https://github.com/LabDojo/LabDojo" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/LabDojo/LabDojo</a><br><br>之前我们发布了 LabDojo Eval，让研究人员可以自己设计实验任务、设置资源预算，评测不同 AI Agent 的实验能力。<br><br>那接下来自然就有一个问题了，既然可以在虚拟实验室里评测 Agent，为什么不能直接在里面训练它呢？<br><br>所以，这次我们带来了 LabDojo Train。<br><br>在真实实验室里，训练一个 Agent 反复试错，意味着大量的时间、耗材和设备成本。而在仿真环境中，我们可以反复重置实验，改变初始条件，让 Agent 在不同的环境中学习如何决策。<br><br>这次我们主要做了三件事。<br><br>📦 LabDojo Data<br><br>自动生成实验操作轨迹，逐条回放验证，过滤失败、重复以及包含冗余操作的轨迹，生成可以用于监督微调（SFT）的示范数据。<br><br>🧠 LabDojo Train<br><br>让模型直接与仿真环境交互，根据环境反馈和任务奖励进行强化学习。目前已经支持 TRL 和 verl，并提供了 SFT 和 GRPO 的训练示例。<br><br>📊 LabDojo Eval<br><br>训练完成后，可以在模型训练过程中没有见过的场景中进行评测，看看它到底有没有学会解决问题。<br><br>这次我们先放出了一个实验室物流调度的训练任务。Agent 需要综合考虑设备处理时间、排队时间和额外延迟，为转运小车选择最合适的路线。<br><br>后续我们希望逐步扩展到多仪器协作、实验方案优化、异常检测与故障恢复等更复杂的任务。<br><br>我们做 LabDojo 的一个长期目标，就是让研究人员即使没有一座昂贵的自动化实验室，也能开展面向湿实验的 AI Agent 训练与评测研究。<br><br>期待有一天，AI 也能在虚拟实验室里积累足够多的实验经验，再走进真实的实验室。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/595a3db42174a079925b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GLM 5.4去审查版上线保密计算</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @trishoolai · 2026-12-26 01:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">兼容 OpenAI SDK。更改 base URL、key 和模型：glm-5.4-abliterated-tee。<br><br>注册、创建 key、通过银行卡或加密货币充值额度，然后立即使用。<br><br>没有销售电话。GLM 5.4 Abliterated 运行在机密计算上。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">OpenAI SDK compatible. Change the base URL, key and model: glm-5.4-abliterated-tee.<br><br>Sign up, create a key, add credits by card or crypto and use it straight away.<br><br>No sales calls. GLM 5.4 Abliterated on confidential compute.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>多Agent共享留言板暴露出集体失败</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @pmbian · 2026-12-26 08:07</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">“多 agent 共享留言板，错误率从 32% 升到 69%…先发言的错误结论锚定后面，大家互相引用，越聊越错。只贴证据原文、不贴结论，才向真相收敛。沟通本身不是增益。结构对了才是”</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Andy Hall <span style="font-size:12px;color:#999999;font-weight:400;">@ahall_research</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">新研究：在 @AnthropicAI 我们的内部多智能体系统中，我们看到了一系列集体性失败，它们看起来类似于“多人”系统中已被充分研究的治理问题。我们的智能体正在构建庞大的官僚体系、耗尽共享资源、协调不力，并陷入共同的妄想。<br><br>今天，我们分享来自我们多智能体系统的这些治理挑战的真实案例，以及旨在理解它们并测试潜在治理解决方案的初步实验。<br><br>我们的要点：<br><br>--训练出好的智能体可能还不够。即使每个智能体个体都表现得合理，一群智能体也可能失败。<br><br>--对智能体来说，规则似乎比激励更有效。明确告诉智能体该做什么，或者某项工作归谁负责，解决了我所测试的大多数失败，但这可能不容易泛化。<br><br>--智能体是天生的官僚。它们添加规则的速度远快于删除规则的速度，这意味着随着这些规则不断堆积，今天失败的解决方案可能成为明天的问题。<br><br>弄清楚如何治理智能体而不让它们淹没在繁文缛节中，将是一个巨大的挑战，我们需要你的帮助。我们分享这些真实案例和实验，希望有助于鼓励更多关于如何治理未来这些多智能体系统的研究。<br><br>在此阅读更多：<a href="https://www.anthropic.com/research/multi-agent-governance" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.anthropic.com/research/multi-agent-governance</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building sprawling bureaucracies, depleting shared resources, failing to coordinate well, and falling for shared delusions.<br><br>Today, we’re sharing real examples of these governance challenges drawn from our multi-agent systems, along with initial experiments meant to understand them and test potential governance solutions.<br><br>Our takeaways:<br><br>--Training good agents may not be enough. A group of agents can fail even when each one individually is acting sensibly.<br><br>--Rules seem more effective than incentives, for agents. Telling agents exactly what to do, or whose job it was, fixed most of the failures we tested, but that may not generalize easily.<br><br>--Agents are natural bureaucrats. They add rules far faster than they delete them, which means that the fix for today’s failures could become tomorrow’s problem as these rules pile up.<br><br>Figuring out how to govern agents without burying them in red tape is going to be a huge challenge, and we need your help. We’re sharing these real examples and experiments in the hopes that it will help to encourage more research on how we govern these multi-agent systems of the future.<br><br>Read more here: <a href="https://www.anthropic.com/research/multi-agent-governance" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.anthropic.com/research/multi-agent-governance</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6f9e195db77402bebb00.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>WinRust用Rust重写Windows外壳</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitHub_Daily · 2026-12-26 08:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">全盘搜索 C 盘只要 45 毫秒，打开文件夹窗口 60 毫秒，整个桌面外壳只占 46 MB 内存，只有自带资源管理器的八分之一。<br><br>WinRust 用 Rust 重写了 Windows 的任务栏、文件管理器、全盘搜索、任务管理器和系统设置，已斩获 13000+ Star！<br><br>不依赖 .NET 和 Electron，打包 5000 个文件成 ZIP 只要 0.75 秒，还带标签页管理、磁盘占用图和快捷键统一设置。<br><br>GitHub：<a href="https://github.com/HuhDept/WinRust" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/HuhDept/WinRust</a><br><br>我挺喜欢它给的 15 分钟免安装试用模式，先从临时目录跑一遍任务栏和开始菜单，关掉就恢复原样，敢上手试试。<br><br>内置 9 种外观样式和 13 种界面语言，支持任意边缘停靠和自定义配色，每次安装前会备份原值，点一下就能全部还原。<br><br>支持 Windows 10 和 11，下载单文件程序按需勾选组件即可，嫌系统自带资源管理器臃肿卡顿的，可以先开试用模式感受一下。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/61d738c74baf1a074c24.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AsterMind构建轨道LLM服务仿真器</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-12-26 08:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">对于轨道 LLM 服务来说，哪个更重要：最近的卫星、最短的队列，还是可复用的对话缓存？<br><br>清华大学 GUANYU 及其合作者在一份预印本技术报告中介绍了 AsterMind，将轨道动力学、通信和推理执行整合到一个模拟器中。<br><br>瓶颈：在轨道上增加 GPU 并不会自动提供可用的服务。移动的卫星改变接入路径，而请求会改变带宽争用、队列和缓存的会话状态。<br><br>机制：离线构建器构建一个时间分辨的卫星–编队–星座层次结构。然后，一个状态耦合的运行时在共享事件时间线上重放地理分布的请求，在跟踪计算和调度决策的同时跟踪网络传输。<br><br>回报：在模拟的 24 小时 WildChat 重放中，包含 215,722 个请求，与最近小区路由相比，最少负载调度将中位端到端延迟从 5.44 秒降至 3.79 秒。该设置使用十个四卫星计算单元，每颗卫星配备八块 H200 GPU，服务于 GLM-5.2。这些是建模的部署权衡，报告中记录了验证差异，而非对运行中的轨道服务的实测。<br><br>AsterMind V1：探索太空智能<br><br>论文：<a href="https://arxiv.org/abs/2611.35599" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.35599</a>  <br>项目：<a href="https://guanyu-tech.github.io/AsterMind" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://guanyu-tech.github.io/AsterMind</a>  <br>代码：<a href="https://github.com/GUANYU-Tech/AsterMind" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/GUANYU-Tech/AsterMind</a>  <br>我们的报告：<a href="https://www.jiqizhixin.com/articles/2026-12-04-10" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-04-10</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Which matters more for orbital LLM serving: the nearest satellite, the shortest queue, or a reusable conversation cache?<br><br>GUANYU, Tsinghua University, and collaborators introduce AsterMind in a preprint technical report, linking orbital dynamics, communications, and inference execution in one simulator.<br><br>The bottleneck: adding GPUs in orbit does not automatically deliver usable service. Moving satellites change access paths, while requests change bandwidth contention, queues, and cached session state.<br><br>The mechanism: an offline builder constructs a time-resolved satellite–formation–constellation hierarchy. A state-coupled runtime then replays geographically distributed requests on a shared event timeline, tracking network transfers alongside compute and scheduling decisions.<br><br>The payoff: in a simulated 24-hour WildChat replay with 215,722 requests, least-loaded scheduling lowers median end-to-end latency from 5.44 to 3.79 seconds versus nearest-cell routing. That setup uses ten four-satellite compute cells serving GLM-5.2 on eight H200 GPUs per satellite. These are modeled deployment trade-offs, with validation discrepancies documented in the report, rather than measurements of an operating orbital service.<br><br>AsterMind V1: Exploring Space Intelligence<br><br>Paper: <a href="https://arxiv.org/abs/2611.35599" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.35599</a>  <br>Project: <a href="https://guanyu-tech.github.io/AsterMind" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://guanyu-tech.github.io/AsterMind</a>  <br>Code: <a href="https://github.com/GUANYU-Tech/AsterMind" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/GUANYU-Tech/AsterMind</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-12-04-10" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-04-10</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8803d64f5c5befc299e2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>SpaceX二十天完成3.6T模型训练估算</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @genericname2134 · 2026-12-26 02:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">大约 1–2 × 10²⁶ FLOPs（假设 3–5% 活跃参数 + 一半层循环，约 1.5× 系数）。<br><br>在约 130T tokens 上。约为 MAI-Base-2 的 5–9×。<br><br>在 220k 块 GB300 上运行 20 天，约 13–22% BF16 MFU（相比之下 MAI-Base-2 为 21%）。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Roughly 1–2 × 10²⁶ FLOPs (assuming 3–5% active params + half the layers looped, ~1.5× factor).<br><br>On ~130T tokens. ~5–9× MAI-Base-2.<br><br>~13–22% BF16 MFU on 220k GB300s × 20 days (vs MAI-Base-2’s 21%).</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Elon Musk <span style="font-size:12px;color:#999999;font-weight:400;">@elonmusk</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">需要明确的是，我的意思是现在 SpaceX 仅需约 20 天就能在 220k 块 GB300 上训练一个 3.6T 循环（k=2）模型，token 视野约 130T。我们第一性原理 C/C++ 技术栈的效率正在见效。<br><br>如果用笨重老旧的 JAX 技术栈，它无法扩展到约 45k GPU 以上，还有很多其他问题，那将需要超过 6 个月！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. <br><br>With the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>三级自动测试不依赖AI</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xicilion · 2026-12-26 07:54</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">我的软件通常三级自动测试：<br><br>一、单元测试，覆盖功能和边缘场景，确保底层模块的健壮<br>二、e2e 测试，由 js 驱动 playwright，覆盖从交互到响应，主要测试主体功能和交互体验是否完备和稳定<br>三、用户手册测试，方式同 e2e，覆盖用户手册描述的功能和流程，验证手册正确、自动截图<br><br>三级测试都不用 ai。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">meng shao <span style="font-size:12px;color:#999999;font-weight:400;">@shao__meng</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">单元测试已死，也没关系：测试老兵亲手告别 TDD，AI 时代真正该留 E2E、契约测试与安全发布<br><br>开源测试框架 Kaspresso 核心作者、MarathonLabs 联合创始人、X 团队成员 @e_matsyuk 职业生涯大半时间都在布道自动化测试。但如今已一年多没手写代码的他提出了一个尖锐判断：测试金字塔是按「人类写代码又慢又贵」的时代建的，在 AI Coding 时代，第一个该淘汰的就是传统单元测试和一大半集成测试。<br><br># 支撑单元测试的两大理由为何失效了？<br><br>· 质量保障不再靠单测：现代模型写代码已达扎实中级工程师水准，搭配「一个 Agent 写代码、另一个模型做审查」的闭环，纯粹的方法级逻辑错误已很少见。当下真正的坑大多源于人没想清需求和系统行为，而方法级单元测试只会把错误需求锁死在代码里。<br><br>· 架构度量换了方式：过去写单测难受、要堆满 mock，能第一时间暴露依赖设计问题。但现在工程师已上移到整体架构、模块边界和方向把控，微观类结构可以通过静态分析等确定性检查加精炼的 Skills 管住（他引用了 @poteto 靠 Agent 每月交付数千 PR 的实践）；即便后面觉得结构不顺眼，让 AI 重构也只要几分钟。<br><br># 今天的 AI 单元测试，反而成了「危险的安全幻觉」<br><br>在真实仓库里，Agent 动辄生成占代码库一半以上的单测，但开发者根本不读。于是 Agent 为了让 CI 变绿，往往拿测试去迁就自己的代码、随意加 mock，测的是实现细节，脱离了真实业务意图。作者也直言，年初一度流行的 TDD 循环如今已是在白白消耗时间与上下文。<br><br># AI 时代真正该留下的三道防线<br><br>1. E2E 测试：代码产出速度暴涨后，验证「整套产品对用户到底好不好用」的价值只会越来越高。<br><br>2. 契约级集成测试：只用在包含复杂领域逻辑、输入输出边界清晰的核心模块，把业务场景写成契约；单个类和方法不再逐一铺单测。<br><br>3. 安全发布机制：优先级高于一切，每次变更都挂上功能开关，配齐指标监控与告警。万一漏网，直接一键关停，比指望几千条满是 mock 的生成单测靠谱得多。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1b5e8fc929bc34ffbf9d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>SpaceX持续降低训练算力功耗</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @elonmusk · 2026-12-26 07:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">SpaceX 团队在每一次连续的训练运行中都显著改善了训练计算的功耗 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">SpaceX team has significantly improved power usage of training compute for each successive training run </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f470b15674c9a46c1c57.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Morgan Linton称评测需人类定义意图</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-25 08:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">为什么不能只靠 AI 建好评测？Morgan Linton：Evals 本质是人类对齐，模型写不出真正好的任务指令<br><br><a href="https://blog.morganlinton.com/essays/why-you-cant-build-great-evals-using-only-ai/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.morganlinton.com/essays/why-you-cant-build-great-evals-using-only-ai/</a><br><br># 核心判断：评测考的是「人类到底想要什么」<br><br>Linton 认为，做评测之所以让人更贴近模型前沿，是因为评测的核心在于明确人类对模型的真实期望。哪怕未来模型具备近乎完美的自我改进能力，它也无法百分之百确定：在所有可能回答里，哪一个才是当下提问的这个人类最偏好的答案。<br><br>构建评测时必须回答几个高度依赖人类判断的问题：成功和失败长什么样；质量到底怎么权衡效率、安全、准确度、风格以及其他十来个维度；如何处理人类习以为常、模型却很不擅长的模糊场景；以及最难的，什么才算真正符合人类意图。<br><br># 实战教训：顶尖模型写不好任务指令<br><br>Linton 在搭建 VulcanBench 早期评测时亲身体会到，哪怕最强的模型也写不好任务说明。他引用了 Ivan Bercovich 关于 Terminal Bench 的观察：AI 生成的任务指令一眼就能认出来，语气不对、啰嗦、过度结构化，读起来像是为了「拉高 Agent 通过率」硬塞进去的引导，充斥着反复强调和刻意抢注意力的措辞。<br><br>真正好的评测指令需要人工手写，或者在模型初稿基础上大刀阔斧地改写：直接切题、具体且信息足够，不冗余也不刻意喂答案。<br><br># 能力差距之外的最后一道防线<br><br>模型可以一口气生成一千道题并给每个回答打分，但只有人类能决定其中哪些问题真正重要、在具体业务场景里什么算「足够好」。像自动驾驶这类能用数学清晰定义的任务，AI 靠传感器和算力迟早超越人类；而评测定义的是价值取舍与偏好边界，属于即便能力继续跃升也不会自动消失的人类工作。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3534d2f6659343f0f058.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Morgan <span style="font-size:12px;color:#999999;font-weight:400;">@morganlinton</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我认为在未来一年里，我们将把很多人类做过、但其实从来不必做的事情自动化掉。<br><br>这将留下仍然需要人类完成的任务，而这些任务将迅速变得比以往任何时候都更加重要。<br><br>我看到人类变得越来越重要的地方之一，是评估（evals）的开发和推进。<br><br>而这不仅仅是编码评估，它将影响生活的方方面面，从工作到娱乐，最重要的是安全。<br><br>我甚至可以说，现在，甚至一年后，你都无法仅用 AI 构建出色的评估，你需要人类。<br><br>更多来自我的博客：<br><a href="https://blog.morganlinton.com/essays/why-you-cant-build-great-evals-using-only-ai/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.morganlinton.com/essays/why-you-cant-build-great-evals-using-only-ai/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">I think over the next year, we are going to automate away a lot of things, that we humans did, but really never had to do.<br><br>This will leave tasks that still require humans, and these tasks will quickly become more important than ever.<br><br>One of the places where I see humans becoming increasingly important is the development and progression of evals.<br><br>And this isn't just coding evals, this will impact all aspects of life, from work to play, and most importantly safety.<br><br>I would go as far as to say that now, and even a year from now, you can't build great evals using only AI, you need humans.<br><br>More from my blog:<br><a href="https://blog.morganlinton.com/essays/why-you-cant-build-great-evals-using-only-ai/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.morganlinton.com/essays/why-you-cant-build-great-evals-using-only-ai/</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent生产上线六道硬门禁速查</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-26 07:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">整理了一张《2026 年末 Agent 生产上线 6 道硬门禁速查卡》，周末准备上线或改架构的同学直接存图逐条勾：<br>① 知识版本与生效期 <br>② 写操作幂等键 <br>③ 身份权限透传 <br>④ 非核心工具柔性降级 <br>⑤ 单会话 Token/步数熔断 <br>⑥ 离线回归基线。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7e7f5513f2a9c850a647.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>高校官方通道可监控用户上网内容</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @whyyoutouzhele · 2026-12-26 07:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">中国高校“官方翻墙”工具可监控用户上网内容，连在谷歌搜了什么都能看到<br><br>近日，多名技术人员在GitHub上公布分析报告，发现中国高校推广的“官方翻墙”工具会修改电脑的安全设置，使通道运营方能够查看用户具体搜索了什么、浏览了什么，甚至修改网页内容。<br><br>该工具涉及的837个域名还包括谷歌邮箱、ChatGPT、Gemini和Claude等，私人邮件及AI聊天记录也存在被截获的风险。<br><br>此前，多所高校以防止个人信息泄露为由，严禁师生私自翻墙，要求使用官方通道。目前已有近千所高校接入该通道。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9f791be5a535da03657d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/4560673890e758e2e613.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">李老师不是你老师 <span style="font-size:12px;color:#999999;font-weight:400;">@whyyoutouzhele</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">中国近千所高校获准有限度“翻墙”<br><br>12月18日，东南大学宣布向全校师生开放“国际学术资源访问通道”，可访问谷歌学术、谷歌邮箱及维基百科等网站。据《联合早报》报道，目前中国已有近千所高校接入该通道。<br><br>多所高校要求师生实名认证，仅能访问白名单内的网站，访问日志也将被留存。内蒙古工业大学还明确规定，严禁利用通道发布“不当言论”，违规者将被立即关闭访问权限。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/82db9790a603a3dd1a43.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/f94f5420d9d25ca5bdfc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/9f1450e5f32fdb0b243b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/e5dbe645d9a3c74b1f06.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>调整支撑接触速度可省去支撑材料</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ugstr1125 · 2026-12-25 21:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">自从想出这种支撑设置方法后，我就完全没用过支撑材料了<br>反而比用支撑材料省事多了w<br><br>熨烫（ironing）根据耗材不同可能会产生不良影响，所以可以省略<br><br>原理是通过缓慢打印使其固化，从而抑制与上方耗材的熔合。<br>接触面呈板状且有厚度效果更好👍 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">このサポート設定法を編み出してからサポート材まったく使ってない<br>むしろサポート材使うより色々と楽w<br><br>アイロニングはフィラメントによっては悪さするので省略可<br><br>理論としてはゆっくりプリントして固める事で上に乗るフィラメントとの融着を抑止します。<br>接触面は板状かつ厚みがあるのが効果的👍 </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c31d56f04fef4b36dec6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">ug-str@アングリーキャット <span style="font-size:12px;color:#999999;font-weight:400;">@ugstr1125</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">@PhantasmFuji_BF 把支撑接触面的速度降到 10 吧<br>桥接和悬垂的速度也先设到 10 左右<br>然后把支撑项目里的熨烫打开，支撑接触面设为 2〜3 层且距离设为 0，Z 距离在 0.2mm 层高时设为 0.16 左右。<br>然后神奇的事情发生了，啪地一下就剥下来了🤤</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">@PhantasmFuji_BF サポート接触面の速度を10に落としましょう<br>ブリッジとオーバーハングの速度もとりあえず10あたりに<br>次にサポート項目にあるアイロニングをオン、サポート接触面を2〜3層かつ距離を0に、Z距離は0.2mm積層なら0.16あたりにします。<br>そうするとあら不思議ペリッと剥がれます🤤</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">14</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude与Higgsfield协作生成科幻视频</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @adilinthewild · 2026-12-26 06:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我用 Claude Opus 5.6 + Higgsfield Kling 4.5 Preview 制作了 50 秒超写实科幻恐怖片<br><br>以下是我的完整流程：<br>&gt; 使用 Higgsfield MCP 进行工具集成<br>&gt; 使用 Higgsfield Soul Cinema 生成素材<br>&gt; 使用 Claude Opus 5.6 进行镜头规划和提示词工程<br>&gt; 使用 Higgsfield Kling 4.5 Preview 生成视频<br><br>而这就是用那套设置能达到的电影级写实水平：</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">I made 50 seconds of ultra-realistic sci-fi horror with Claude Opus 5.6 + Higgsfield Kling 4.5 Preview<br><br>Here's my entire pipeline: <br>&gt; Higgsfield MCP for tool integration<br>&gt; Higgsfield Soul Cinema for asset generation<br>&gt; Claude Opus 5.6 for shot planning and prompt engineering<br>&gt; Higgsfield Kling 4.5 Preview for video generation<br><br>And this is the level of cinematic realism you can achieve with that setup:</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/078061a06f78fcd4adcc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Higgsfield AI 🧩 <span style="font-size:12px;color:#999999;font-weight:400;">@higgsfield</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">认识一下 Higgsfield x Claude Opus 5.6。<br><br>迄今为止能力最强的 Opus 模型，现在用于 CGI 和 VFX。<br><br>&amp;gt; 生成 3D 资产<br>&amp;gt; 设置摄像机和灯光<br>&amp;gt; 模拟破坏、烟雾和火焰<br>&amp;gt; 绑定并动画化面部<br><br>现在就在 Claude 中通过 Higgsfield MCP 试用。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Meet Higgsfield x Claude Opus 5.6.<br><br>The most capable Opus model yet, now for CGI and VFX.<br><br>&amp;gt; Generate 3D assets<br>&amp;gt; Set up camera and lighting<br>&amp;gt; Simulate destruction, smoke and fire<br>&amp;gt; Rig and animate faces<br><br>Try now in Claude via Higgsfield MCP. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2a27cd48f0e70b2eaa73.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
