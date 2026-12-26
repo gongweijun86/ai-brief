@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月26日 14:13">
+<title>AI技术雷达 · 12月26日 14:13 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;DuckDB 嵌入 AgentCore 实现受治理</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;LoopTitan 验证 MoE 参数复用增益</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;无训练越狱防御删除有害 token</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">11</span>&nbsp;&nbsp;SGLang 在 MI355X 上超越 GPT-Ada</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>交互式排版规范教程上线</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hackdeacon · 2026-12-26 06:56</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">wtf，原来技术文章还能这么写？<br><br>没开玩笑，这就是我这辈子见过的最吊的一篇文章，没有之一。<br><br>本身这种设计类的规范知识就很稀缺，这篇文章不仅讲的透彻，甚至还做成了可交互式！<br><br>行距、字距、段落间距、文本断行……<br><br>每个知识点都做成了可以交互的 Demo，自己动手调参数，效果马上就出来了。<br><br>而且不是为了交互而交互，每一个小细节都做得很到位。<br><br>看完真的有种被打开新世界大门的感觉。<br><br>不光是内容本身值得看，这种表达方式也太值得学习了。<br><br>强烈建议去体验一下，真的有点东西。<br><br><a href="https://cuvii.dev/notes/zh/typography" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://cuvii.dev/notes/zh/typography</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Character Studio 单图生成 360 度视频</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zone__online · 2026-12-25 21:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Character Studio 角色 360 度环绕视频初步调研结果。<br>只提供一张图，GPT 6.3 Astra 甚至都没有使用任何 3D 建模，就达到了这个效果。<br><br>调研文档：<a href="https://github.com/sleepy-zone/sleepy-character-lab/tree/main/research" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/sleepy-zone/sleepy-character-lab/tree/main/research</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b9f98d5e0895cca924e1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">SleepyZone <span style="font-size:12px;color:#999999;font-weight:400;">@zone__online</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">没想到上次发完，大家对这个项目这么关注，评论区还发现了不少类似的项目，挺有意思。<br><br>趁着周末有时间，把项目整理后公开了（虽然还有点 Slop）。<br><br>正如上条推说的，这项目的起源很简单：设定、参考图和 prompt 散在各处，二创不够系统流程化。<br><br>正式再介绍一下【角色工坊】：<br><br>一个本地优先的角色设计工作台，把「角色生成 → 素材入库 → 角色二创」串成一个系统。<br><br>三块内容：<br><br>1. 角色卡：一张参考图（上传 / Codex 生成 / 本地路径）+ 几条基本信息。Codex 可以补全姓名和资料（地区填日本，就生成日式姓名），再生成固定版式的 4:3 初始角色卡。<br><br>2. 素材库：从一张参考图解析出发型 / 服装 / 鞋履 / 姿势，生成白底素材图入库。每件素材有中文描述、英文 prompt、标签和结构化字段；整个库就是普通 JSON + 图片，其他项目可以直接读。<br><br>3. 角色图：选一张角色卡，配上素材库里的发型 / 服装 / 鞋 / 姿势，再补充其他信息（选填），生成一张新的 3:4 角色图。<br><br>角色库、素材库、生成图都在本地，生成走本机 Codex CLI。<br><br>目前限制：DeepSeek Harness + Codex CLI + macOS（不够 AI 时代好像也不是什么限制）。<br><br>仓库： <a href="https://github.com/sleepy-zone/sleepy-character-lab" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/sleepy-zone/sleepy-character-lab</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/912443250ecc643b88eb.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/c13a27bf0bc3410adeff.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/c35417d5c792a0bebf81.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DuckDB 嵌入 AgentCore 实现受治理</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @huihoo · 2026-12-25 18:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">在 Amazon Bedrock AgentCore 上构建受治理的进程内 DuckDB Data Agent<br><br>在 Agent 时代，一个轻量、边界可控、快起快停，并能与 agent 上下文层紧密配合的进程内分析引擎，正在成为 database for AI agent 的一种新答案。<br><br>Data agent 正在从演示走向生产，拦在路上的是成本、准确率与权限三类工程问题。AWS 收购 DuckLabs 后，正加快加大在 AWS 的部署，这篇文章值得学习参考与借鉴。<br><br>受治理的进程内沙盒，将 DuckDB 直接嵌入 Agent 进程，就地读取 Amazon S3 Tables 与本地数据；在 SQL 进入引擎前通过拦截层注入权限治理规则，解决多轮对话查数的数据安全与联邦查询问题。<br><br>一次会话一台 microVM，会话属于一个人。AgentCore Runtime 给每个会话一台独立的 microVM：1 会话 = 1 microVM = 1 个 DuckDB 引擎，microVM 随会话创建、结束即弃。<br><br><a href="https://aws.amazon.com/cn/blogs/china/amazon-bedrock-agentcore-build-governance-duckdb-data-agent/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://aws.amazon.com/cn/blogs/china/amazon-bedrock-agentcore-build-governance-duckdb-data-agent/</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/fa18834e975b4dd8f1c5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d8630843f7f46aa2d18f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/118f8b17275e3a2eaddd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">灰狐 <span style="font-size:12px;color:#999999;font-weight:400;">@huihoo</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">DuckDB 生态的三方力量<br><br>DuckDB Foundation（非营利基金会）：持有 DuckDB 核心开源项目的知识产权与商标，以 MIT 协议锁定永久开源，确保项目底层不受任何单一商业实体控制。<br><br>DuckLabs（原创技术团队）：由两位创始人 Hannes Mühleisen 和 Mark Raasveldt 在荷兰创立，主攻核心引擎研发。2026 年 8 月底，AWS 正式收购了这支核心团队，但只收编了人才与工程能力，DuckDB 开源项目本身依然留在基金会名下。<br><br>MotherDuck（独立云商业公司）：2022 年由前 BigQuery 创始工程师 Jordan Tigani 创立，获 a16z 等机构投资。它独立于 AWS 之外，基于开源 DuckDB 构建 Serverless 云数仓与端云混合执行引擎。</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>曾侯乙建鼓座三维复原确认 42 条龙</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @PDChinese · 2026-12-26 13:44</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">【首次確認群龍數量 國寶文物曾侯乙建鼓座研究新成果發布】日前，湖北省博物館發布館藏國家一級文物——曾侯乙建鼓座三維數字化復原最新研究成果。藉助CT無損檢測與三維重建等技術，研究團隊首次確認建鼓座群龍數量為42條，同步釐清內部結構與鑄造工藝，解開這件青銅國寶延續近半個世紀的謎題。<br><br>曾侯乙建鼓座1978年出土於隨州曾侯乙墓，整件器物群龍纏繞、層層交錯，遠觀如烈焰升騰，近看似群龍甦醒，造型繁複而靈動，堪稱中國古代青銅鑄造藝術的巔峰之作。近半個世紀以來，因為龍體互相遮擋纏繞，群龍數量一直沒有定論。通過對器物三維模型分層識別，研究團隊最終確認曾侯乙建鼓座上共有42條龍，包含2條主龍、4條伏龍、10條飛龍、26條小龍。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/67d83255e57ebd252ec0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3ed454e3ced25c07981b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>iPhone 镜像让 Agent 控制手机</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @lipeng0820 · 2026-12-26 13:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">💡如何使用iPhone镜像让你的AI agent 为所欲为<br><br>1.在Mac的应用程序里，找到 iPhone镜像（iPhone Mirror）<br>2.如果设备正在使用中，就把它息屏。<br>3.然后就可以为所欲为了<br><br>控制微信轻轻松松，理论上控制一切能控制的操作，除了输入密码……<br><br>⚠️如果你把密码告诉它，它也不是不能输 ⚠️但别这么干！听劝。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/02006c2ec1353c84cbd8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/b965397425b29d8cefc0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/b15da825ed00f4aa309f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ebbe34c7617eda210d26.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">SimbaLee <span style="font-size:12px;color:#999999;font-weight:400;">@lipeng0820</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">让Computer Use帮我处理人生第一张交通罚单<br><br>这一周实测下来，@WorkBuddy_AI 通过iPhone镜像简直可以为所欲为了。收到违章通知短信之后，让WorkBuddy通过iPhone镜像访问手机，打开12123查询一下具体什么情况。<br><br>由于是首罚，顺带问下有没有免罚条款。结果看完之后……该！猛猛罚。神™导向车道内变道。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0d8efeee48a0bb167180.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/557d8b27cef12e8c9cb2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/a53338e84815c8517e71.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LoopTitan 验证 MoE 参数复用增益</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-12-26 13:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">为什么在测试同等深度但使用独立层的模型之前，就把 MoE 的收益归功于共享权重？<br><br>上海人工智能实验室和新加坡管理大学推出 LoopTitan，并发布了一份 Phase 1 技术报告，测试参数复用究竟贡献了什么。<br><br>瓶颈：循环配方往往同时改变网络形状、残差缩放和计算量。仅与标准基线比较，可能会把这些收益归因于错误的成分。<br><br>机制：构建非重访对照组，同时将存储参数、训练 FLOPs 和推理 KV 缓存匹配在 5% 以内。最后再加入参数复用来分解该配方，然后在 AdamW 和 Muon 下重复比较。主要设置使用 1.3B 存储参数和 5B DCLM-baseline token。<br><br>收益：非重访对照组保留了循环配方的收益；在这些匹配比较中，复用没有带来明显好处。在参数和计算量相同的情况下，一个更深的标准化 MoE 在 Muon 下恢复了 90.2% 的额外访问收益。更大规模、其他稀疏度和下游任务仍有待探索。<br><br>LoopTitan：参数重访能为混合专家模型带来什么？<br><br>论文：<a href="https://arxiv.org/abs/2611.34821" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.34821</a>  <br>项目：<a href="https://datamllab.github.io/LoopTitan/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://datamllab.github.io/LoopTitan/</a>  <br>代码：<a href="https://github.com/datamllab/LoopTitan" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/datamllab/LoopTitan</a>  <br>模型：<a href="https://huggingface.co/NaturalScale" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/NaturalScale</a>  <br>我们的报告：<a href="https://www.jiqizhixin.com/articles/2026-12-04-11" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-04-11</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Why credit shared weights for an MoE's gains before testing an equally deep model with independent layers?<br><br>Shanghai AI Laboratory and Singapore Management University introduce LoopTitan, with a Phase 1 technical report testing what parameter reuse actually contributes.<br><br>The bottleneck: looped recipes often change network shape, residual scaling, and compute simultaneously. Comparing only against a standard baseline can assign those benefits to the wrong ingredient.<br><br>The mechanism: construct non-revisit controls while matching stored parameters, training FLOPs, and inference KV cache within 5%. Decompose the recipe with parameter reuse added last, then repeat comparisons under AdamW and Muon. The main setting uses 1.3B stored parameters and 5B DCLM-baseline tokens.<br><br>The payoff: the non-revisit control retains the looped recipe's gains; reuse adds no clear benefit in these matched comparisons. A deeper standard MoE recovers 90.2% of the extra-visit gain under Muon at equal parameters and compute. Larger scales, other sparsities, and downstream tasks remain open.<br><br>LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?<br><br>Paper: <a href="https://arxiv.org/abs/2611.34821" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.34821</a>  <br>Project: <a href="https://datamllab.github.io/LoopTitan/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://datamllab.github.io/LoopTitan/</a>  <br>Code: <a href="https://github.com/datamllab/LoopTitan" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/datamllab/LoopTitan</a>  <br>Model: <a href="https://huggingface.co/NaturalScale" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/NaturalScale</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-12-04-11" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-04-11</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/71e9346fa99f5967f5a1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>无训练越狱防御删除有害 token</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2026-12-26 13:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Harmfulness-Refusal-Guided-Token-Deletion — 一种免训练的越狱防御方法，它读取模型的危害性方向和拒绝方向来检测攻击，并在预填充之前删除有害的提示词 token。<a href="https://ktp.sh/3CfhqebB5h" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/3CfhqebB5h</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Harmfulness-Refusal-Guided-Token-Deletion — Training-free jailbreak defense that reads a model's harmfulness and refusal directions to detect attacks and delete the harmful prompt tokens before prefill. <a href="https://ktp.sh/3CfhqebB5h" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/3CfhqebB5h</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ff782435d7bbf9e92a20.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AWS 推出 EBS 用量计费</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-26 13:17</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AWS 推出基于用量的 EBS 存储和多可用区卷 <a href="https://bit.ly/4gpDb5Q" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4gpDb5Q</a> 作者：Renato Losio</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes <a href="https://bit.ly/4gpDb5Q" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4gpDb5Q</a> by Renato Losio</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>企业 Agent 采用图谱即时检索</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yangleiocx3 · 2026-12-26 13:15</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">真跑通的AI，早就不靠通用搜索喂资料了🤯<br><br>做企业AI的兄弟们，500强复杂业务流里，通用向量RAG已经撞墙了！！生产环境能稳住的Agent，全改用「AST代码图谱＋领域知识图谱」即时检索，跑一半缺啥才精准抽那块表结构和业务规则 <a href="https://x.com/mardehaym/status/2136356771535167664" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/mardehaym/status/2136356771535167664</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Mark Ajzenstadt <span style="font-size:12px;color:#999999;font-weight:400;">@mardehaym</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">目前我在财富 500 强企业的 AI 建设中看到的情况汇总：<br><br>- 企业高管乐于统一采用单一云技术栈，比如账户内 Bedrock 或 Azure OpenAI，只要它能通过信息安全审查并推动一个真实的损益指标。他们在 FDE 合作中真正想要的，是有人帮他们搭建生产级 harness，并提升其内部工程组织的能力，以便交接后团队能够自行掌控。<br><br>- 地球上有一半的 AI 初创公司正在与四大咨询公司和全球系统集成商合作，只是为了通过企业采购。然后合作在架构评审委员会陷入停滞，因为在签署 SOW 之前，没有人接好 PrivateLink 推理、Okta 或 Entra ID 的 On-Behalf-Of token，或内联 PII 令牌化。<br><br>- 通用向量搜索 RAG 在复杂的企业工作流上正撞上瓶颈。能让持久化智能体在生产环境中稳定运行的团队，正在使用基于 AST 代码图和领域知识图谱的即时检索，只在运行中途拉取所需的那一小片 schema 和业务规则。<br><br>- 平台工程团队已经受够了让 40 个业务部门为第三方集成分别提交供应商安全审查。胜出的模式是一个内部、带版本的 MCP 工具注册中心，配以经过审计、只读优先的连接器来连接 SAP、Salesforce、ServiceNow 和 Snowflake，并在 SDK 层由经过单元测试的允许列表强制执行。<br><br>- 当前真正的转变是无头后台智能体通过 webhook、工单和入站邮件保持企业运营状态实时更新。让它们 7×24 小时运行需要无凭据的 Docker 或 gVisor VPC 沙箱、基于 Temporal 或 DBOS 的 Postgres 持久化检查点、两周的 DRY_RUN=true 影子模式预热，以及将完整决策谱系流式传输到 Splunk、Datadog 或 Sentinel。<br><br>- 自建智能体运行时、购买 SaaS 编排器，还是 fork 开源项目。三种都可行。但有三项资产绝不能外包：由真实历史案例构建并作为 CI 门禁运行的黄金评估套件、你在 Langfuse 和 ClickHouse 中的完整执行轨迹，以及你内部带有逻辑模型别名和硬性支出上限的 LLM 网关。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Brain dump of what I'm seeing across Fortune 500 AI builds right now:<br><br>- Enterprise execs are happy to standardize on one cloud stack like in-account Bedrock or Azure OpenAI as long as it clears InfoSec and moves a real P&amp;L metric. What they actually want in an FDE engagement is someone to build the production harness and upskill their internal engineering org so their team can own it after handoff.<br><br>- Half the AI startups on earth are partnering with Big 4 consultancies and global SIs just to get past enterprise procurement. Then the engagement stalls at the Architecture Review Board because nobody wired PrivateLink inference, Okta or Entra ID On-Behalf-Of tokens, or inline PII tokenization before signing the SOW.<br><br>- Generic vector-search RAG is hitting a wall on complex enterprise workflows. The teams getting persistent agents to hold up in production are using just-in-time retrieval over an AST code graph and a domain knowledge graph, pulling only the exact slice of schemas and business rules needed mid-run.<br><br>- Platform engineering teams are done letting 40 business units file separate vendor security reviews for third-party integrations. The winning pattern is one internal, versioned MCP tool registry with audited, read-only-first connectors to SAP, Salesforce, ServiceNow, and Snowflake, enforced by unit-tested allowlists at the SDK layer.<br><br>- The real shift right now is headless background agents keeping enterprise operational state fresh off webhooks, tickets, and inbound emails. Running those 24/7 takes credential-free Docker or gVisor VPC sandboxes, durable checkpoints in Postgres behind Temporal or DBOS, two weeks of DRY_RUN=true shadow-mode burn-in, and full decision lineage streaming into Splunk, Datadog, or Sentinel.<br><br>- Build your own agent runtime, buy a SaaS orchestrator, or fork open source. All three can work. Just never outsource three assets: your golden eval suite built from real historical cases running as a CI gate, your full execution traces in Langfuse and ClickHouse, and your in-house LLM gateway with logical model aliases and hard spend ceilings.</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>VIEWE DeskNob 集成多种无线协议</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @IPv6dotnet · 2026-12-26 13:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">[X] VIEWE DeskNob – 一款售价 50 美元、搭载 ESP32-S31 的智能旋钮，配有 2.1 英寸触摸屏、Wi-Fi 6、Zigbee 和 Thread <a href="https://ipv6.net/news/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ipv6.net/news/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/</a> #IoT #IPv6 #M2M #InternetOfThings #tech #IoE</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">[X] VIEWE DeskNob – A $50 ESP32-S31 smart rotary knob with a 2.1-inch touchscreen, Wi-Fi 6, Zigbee, and Thread <a href="https://ipv6.net/news/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ipv6.net/news/viewe-desknob-a-50-esp32-s31-smart-rotary-knob-with-a-2-1-inch-touchscreen-wi-fi-6-zigbee-and-thread/</a> #IoT #IPv6 #M2M #InternetOfThings #tech #IoE</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>SGLang 在 MI355X 上超越 GPT-Ada</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @kevinmi920 · 2026-12-26 12:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">和团队一起做这个项目非常有趣。事实证明，你需要的只是 mega cook，然后 swarm 它。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Had a lot of fun working on this with the team. Turns out all u need is mega cook and swarm it.</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">SGLang <span style="font-size:12px;color:#999999;font-weight:400;">@sgl_project</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们带来一条圣诞节之夜的小更新 🎄<br><br>SGLang 现在在 8× AMD MI355X 上，对 Kimi K3.1 Pro 的成绩超过了 GPT-Ada 预览版！<br><br>在匹配 P90 交互性下的初步 AgentX 结果（单节点，FP4）：<br><br>c32：在 175 tok/s/user 下吞吐量 +60%<br>c48：在 112 tok/s/user 下吞吐量 +24%<br>c56：在 91 tok/s/user 下吞吐量 +19%，比 GPT-Ada 的峰值吞吐量高 14%</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A little Christmas night update from us 🎄<br><br>SGLang now beats the GPT-Ada preview for Kimi K3.1 Pro on 8× AMD MI355X!<br><br>Preliminary AgentX results at matching P90 interactivity (single node, FP4):<br><br>c32: +60% throughput at 175 tok/s/user<br>c48: +24% throughput at 112 tok/s/user<br>c56: +19% throughput at 91 tok/s/user, 14% above GPT-Ada’s peak throughput</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7d7ad0dc621f85a35950.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
