@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月26日 23:14">
+<title>AI技术雷达 · 12月26日 23:14 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;RiT 用原始注入 Transformer 改进速度预测</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;Agent 规则与技能定期精简 30%</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">11</span>&nbsp;&nbsp;TrueForge 开源 Agent 框架降 token 开销</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AgentCake 区分 AI 代理与爬虫流量</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @janetyxhu · 2026-11-19 14:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">越来越多的AI智能体访问你的网站，从Grok Bot到Muse。有些甚至购买或下载你的产品。你现在有三种流量。<br><br>1. 机器人：搜索和训练爬虫。<br>2. AI智能体：有些做短暂访问，也许是在为竞争对手做调研。另一些则会购买或注册。<br>3. 人类：仍然在这里，不过随着智能体承担更多任务，我们预计他们的流量份额会缩小。<br><br>当前的 analytics 难以跨提供商和行为来识别智能体。我构建了 AgentCake 来区分这些访问。它按名称识别超过140个AI智能体和450个机器人，并使用行为模型来帮助对会话进行分类。开源，可自托管在你自己的电脑或服务器上。<br><br>在 GitHub 上查看：<br><a href="https://github.com/tartini-ai/agent-traffic-analytics" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/tartini-ai/agent-traffic-analytics</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">More and more AI agents visit your website, from Grok Bot to Muse. Some even buy or download your product. You now have three kinds of traffic.<br><br>1. Bots: Search and training crawlers.<br>2. AI agents: Some make short visits, perhaps researching for a competitor. Others buy or sign up.<br>3. Humans: Still here, though we expect their share of traffic to shrink as agents take on more tasks.<br><br>Current analytics struggle to identify agents across providers and behaviors. I built AgentCake to tell these visits apart. It recognizes more than 140 AI agents and 450 bots by name and uses a behavioral model to help classify sessions. Open source and self-hosted on your own computer or server.<br><br>Check it out on GitHub:<br><a href="https://github.com/tartini-ai/agent-traffic-analytics" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/tartini-ai/agent-traffic-analytics</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/93e79a9d08088b7a34c4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/96fa5d766d6ecdbe8176.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>TradingView ICT 指标免费开源</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_zheergen · 2026-12-26 23:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">有意思！有人把 ICT 交易体系里的 SMT 背离、流动性关键位、开盘缺口和交易时段，做成了 9 个 TradingView 免费指标！<br><br>甚至可以同时监测纳指、标普 500 和道琼斯股指期货之间的走势背离。<br><br>matt0733/tradingview-indicators，基于 Pine Script v6 编写，源码免费公开。<br><br>主要针对日内期货交易设计，覆盖美股股指期货、黄金、原油及美国国债期货等市场。<br><br>核心亮点：<br><br>1️⃣ SMT 背离：自动对比多个关联市场，识别价格高低点之间的背离。<br><br>2️⃣ 关键价位：自动标记前月、前周、前日高低点及盘前高低点。<br><br>3️⃣ 季度理论：内置 ICT Quarterly Theory 的 8 个真实开盘价位。<br><br>4️⃣ 开盘缺口：自动绘制 NWOG、NDOG 和常规交易时段缺口，标记中线及四分位水平。<br><br>5️⃣ 交易时段：自动划分亚洲盘、伦敦盘、纽约上午盘、午间及下午盘。<br><br>6️⃣ 趋势云图：结合 EMA 4、EMA 20 和 SMA 20 判断趋势变化，支持反转提醒。<br><br>我比较喜欢它的 SMT 背离功能。<br><br>比如纳指突破前高，但标普 500 和道琼斯没有同步突破，指标就能自动标记这种市场分歧，不用再来回切换三个图表对比。<br><br>部分指标还支持 TradingView 的 Bar Replay，方便复盘历史行情。<br><br>做 ICT、SMC、股指期货和黄金日内交易的朋友，这套指标源码值得收藏！<br><br>仓库地址：<a href="https://github.com/matt0733/tradingview-indicators" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/matt0733/tradingview-indicators</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/869ac8ef574faf86d725.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">爱吃折耳根的Ace <span style="font-size:12px;color:#999999;font-weight:400;">@_zheergen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">我靠！以后在 YouTube 上看到不错的交易策略，直接把视频链接丢给 AI，就能帮你写成 TradingView 指标和回测策略了！<br><br>连交易逻辑拆解、代码编写、报错修复和性能优化，都有专门的 AI Skill 负责。<br><br>pinescript-agents，TradersPost 专门为 Claude Code 打造的一套 Pine Script v6 开发工具，内置 7 个专业 Skills。<br><br>以前看到别人分享交易系统，想自己验证一下，还得反复看视频、整理进出场条件，再想办法写成代码。<br><br>现在这套工具可以帮你完成大部分工作。<br><br>核心亮点：<br><br>1️⃣ 视频解析：提取 YouTube 交易视频中的策略逻辑，拆解成可编程的交易条件。<br><br>2️⃣ 指标生成：通过自然语言描述需求，生成 Pine Script v6 指标及策略源码。<br><br>3️⃣ 策略回测：编写回测逻辑，帮助分析胜率、收益及策略表现。<br><br>4️⃣ 代码调试：排查语法错误、指标重绘及交易逻辑问题。<br><br>5️⃣ 性能优化：优化计算效率、脚本加载速度及图表展示效果。<br><br>6️⃣ 内置模板：提供 RSI 背离、VWAP 通道、支撑阻力、突破及均值回归等源码模板。<br><br>我比较喜欢它的视频解析功能。<br><br>比如看到一个国外交易员分享的交易策略，直接把视频链接发给 Claude，让它提取开仓条件、止盈止损规则，再生成策略脚本，放到 TradingView 上跑一遍历史回测。<br><br>至于视频里没有讲清楚的交易条件，还是需要自己补充确认。<br><br>平时喜欢研究 TradingView 指标、交易策略，又不太会写代码的朋友，这套工具值得收藏！<br><br>GitHub：<br><a href="https://github.com/TradersPost/pinescript-agents" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/TradersPost/pinescript-agents</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/be09750901cfdd12d432.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>《中学生文库》48 本数学书 OCR 重排</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @syhily · 2026-12-26 07:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">把上世纪上海教育出版社出版的《中学生文库》系列里面的 48 本数学类的图书，进行了 OCR 和 Tex 重排。目前还在调整板式和内容，部分图片还未进行 Tikz 矢量化处理。但是你可以先行 clone 下来本地构建。<br><br><a href="https://github.com/syhily/middle-school-library" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/syhily/middle-school-library</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>仓颉输入法发明人朱邦复逝世</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Ivon852 · 2026-12-26 15:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">倉頡輸入法發明人 朱邦復 先生已於2026年12月25日過世，RIP。<br><br>消息來自朱邦復工作室網站。朱邦復先生是1980年代個人電腦興起的時候，提出要在台灣發展中文電腦編碼的重要人物，他不僅發明在tty顯示漢字的方法，提出漢字編碼，還發明了以字根為輸入漢字方法的倉頡輸入法，乃最早的中文輸入法之一。<br><br>最無私的地方在於，他並沒有以倉頡輸入法作為盈利工具，而是放棄版權，作為公有領域釋出，讓後人自由使用（相較之下嘸蝦米、自然、輕鬆、微軟注音等輸入法需要買授權）。<br><br>因此各大作業系統都有提供倉頡輸入法，Linux的倉頡輸入法（fcitx5-table-extra + cangjie5）更是GPL授權的自由軟體。<br><br>雖然我看不懂倉頡輸入法，但還是謝謝朱邦復先生對電腦中文化做出的貢獻。<br><br>因為我小時候學新注音為主，加上現在我會漢語拼音，不需要中文印刷的鍵盤就能打字，所以其實不是很能理解倉頡輸入法的好處？只看過一些老教授會用倉頡而不會其他的輸入方式。<br><br>據說用倉頡的話是比較不會因為電腦打字久了就忘記國字怎麼寫。且古早時代注音自動選字很智障的時候，倉頡是快又準的，一度是中打的速度評分標準。<br><br>現在我來試試看好了。Linux版和Android版Fcitx5都有提供倉頡輸入法。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bcd496cd5681ecc52534.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>RiT 用原始注入 Transformer 改进速度预测</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-12-26 22:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">当网络能够承载其输出所需的噪声信息时，预测图像空间速度可以奏效。<br><br>清华大学和上海期智研究院在一篇预印本中重新审视了这个问题，介绍了 RiT，即 Raw-injected Transformer。三项发现阐明了这一设计：<br><br>1. Patch-wise PCA 将主导图像结构与低方差方向分离。速度预测在受限的主子空间中有效，而随着更多次要方向被恢复，预测效果会恶化。保留它们的噪声坐标与在有限宽度骨干网络内学习结构相互竞争。<br><br>2. 干净图像预测有一条有用的旁路。将其输出直接转换为速度会使用当前的噪声图像，从而减少通过深层保留每个输入坐标的需要。在低秩观测下，分析刻画了条件均值如何填补被丢弃的分量。<br><br>3. RiT 为速度预测提供了一个轻量级的原始条件解码器和一个输出捷径。在 ImageNet 256×256 上，经过600个 epoch 并使用无分类器引导后，RiT-B 报告 FID-50K 为 3.01，而 JiT-B 为 3.66。这支持让架构与目标相匹配，而不是宣称速度预测天生较差。<br><br>是什么扼杀了 v-prediction？从 Patch-wise PCA 视角看像素空间流匹配<br><br>论文：<a href="https://arxiv.org/abs/2611.12852" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.12852</a>  <br>代码：<a href="https://github.com/THUMAI-Lab/RiT" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/THUMAI-Lab/RiT</a>  <br>我们的报道：<a href="https://www.jiqizhixin.com/articles/2026-12-05-6" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-05-6</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Predicting image-space velocity can work when the network can carry the noisy information its output needs.<br><br>Tsinghua University and Shanghai Qi Zhi Institute revisit this problem in a preprint introducing RiT, the Raw-injected Transformer. Three findings clarify the design:<br><br>1. Patch-wise PCA separates dominant image structure from low-variance directions. Velocity prediction works in restricted principal subspaces, then deteriorates as more minor directions are restored. Preserving their noisy coordinates competes with learning structure inside a limited-width backbone.<br><br>2. Clean-image prediction has a useful bypass. Converting its output to velocity directly uses the current noisy image, reducing the need to preserve every input coordinate through deep layers. Under low-rank observations, the analysis characterizes how conditional means fill discarded components.<br><br>3. RiT gives velocity prediction a lightweight raw-conditioned decoder and an output shortcut. On ImageNet 256×256, RiT-B reports FID-50K 3.01 versus JiT-B's 3.66 after 600 epochs with classifier-free guidance. This supports matching architecture to objective, rather than declaring velocity prediction inherently inferior.<br><br>What kills v-prediction? A Patch-wise PCA Perspective on Pixel-Space Flow Matching<br><br>Paper: <a href="https://arxiv.org/abs/2611.12852" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2611.12852</a>  <br>Code: <a href="https://github.com/THUMAI-Lab/RiT" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/THUMAI-Lab/RiT</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-12-05-6" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-05-6</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ffd3f6faf409b7090768.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>《超かぐやメシ！》动画化确定</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Cho_KaguyaHime · 2026-12-26 20:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">──────✩₊⁺⋆🥞⋆⁺₊✧──────<br><br>   『#超かぐやメシ！』动画化决定！<br><br>─────────────────<br><br>电影《超かぐや姫！》的工作人员献上的<br>描绘“圆满结局”之后的故事🍽️ </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">──────✩₊⁺⋆🥞⋆⁺₊✧──────<br><br>   『#超かぐやメシ！』アニメ化決定！<br><br>─────────────────<br><br>映画『超かぐや姫！』スタッフが贈る<br>“めでたし”のその先を描く物語🍽️ </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/29e68a4fbf7341c73695.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GlassPlayer 开源 Rust 视频播放器</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-26 22:19</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>【开发者自荐】GlassPlayer — 用Rust编写的Windows现代视频播放器。支持实时玻璃界面、原生 HDR 输出与 Dolby Vision 色调映射，可选 NVIDIA RTX 超分辨率、视频 HDR 和 VFG 插帧。<br><a href="https://meta.appinn.net/t/topic/100103" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/100103</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>启椟 Durn 本地学习表达习惯输入法</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-26 22:19</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>【开发者自荐】启椟 Durn：能学习个人表达习惯的本地中英文智能输入法<br><a href="https://meta.appinn.net/t/topic/100102" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/100102</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent 规则与技能定期精简 30%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HiTw93 · 2026-12-26 22:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">每隔几个月，你应该删除20%到30%的智能体规则和技能。<br><br>模型一直在变得更聪明。旧的防护栏和分步变通方案不再有帮助，反而开始拖累更新的模型。最终，你所有智能体的规则和技能加起来应该能装进一页纸。<br><br>我刚删掉了自己三分之一的技能和上下文文件。如果你使用 Waza，更新它并让它修剪你的规则。否则，把下面这段精简提示词粘贴到 Claude Code、Codex 或 Antigravity 中：<br><br>帮我修剪这个项目的智能体上下文和我已安装的技能。先给我一份审批清单；在我确认之前不要编辑任何文件。<br><br>1. 先审计每一轮都会加载的内容：根目录 AGENTS.md / CLAUDE.md、全局规则、未限定范围的 .claude/rules、技能描述和记忆索引，并给出各自的大小。大多数臃肿并非写多了；只是加载时机不对。对每个部分提出修复、删除、移动、重写或保留的建议，并附一行理由。<br><br>2. 删默认行为，绝不删约束。删除能力强的模型自己就会遵循的建议，比如“编辑前先阅读”或“运行测试”。绝不删除模型无法猜到的东西：我的偏好、被否决的方案及原因、隐蔽陷阱、“从不写入”或“从不上传”这类半句防护栏、有日期的决定，或围绕删除数据、花钱、发布、重写已推送历史的一次性关卡规则。<br><br>3. 把每条规则放在正确的层。跨项目的硬约束留在全局，需要判断的工作流放进技能，仓库命令属于项目指南，确定性检查变成脚本或钩子。把“做 Y 之前先读 X”变成钩子而不是提示词。在判定某个技能未被使用之前，先查看真实的调用日志，并注意根目录 CLAUDE.md 可能掩盖 AGENTS.md。<br><br>4. 先逐字移动，再压缩为目标。在收紧之前，先把各行逐字移到按路径限定的规则、嵌套的 AGENTS.md 或技能的 references/ 中，这样约束在重写过程中绝不会消失。说明完成的样子和所需的证据，而不是分步路线；只有当顺序本身就是约束时才保留严格顺序。<br><br>5. 用一个全新的智能体和一个暗号来验证。只把删除的行和仓库交给另一个智能体，不给你的推理过程，让它按关键名词检查是否有任何约束消失了。在一个被移动的文件里埋一个暗号，开一个新会话，读取一个匹配的文件确认它被加载，再读取一个不匹配的文件作为阴性对照。<br><br>6. 冻结一个上限。在我们的验证脚本中加入一个轻量的大小检查，让始终加载的上下文只能随时间缩小，绝不悄悄反弹增长。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Every few months, you should be deleting 20% to 30% of your agent rules and skills.<br><br>Models keep getting smarter. Old guardrails and step-by-step workarounds stop helping and start holding newer models back. Eventually, all of your agent's rules and skills combined should fit on a single page.<br><br>I just trimmed a third of my own skills and context files. If you use Waza, update and ask it to prune your rules. Otherwise, paste this compact prompt into Claude Code, Codex, or Antigravity:<br><br>Help me prune this project's agent context and my installed skills. Give me an approval checklist first; do not edit any files until I confirm.<br><br>1. Audit what loads on every turn first: root AGENTS.md / CLAUDE.md, global rules, unscoped .claude/rules, skill descriptions, and the memory index, with sizes for each. Most bloat isn't over-written; it's just loaded at the wrong time. Propose fix, delete, move, rewrite, or keep for each section with a one-line reason.<br><br>2. Cut defaults, never cut constraints. Delete advice a capable model already follows on its own, like &quot;read before editing&quot; or &quot;run tests&quot;. Never delete what a model cannot guess: my preferences, rejected approaches and why, silent traps, half-sentence guardrails like &quot;never writes&quot; or &quot;never uploads&quot;, dated decisions, or one-way-door rules around deleting data, spending money, publishing, or rewriting pushed history.<br><br>3. Put every rule in the right layer. Cross-project hard constraints stay global, workflows needing judgment go into skills, repo commands belong in project guides, and deterministic checks become scripts or hooks. Turn &quot;before doing Y, read X&quot; into a hook instead of a prompt. Check real invocation logs before calling a skill unused, and watch out for a root CLAUDE.md masking AGENTS.md.<br><br>4. Move verbatim first, then compress to goals. Move lines to path-scoped rules, nested AGENTS.md, or skill references/ word for word before tightening, so constraints never vanish during a rewrite. State what done looks like and what proof is required instead of step-by-step routes; only keep strict order when order is the constraint.<br><br>5. Verify with a fresh agent and a codeword. Hand only the deleted lines and the repo, without your reasoning, to a separate agent to check by key nouns whether any constraint disappeared. Plant a codeword in a moved file, open a new session, read a matching file to confirm it loads, and a non-matching file as a negative control.<br><br>6. Freeze a ceiling. Add a lightweight size check to our verification script so the always-loaded context can only shrink over time, never silently grow back.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/5e6059d9f6b282ddd082.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 领域专用加速器与能效优化</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @antgrasso · 2026-12-26 22:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们正在按自己的样子构建AI，所以我认为它值得一套量身定制的西装：一枚为它必须从事的工作类型而设计的芯片。<br><br>领域专用加速器可减少处理时间和能耗，同时保持任务所需的质量。<br><br>微博 @antgrasso<br><br>在技术领域，我们称这些处理器为领域专用加速器。<br><br>其思路是围绕某一类AI工作负载的计算需求来设计硬件。例如，可以设计一款处理器来并行执行神经网络所需的许多乘法运算。<br><br>然而，执行计算只是工作的一部分。<br><br>在内存和计算单元之间移动数据也会消耗能量。设计芯片时让数据在靠近处理位置的地方复用，可以减少这些传输。<br><br>数值精度也值得关注。如果AI模型能用更少的比特表示数字就达到所需精度，为什么还要为更高的精度分配硬件资源？<br><br>当然，专用化会牺牲一些灵活性。为某一类AI工作负载优化的处理器在执行其他任务时效率可能较低。<br><br>在去找裁缝之前，我们需要知道这套西装要用来做什么。<br><br>#AI #Semiconductors #AIAccelerators #EnergyEfficiency</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We are building AI in our own image, so I think it deserves a tailor-made suit: a chip designed for the kind of work it has to do.<br><br>Domain-specific accelerators reduce processing time and energy consumption while preserving the quality needed for the task.<br><br>Microblog @antgrasso<br><br>In technology, we call these processors domain-specific accelerators.<br><br>The idea is to design hardware around the computational requirements of a particular class of AI workloads. For example, a processor can be designed to execute many of the multiplications required by a neural network in parallel.<br><br>However, performing calculations is only part of the work.<br><br>Moving data between memory and computing units also consumes energy. Designing the chip to reuse data close to where it is processed can reduce these transfers.<br><br>Numerical precision deserves attention too. If an AI model can achieve the required accuracy using fewer bits to represent numbers, why allocate hardware resources to a higher precision?<br><br>Of course, specialization comes at the expense of some flexibility. A processor optimized for one class of AI workloads may be less efficient when executing others.<br><br>Before going to the tailor, we need to know what we will use the suit for.<br><br>#AI #Semiconductors #AIAccelerators #EnergyEfficiency</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/867ea4d193bd538e44ef.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>TrueForge 开源 Agent 框架降 token 开销</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_avichawla · 2026-12-26 22:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">一个被装配的 LLM 智能体，讲清楚了！<br><br>两个智能体可以在同一任务上运行同一个模型，并按预期完成。但其中一个可能花费将近3倍的 token 来完成该任务。<br><br>额外的用量源于包裹在它们外面的代码，这些代码决定每次调用时什么进入模型的上下文，以及调用多少次。<br><br>例如，考虑一个在某一步返回了50k token JSON 的工具。如果它留在上下文中，模型将在后续每一步继续重新读取那个负载。<br><br>工具定义也是如此。<br><br>一个服务器可以暴露50个工具，每个都有名称、描述以及输入和输出 schema。<br><br>默认情况下，从第一次调用起它们全都会留在提示词中，无论智能体是否使用它们。<br><br>然而，一个最优构建的 harness 可以避免模型承担这种不必要的认知负担。<br><br>更具体地说，harness 工程的一个核心设计原则是在恰当的时间把东西从模型中推出去：<br><br>- 记忆持有权重和上下文不应承载的状态。<br>- 技能持有程序性知识。这些涵盖使通用模型专门化的操作流程和启发式方法。<br>- 协议持有面向用户、其他智能体和工具的交互契约。<br><br>请注意，上下文并不会永久消失。<br><br>它总是在需要时被加载，而 harness 决定加载多少以及何时加载。<br><br>例如，为了管理一个50k token 的负载，harness 可以把它写入文件并在上下文中保留预览和路径，把工作交给一个结束后其上下文被丢弃的子智能体，或者在对话超过阈值后对较早的消息进行摘要。<br><br>如果你想看实践中如何做到，TrueForge 是一个已经实现了这些实践的开源 harness。<br><br>除非开启预加载，否则工具 schema 会被延迟加载，大型响应会写入沙箱文件，生成的代码通过 harness 回调工具，因此沙箱从不持有凭证。<br><br>我在开头谈到的两个智能体来自 DevRev 的 Enterprise-Bench。TrueForge 在同一个模型上解决了与 Claude Managed Agents 相同数量的任务，使用的 token 略多于三分之一，工具调用少约40%。<br><br>这是 GitHub 仓库：<a href="https://github.com/truefoundry/trueforge" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/truefoundry/trueforge</a><br><br>（别忘了给它点星 ⭐ ）<br><br>我还写了一篇完整拆解，说明一次运行中智能体的 token 究竟去了哪里，涵盖上下文记账、上述策略以及基准测试的详细内容，TrueForge 与我合作完成了这篇文章。<br><br>在下面阅读。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A harnessed LLM agent, clearly explained!<br><br>Two agents can run the same model on the same task and finish as expected. But one of them can spend nearly 3x the tokens to complete the task.<br><br>The extra usage originates from the code wrapped around them, which decides what reaches the model's context on each call and how many calls there are.<br><br>For instance, consider a tool that returned 50k tokens of JSON at some step. If it stays in the context, the model will continue to read that payload again at every subsequent step.<br><br>Tool definitions behave the same way.<br><br>A server can expose 50 tools, each with a name, a description, and an input and output schema.<br><br>By default, all of them will stay in the prompt from the first call, whether the agent uses them or not.<br><br>However, an optimally built harness can avoid that unnecessary cognitive load on the model.<br><br>More specifically, one core design principle of harness engineering is to push things out of the model at the right time:<br><br>- Memory holds the state that weights and context shouldn't carry.<br>- Skills hold procedural knowledge. These cover the operating procedures and heuristics that specialize a general model.<br>- Protocols hold the interaction contracts for users, other agents, and tools.<br><br>Do note that the context never disappears permanently.<br><br>It is always loaded when needed, and the harness decides how much is loaded and when.<br><br>For instance, to manage a 50k token payload, a harness can write it to a file and keep a preview and a path in context, hand the work to a subagent whose context is discarded afterwards, or summarize the older messages once the conversation passes a threshold.<br><br>If you want to see this in practice, TrueForge is an open-source harness that already implements these practices.<br><br>Tool schemas are deferred unless preloading is switched on, large responses go to a sandbox file, and generated code calls tools back through the harness, so the sandbox never holds the credentials.<br><br>The two agents I talked about at the top are from DevRev's Enterprise-Bench. TrueForge solved the same number of tasks as Claude Managed Agents on the same model, using a bit over a third of the tokens and around 40% fewer tool calls.<br><br>Here's the GitHub repo: <a href="https://github.com/truefoundry/trueforge" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/truefoundry/trueforge</a><br><br>(don't forget to star it ⭐ )<br><br>I also wrote a full breakdown of where agent tokens actually go inside a run, covering context accounting, the strategies above, and the benchmark in detail, and TrueForge worked with me to put this together.<br><br>Read it below.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/88e9d1a9e47c1626c86e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Avi Chawla <span style="font-size:12px;color:#999999;font-weight:400;">@_avichawla</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="http://x.com/i/article/2091778455302238208" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://x.com/i/article/2091778455302238208</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="http://x.com/i/article/2091778455302238208" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://x.com/i/article/2091778455302238208</a></p>
+  </section></section>
+  
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
