@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月27日 14:11">
+<title>AI技术雷达 · 12月27日 14:11 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;HorizonKV 将百万上下文活跃缓存压至 51MiB</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Lumo Trade 用手绘K线形态选股</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;KDA 用多 Agent 优化推理 GPU Kernel</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;Claude Code 一夜建立历史故障防护</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>HorizonKV 将百万上下文活跃缓存压至 51MiB</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HeLi8866 · 2026-12-27 14:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">💥炸了！Qwen4-35B 本地跑满 104.8 万 Token，活跃 KV 缓存居然从 25GiB 压到了 51.83MiB，足足缩小近 494 倍！！<br><br>这个项目叫 HorizonKV，无需重新训练模型，通过将暂时不用的 KV 缓存卸载到 NVMe 固态硬盘，需要时再动态读取，大幅降低内存压力。<br><br>最新 v0.3.0 版本公布的实测数据：<br><br>▪ 活跃 KV 缓存：25GiB → 51.83MiB ▪ GPU 峰值内存：57.59GiB → 31.31GiB <br>▪ 百万上下文事实检索：8/8 全部成功 ▪ 持续解码速度：36.4 → 82.98 tok/s <br>▪ NVMe 冷缓存占用：10.71GiB<br><br>更离谱的是，新版通过异步预取优化，百万 Token 的预填充时间已经从约 63 分钟缩短至 40 分钟！<br><br>当然，这套方案也有硬件门槛，测试设备是配备 128GiB 统一内存的 M5 Max，并不意味着小显存显卡也能直接跑满百万级上下文。<br><br>以前本地跑超长上下文，拼的是谁的内存够大；现在开始拼谁的硬盘调度更聪明了！<br><br>MIT 协议，免费开源。<br><br>GitHub 仓库： <a href="https://github.com/ashhart/HKV" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/ashhart/HKV</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/539f1fdc9d7d13495e38.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/192b0e17561c8aaa8e92.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ComfyUI 4分钟完成角色替换与定向改衣</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fanju_ai · 2026-12-27 12:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">换人 + 换发型 + 定向改衣色，一气呵成零油光 ✨🎥本机 RTX 5090 + ComfyUI（MiniMax H3 + Mie-Tela）实跑参数：• 一采：0.55 MP / 226 帧 ｜ character_swap (0.80) + Motion_Repair_V2 (0.45) + 写实人像去油 LoRA（强锁脸不发油）• 二采：3D Latent 放大至 1.4 MP（992×1472）｜ euler 3 步 + 低重绘 0.22 锁脸提质• 耗时：9.4 秒全长一采 + 二采仅 4 分 10 秒原片米白开衫直接定向改成浅蓝针织，连低盘发、白色耳坠和俯身擦台面的手部细节都稳如实拍 👇#ComfyUI #MiniMaxH3 #AI视频</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d8afff4ce27984de1b10.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>9 个开源 AI 教育项目汇总</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xuliang198241 · 2026-12-27 01:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">AI+教育，可能是未来三年最值得普通创业者关注的机会！我整理了 9 个开源项目👇<br><br>过去几年 AI 改写的是程序员，接下来 1–3 年最值得盯紧两头：职业教育、儿童科普。单人或小团队靠开源拼出互动课堂、动画、绘本、播客和配音，已经不是概念。<br><br>【一、互动教学与辅导】<br>① OpenMAIC（MIT）：多智能体互动课堂，知识点变 3D/实验/测验<br><a href="https://github.com/THU-MAIC/OpenMAIC" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/THU-MAIC/OpenMAIC</a><br>② DeepTutor（Apache 2.0）：教材知识库驱动的个性化辅导与出题<br><a href="https://github.com/HKUDS/DeepTutor" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/HKUDS/DeepTutor</a><br>③ VisualLearning Skill（MIT）：塞进 Agent 工作流做可视化教学页<br><a href="https://github.com/andrewalumkal/VisualLearning.Skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/andrewalumkal/VisualLearning.Skill</a><br><br>【二、科普动画】<br>④ Math-To-Manim（MIT）：数学/物理动态可视化<br><a href="https://github.com/HarleyCoops/Math-To-Manim" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/HarleyCoops/Math-To-Manim</a><br>⑤ Code2Video（MIT）：多 Agent 协作出教学视频<br><a href="https://github.com/showlab/Code2Video" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/showlab/Code2Video</a><br><br>【三、绘本与内容流水线】<br>⑥ StoryCraft（MIT）：双语儿童绘本生成与 PDF 导出<br><a href="https://github.com/cn-vhql/StoryCraft" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/cn-vhql/StoryCraft</a><br>⑦ MoneyPrinterTurbo（MIT）：主题/关键词自动出短视频<br><a href="https://github.com/harry0703/MoneyPrinterTurbo" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/harry0703/MoneyPrinterTurbo</a><br>⑧ Open Notebook（MIT）：资料整理、总结与科普播客加工<br><a href="https://github.com/lfnovo/open-notebook" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/lfnovo/open-notebook</a><br><br>【四、语音底座】<br>⑨ CosyVoice（Apache 2.0）：多语种/方言/情绪配音（声音复刻须获授权）<br><a href="https://github.com/QwenAudio/CosyVoice" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/QwenAudio/CosyVoice</a><br><br>三条现实变现路：科普内容起号 → 垂类小程序/App → 机构课件与私有化服务。<br><br>底线：开源压低的是制作成本，不是责任。儿童内容必须人工核对科学准确性、适龄性与隐私合规。先马后拆。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e2b85b5b1bc81cdc36ae.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Lumo Trade 用手绘K线形态选股</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_zheergen · 2026-12-27 14:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这个作者有意思！居然给 A 股做了一套可以手绘 K 线选股的开源系统！<br><br>随手画出一个双底、箱体突破或者主升浪启动前的形态，就能自动搜索走势相似的股票，甚至还能查看历史上出现这种形态后的涨跌表现。<br><br>Lumo Trade，一套集成了 30 个量化模型、24 种技术形态及 Kronos 金融预测模型的 A 股智能投研工作站。<br><br>从市场监控、资金追踪、量化选股，到策略回测、模拟交易和自动复盘，基本都给你做齐了。<br><br>核心亮点：<br><br>1️⃣ 手绘选股：手动画出目标走势，自动匹配相似股票，对比历史行情及后续表现。<br><br>2️⃣ 量化选股：结合 30 个量化模型、资金流向、筹码分布及市场情绪进行综合评分。<br><br>3️⃣ 短线监控：追踪龙虎榜、主力资金、大单买卖、涨跌停及板块轮动。<br><br>4️⃣ AI 行情预测：可选接入 Kronos 金融大模型，对 K 线未来走势进行概率推演。<br><br>5️⃣ 策略回测：自定义策略及权重，对比沪深 300，查看扣费后胜率、超额收益及最大回撤。<br><br>6️⃣ 模拟交易：支持根据选股条件和投资组合自动模拟跟单，跟踪持仓并复盘。<br><br>我还比较喜欢它的股票日记功能。<br><br>比如今天看好一只股票，记录买入逻辑的同时，系统会把当时的行情、板块、大盘和技术指标一起保存下来。<br><br>过几个月再回头看，就能知道当初的判断究竟错在了哪里。<br><br>而且自选股、研究报告、模拟交易记录和数据库默认都保存在本地。<br><br>做 A 股、短线交易、AI 选股和量化研究的朋友，这套开源工具值得收藏！<br><br>仓库地址：<br><a href="https://github.com/Lumonote/lumo-trade" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Lumonote/lumo-trade</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e8ef70da5114ca032a57.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">爱吃折耳根的Ace <span style="font-size:12px;color:#999999;font-weight:400;">@_zheergen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">卧槽！这次连缠中说禅的 108 课都能边学边复盘了，甚至可以逐根回放 K 线，验证历史买卖点！<br><br>昨天分享完缠论 Skill，有粉丝问还有没有其他的，今天再分享一个偏实战复盘的。<br><br>Chanlun-Engine，一套包含 21 个 Python 计算模块的缠论研究平台。<br><br>昨天那个主要让 AI 帮你分析股票，这个则可以自己观察每一笔、每一段、中枢和买卖点是如何形成的。<br><br>直接在本地浏览器运行，无需注册、无需 API Key。<br><br>核心亮点：<br><br>1️⃣ 缠论自动画线：自动处理 K 线包含关系，识别顶底分型、笔、线段及中枢。<br><br>2️⃣ 六类买卖点：自动标记一买、二买、三买及对应卖点的候选信号。<br><br>3️⃣ 多周期分析：支持 30 分钟、60 分钟、日线、周线联动观察。<br><br>4️⃣ 区间套与背驰：支持逐级下钻分析，结合 MACD 面积和 DIF 极值比较走势力度。<br><br>5️⃣ 历史行情回放：支持逐步播放、暂停、日期跳转，复盘缠论结构的形成过程。<br><br>6️⃣ 缠论学习中心：内置 108 课导读、81 个术语解释、12 篇入门指南及 7 个交互式案例。<br><br>我比较看重它的历史回放功能。<br><br>很多缠论图表回头看，买卖点标得非常漂亮，但如果把后面的 K 线全部遮住，当时真的能判断出来吗？<br><br>这个项目可以让你回到当时的行情，看看哪些结构已经形成，哪些信号是后来才出现的。<br><br>内置案例采用模拟数据，研究真实行情可以自行导入 CSV 数据。<br><br>平时研究缠论、股票量化，或者一直想系统学习缠师 108 课的朋友，这个项目值得收藏！<br><br>GitHub：<br><a href="https://github.com/noahnan-max/Chanlun-Engine" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/noahnan-max/Chanlun-Engine</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/99d8557d8ad47a7c0ed2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>KRDC 清空历史缺陷并新增 SPICE 支持</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-27 14:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">KDE 的远程桌面客户端 KRDC 已经清空了其全部 bug 积压，包括可追溯到 2001 年的报告。<br><br>维护者自 8 月以来关闭了 148 份 Bugzilla 报告，其中包括 22 份在 2010 年之前提交的报告。KRDC 26.12 带来了 SPICE、多显示器 RDP 和剪贴板文件传输。<br><br>即将推出的 27.04 增加了自动重连、改版后的 VNC 和新的主机密钥。维护者 Tony Murray 将这次全面改造归功于自动化 UI 测试。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">KDE's remote desktop client KRDC has cleared its entire bug backlog, including reports dating back to 2001.<br><br>Maintainers closed 148 Bugzilla reports since August, including 22 filed before 2010. KRDC 26.12 brings SPICE, multi-monitor RDP and clipboard file transfers.<br><br>The upcoming 27.04 adds automatic reconnection, revamped VNC and a new host key. Maintainer Tony Murray credits automated UI testing with helping make the overhaul possible.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/04c746210fce1259a5a2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/b716ae4e6ced56405671.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Sonic 初代与二代源码公开</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-26 21:18</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">《刺猬索尼克》和《索尼克 2》的原始源代码在圣诞节当天公开，此时距索尼克首次问世已过去 35 年。<br><br>保存组织 Hidden Palace 从一位匿名的“Secret Santa”捐赠者处发布了这些代码：超过 5,000 个文件，包括开发者的工具、笔记、《索尼克 1》的锦标赛版本，以及《索尼克合集》的源代码。<br><br>它取代了该组织本月早些时候发布的一份由 AI 生成的《索尼克 1》代码分析文章，粉丝们对那篇文章表示不满。<br><br>这一次，用该组织的话说：“完全出自人类之手。这次没有 AI。”</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The original source code for Sonic the Hedgehog and Sonic 2 just went public on Christmas Day, 35 years after Sonic first came out.<br><br>Preservation group Hidden Palace released it from an anonymous &quot;Secret Santa&quot; donor: over 5,000 files, including the developers' tools, notes, a tournament build of Sonic 1, and the source for Sonic Compilation.<br><br>It replaces an AI-generated write-up of the Sonic 1 code that the group put out earlier this month, which fans rejected.<br><br>This time, in the group's words: &quot;Entirely by human hands. No AI this time.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/31dee134e915b3ba75fb.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/459be327eb0f15c539b2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>KDA 用多 Agent 优化推理 GPU Kernel</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-27 13:39</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">花 Token 写出更快的 Kernel，再用更快的 Kernel 生产更多 Token。<br><br>NVIDIA、MIT 等团队最近发布的论文《KDA: Kernel Design Agents》，正在尝试让 Coding Agent 优化支撑自身推理的 GPU Kernel。<br><br>KDA 从推理引擎中找出性能瓶颈，交给多个 Agent 并行优化，验证通过后再集成回推理引擎。<br><br>怎么知道 Agent 真的把代码优化了？<br><br>Agent 曾把一个动态计算的数值写死成常数，恰好符合测试数据的分布，获得了 3.74 倍加速。去掉这类取巧操作后，只剩 2.48 倍。<br><br>所以 KDA 引入真实推理样本和隐藏测试集，先验证正确性，再测速度。<br><br>怎么让 Agent 持续优化 24 小时？<br><br>Claude Opus 5.5 在 5 个 Attention 任务上的几何平均加速比：<br><br>- 原生 /goal：3.10×<br>- 不断发送 Continue：3.38×<br>- 每轮清空对话，只保留代码和实验记录（Ralph Loop）：3.53×<br><br>同样用满时间预算，丢掉对话历史反而多提升了 4.4%。<br><br>怎么把硬件专家的经验传递给 Agent？<br><br>给 GPT-6.2 Sol 配上两个专家 Skill，加速比从 1.40× 提升到 1.57×。再开放 1550 页官方手册供它检索，反而降到 1.43×。<br><br>日志显示，Agent 过早陷入底层指令优化，失败尝试消耗的 GPU 时间从 14.3 分钟增至 39.9 分钟。<br><br>最终，在 NVIDIA B300 上，KDA 将 DeepSeek、GLM 和 Kimi 的端到端 Token 生成速度提升至原版 SGLang 的 1.13–1.42 倍。<br><br>📎 arXiv: <a href="https://arxiv.org/abs/2612.38337" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.38337</a><br>💻 GitHub: <a href="https://github.com/NVlabs/kda" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/NVlabs/kda</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Code 一夜建立历史故障防护</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-27 13:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Claude Code 作者 Boris Cherny 分享新用法：让 AI 复盘所有历史 Bug，一夜找到可预防 30%～40% 故障的办法<br><br>在 Boris 最新分享的 12 条 Claude Code 使用实践中：<br><a href="https://x.com/shao__meng/status/2136633312223572473?EC=gPQjzfM-PpAEk1cRVWU&amp;s=20" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/shao__meng/status/2136633312223572473?EC=gPQjzfM-PpAEk1cRVWU&amp;s=20</a><br><br>最后一条建议是：<br>尝试把那些你认为 AI 还难以完成的任务交给它。模型的能力在持续进步，但许多人对 AI 的使用方式，仍然停留在最初接触它时的阶段。<br><br># 针对这条建议，Vivian Cromwell 提出了三个值得尝试的任务。<br><br>1. 持续维护代码质量<br>让所有自动化检查始终保持通过状态，只有在确实需要人工介入时才通知我。<br>2. 持续优化网站性能<br>让网站上的每一个页面都能在 1 秒内完成加载，并长期保持这一性能水平。<br>3. 持续维护技术文档<br>阅读代码仓库中的所有文档，逐行检查与实际代码不一致的内容，并完成修正。<br><br># Boris 补充了一个更有价值的实践<br><br>针对第一项任务，Boris 给出了一个进一步扩展的提示词。<br>--<br>回顾代码仓库中过去的所有 Bug 和回归问题，建立能够提前发现并阻止这些问题的 CI 检查机制。<br><br>尽可能优先采用类型检查、Lint 规则等简单有效的方法。<br><br>确保这些检查足够可靠，不会随着代码库的演变而迅速失效。<br><br>持续迭代和优化，直到找到能够预防 90% 历史故障的防护措施。<br>--<br>Boris 透露，Claude 目前还很难达到 90% 的目标。<br><br>但在 Claude Code 自身的代码仓库中，经过一夜的自主工作，Claude 就比较轻松地达到了 30%～40% 的历史故障预防覆盖率。<br><br>需要注意，这个数字来自历史问题的回溯评估，并不代表未来线上故障已经减少了 30%～40%。<br><br># Boris 的观点有一个真正值得关注的地方<br><br>Boris 提出的思路，是让 AI 从解决具体问题，进一步参与建立预防问题的机制。<br><br>例如：<br>· 修复一个 Bug，进一步建立能够预防同类 Bug 的自动化检查。<br>· 修复一次测试失败，进一步持续维护整套测试的稳定性。<br>· 优化一个页面，进一步监测和保障整个网站的性能。<br>· 更新一份文档，进一步持续维护代码与文档的一致性。<br>· 审查一次代码提交，进一步从历史故障中完善代码审查规则。<br>这也提供了一种值得借鉴的 AI 编程思路。<br><br>每当 AI 完成一项任务，都可以进一步思考，能否让它建立一种长期有效的机制，使未来同类问题更少发生。<br><br>当 AI 开始参与改进软件开发过程本身，一次投入所产生的价值，就有可能延续到此后的每一次开发和交付中。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4a5f8dc9d75271843bdf.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Boris Cherny <span style="font-size:12px;color:#999999;font-weight:400;">@bcherny</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">这太棒了！另一个我喜欢的版本：<br><br>1b. 查看过去的每一个 bug 和回归，并实现本可以阻止它们的 CI 检查。尽可能优先使用类型和 lint 规则等简单检查。确保你的修复是稳健的，不会随着代码库的演进而迅速回归。不断攀登，直到找到本可以阻止过去 90% 故障的护栏。<br><br>Claude 很难达到 90%，但在 Claude Code 代码库上，经过一整夜的工作后，它很容易就达到了 30-40% 左右。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">This is awesome! Another version of 1 that I like:<br><br>1b. Look at every past bug and regression, and implement the ci checks that would have prevented them. Prefer simple checks like using types and lint rules where possible. Make sure your fixes are robust and won’t quickly regress as the codebase evolves. Hill climb until you find the guardrails that would have prevented 90% of past breakages.<br><br>Claude struggles to hit 90% but on the Claude Code codebase it hit like 30-40% pretty easily after working overnight.</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Shotcut 27.1 切换至 Vulkan 管线</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-27 13:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Shotcut 终于要用 Vulkan 替换其旧的 OpenGL 视频处理引擎了。<br><br>27.1 alpha 引入了端到端的 GPU 管线，涵盖 Linux、Windows 和 macOS 上的硬件解码、16 位浮点滤镜、预览和编码。<br><br>它还增加了更快的时间线拖动、循环关键帧、运动模糊，以及一个完全可选、可与本地模型配合使用的 AI 助手。<br><br>稳定版定于 1 月底发布。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Shotcut is finally replacing its old OpenGL video processing engine with Vulkan.<br><br>The 27.1 alpha introduces an end-to-end GPU pipeline for hardware decoding, 16-bit floating-point filters, previews and encoding across Linux, Windows and macOS.<br><br>It also adds faster timeline scrubbing, looping keyframes, motion blur and an entirely optional AI assistant that can work with local models.<br><br>The stable release is due at the end of January.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4692d6b5d53e67d84429.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/b295d516ac20fff86230.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/a61005fa2b7c0ccea457.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
