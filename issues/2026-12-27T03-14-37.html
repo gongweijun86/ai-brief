@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月27日 11:14">
+<title>AI技术雷达 · 12月27日 11:14 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;DeepSeek Harness 删除 Workflow 改由插件编排</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;kvbits 将 KV Cache 压缩至 1/72</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Zector 用 Zig 实现零依赖向量检索</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;WeKnora v0.9.3 支持 Agent 预算分账与防循环</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DeepSeek Harness 删除 Workflow 改由插件编排</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @gaojingyu · 2026-12-27 08:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">DeepSeek Harness 0.4 把 Workflow 删了。<br><br>有意思的是，DeepSeek 当初的设计文档里明确写着要兼容 Claude Code 的 Dynamic Workflows，连函数名都一样。<br><br>对比了一下 Codex、Claude Code 和 DeepSeek Harness，发现三家对 Agent 基础能力的抽象已经非常接近了。<br><br>- Tool：封装具体操作。<br>- MCP：接入外部系统。<br>- Skill：封装专业知识和工作方法。<br>- SubAgent：独立承担子任务。<br>- Code Mode：通过代码动态编排工具调用，DeepSeek 称之为 PTC。<br><br>但在这几种基础能力之上，三家走出了不同的方向。<br><br>Codex，提供通用的 Agent 执行能力。<br><br>通过任务委派、消息传递、代码执行等基础能力，让 Agent 自己组织任务。<br><br>Claude Code，提供更丰富的协作机制。<br><br>除了 SubAgent 和 Code Mode，还提供 Agent Teams 和 Dynamic Workflows，分别解决团队协作、大规模任务编排、工作流复用和失败恢复等问题。<br><br>DeepSeek，进一步把 Agent 自身拆成插件。<br><br>模型适配器、工具注册表、会话日志，甚至 Agent Loop 本身都可以通过插件替换。创造模式还允许 AI 自己开发插件。<br><br>这次删除 Workflow 后，DeepSeek 在升级指南中建议，需要复杂编排的插件自行调用 SubAgent 完成编排。<br><br>同样是解决复杂任务，Claude Code 选择把工作流做成平台的内置能力，DeepSeek 则把这部分能力交给了插件开发者。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>kvbits 将 KV Cache 压缩至 1/72</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @lucianbicsi · 2026-12-26 19:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">你能在单张24GB GPU上运行具有数百万上下文token的LLM，几乎不损失质量，并且每秒token数更高吗？<br><br>听起来很疯狂，但答案是YES！<br>- KV缓存缩小72倍。<br>- 64个并发的32k上下文。<br>- LongBench保留率99.3%。<br><br><a href="https://github.com/hashgrid-labs/kvbits" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/hashgrid-labs/kvbits</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Can you run LLMs with millions of context tokens on a single 24GB GPU, with virtually no quality loss and higher tokens/s?<br><br>As crazy as it sounds, the answer is YES!<br>- 72× smaller KV cache. <br>- 64 concurrent 32k contexts. <br>- 99.3% LongBench retention.<br><br><a href="https://github.com/hashgrid-labs/kvbits" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/hashgrid-labs/kvbits</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2f94676ff4417d0974af.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Zector 用 Zig 实现零依赖向量检索</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zujingpgg · 2026-12-26 13:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">向量检索正在出现一个挺有意思的趋势：去数据库化。<br><br>现在已经有不少方案开始把向量检索做回进程内的嵌入式引擎。<br><br>Zector：用 Zig 编写的零依赖嵌入式向量检索引擎。<br><br>sqlite-vec：给 SQLite 增加向量搜索能力，一个数据库文件就能同时存业务数据和向量。<br><br>DuckDB VSS：通过扩展支持 HNSW 向量索引，直接用 SQL 做相似度搜索。<br><br>LanceDB：嵌入应用运行，数据直接存本地文件，也支持对象存储。<br><br>USearch：轻量级向量检索引擎，提供 Python、Rust、Go、Node.js 等语言绑定。<br><br>本来就是跑在本地的应用，没必要为了一个向量检索，再额外养一个服务。<br><br>基础设施不是拆得越细越好，适合自己的场景才重要。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">eimen <span style="font-size:12px;color:#999999;font-weight:400;">@eimen0</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们开源了Zector，一个用Zig编写的零依赖嵌入式向量搜索引擎。<br><br>在完整的ann-benchmarks数据集上（单线程，90%和95% recall@10），它比NGT-qg、量化FAISS、ScaNN和USearch快1.5倍到17倍。<br><br>专为对代理记忆、工作区文档或本地RAG进行快速进程内语义搜索而构建，无需运行单独的向量数据库。<br><br><a href="https://github.com/leverage-computer/zector" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/leverage-computer/zector</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We open-sourced Zector, an embedded vector search engine in Zig with zero dependencies.<br><br>On full ann-benchmarks datasets (single-threaded, 90% and 95% recall@10), it runs 1.5x to 17x faster than NGT-qg, quantized FAISS, ScaNN, and USearch.<br><br>Built for fast in-process semantic search over agent memory, workspace docs, or local RAG without running a separate vector database.<br><br><a href="https://github.com/leverage-computer/zector" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/leverage-computer/zector</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/da1005aeecb822601266.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>WeKnora v0.9.3 支持 Agent 预算分账与防循环</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Suercha007 · 2026-12-27 10:33</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">腾讯开源的 WeKnora 更到 v0.9.3 了，GitHub 现在 4 万 star。<br><br>它把团队里的零散文档变成一个知识底座：一边做带引用的 RAG 问答，一边让 Agent 拿知识库和工具去干活，再自动整理成能持续维护的 Wiki。多租户权限、飞书/企微数据源、IM 接入、MCP、本地模型和私有化部署都支持，模型和向量库也能换。<br><br>最新版主要解决Agent实际跑起来之后的坑：<br><br>1. 模型用量能按模型、Agent、知识库和定时任务分账，设日/月预算预警，最多挂 5 个备用对话模型。不过默认只统计，不拦也不切。<br>2. Agent 卡在同一个错误，或者在几个工具之间来回绕却没新信息时，会停下来拿已有结果作答，不再无限循环。<br>3. Wiki 构建失败能看到卡在哪、按保存的计划接着重试，长页面还能按来源分别看说明和引用。<br>4.  文档原地重解析时，旧内容还能搜；也可以只 reembed，复用已有分块和问题，不重跑解析。这次还加了企业微信微盘同步、WPS 导入，以及 MCP 按会话传密钥或调用者信息。<br>5. 配好 Redis 后，多副本能共享流状态、同步数据源定时任务，断线换实例也能接着聊。<br><a href="https://github.com/Tencent/WeKnora" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Tencent/WeKnora</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Antigravity 支持应用直连 Cloud Run 上线</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @MarcosPurs46815 · 2026-12-27 09:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">兄弟们，Antigravity 不只写代码了，能直接把应用上线。<br><br>真相逐行看：<br>最多 10 个免费应用，免绑信用卡<br>Cloud Run 托管 + .cloud.run 域名<br>带 Firestore 和 Google 登录<br>只限 Google AI Pro/Ultra 个人号，Free、Plus、工作号不行<br><br>三步照做：<br>打开 <a href="http://antigravity.google.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://antigravity.google.com</a>，进 Remote Agents<br>说清要建什么，要求发布上线<br>按提示连接同账号 Google Cloud<br><br>已在付 Pro 的不用白不用；没订阅别为它单独开，免费的是托管，不是 Pro。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>前端设计 Skill 统一设计规范与 Tokens</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @python_xxt · 2026-12-26 12:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">一个prompt ，让你的网页审美飞升：<br><br>请完整阅读以下6套官方设计规范，并结合当前项目的定位、目标用户和技术栈，选择最合适的设计体系：<br><br>1. Apple Human Interface Guidelines<br>   <a href="https://developer.apple.com/design/human-interface-guidelines/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://developer.apple.com/design/human-interface-guidelines/</a><br><br>2. Google Material Design 3<br>   <a href="https://m3.material.io/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://m3.material.io/</a><br><br>3. Microsoft Fluent 2<br>   <a href="https://fluent2.microsoft.design/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://fluent2.microsoft.design/</a><br><br>4. IBM Carbon Design System<br>   <a href="https://carbondesignsystem.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://carbondesignsystem.com/</a><br><br>5. Atlassian Design System<br>   <a href="https://atlassian.design/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://atlassian.design/</a><br><br>6. Ant Design<br>   <a href="https://ant.design/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ant.design/</a><br><br>任务要求：<br><br>1. 提取所选设计体系中的关键规则，包括：<br>   - 栅格布局系统<br>   - 间距刻度（spacing scale）<br>   - 组件对齐规则<br>   - 视觉层级（typography、color、elevation）<br>   - 留白原则<br>   - 响应式断点规则<br><br>2. 在项目根目录生成一份清晰的 DESIGN.md 文件，记录选定的设计规范与关键 Design Tokens。<br><br>3. 将设计规范与视觉检查流程封装成一个可复用的前端设计 Skill（或规则文件），方便后续持续使用。<br><br>4. 统一项目中的 Design Tokens，严格禁止随意设置间距、圆角、字号、阴影和组件尺寸，避免不同设计体系之间出现视觉冲突。<br><br>5. 以后每次新建或修改前端页面时，必须先读取 DESIGN.md 和设计 Skill；完成后实际渲染页面并截图检查对齐、留白、视觉层级和移动端适配，发现问题后自动修正。<br><br>执行要求：<br>不要只给建议或方案，请直接完成文件创建、Skill 配置和验证。优先保证视觉一致性和专业度。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Jack <span style="font-size:12px;color:#999999;font-weight:400;">@Jackmudr</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">为什么你都用上 GPT-6.3 Astra 和 Claude Opus 5.6 了，做个网页还得反复告诉AI：这里太挤了、那里没对齐、这个按钮太丑了？？😂<br><br>其实苹果、谷歌、微软早就把自己的审美写成了公开的设计说明书。<br><br>小到两个按钮之间隔几个像素，大到整个页面的布局、视觉层级、不同设备上的自适应规则，全都有现成的标准。<br><br>而且全部免费！<br><br>与其每次让AI凭感觉设计，不如直接把这6家大厂的官方设计规范做成Skill，交给Codex、Claude Code、Muse或者Antigravity。<br><br>🍎 ① Apple — Human Interface Guidelines<br><br>苹果官方人机界面设计指南，涵盖布局、留白、视觉层级和不同设备的适配规则。<br><br><a href="https://developer.apple.com/design/human-interface-guidelines/layout" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://developer.apple.com/design/human-interface-guidelines/layout</a><br><br>🔵 ② Google — Material Design 3<br><br>谷歌的设计系统，尤其适合解决手机、平板和电脑之间的响应式布局问题。<br><br><a href="https://m3.material.io/foundations/layout/canonical-examples/overview" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://m3.material.io/foundations/layout/canonical-examples/overview</a><br><br>🟦 ③ Microsoft — Fluent 2<br><br>微软的4px间距体系，通过统一的间距规则控制组件关系和视觉层级。<br><br><a href="https://fluent2.microsoft.design/layout" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://fluent2.microsoft.design/layout</a><br><br>🖥️ ④ IBM — Carbon Design System<br><br>从2px到64px的标准间距体系，特别适合信息密集型页面和企业级应用。<br><br><a href="https://carbondesignsystem.com/building-blocks/foundations/spacing/overview" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://carbondesignsystem.com/building-blocks/foundations/spacing/overview</a><br><br>🔷 ⑤ Atlassian — Design System<br><br>适合复杂项目的全局间距管理，让几十个页面也能保持统一的视觉风格。<br><br><a href="https://atlassian.design/foundations/spacing/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://atlassian.design/foundations/spacing/</a><br><br>🐜 ⑥ Ant Design<br><br>经典的24栏栅格布局系统，做管理后台、数据看板和SaaS产品非常实用。<br><br><a href="https://ant.design/docs/spec/layout/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ant.design/docs/spec/layout/</a><br><br>不需要全部塞给AI，按照自己的项目类型选择即可：<br><br>▪️ 个人网站、移动端应用：Apple HIG + Material Design 3<br><br>▪️ SaaS产品、数据看板：IBM Carbon + Ant Design<br><br>▪️ 效率工具、团队协作软件：Microsoft Fluent 2 + Atlassian Design<br><br>🔥 最值得尝试的玩法，是让你的编程Agent直接读取这些官方文档，建立一套永久生效的前端设计规范。<br><br>提示词也给你们准备好了，直接复制：<br><br>「请完整阅读以上6套官方设计规范，结合当前项目的定位、目标用户和技术栈，选择最合适的设计体系。<br><br>提取其中的栅格布局、间距刻度、组件对齐、视觉层级、留白原则和响应式断点规则。<br><br>在项目根目录生成 DESIGN.md，并将设计规范与视觉检查流程封装成一个可复用的前端设计Skill。<br><br>统一项目中的 Design Tokens，禁止随意设置间距、圆角、字号和组件尺寸，避免不同设计体系之间出现视觉冲突。<br><br>以后每次新建或修改前端页面时，必须先读取设计规范，完成后实际渲染页面截图，检查对齐、留白、视觉层级和移动端适配，发现问题自动修正。<br><br>不要只给我建议，直接完成文件创建、Skill配置和验证。」<br><br>以前为了让AI做出一个好看的页面，光是调整间距和布局就能来回折腾十几轮。<br><br>现在想想，人家苹果、谷歌花了这么多年积累的设计经验就摆在那里，免费的不用，非要自己跟AI一点点磨。😂 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/684c07d3d185d196370f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>koubou-video-edit 用 Skill 剪竖屏口播</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @lishanglongmic · 2026-12-27 06:08</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">头一次来 X，也送点干货给大家。其实我已经很久做视频都没有自己剪辑了，都是 AI 剪的。<br><br>第一套开源工具送给大家：竖屏口播剪辑 skill，适合抖音、视频号、推特、TikTok 等平台。<br><br>拿走不送：<a href="https://github.com/lishanglong90/koubou-video-edit" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/lishanglong90/koubou-video-edit</a></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
