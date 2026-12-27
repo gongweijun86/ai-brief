@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月27日 20:12">
+<title>AI技术雷达 · 12月27日 20:12 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Codex 与 Claude 的 Compaction 压缩策略对比</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Bazel 用 Rust 重写以移除 JVM</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;wolfSSL 修复三处客户端证书校验绕过</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;dav1d 1.6.0 新调度器提速解码</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Codex 与 Claude 的 Compaction 压缩策略对比</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @FishWoWaterA · 2026-12-27 16:26</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近在看 Agent 的上下文工程，读了下 Codex 和 Claude 的 Compaction 压缩策略，结合多位大佬的长文、逆向分析，整理如下，万字长文 <a href="https://x.com/i/article/2137101490087149568" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2137101490087149568</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Magpie 修复 Codex 显示系统真名问题</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @magpie_router · 2026-12-27 19:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这是 12 月 13 日有用户在 Discord 里真实提过的需求（原话见图，已打码）。这位用户有多台电脑，希望 Codex 左下角像 Claude 一样显示电脑的用户名，或自己起名。<br><br>我们就默认取了系统账户的名字，没想到有些人会把操作系统的用户名设置成自己的真名，造成了误解。<br><br>v0.1.7850 已改回默认显示 magpie </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/51c0390c9932db040f92.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Lovislexus <span style="font-size:12px;color:#999999;font-weight:400;">@Lovislexus</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">😱 吓一跳！有用户反馈，Magpie 更新后，Codex 左下角原本显示的 Magpie，突然变成了自己的真实姓名！<br><br>看到 L 站这个帖子，特意让 ai 去看了下 Magpie 的源码，确实存在这个逻辑。<br><br>新版通过 Go 的 user.Current() 读取本机用户信息，默认优先使用系统账户的全名，全名为空才使用登录名。<br><br>源码注释给出的用途是设置 Codex 的账号显示名称。<br><br>目前没有证据表明真实姓名被上传，但我不理解，为什么一个模型接入工具，需要默认读取用户的真实姓名？<br><br>之前的用量统计、模型调用记录，我个人倒没那么在意。但涉及真实身份的信息，至少应该提前告知，让用户自己选择是否读取。<br><br>单纯为了显示一个名称，提供自定义昵称的功能不就够了吗？<br><br>正在使用 Magpie 的，可以检查一下 Codex 左下角的名称，在 Magpie 高级设置中手动填写账号昵称。<br><br>开源软件值得支持，但用户总不能每次更新，都重新审查一遍源码吧？</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2767ac3ea71f56e610c6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Noct 发布 Qwen-Image-2.1 无审查改版</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Huahuazo · 2026-12-27 03:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">先提醒一句，未成年人请自行回避，这段内容不适合。<br><br>Qwen-Image-2.1 的社区改版，名字这回直接摊牌，叫 Noct-Q-Uncensored-Qwen-Image-2.1。<br><br>路线是成人题材加写实摄影。照作者的说法，本事已经揉进模型，LoRA 不必再额外挂。<br><br>本地玩家注意：INT8 权重约 7.3GB，作者标的适用显卡 8–12GB，另带 ComfyUI 工作流。<br><br>但得说清楚，7.3GB 只是模型权重，文本编码器和 VAE 仍需自己另备。<br><br>模型已放出，仅限非商业用途。入口在下面 👇🏻<br><br><a href="https://huggingface.co/Noctaluna/Noct-Q-Uncensored-Qwen-Image-2.1" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/Noctaluna/Noct-Q-Uncensored-Qwen-Image-2.1</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d39fc591ffe010b95c1a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anacron 被植入后门并进入 Debian</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Brain0verride · 2026-12-27 10:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Anacron，或者说一个被分发到 Debian 中的后门的故事……完完全全地“完整无损”！<br><br>2025年11月18日，一位 Debian 用户提交了一个工单，因为他在日志中发现了一周内230行错误，而那个脚本本应……每周只执行一次！<br><br>他借此机会向 Anacron 的维护者建议添加一个功能，在执行脚本之前检查其完整性。<br><br>而且由于他很好心，他甚至提出为维护者提供补丁来帮他节省时间 ;)<br><br>一年多之后，Google 的安全研究人员发现 Anacron 已经包含了一个后门超过一年，该后门被分发到了 Debian testing 和 unstable 等版本中。<br><br>我让你们猜猜它被引入到了代码的哪个部分……<br><br>借此机会也向你们解释，我本来也完全可以通过 StackX 的 APT 仓库，完完全全地“完整无损”地、带着一个完全有效的签名，向你们分发一个后门，以及这件事促使我在 ScalarX (@WeAreScalarX) / Digital Network 的安全补丁构建和验证流程中做了哪些修改。<br><br>技术细节和后续故事，请看这里 ;)<br><br><a href="https://www.christophe-casalegno.com/anacron-porte-derobee-debian-integrite/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.christophe-casalegno.com/anacron-porte-derobee-debian-integrite/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Anacron, ou l’histoire d’une porte dérobée distribuée dans Debian… en toute intégrité !<br><br>Le 18 novembre 2025, un utilisateur de Debian ouvre un ticket après avoir retrouvé dans ses logs 230 lignes d'erreurs en une semaine, pour un script censé s'exécuter... une fois par semaine !<br><br>Il en profite pour suggérer au mainteneur d'Anacron d'ajouter une fonctionnalité permettant de vérifier l'intégrité des scripts avant de les exécuter.<br><br>Et comme il est sympa, il lui propose même de lui faire gagner du temps en lui fournissant le patch ;)<br><br>Un peu plus d'un an après, les chercheurs en sécurité de Google découvrent qu'Anacron embarque depuis plus d'un an une backdoor, distribuée notamment dans Debian testing et unstable.<br><br>Je vous laisse deviner dans quelle partie du code elle a été introduite...<br><br>L'occasion également de vous expliquer comment j'aurais très bien pu, moi aussi, vous distribuer une porte dérobée via les dépôts APT de StackX, en toute intégrité, avec une signature parfaitement valide, et ce que cette histoire m'a amené à modifier dans nos procédures de fabrication et de validation des correctifs de sécurité chez ScalarX (@WeAreScalarX) / Digital Network.<br><br>Pour les détails techniques et la suite de l'histoire, c'est par ici ;)<br><br><a href="https://www.christophe-casalegno.com/anacron-porte-derobee-debian-integrite/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.christophe-casalegno.com/anacron-porte-derobee-debian-integrite/</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Bazel 用 Rust 重写以移除 JVM</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-27 20:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Google 正在将其开源构建系统 Bazel 从 Java 重写为 Rust。<br><br>目标是彻底从 Bazel 中移除 Java 虚拟机。早期原型显示，在主要命中远程缓存的构建中，峰值内存减少超过50%，CPU 和构建时间减少超过25%。<br><br>移植将逐部分进行，不改变构建的编写方式，功能开发也会同步推进。<br><br>团队表示：“Java 和 JVM 已经为 Bazel 服务了二十年。但在大型单体仓库上，我们正在触及 JVM 内存模型的极限。”</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Google is rewriting Bazel, its open-source build system, from Java to Rust.<br><br>The goal is to remove the Java virtual machine from Bazel completely. Early prototypes point to over 50% less peak memory and over 25% less CPU and build time on builds that mostly hit the remote cache.<br><br>The port will happen piece by piece, without changing how builds are written, and feature work keeps going alongside it.<br><br>The team says: &quot;Java and the JVM have served Bazel well for twenty years. On large monorepos, though, we are hitting the limits of the JVM memory model.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/51856fe3ca2a04e6f753.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/688406b02a8492de814a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>纯代码 AGI 路线用代码替代神经网络</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @indigox · 2026-12-27 19:46</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">先让 LLM 能写任何代码<br>再用代码实现 AGI<br>就像先解决智能问题<br>再用智能解决所有问题一样<br><br>神经网络并不是智能的终极形态，而是「人类智能稀缺时代」的一种妥协变通；智能的本质是规则的提炼与压缩，而「代码」比「神经网络权重」是更紧凑、可精准修改、且运行时零 Token 消耗的规则载体。<br><br>翁家翌的核心假说是：神经网络只是造出第一代 AGI 的脚手架，一旦第一代神经网络 AGI 诞生，就能用算力复制海量 Coding Agent，从零写出完全不依赖神经网络的纯代码 AGI（Heuristic AGI）——即开篇那句：代码是 AI 最早的形式，也终将是最后的形式。<br><br>这套「编译期烧大模型概率推理 → 运行期固化成确定性零 Token 代码」的思路，与我自己的 Indigo-Mind 奉行的 「确定性优先，概率性补充；能用代码解决就用代码」 完全同构；唯一的硬边界在于——「改代码 + 跑回归测试」在有明确打分器的可验证领域威力无穷，但面对没有标准单元测试的开放现实世界模糊判断，纯代码如何定义回归测试，仍是悬而未决的一关。<br><br>不过最近从 GPT-6.3 Astra 还有 Claude Opus 5.6 的代码即万物的能力来看，也许这样下去真可以🤔 不过我的逻辑是 —— 神经网络是世界的编译器，而代码这是直接的执行方法！</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Jiayi Weng <span style="font-size:12px;color:#999999;font-weight:400;">@Trinkle23897</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">没有神经网络。没有梯度下降。只有代码。<br>在 ImageNet 上，启发式分类器比 AlexNet 高出10个百分点。<br>在围棋中，LLM 本身在对阵 Pachi 的比赛中赢了19%。它编写的2000行 C++ 代码赢了75%。<br>我赌第一个 AGI 将是一个神经网络。而它会写出第一个不是神经网络的东西。原因如下：<br><a href="https://trinkle23897.github.io/beating-neural-nets/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://trinkle23897.github.io/beating-neural-nets/</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">No neural nets. No gradient descent. Just code.<br>On ImageNet, heuristic classifier beats AlexNet by 10 percentage points.<br>At Go, the LLM itself won 19% of its games against Pachi. The 2000 lines of C++ it wrote won 75%.<br>My bet is that the first AGI will be a neural net. And it’ll write the first one that isn’t. Here is why:<br><a href="https://trinkle23897.github.io/beating-neural-nets/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://trinkle23897.github.io/beating-neural-nets/</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenAI 数学稿给出异球面 Yamabe 不变量</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-12-27 19:34</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">标量曲率能否区分同一个拓扑四维球面上的两种光滑结构？<br><br>一份 OpenAI 数学手稿——归属于一个未具名的内部模型——声称对一个异种球面给出了精确的 Yamabe 不变量计算。这是一份等待独立数学审查的研究手稿。<br><br>瓶颈：一个同伦四维球面没有非平凡的第二同调群，因此熟悉的线丛曲率障碍不能简单地迁移到这一设定中。<br><br>机制：该手稿将一个非零的非阿贝尔单极子度数模三与一个标量曲率估计相结合来获得上界。对于下界，它在开曲面上构造了趋近于完备 Kähler-Einstein 几何的度量。<br><br>收益：所声称的不变量为 −8√2π，每个共形类的 Yamabe 常数都严格更小。其负号将把该例子与标准 S4 区分开来，并否定光滑四维 Poincaré 猜想。这一推论取决于所提出的证明是否成立；本帖并不将其作为经社区验证的结果来呈现。<br><br>一个异种四维球面的精确 Yamabe 不变量<br><br>论文：<a href="https://github.com/openai/math/blob/main/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/openai/math/blob/main/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf</a>  <br>代码：<a href="https://github.com/openai/math" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/openai/math</a>  <br>我们的报道：<a href="https://www.jiqizhixin.com/articles/2026-12-05-9" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-05-9</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Could scalar curvature distinguish two smooth structures on the same topological four-sphere?<br><br>An OpenAI mathematics manuscript, attributed to an unnamed internal model, claims an exact Yamabe-invariant calculation for an exotic sphere. It is a research manuscript awaiting independent mathematical scrutiny.<br><br>The bottleneck: A homotopy four-sphere has no nontrivial second homology, so familiar line-bundle curvature obstructions cannot simply be transferred to this setting.<br><br>The mechanism: The manuscript combines a nonzero nonabelian monopole degree modulo three with a scalar-curvature estimate for an upper bound. For the lower bound, it constructs metrics approaching a complete Kähler-Einstein geometry on an open surface.<br><br>The payoff: The claimed invariant is −8√2π, with every conformal class having a strictly smaller Yamabe constant. Its negative sign would distinguish the example from standard S4 and contradict the smooth four-dimensional Poincaré conjecture. That implication depends on the proposed proof holding up; this post does not present it as a community-verified result.<br><br>The exact Yamabe invariant of an exotic four-sphere<br><br>Paper: <a href="https://github.com/openai/math/blob/main/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/openai/math/blob/main/preprints/The-exact-Yamabe-invariant-of-an-exotic-four-sphere-December-4-2026/paper.pdf</a>  <br>Code: <a href="https://github.com/openai/math" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/openai/math</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-12-05-9" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-05-9</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/88e92df53bda22bfef00.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>wolfSSL 修复三处客户端证书校验绕过</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-27 19:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">‼️ 突发：wolfSSL 悄悄修复了三种绕过其客户端证书检查的方法，并且不会为它们分配 CVE。<br><br>在使用 wolfSSL 构建的、要求客户端证书的服务器（如 nginx）上，攻击者可以在没有有效证书或其私钥的情况下被接受。可追溯至 3.11 的版本均受影响，这三个问题都在 wolfSSL 5.9.6 中修复。<br><br>wolfSSL 对研究员 Abhinav Agarwal 表示：“一旦修复公开，我们不会追溯性地发布 CVE。”因此 CVE 扫描器不会标记它们。他还发现了一个 bug，使经过 FIPS 验证的 wolfCrypt 模块使用全零 IV 进行加密。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">‼️ BREAKING: wolfSSL quietly fixed three ways to slip past its client certificate checks, and won't give them CVEs.<br><br>On servers like nginx built with wolfSSL that require client certificates, an attacker could get accepted without a valid certificate or its private key. Versions back to 3.11 are affected, and all three are fixed in wolfSSL 5.9.6.<br><br>wolfSSL told researcher Abhinav Agarwal: &quot;We do not retroactively issue CVEs once fixes are public.&quot; So CVE scanners won't flag them. He also found a bug that made FIPS-validated wolfCrypt modules encrypt with an all-zero IV.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b44877ba2b24da53cbc0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/8059780d2e353a696853.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>dav1d 1.6.0 新调度器提速解码</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @newsycombinator · 2026-12-27 19:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AV1 解码器 dav1d 发布了 1.6.0，这是其首个“Concorde”版本。其新的调度器在32线程下将1080p解码速度提升12%，在64线程下提升40%，同时将内存使用降低6%到17%。<br><br>🔗 <a href="https://jbkempf.com/blog/2026/dav1d-1.6.0/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://jbkempf.com/blog/2026/dav1d-1.6.0/</a><br>💬 <a href="https://news.ycombinator.com/item?id=51071146" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=51071146</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The AV1 decoder dav1d released 1.6.0, its first “Concorde” release. Its new scheduler speeds up 1080p decoding by 12% with 32 threads and 40% with 64, while cutting memory use 6 to 17%.<br><br>🔗 <a href="https://jbkempf.com/blog/2026/dav1d-1.6.0/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://jbkempf.com/blog/2026/dav1d-1.6.0/</a><br>💬 <a href="https://news.ycombinator.com/item?id=51071146" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://news.ycombinator.com/item?id=51071146</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Bend 2 面向 LLM 新增类 Lean 证明</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-27 19:18</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Bend 2：一种面向 LLM 的新型快速语言，具有类 Lean 的证明，可无缝编译到 CPU 和 GPU <a href="https://bit.ly/4k0xIDq" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4k0xIDq</a> 作者 Bruno Couriol</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs <a href="https://bit.ly/4k0xIDq" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4k0xIDq</a> by Bruno Couriol</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>hosts 合并多来源 hosts 文件</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2026-12-27 18:41</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">hosts v3.16.139 — 🔒 整合并扩展来自多个精心策划来源的 hosts 文件。可选地选择色情、社交媒体和其他类别的扩展。 <a href="https://ktp.sh/BLb3NsP1P2" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/BLb3NsP1P2</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">hosts v3.16.139 — 🔒 Consolidating and extending hosts files from several well-curated sources. Optionally pick extensions for porn, social media, and other categories. <a href="https://ktp.sh/BLb3NsP1P2" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/BLb3NsP1P2</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9b7445628b82a902afec.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>SwiftPic 开源看图软件支持 HEIC 与 RAW</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-27 18:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>SwiftPic - 只有 9 MB 的开源看图软件，支持 HEIC 和 RAW，可以裁剪、标注和调色 [Windows]<br><a href="https://meta.appinn.net/t/topic/100191" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/100191</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Rikka 让 Mac 与 Windows 共享键鼠剪贴板</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-27 18:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>Rikka：让 Mac 和 Windows 共享键鼠、剪贴板和文件，还能一键切换显示器输入源<br><a href="https://meta.appinn.net/t/topic/100190" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/100190</a></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
