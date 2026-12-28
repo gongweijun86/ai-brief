@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月28日 17:13">
+<title>AI技术雷达 · 12月28日 17:13 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;OpenUI 让模型流式输出交互组件</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Codex 与 Claude Code 压缩缓存拆解</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;GPUI Kit v1.2 优化大文件编辑性能</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Kiro Crew 支撑大规模 AI 编码流水线</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;RoboEscape 生成可验证机器人房间</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenUI 让模型流式输出交互组件</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @liusha853378 · 2026-12-28 08:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">逆天了！<br><br>大模型以后不需要Markdown了<br><br>GitHub 上一个叫 OpenUI 的项目冲到 2.68 万 Star，<br><br>很简单：让大模型流式输出可交互的 UI 组件，而不是干巴巴的文字和表格而且比 JSON 省 67% 的 Token。<br><br>想想这个画面：你问 Muse 订机票，它直接在对话框里长出一个能点、能选、能付款的界面，这感觉还是很不错的。<br><br>不过这会不会又一个三分钟热度的框架？<br><br><a href="https://github.com/thesysdev/openui" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/thesysdev/openui</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Codex 与 Claude Code 压缩缓存拆解</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaomovps · 2026-12-28 11:06</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">全网对 Codex 和 Claude Code 缓存和上下文解析最全的一篇文章🔥<br><br>这可能是，全网对 Codex 和 Claude Code 缓存和上下文解析最全的一篇文章了，好久没有这么有深度的一篇内容了<br><br>作者我喜欢秋天把两家的上下文压缩、记忆和缓存拆了一遍，Codex 对照开源代码核实，Claude Code 结合官方文档和社区源码解读<br><br>里面让我印象最深的一句话：压缩的上限不在“把摘要写得多精致”，而在“允许模型遗忘，但是必须给它找回原文的能力”<br><br>因为大模型和操作系统不一样，程序缺内存会报错，大模型漏掉你几小时前定的一条规则时，不会有任何提示，只会拿着一份看似通顺的摘要继续往错的方向跑<br><br>我把这篇万字长文里最核心的 5 块干货整理出来，想吃透 Agent 上下文工程的可以直接看一遍<br><br>一、Codex 的 3 条压缩路径<br><br>Codex 默认在窗口用到 90% 时触发压缩，用户只能调低不能调高，触发后会按能力走三条路<br><br>1、本地摘要<br><br>用 9 行提示词让模型写“交接文档”，重点写进度、决策、约束和下一步，同时倒序原样保留约 2 万 tokens 用户原话，跳过旧摘要，防止多次压缩把要求改走样<br><br>2、远端压缩（OpenAI 默认）<br><br>服务端返回一个加密的 compaction 项，下轮原样传回，客户端最多留 6.4 万 tokens 原始消息，缺点是不透明、跑偏难排查，而且绑定原厂<br><br>3、换新窗口（RFC 实验特性，默认关闭）<br><br>最激进的一条路，压根不生成摘要，预算剩约 6,144 tokens 时提醒模型写笔记，然后直接开新窗，后续靠工具自己查历史<br><br>二、Claude Code 的 3 层压缩<br><br>和 Codex 按能力选路不同，Claude Code 按成本从低到高分层，能不调模型就尽量不调模型<br><br>1、Microcompact（不调模型）<br><br>直接清掉 Read、Bash、Grep 这些最占空间的旧工具输出，只留最近几条<br><br>2、复用会话笔记<br><br>清完还超限，直接拿后台提前写好的 summary.md 顶掉早期历史，保留最近原文，几乎零等待<br><br>3、Full Compact（最后手段）<br><br>前两步都不够才调模型写 9 栏目完整摘要，专门留一栏列出所有用户消息，先在草稿区梳理再丢弃草稿，连续失败 3 次自动熔断防烧钱<br><br>按官方说明推算，1M 窗口新模型默认按 400K 管，大概用到 367K 左右触发自动压缩<br><br>三、两家怎么做记忆和回查<br><br>文章把系统拆成三层：窗口是内存，完整日志是磁盘，记忆是筛选后的长期信息，两家在“谁来记、怎么查”上走了两条路<br><br>1、Codex 用 history 和 notes 联动<br><br>主模型边干活边往虚拟路径 notes 记结论和地址（window ID 和 item ID），换窗后靠 4 个只读 history 工具按字面精准回查<br><br>还支持用 agent_name 让父 Agent 直接翻子 Agent 轨迹，不过绑定 OpenAI 后端且有几秒最终一致性延迟<br><br>2、Claude Code 用后台 forked 子代理记笔记<br><br>上下文满 1 万 tokens 创建 summary.md，之后每涨 5 千且累计 3 次工具调用就增量更新，不打断主流程，同时把当前会话的 session memory 和跨会话的 auto memory 严格分开<br><br>3、压缩后的磁盘重建<br><br>根目录 CLAUDE.md、auto memory 和 plan 计划会从磁盘重新加载，调用过的 skill 单个限 5 千合计限 2.5 万<br><br>最近改过的文件现在改为最多只给 5 个路径按需读，只在聊天里提过的规则就只能靠摘要碰运气<br><br>四、缓存怎么反向决定工程设计<br><br>很多看起来反直觉的写法，其实都是为了死保 Prompt Cache 前缀不失效<br><br>1、清理旧输出分冷热两套<br><br>缓存超 1 小时过期了就在本地替换占位符，缓存还热着时绝不改本地历史，改用未公开的 cache_edits 让服务端直接从热缓存里抠掉旧输出<br><br>2、Full Compact 带全套工具定义<br><br>摘要开头明明禁止调工具，却还要原样带上全套工具定义，纯粹为了让前缀和主会话完全一致，继续命中缓存<br><br>3、后台子代理为什么便宜<br><br>forked 子代理原样继承父会话前缀，只在末尾追加记笔记指令（cache-safe forking），第一轮就能吃到约 0.1 倍缓存读价<br><br>4、和通用框架 pi 的成本取舍<br><br>同样 20 万 tokens 历史，Claude Code 原地追加等效约 2 万全价，而多模型框架 pi 选择重序列化成纯文本并关掉缓存写入，放弃缓存复用，换跨供应商切换和用便宜小模型做摘要的自由<br><br>5、保前缀的两条通用做法<br><br>动态信息别去改 system prompt，改用 system-reminder 插在后面，像 Manus 那样保持工具定义不动、在解码层屏蔽不可选工具，也能避免缓存炸掉<br><br>五、可以直接抄走的实操建议<br><br>1、长期规则一定写进根目录 CLAUDE.md，别只发在对话框里，Skill 的关键指令放文件开头，超预算被截断的是尾部<br><br>2、复杂任务做到段落间隙手动执行 /compact，别等重构到一半被自动压缩切掉细节<br><br>3、大范围读文件尽量丢给 subagent，成本最低的压缩是从一开始就不让无关内容进主窗口<br><br>4、要做中途切模型的 Harness，底层最好留一份模型无关的纯文本基础记录，把厂商加密项和缓存标记当成随时可重建的派生数据<br><br>5、评估压缩别只看压缩率，重点看多次压缩后用户约束还在不在、否决过的方案有没有重提、以及省下的钱有没有被重建缓存吃掉<br><br>注意一点，Claude Code 没有开源，文里部分机制来自官方文档和社区源码解读，具体参数以最新实测为准<br><br>原文配了 13 张拆解图和完整的架构对比，想把上下文工程彻底看明白的，直接读原帖</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f759603412a0528c2d1c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/f9e184d4b024ead82db4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">我喜欢秋天 <span style="font-size:12px;color:#999999;font-weight:400;">@FishWoWaterA</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">最近在看 Agent 的上下文工程，读了下 Codex 和 Claude 的 Compaction 压缩策略，结合多位大佬的长文、逆向分析，整理如下，万字长文 <a href="https://x.com/i/article/2137101490087149568" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2137101490087149568</a></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AWS AI-DLC 将 Agent 编码纳入可验证流程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @facaishijia · 2026-12-27 21:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">智能体写代码很快，可一到需求澄清、方案设计和验收，就容易变成即兴发挥：东西交出来了，却说不清做到了哪一步，回头也难检查。<br><br>AWS 实验室的 AI-DLC，全称是 AI 驱动的开发生命周期，把编码助手的工作变成结构化、可验证的交付流程。它的核心只有一套，而且不绑定某一家工具，能直接用在 Claude Code、Kiro 命令行和 Kiro IDE、Codex 命令行、Cursor、opencode 和 GitHub Copilot 里。团队换了工具，流程不用跟着推倒重来。<br><br>它看重的是阶段清楚、产出能检查，而不是聊着聊着代码就出来了。对已经把智能体当成正式生产力的团队来说，模型会写函数只是一半，另一半是交付过程能不能被看见、被核对。从初始化到上线运行，它划了 5 个阶段、33 个步骤。<br><a href="https://github.com/awslabs/aidlc-workflows" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/awslabs/aidlc-workflows</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GPUI Kit v1.2 优化大文件编辑性能</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @huacnlee · 2026-12-28 17:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">GPUI Kit v1.2.0 发布了！<br><br>此版本让 Editor 功能大幅增强，并针对大文件带来重大性能改进。<br><br>• Editor：签名帮助、重命名、代码片段、正则搜索、多选和行编辑<br>• 性能：9 MB 等宽文本的换行耗时为 0.05–0.06 秒，在 Linux 上从 12–16 秒降低<br>• 语法高亮：增量编辑耗时 0.85ms，基准测试中从 94ms 降低<br>• DataTable：选择和复制单元格区域<br>• Charts：新增 RadialBarChart 和 ScatterChart，以及 CandlestickChart 改进<br>• 无障碍：改进键盘导航和屏幕阅读器支持<br>• TextView：支持更多 HTML 渲染<br>• GPUI Fast：更新至 v0.1.25<br><br><a href="https://github.com/longbridge/gpui-kit" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/longbridge/gpui-kit</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">GPUI Kit v1.2.0 is out!<br><br>This release makes the Editor much more capable, with major performance improvements for large files.<br><br>• Editor: signature help, rename, snippets, regex search, multi-selection and line editing<br>• Performance: 9 MB monospace text wraps in 0.05–0.06s, down from 12–16s on Linux<br>• Syntax highlighting: incremental edits take 0.85ms, down from 94ms in the benchmark<br>• DataTable: select and copy ranges of cells<br>• Charts: new RadialBarChart and ScatterChart, plus CandlestickChart improvements<br>• Accessibility: improved keyboard navigation and screen reader support<br>• TextView: more HTML rendering support<br>• GPUI Fast: updated to v0.1.25<br><br><a href="https://github.com/longbridge/gpui-kit" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/longbridge/gpui-kit</a></p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Native Shell <span style="font-size:12px;color:#999999;font-weight:400;">@native_shell</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">GPUI Kit v1.2.0 发布了。亮点：<br><br>• Editor：签名帮助、重命名、代码片段、正则搜索、选择所有匹配项、行编辑<br>• Charts：径向条形图、散点图<br>• DataTable：复制单元格区域<br>• 键盘：访问菜单栏，在菜单中输入以跳转<br><br><a href="https://github.com/longbridge/gpui-kit" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/longbridge/gpui-kit</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">GPUI Kit v1.2.0 is out. The highlights:<br><br>• Editor: signature help, rename, snippets, regex search, select every match, line editing<br>• Charts: radial bar, scatter<br>• DataTable: copy cell ranges<br>• Keyboard: reach the menu bar, type to jump in menus<br><br><a href="https://github.com/longbridge/gpui-kit" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/longbridge/gpui-kit</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/430f4d3bb4c9e39f508c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3ca9b2d7f4a890e17e01.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/23cd69b1ba852925aca0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/016d541792fc89f898a1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kiro Crew 支撑大规模 AI 编码流水线</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-28 16:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">1,000 个拉取请求。7 天。3 名工程师。是什么让这一节奏保持可持续？<br><br>Amazon 开源 Kiro Crew 背后的工程师们分享了使这套 AI 驱动的编码流水线在大规模下保持稳定的工程控制措施：<a href="https://bit.ly/4fVU4VA" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4fVU4VA</a><br><br>#DevOps #AI #AICodingAgents #InfoQ </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">1,000 pull requests. 7 days. 3 engineers. What keeps the pace sustainable?<br><br>The engineers behind Amazon's open-source Kiro Crew shared the engineering controls that keep its AI-powered coding pipeline stable at scale: <a href="https://bit.ly/4fVU4VA" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4fVU4VA</a><br><br>#DevOps #AI #AICodingAgents #InfoQ </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e2ffe5e6145089808cb6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>TRL 异步 GRPO 训练器组件拆解</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @DirhousssiAmine · 2026-12-25 18:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🎅 给大家一份圣诞阅读礼物！<br><br>我们深入探讨了在 TRL 中构建一个最先进、快速、可扩展的异步 RL 训练器的每一个组成部分：<br> <a href="https://huggingface.co/spaces/trl-lib/how-we-built-asyncgrpotrainer" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/spaces/trl-lib/how-we-built-asyncgrpotrainer</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🎅 A Christmas reading gift for you all!  <br><br>We dive into every single component of how we built a state of the art, fast, scalable async RL trainer in TRL : <br> <a href="https://huggingface.co/spaces/trl-lib/how-we-built-asyncgrpotrainer" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/spaces/trl-lib/how-we-built-asyncgrpotrainer</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/88f46fe941415a3c35e4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>比亚迪为 300 万辆车升级独立导航</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @SCMPNews · 2026-12-28 16:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">比亚迪的更新让 300 万辆汽车在中国街道上实现独立导航<br><a href="https://sc.mp/udopw" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://sc.mp/udopw</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">BYD update gives 3 million cars independent navigation on Chinese streets<br><a href="https://sc.mp/udopw" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://sc.mp/udopw</a></p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>RoboEscape 生成可验证机器人房间</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-12-28 16:41</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">你如何判断一个机器人未能通过密室逃脱是因为规划不佳，还是因为密室本身是不可能完成的？<br><br>来自复旦大学、清华大学和美团的研究人员在 arXiv 预印本中介绍了 RoboEscape：自动生成且解经校验的密室，用于长时程机器人使用智能体。<br><br>瓶颈：手工制作的任务有限，而未加校验的生成任务可能将智能体的失败与无解环境混淆。长序列还会暴露短时操作测试中遗漏的不可逆错误。<br><br>机制：可复用机制将符号规则与物理模板配对。逆向生成从出口开始构建依赖关系；符号规划检查可解性，然后由参考控制器在 Isaac Sim 中执行解决方案。该表示还支持进度衡量和失败分析。<br><br>收益：在 560 次计分尝试中，十一个模型面对二十个单房间关卡，四个模型完成了完整的百关评估。观察到的最佳逃脱率为单房间 60%、多房间关卡 18.8%。每个模型在每个关卡有一次计分尝试；结果涉及一个模拟机器人平台和所评估的模型-测试框架组合。<br><br>RoboEscape：为长时程机器人使用智能体生成可验证的密室<br><br>论文：<a href="https://arxiv.org/abs/2612.02012" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.02012</a><br>项目：<a href="https://fudancvl.github.io/robotics/roboescape/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://fudancvl.github.io/robotics/roboescape/</a><br>代码：<a href="https://github.com/FudanCVL/RoboEscape" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/FudanCVL/RoboEscape</a><br>我们的报道：<a href="https://www.jiqizhixin.com/articles/2026-12-09-9" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-09-9</a><br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">How can you tell whether a robot failed an escape room because of poor planning or because the room was impossible?<br><br>Researchers from Fudan University, Tsinghua University and Meituan introduce RoboEscape in an arXiv preprint: automatically generated rooms with verified solutions for long-horizon robot-use agents.<br><br>The bottleneck: Handcrafted tasks are limited, while unchecked generated tasks can confuse agent failures with unsolvable environments. Long sequences also expose irreversible mistakes that short manipulation tests miss.<br><br>The mechanism: Reusable mechanisms pair symbolic rules with physical templates. Backward generation builds dependencies from the exit; symbolic planning checks solvability, then a reference controller executes the solution in Isaac Sim. The representation also supports progress measurement and failure analysis.<br><br>The payoff: Across 560 scored attempts, eleven models face twenty single-room levels and four models complete the full hundred-level evaluation. The best observed escape rates are 60% for single-room and 18.8% for multi-room levels. Each model has one scored attempt per level; results concern one simulated robot platform and the evaluated model-harness combinations.<br><br>RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents<br><br>Paper: <a href="https://arxiv.org/abs/2612.02012" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.02012</a>  <br>Project: <a href="https://fudancvl.github.io/robotics/roboescape/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://fudancvl.github.io/robotics/roboescape/</a>  <br>Code: <a href="https://github.com/FudanCVL/RoboEscape" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/FudanCVL/RoboEscape</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-12-09-9" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-09-9</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/41165364508c27f265e2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>个人所得税 App 更名为个人税费</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @NewsCaixin · 2026-12-28 16:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">【个人所得税App更名为个人税费 税务总局回应：办税功能不变】近日，苹果、安卓系统等应用商店均显示，“个人所得税”App更名为“个人税费”。国家税务总局12月27日回应，本次只做了名字和标识的更新，办税功能、办理流程、登录方式均不变。<a href="https://finance.caixin.com/2026-12-28/102519688.html?originReferrer=twitter" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://finance.caixin.com/2026-12-28/102519688.html?originReferrer=twitter</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/278fea3313ed9d5e3b6e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
