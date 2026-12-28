@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月28日 14:01">
+<title>AI技术雷达 · 12月28日 14:01 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Agent 首字延迟应分三桶度量</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;LLM 架构图库收录 152 个模型</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;AI 评估体系六步落地框架</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Elastic Context Engine 提供四接口记忆</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent 首字延迟应分三桶度量</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2026-12-28 13:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">终面实录：候选人简历上亮闪闪写着“Agent 首字延迟优化至 800ms”，TL 只追问了 1 句话就拍板定级：<br><br>“你测的 800ms 是单人冷测还是晚高峰并发？有没有把权限过滤、检索重排和排队时间算进去？遇到长推理卡 15 秒时前端怎么保体感？”<br><br>候选人当场卡壳——原来他只测了直连模型 API 的空对话耗时。<br>把延迟写进简历或方案书，靠谱做法是按 3 个桶分开报账：<br>1. 网关与排队桶：请求进来到真正开始计算的队列等待；<br>2. 知识与权限桶：身份鉴权、ACL 过滤、混合检索与重排；<br>3. 模型与工具桶：Prefill 首字耗时、串行工具阻塞时长，外加长任务流式进度提示兜底。<br><br>口头说“快”一分不值，能把毫秒花在哪一段说清楚才是老手。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LLM 架构图库收录 152 个模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2026-12-28 11:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">经常读大模型 Technical Report 的朋友应该都有这种体会，想搞清楚一个新模型的完整架构，有时候得往回翻好几篇论文。<br><br>所以推荐 Sebastian Raschka 整理的这份大语言模型架构图库，目前已经收录了 152 个模型。<br><br>他通常从 Technical Report 入手，必要时还会翻模型配置文件和源码来补充架构细节。画出来的图风格也非常统一，支持任选两个模型并排对比。<br><br>比如 DeepSeek V3.2 在 V3 的基础上是怎么引入稀疏注意力的，两张图放在一起看就很直观。<br><br>架构图库<br><a href="https://sebastianraschka.com/llm-architecture-gallery/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://sebastianraschka.com/llm-architecture-gallery/</a><br><br>DeepSeek V3 vs V3.2<br><a href="https://sebastianraschka.com/llm-architecture-gallery/compare/?compare=deepseek-v3,deepseek-v3-2" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://sebastianraschka.com/llm-architecture-gallery/compare/?compare=deepseek-v3,deepseek-v3-2</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>软件工厂以架构设计优先于多 Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @cu30rry_ · 2026-12-27 20:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">软件工厂的构成按以下比例决定重要性，能否用架构构建出来是关键！<br><br>- 架构：80%<br>- 上下文：10%<br>- 传统的脚手架·提示词：10%<br><br>在代码库中，如果架构足够好，就能强制实现统一的写法、确定性和验证<br><br>这一点做好了，软件工厂就相当于已经构建完成了<br><br>这里的架构指的是技术选型，只需在各个层级选定以下这类技术，剩下的就是构建方法，以及决定 Isolate（执行环境·权限·不会产生冲突的并行任务化）即可<br><br>・与规格的一致性：AEL<br>・确保行为得到遵守的语言（BDD with 形式验证·契约）：Bend 2・Ultra・Fire・Expo/Exact・（poteto lang？）<br>・第二验证层（基于属性·基于模型·变异测试）：TanStack Oracles ・fast-check・StrykerJS・mizchi/mutator・oxc-mutator 等<br>・运行时验证：e2e ・Bloodwright<br>・最终关卡：TanStack Source（CI/CD·意图审查）・Entire（基于评分的审查）<br><br>如果在架构之外还要在这里追加的话，用 pstack 的 Full Swarm 加入 Fuzzing·探索测试以及 Devin Security 等针对真实环境使用智能体的验证层，就会变得更加稳固<br><br>说到软件工厂，很多人首先从 Build 的多智能体并行执行入手，但这是失败的根源，在单个智能体处于不可信状态或尚未自动化的状态下，100% 会构建失败<br><br>首先，如果不作为环境来设计·选择·实现架构和 Isolate，就会变成大量且超高速地出货未经检验、满是 AI 垃圾代码的最糟糕的工厂哦</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">ソフトウェアファクトリーの構成は以下の割合で重要で、アーキテクチャで構築できるかどうかが決まる！<br><br>- アーキテクチャ: 80%<br>- コンテキスト: 10%<br>- 従来のハーネス・プロンプト: 10%<br><br>コードベースにおいて、統一された書き方・決定論・検証をアーキテクチャがよければ強制できる<br><br>ここが良ければ、ソフトウェアファクトリーは構築できたも同然だ<br><br>ここでのアーキテクチャは技術選定のことを言っていて、以下のような技術を各レイヤーにおいて、あとは構築方法にある、Isolate（実行環境・権限・コンフリクトが起こらない並列タスク化） を決めるだけで良くなる<br><br>・仕様との整合性：AEL<br>・確実に振る舞いを守る言語（BDD with 形式検証・契約）：Bend 2・Ultra・Fire・Expo/Exact・（poteto lang？）<br>・第2検証レイヤー（プロパティベース・モデルベース・ミューテーション）：TanStack Oracles ・fast-check・StrykerJS・mizchi/mutator・oxc-mutator など<br>・ランタイム検証：e2e ・Bloodwright<br>・最終ゲート：TanStack Source（CI/CD・意図レビュー）・Entire（スコアベースレビュー）<br><br>アーキテクチャ以外にここに追加するなら pstack の Full Swarm で Fuzzing・探索テストや Devin Security などの実際の環境に対してエージェントを使う検証レイヤーを追加すれば、さらに強固になる<br><br>ソフトウェアファクトリーとなると、多くの人がまず Build の複数エージェントの並列実行から入るが、これは失敗の元で、1人のエージェントを信頼できない状態や自動化できてない状態では100%構築に失敗することになる<br><br>まず、環境としてアーキテクチャと Isolate を設計・選択肢・実現しないと未検証でAIスロップだらけのコードを大量かつ爆速で出荷する最悪の工場になってしまうよ</p>
+  </section></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Shubh Jain <span style="font-size:12px;color:#999999;font-weight:400;">@shubh19</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">如何在2027年用AI智能体构建软件工厂（Isolate、Build、Prove、Ship）</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">How to Build a Software Factory with AI Agents in 2027 (Isolate, Build, Prove, Ship) </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f003ed908de705490f44.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/2e30b21eabe4db872395.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/79615a1c2fd21d3c07fd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/acd736276433d6cdc051.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/0dec381dc03140e65f8d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/983ab5977391a76de215.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/45e5d34e2bc33070972f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/73b0a21ca773b2f752a7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/56247b999b355e2b673f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/190ca8ce6f740b8e4c14.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/7a6c6905b21462ef7889.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/a419dd5ae396427772ba.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/852319e478d8a5d0d9b1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/9bd68aed6f947b6e5689.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/f4aa42681bb2c42d9880.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/203314ad0696fef90900.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 评估体系六步落地框架</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ShenSeanChen · 2026-12-28 02:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">AI evals 是新的数据分析。<br><br>这是每个企业或产品负责人在2027年都应该投入时间精通的东西。是理解你AI支出ROI的必备技能。<br><br>带领你自己和你的团队走完这段旅程的一个非常好的方法，就是让他们经历以下六个步骤：<br><br>1. 采用：AI实际上能从你的团队手中卸下多少人工工作？<br><br>2. 优化：更便宜的模型能否同样好地完成同样的工作？<br><br>3. 控制：你能看到你的智能体做了什么，以及它绝不应该做什么吗？<br><br>4. 验证：如果由另一个AI来给工作打分，谁来检查打分者？<br><br>5. 改进：你上个月修复的问题真的保持修复了吗？<br><br>6. 决策：这项投资值得吗？<br><br>十年前，能看懂仪表盘的领导者比看不懂的领导者做出更好的决策。我认为同样的事情即将在 evals 上发生。<br><br>你不需要自己写测试。你需要知道该问哪些问题，以及好的答案是什么样子。<br><br>你可以构建任何东西。你可以学习任何东西。💪</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">AI evals is the new data analytics.<br><br>It is what every business or product leader should be investing their time in mastering in 2027. A must-have skill for understanding the ROI on your AI spending.<br><br>A really good way to bring yourself and your team through the journey is to take them through the following six steps:<br><br>1. Adopt: how much manual work can AI actually take off your team?<br><br>2. Optimize: can a cheaper model do the same job just as well?<br><br>3. Control: can you see what your agent did, and what it should never do?<br><br>4. Verify: if another AI is grading the work, who is checking the grader?<br><br>5. Improve: did the problem you fixed last month actually stay fixed?<br><br>6. Decide: is the investment worth it?<br><br>Ten years ago the leaders who could read a dashboard made better decisions than the ones who couldn't. I think the same thing is about to happen with evals.<br><br>You don't need to write the tests yourself. You need to know which questions to ask, and what a good answer looks like.<br><br>You Can Build Anything. You Can Learn Anything. 💪</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f05d8f5ec9faea58fae9.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI 工程六项生产能力清单</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @UPing123zzz · 2026-12-28 11:35</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">如果你想在2027年拿到 AI Engineer 或 FDE 的 Offer，与其不断追逐新的模型和框架，不如真正掌握下面这六项工程能力。<br><br>现在调用 LLM API、搭建 RAG、开发一个 Agent Demo 的门槛已经很低了。但 Demo 和 Production 之间，依然存在巨大的鸿沟。<br><br>01｜Evals（评估体系）<br><br>修改 Prompt 之前，先准备至少20个真实业务测试用例。<br><br>更换模型、调整上下文、优化工作流之后，用同一套测试集进行回归测试。<br><br>不要凭主观感觉判断 AI 变聪明了，而要通过数据验证系统是否真正改善，以及有没有引入新的问题。<br><br>02｜Structured Outputs（结构化输出）<br><br>模型返回了合法的 JSON，不代表结果就符合业务要求。<br><br>通过 JSON Schema、Pydantic 等机制验证字段、类型、取值范围和业务规则。<br><br>尤其当模型输出会触发下游业务操作时，不能让概率性的生成结果未经验证就进入确定性的执行系统。<br><br>03｜Retries &amp; Timeouts（重试与超时）<br><br>模型 API 超时、网络中断、工具调用失败，都是生产环境中的常态。<br><br>需要掌握超时控制、指数退避、幂等性、状态持久化、降级与失败恢复。<br><br>例如，支付接口超时并不意味着支付失败，盲目重试可能造成重复扣款。<br><br>真正的可靠性，不是系统永远不出错，而是出错之后依然能够安全恢复。<br><br>04｜Tracing &amp; Observability（链路追踪与可观测性）<br><br>当一个 Agent 给出了错误答案，你能否定位问题究竟出在模型、检索、上下文、工具调用，还是任务编排？<br><br>在保护敏感数据的前提下，记录执行链路、模型版本、工具调用、Token 消耗、延迟与异常信息。<br><br>没有可观测性，复杂 Agent 系统就很容易变成一个无法调试的黑盒。<br><br>05｜Cost Engineering（成本工程）<br><br>上线之前，一定要算清楚完成一次业务任务的真实成本。<br><br>不仅包括 Token，还包括检索、沙箱、外部 API、失败重试以及人工审核成本。<br><br>通过 Model Routing、缓存、上下文压缩等方式，在质量、成本与延迟之间做出合理取舍。<br><br>技术上能够实现，不代表商业上值得实现。<br><br>06｜Retrieval Quality（检索质量）<br><br>很多 RAG 项目出现幻觉，根源可能不是生成模型太弱，而是检索阶段没有找到正确的证据。<br><br>文档解析、Chunking、混合检索、Reranking、元数据过滤、知识更新和权限控制，都值得深入研究。<br><br>检索层决定模型能看到什么，生成层决定模型如何利用这些信息。<br><br>AI Engineering 的核心，是如何通过确定性的工程机制，管理概率性模型带来的不确定性。<br><br>这也是为什么 Context Engineering、Harness Engineering 和 Evals 值得长期深耕。<br><br>随着代码生成越来越廉价，单纯实现功能的能力会逐渐普及。但系统设计、故障排查、可靠性建设、成本控制与业务交付能力，依然具有长期价值。<br><br>企业真正需要的，不是一个偶尔表现惊艳的 AI Demo，而是一个每天执行上万次任务，依然能够保持可控、可追溯、可维护，并持续创造商业价值的系统。<br><br>调用模型是入门，管理不确定性是工程，持续交付确定性的业务价值才是核心竞争力。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Shubh Jain <span style="font-size:12px;color:#999999;font-weight:400;">@shubh19</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">如果你想在2027年拿到AI工程师的offer，请学习：<br><br>1. Evals。在修改提示词之前先写20个真实测试用例，这样你就能衡量它是否真的改进了。<br>2. 结构化输出。在你的应用信任每一个模型响应之前，用严格的 schema 验证它。<br>3. 重试和超时。模型API会在请求中途卡住。你的产品不应该因此崩溃。<br>4. 追踪。记录每一个提示词、工具调用和 token 数量，这样你就能快速调试一个糟糕的响应。<br>5. 成本计算。在发布到生产环境之前，知道一个用户会话的成本是多少。<br>6. 检索质量。大多数坏掉的 RAG 答案来自弱搜索，而不是弱模型。<br><br>任何人都能调用API。这六项才是真正的工作。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">If you want an AI engineer offer in 2027, please learn:<br><br>1. Evals. Write 20 real test cases before editing a prompt so you can measure whether it actually improved.<br>2. Structured outputs. Validate every model response against a strict schema before your app trusts it.<br>3. Retries and timeouts. Model APIs stall mid-request. Your product should not crash with them.<br>4. Tracing. Log every prompt, tool call, and token count so you can debug one bad response fast.<br>5. Cost math. Know what one user session costs before you ship it to production.<br>6. Retrieval quality. Most broken RAG answers come from weak search, not a weak model.<br><br>Anyone can call an API. These six are the real job.</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Elastic Context Engine 提供四接口记忆</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @elastic · 2026-12-17 00:21</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">智能体会重跑昨天的搜索，重新发现同样的死胡同。<br><br>Elastic Context Engine 中的记忆是4个基于纯 HTTP 的 API 调用，所以任何智能体脚手架都能使用它：<br><br>• _remember：将一条显式的智能体笔记保存到会话记忆存储中<br>• _save_event：保存原始记录，包括工具调用和结果<br>• _forget：将一条记忆标记为删除，使其不再出现在召回中<br>• _recall：在单次查询中搜索笔记、事件和知识文档<br><br>原始会话记忆可能会自相矛盾，所以它留在自己的存储中，而不是直接进入AI索引。<br><br>一个我们称为 dreaming 的后台进程将其提炼为持久的知识文档：用于记录发生了什么的 episodic memory 和用于记录什么是真的 semantic memory。它异步运行，因此不会阻塞进行中的聊天。<br><br>_recall 还接受一个 token_budget，用于设定响应的目标大小。<br><br>Context Engine 目前在 Elastic Cloud Serverless 中是实验性的，记忆功能被置于高级设置之后，预览访问需申请。该API仍在成形中。<br><br>一个智能体应该只需要发现同一个 bug 一次。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Agents rerun yesterday's searches and rediscover the same dead ends.<br><br>Memory in Elastic Context Engine is 4 API calls over plain HTTP, so any agent harness can use it:<br><br>• _remember: saves an explicit agent note to a session memory store<br>• _save_event: saves the raw transcript, including tool calls and results<br>• _forget: tombstones a memory so it stops showing up in recall<br>• _recall: searches notes, events and knowledge documents in one query<br><br>Raw session memory can contradict itself, so it stays in its own store instead of going straight into an AI index.<br><br>A background process we call dreaming distills it into durable knowledge documents: episodic memory for what happened and semantic memory for what's true. It runs asynchronously, so it doesn't block a chat in progress.<br><br>_recall also takes a token_budget, which sets the target size of the response.<br><br>Context Engine is experimental in Elastic Cloud Serverless for now, memory is gated behind advanced settings, and preview access is by request. The API is still taking shape.<br><br>An agent should only have to find the same bug once.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/22e3dc8404ec2b153558.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
