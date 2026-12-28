@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月28日 23:14">
+<title>AI技术雷达 · 12月28日 23:14 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Claude Project 拆解 Agent 交互范式</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Stream3D-VLM 因测试集泄漏撤稿</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Mihomo 原生支持 NaiveProxy 跨端代理</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Claude 桌面端加密风控模块 Umber Finch 被逆向</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude Project 拆解 Agent 交互范式</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ludamn513 · 2026-12-28 20:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">模型在不断进化，任务并发数在上升，人类的注意力却始终有限。<br><br>如何定义下一代人与 Agent 的交互范式，是 AI 产品的重要命题。<br><br>Claude Project 是 Anthropic 给出的答卷。结合社区逆向资料，我拆解了它的设计。他们对 Harness 的理解之深令我震惊，堪称巅峰之作。 <a href="https://x.com/i/article/2137523689675698177" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2137523689675698177</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>RL 后训练五年算法演变综述</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @callmejie6 · 2026-12-28 17:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">很不错的一篇 RL 后训练入门文章，作者把过去五年 LLM 强化学习的演变梳理了一遍。<br><br>从最早的 RLHF、DPO 讲到 GRPO，再到后来的 DAPO、CISPO 和 Agentic RL。每一步都从上一代方法遇到的问题讲起，解释为什么会有下一代算法的出现。<br><br>最后又以 Kimi K3 的后训练流程为例，把前面讲到的各种思想串了起来。非常适合用来建立对整个 RL Post-training 的认知。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Gaurav <span style="font-size:12px;color:#999999;font-weight:400;">@gauravisnotme</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">这是一篇为你准备的节日读物！<br><br>过去两个月，我端到端地梳理了 LLM 强化学习后训练的相关概念。在这里分享我对该流程中各个组成部分的理解。<br><br>读一读吧，节日快乐 🎅 <a href="https://x.com/i/article/2135629148018429952" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2135629148018429952</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Here’s a Holiday read for YOU! <br><br>Spent the last 2 months going end-to-end on concepts of RL post-training for LLMs. Sharing my understanding of different components of the pipeline here. <br><br>Give it a read and Happy Holidays 🎅 <a href="https://x.com/i/article/2135629148018429952" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2135629148018429952</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Stream3D-VLM 因测试集泄漏撤稿</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_FORAB · 2026-12-28 18:14</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">还真的被翻出来了。此前腾讯 AI 混元团队与浙大合作，被学术界顶级会议 ECCV 录用的论文，被实锤论文有重大问题，作者刚刚宣布正式撤稿。<br><br>这篇叫 Stream3D-VLM 的论文，主打的是让 AI 边看视频，边实时理解 3D 空间。<br><br>复现的人发现，这模型在自家考题上精确命中率高达 98.9%，但只要把视频时间段稍微挪一下，准确率就暴跌到 11%。<br><br>最离谱的是，测试集里有段室内视频，标了个明显错误的答案，写着 7 秒内相机移动了 9459.6 米，结果模型连这个错数字，都原样背到了小数点后一位。<br><br>作者一开始说可能是版本弄混了，还顺手关了讨论帖，撤了模型权重链接，结果被追问到扛不住。<br><br>今天下午作者最新回复承认，发布的 4B 模型训练时，确实误把这部分测试集数据混了进去，表示承担全部责任，决定把论文从 ECCV 撤回。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/23bda765cdf5bdecc5a4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/0d018caa6cce7d65d228.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/21502adf072f508c5aca.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>7 个 Muse GitHub 项目搭建自媒体工作流</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Tanghulu188 · 2026-12-28 16:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">顶级的 Muse，硬是被很多人用成了一个低配版的豆包。😂<br><br>如果你平时做自媒体、运营 X、小红书、视频号，强烈建议把下面这 7 个 GitHub 项目丢给你的 Muse。<br><br>从全网搜集情报、寻找爆款选题、撰写文案、去除 AI 味，到制作配图、生成视频，基本覆盖了一个自媒体团队的日常工作。<br><br>尤其是最后一个，建议优先装上。👇<br><br>1️⃣ Agent Reach｜给 Muse 装上一套全网情报系统<br><br>让 Muse 帮你搜索 X、Reddit、YouTube、GitHub、小红书、B站等平台的内容。<br><br>找海外信息差、挖掘热门选题、研究同行、搜集创作素材都能用。<br><br><a href="https://github.com/Panniantong/Agent-Reach" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Panniantong/Agent-Reach</a><br><br>2️⃣ Muse XKit｜专门负责 X 运营<br><br>读取推文全文、评论区、账号时间线、关键词搜索、热门趋势追踪。<br><br>不需要购买官方 API，也不需要提供账号 Cookie，适合日常搜集公开信息。<br><br><a href="https://github.com/Jonnyhlkw/muse-xkit" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Jonnyhlkw/muse-xkit</a><br><br>3️⃣ Lieflat Less AI Tone｜去除文章的 AI 味<br><br>基于约 520 万字中文语料研究出来的写作 Skill。<br><br>专门检查文章里的翻译腔、套路化表达、机械排比，在保留个人写作风格的基础上修改文案。<br><br><a href="https://github.com/larashero3-dotcom/lieflat-less-ai-tone" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/larashero3-dotcom/lieflat-less-ai-tone</a><br><br>4️⃣ Baoyu Skills｜自媒体图文生产工具箱<br><br>宝玉开源的一套创作 Skills。<br><br>文章配图、小红书图文卡片、知识信息图、文章封面、PPT 等，都有对应的创作工具。<br><br>经常做图文账号的朋友重点研究这个。<br><br><a href="https://github.com/JimLiu/baoyu-skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/JimLiu/baoyu-skills</a><br><br>5️⃣ Muse Video Prompt｜AI 视频导演<br><br>专门针对 Muse 视频生成设计的工作流。<br><br>帮你规划人物、场景、运镜、时间节奏、对白，还能辅助完成长视频分段、拼接和抽帧检查。<br><br><a href="https://github.com/masonmosen/muse-video-prompt-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/masonmosen/muse-video-prompt-skill</a><br><br>6️⃣ Remotion Skills｜程序化视频制作<br><br>让 AI 通过编写代码制作视频。<br><br>动态字幕、产品宣传片、数据可视化动画、知识科普视频，都可以做成可重复使用的模板。<br><br><a href="https://github.com/remotion-dev/skills" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/remotion-dev/skills</a><br><br>7️⃣ Muse Active Learning｜让 Muse 学会自己找方法<br><br>这个是我觉得最有意思的。<br><br>当 Muse 遇到自己不会的任务时，让它主动去 GitHub 寻找解决方案，经过你的确认后尝试使用。<br><br>成功解决的问题，还可以整理成以后能重复调用的技能。<br><br><a href="https://github.com/shuo4476-ship-it/muse-active-learning" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/shuo4476-ship-it/muse-active-learning</a><br><br>————————————<br><br>不会安装的，直接把这条推文丢给你的 Muse，再发送下面这段提示词：<br><br>「认真阅读以上 7 个 GitHub 项目的说明，结合我的日常工作、创作习惯和已经安装的 Skills，检查各项目的安全性、兼容性、使用成本及功能重复情况。<br><br>按照对我的实际价值进行排序，经我确认后安装并配置适合我的项目，逐一验证功能是否可用。<br><br>最后，以一个真实的自媒体选题为例，帮我搭建一套从信息搜集、选题分析、文案创作到图文和视频制作的工作流，整理成以后可以重复调用的 Skill。」<br><br>以后每次遇到重复性的工作，都可以多问 Muse 一句话：<br><br>这件事，能不能做成一个 Skill，以后都不用我自己干了？</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d5d54da619ed9d24f64e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Mihomo 原生支持 NaiveProxy 跨端代理</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xuanmenxiedi952 · 2026-12-28 18:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">曾经的自建节点“最强王者” VLESS REALITY，在 2026 年接连遭遇 5 月精准探测风波和 10–11 月“Ping 和 UDP 正常、唯独 TCP 端口超时”的成片坠机后，下一个日常主力平替会是谁？<br><br>几个核心逻辑拆解：<br><br>1️⃣ REALITY 为什么两头受气？<br><br>廉价/普通机房 IP 挂大厂域名，流量特征单一，容易被精准盯防；<br><br>一键脚本默认配置扎堆，第三方库模仿浏览器握手在高频探测下易露馅；<br><br>连海外高端 VPS 商家（如 DMIT）也严查滥偷第三方网站，轻则限速警告，重则停机封号。<br><br>2️⃣ 为什么选 NaiveProxy 而不是其他新协议？<br><br>Hysteria 2 适合当副节点加速，但大流量 UDP 易被限速丢包，难当唯一保底；<br><br>NaiveProxy 老老实实走“自有域名 + Caddy 真实网页 + 复用真 Chrome 网络栈 + 随机长度填充”，IP、域名、证书和网页四样严丝合缝，VPS 条款上也完全合规；<br><br>买域名和配 Caddy 的小门槛，刚好把商业机场挡在门外，不易因全民扎堆而贡献特征样本。<br><br>3️⃣ 过去劝退 90% 玩家的短板，刚刚补齐了2026 年 12 月 Mihomo v1.19.36 正式合入原生 NaiveProxy 支持后，配合 sing-box（Cronet）、iOS 小火箭（Shadowrocket）、安卓 FlClash 全部跑通，跨端体验终于无缝衔接。<br>在如今高频使用 ChatGPT / Claude / Gemini 和 AI 编程助手的时代，一条稳定、不乱跳 IP、不易触发账号风控的主力节点，比三五年前重要十倍。建议：日常主力用 NaiveProxy + 留一条备用协议保底。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Templafy 让 LLM 生成合规演示文稿</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Templafy · 2026-08-13 15:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">你的 LLM，连接到你能够管控的工作流程。基于你的业务知识和品牌规则训练的 AI 智能体，只需一次请求，就能把你对 LLM 的投资转化为准确、符合品牌的 PowerPoint。每一份输出都会自动达到你组织的标准。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Your LLM, connected to workflows you can govern. AI agents trained on your business knowledge and brand rules turn your LLM investment into accurate, on-brand PowerPoints from a single request. Every output meets your organization’s standards automatically.</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude 桌面端加密风控模块 Umber Finch 被逆向</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiangxiang103 · 2026-12-28 16:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这也太他妈畜生了吧！终于破案了，难怪 Anthropic 封号封得这么准！<br><br>大家花着 20 到 200 美元交订阅费，平时换干净节点、找家宽 IP、像供祖宗一样小心翼翼养号，结果代码写到一半输入框突然一锁，申诉石沉大海、退款直接被拒，连死因都不知道。<br><br>这回有开发者用了 5 个月的 Claude Ultra 号 12 月 16 日晚上 debug 到一半直接被封，第二天新开 Pro 只活了 3 天、走谷歌退款还不给退，彻底气炸，直接把 Windows 版 Claude Desktop 逆向了，结果扒出一个藏在客户端里的加密风控模块 Umber Finch。<br><br>更讽刺的是，昨天这事在 X 上爆到 190 万浏览，今天凌晨 3 点多 Anthropic 工程师 Addy Osmani 终于下场认了：说这只是部分桌面端账号上的测试，用来抓号贩子和转售的，没读聊天记录，现在已经关了，还补了一句以后决定正式用再披露怎么工作。<br><br>翻译一下就是：没被抓现行就藏在加密文件里偷偷跑，被扒到全网骂爆了才轻飘飘一句只是测试先关了，之前被一刀切误杀的正常号、白扣掉的订阅费，提都不带提一句。<br><br>📌 扒出来的 3 个最让人血压飙升的实锤（基于 20.3155.1 版本）<br><br>1. 外面换再贵家宽都没用，客户端直接扫你本机 7890 端口<br>它直接调用系统接口查本机监听端口，规则里明着写匹配 7890。哪怕你用的是 NekoBox 这类别的软件，只要占着默认 7890 端口，报告照样顺手给你贴个 clash 标签。之前全网折腾的玄学养号，根子在这就全裸奔了。<br><br>2. 连你 5 秒内敲几下键盘、动几下鼠标都在数<br>主窗口 5 秒内键鼠事件次数要统计，再叠上 MachineGuid、TPM 公钥、CPU、主板、BIOS 和虚拟机特征。一次实测抓包服务端指定了 26 项检查，离线全量跑直接触发 153 次系统查询、拼出 136 个字段，查得比游戏反外挂还狠。<br><br>3. 最黑的不是查，是藏在内存里偷偷查<br>安装包里塞着加密文件 umber-finch.bin 平时装死，登录时服务器偷偷下发临时密钥，直接在内存里 AES-256-GCM 解密成 61 KB 左右的 WASM 跑完。要不是老哥被封急眼直接逆向，外人根本蒙在鼓里。<br><br>⚠️ 还在用 Claude 的，今天立刻做这 3 件事止损<br><br>1. 马上改掉本地代理默认 7890 端口<br>别白白撞枪口，顺手把系统代理、时区和语言环境保持一致。<br><br>2. 能用网页版或 Claude Code CLI，就少碰桌面端<br>报告核对过，Claude Code CLI 里没找到这套加密设备检查模块，也没看到上传硬件机器 ID。但别以为设了 ANTHROPIC_BASE_URL 走中转就完全隐身，第一方遥测照样往官方接口发，模型请求里也会继续带工作目录和 Git 信息。<br><br>3. 别拿主力号盲目开反检测改指纹<br>作者开源的 LiteLoaderCC 自带 Anti Check 面板，默认只看本机暴露了什么，当体检工具看一眼就行。作者自己也写了红字提醒：修改上报内容可能违反服务条款、不承诺防封，而且程序未签名、插件拿主进程权限，别拿主力号硬刚。<br><br>虽然作者也说拿不到服务器侧权重，没法百分百坐实某次封号到底靠哪条字段，但客户端背地里连 7890 端口和 5 秒键鼠都扫，明着收你的真金白银、暗地把你当贼防，封完不给理由不给退钱，这吃相实在太难看了。<br><br>评论区对个账吧：你被 Claude 封过几个号、白亏了多少订阅费？现在是改端口硬扛，还是直接换 Codex 和 Gemini 了<br><br><a href="https://github.com/LiteLoaderCC/LiteloaderCC" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/LiteLoaderCC/LiteloaderCC</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/374aaec47308f41c5712.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/48c0168c2e791e6f270b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
