@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月29日 14:08">
+<title>AI技术雷达 · 12月29日 14:08 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Rattle在线版支持.rt浏览器内编译运行</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;腾讯云重构Agent沙盒实现60ms启动</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;UW公开Coding Agent工程课全讲义</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Ansible Galaxy生产服务器遭入侵</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Rattle在线版支持.rt浏览器内编译运行</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @klaus_mst · 2026-12-29 13:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">在线 Rattle 新版已上线。这个是用来测试 .rt 的形式化语义（Rattle只定义了形式化语法和一些规则，.rt的形式化语义不完整，执行语义在MIR）。<br><br><a href="https://play.residua.dev/rattle-online/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://play.residua.dev/rattle-online/</a><br><br>--cc----------------<br>线上 235 个文件与通过检查的版本完全一致。<br><br>页面现在走的是：.rt → RSX → LRC → Wasm，不经过 Rattle 的 MIR，也不用 Rattle 自己的编译器。 整个过程都在您的浏览器里完成，没有服务器参与。<br><br>点&quot;运行&quot;以后：<br><br>1. 读源码： 前端做词法、语法、名字和类型分析，得到带类型的语法树。分析规则来自 Rattle 官方用 AnTT 写的参考定义，由我们导入 Lean。标准库已预先读好，改动后只重读受影响的部分。<br><br>2. 转成 RSX： 由我们写的翻译程序逐个函数转换。暂时不支持的函数会被拒绝，并说明原因。<br><br>3. 编译： 我们的 RSX 编译器先转成 LRC，在这一层做优化，再生成 Wasm。<br><br>4. 运行： 浏览器把 Wasm 转成机器码执行。有官方记录的函数，会和 Rattle 解释器的答案比对。<br><br>页面里的两个程序都是用我们自己的链条编译的：<br>- 前端： 从 Lean 4.36 导出成 RSX，再由我们的编译器编成 Wasm。<br>- RSX 编译器： 源码也导出成 RSX，由编译器自己编译自己，得到一份 Wasm。<br><br>页面用的是固定下来的一版编译器，和主线上现在的自举种子不是同一份。所以最近合入的优化不会自动进入页面，要重新构建才行。我还没查它具体对应哪次合入。<br><br>证明到哪一步：<br>- .rt → RSX： 还没有完整证明。现在靠测试：能编译的函数，在所有已记录的调用上都与 Rattle 解释器一致。<br>- RSX → LRC → Wasm： 总定理还有前提没证完，不能算闭合。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>腾讯云重构Agent沙盒实现60ms启动</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-29 09:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">10 亿沙盒支撑 MiniMax M2.5 到 M4 训练：腾讯云复盘 Agent 沙盒三大重构，60ms 启动与状态分叉<br><br>腾讯云 AI 发布了一篇实战复盘，披露了过去一年支撑 MiniMax 从 M2.5 训练到 M4 的强化学习底层沙盒演进。跨越这几代模型，MiniMax 在腾讯云累计拉起了超过 10 亿个隔离沙盒虚拟机，单日峰值突破 1,000 万个，每个沙盒里模型都要写代码、跑程序、操作浏览器和调用工具。双方沿着后训练现场踩出的坑，沉淀出 20 多项原生能力并整合进 Tencent Cloud Agent Runtime，核心落在三项架构重构上。<br><br>1. 交付链路从秒级压到毫秒级，消除 GPU 集群空等<br>后训练的并发量极其惊人：一轮 2,000 个任务、每个做 32 次 rollout 的实验，就需要同时拉起 6.4 万个沙盒。只要有少量沙盒启动慢，整批任务就得一起等，昂贵的 GPU 算力只能空转。腾讯云把沙盒交付链路拆开重做，引入并行无锁调度、轻量级网络架构以及专为沙盒卷打造的弹性块存储 Agent CBS。优化后，单个沙盒启动只需 60 毫秒；大规模并发下，异构镜像每分钟可创建 16 万个，同构镜像每分钟可达 60 万个，且可继续水平扩展。<br><br>2. 快照回滚与状态分叉：想从第 80 步改思路，不必重跑前 79 步<br>光启动快只解决了一半问题，另一半是减少重复计算。如果模型已经执行了 100 步、想回到第 80 步尝试不同解法，从零重演前 79 步代价极高。通过快照、秒级回滚与 snapshot forks，rollout 可以直接从某个中间状态同时分叉出多条并行路径探索，大幅节省长程交互任务的试错成本。<br><br>3. 任务环境与 Harness 解耦：镜像维护从 M×N 降为 M+N<br>现在的 Agent 训练同时横跨代码、浏览器、桌面和手机，不同代码仓库依赖各异的操作系统和工具链，而算法团队的 Harness 也在高频改版，两者经常撞车（比如各自依赖不同版本的 Node.js），硬打成一个镜像就会爆出 M × N 维护噩梦。腾讯云把任务环境和 Harness 拆成独立镜像，在运行时动态组合、按需挂载数据集，将维护规模降为 M + N；同时支持自动预热、百万级镜像分发，并原生兼容 Harbor、SWE-Agent 等主流框架。<br><br>最后团队也抛出了两个仍在思考的前沿问题：一是在超大规模 rollout 下，究竟哪些沙盒指标最直接决定端到端训练与迭代效率；二是当「有状态沙盒 fork」变得像冷启动一样廉价且可扩展时，能催生出怎样的新型 RL 训练策略。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9c4bd0fd36df6e5f411e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Tencent AI <span style="font-size:12px;color:#999999;font-weight:400;">@TencentAI_News</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2137493731632898048" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2137493731632898048</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2137493731632898048" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2137493731632898048</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>UW公开Coding Agent工程课全讲义</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-29 13:47</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">华盛顿大学 CSE 490 A2「Vibe Coding」课程：10 周手写自己的 Claude Code、全 10 讲 PPT 公开<br><br>CSE 490 A2: Vibe Coding 是华盛顿大学 (UW) 2026 年秋季开设的 非常实战的课程，由计算机视觉领域知名教授 Steve Seitz 主讲。整门课的节奏非常干脆，「十个周四，十次构建」，终极目标：亲手造一个属于自己的 Claude Code，掌握背后完整的 Harness、工具集与安全护栏。课程主页已免费公开全部 10 讲讲义和项目信息。<br><br><a href="https://cse490a2.github.io/uw-cse-vibe-site/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://cse490a2.github.io/uw-cse-vibe-site/</a><br><br>L01 · 导论与 Prompt 到应用（Intro + Prompt to App）<br>开课即上手：先用一句提示词做出第一个端到端应用，建立「引导 + 验证」AI 代码的直觉。周项目为用 Lovable 做出自己的应用。<br><br>L02 · 预算内编程（Coding on a Budget）<br>把选模型当成「招聘决策」，综合权衡能力、任务匹配度与总花费，并亲手演练「提示—运行—改进」循环。周项目为横向实测不同模型开发和混搭游戏的能力。<br><br>L03 · Agent Harness（The Agent Harness）<br>拆解究竟是什么把普通大模型变成了 Coding Agent，核心循环、工具定义与外围护栏。周项目为从零搭建自己的 Coding Harness。<br><br>L04 · 驾驭 Agent（Agent Steering）<br>系统讲清工程中如何稳住 Coding Agent：写给 Agent 跑的规范与检查（specs &amp; checks）、Plan Mode、随时打断与回退、AGENTS.md 以及 Skills。周项目为实践 Skills 与 Plan Mode。<br><br>L05 · MCP 与安全（MCP and Security）<br>剖析 MCP 如何把从 Blender 到机器人的外部软件接入成 Agent 工具，并直面安全问题：权限边界、Hooks、「致命三要素（lethal trifecta）」与沙盒隔离。周项目为驱动 Blender 制作 3D 动画。<br><br>L06 · 修复陌生代码库（Fixing Code You Did Not Write）<br>面向真实工程场景：如何在一个从未读过的大型开源仓库里修 Bug，先查 git 历史、先写失败测试、引入第二意见、顺藤摸瓜排查同类隐患，最后提交 PR。周项目为修复真实开源项目。<br><br>L07 · 多 Agent 编排（Multi-Agent Orchestration）<br>拆解何时该派出一支 Agent 团队（提速、降本、可靠性、专注度与安全），对比 Supervisor、Fan-out、Swarm 等编排模式，并点明何时额外协调反而不划算。周项目为组建 Agent 团队。<br><br>L08 · 决策模型与路由（Decision Models and Routing）<br>讲清如何用对固定选项打分的决策模型做路由：先让便宜模型作答、做质量校验，仅在失败时升级给更强模型。周项目为在自己笔记本上跑通本地模型。<br><br>L09 · 评测与爬山优化（Evals and Hill Climbing）<br>把 Eval 讲透，固定任务集、评分器与量化指标；覆盖任务来源、评分器选型，以及如何每次只改一处稳步爬分、同时守住循环不可见的留出测试集。<br><br>L10 · 未来走向（What Comes Next）<br>复盘这门课里诞生还不到一年的技术脉络，全班围绕 2027 年底的任务时长、成本与 AI 接管比例下注并与预测机构对照。期末项目要求打造自己的定制 Agent（官网已展示 9 个获奖作品，涵盖把网购沙发预览进自家客厅的 FIDA、学习游戏化工具 Notestoplay、西雅图园艺规划 PlantGPT、音乐工具 ChordLab 和电影分镜工具 Cutroom 等）。<br><br># 这门课的核心价值<br><br>极度精炼的 Coding Agent 应用工程地图，用 10 周把 2026 年一线开发者最常用的整套方法论（Harness、Plan Mode、AGENTS.md、Skills、MCP 安全、陌生库修 Bug、多 Agent 编排、路由与 Eval）串成一条清晰路线，每周配一个见效快、好玩的小项目，非常适合想系统补齐 Coding Agent 工程能力的开发者按讲义逐讲刷一遍。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bc5ac83cdb1b0b92576f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Lightpanda 1.0面向AI Agent的Zig无头浏览器</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @InfoQ · 2026-12-29 14:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Lightpanda 1.0：基于 Zig 的无头浏览器，面向 AI 智能体与可扩展自动化 <a href="https://bit.ly/4k8gC6H" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4k8gC6H</a> 作者：Daniel Curtis</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation <a href="https://bit.ly/4k8gC6H" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4k8gC6H</a> by Daniel Curtis</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Ansible Galaxy生产服务器遭入侵</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-29 14:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 突发：Ansible Galaxy 在连续数日将其服务中断称为“维护”后，确认发生安全泄露。<br><br>Lava 安全研究人员发现，一名攻击者于 12 月 7 日利用一个此前未知的漏洞，入侵了该中心的生产服务器，系统管理员正是从该中心下载自动化代码。该网站自 12 月 26 日起一直处于离线状态。<br><br>Ansible 已更改凭据并注销了所有用户。自 12 月 7 日以来下载过 collections 的系统管理员在再次运行它们之前，应将其与保存的校验和进行核对。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 BREAKING: Ansible Galaxy confirms a security breach after days of calling its outage &quot;maintenance.&quot;<br><br>Lava security researchers found an attacker broke into the production servers of the hub where sysadmins download automation code on 7 December, using a previously unknown flaw. The site has been offline since 26 December.<br><br>Ansible has changed credentials and logged out every user. Sysadmins who downloaded collections since 7 December should check them against their saved checksums before running them again.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/de9e74936b2616fa8db6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/90ce5c0dcb1908555938.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MopMonk-DS-1.0-Preview网络安全能力评估</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-12-29 13:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">MopMonk-DS-1.0-Preview 在官方技术报告中于 ExploitGym 上达到 24.3%，据报告相较其 DeepSeek V4.1 Flash 基座实现了 58% 的相对提升。<br><br>MopMonkAI 团队通过持续预训练和有监督后训练研究网络安全专业化，并单独记录了一种保持精度的推理实现。检索到的报告日期为 2026 年 12 月 9 日。<br><br>训练流程首先构建领域知识，然后将专家示范转化为结构化指导。基座模型利用该指导在受控任务环境中生成多样化的轨迹；经过验证的轨迹成为监督信号。其目标是教会模型可适应的分析行为，而非仅仅复制固定的专家动作序列。<br><br>报告还在一个 50 任务的 ExploitGym 子集上比较了同一检查点在不同数值精度下的表现：BF16/FP32 下经因果验证的成功率为 49.33%，而经过 MXFP4/FP8 重新量化后为 42.67%。这些子集结果与完整基准分数不同。它们说明了模型对部署精度的敏感性，并不代表普遍的安全能力，也不保证能迁移到所评估环境之外。<br><br>MopMonk-DS-1.0-Preview 技术报告：网络安全能力上的持续预训练与后训练<br><br>论文：<a href="https://github.com/MopMonkAI/MopMonk-DS-1.0-Preview/blob/main/MopMonk-DS-1.0-Preview_Technical_Report.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MopMonkAI/MopMonk-DS-1.0-Preview/blob/main/MopMonk-DS-1.0-Preview_Technical_Report.pdf</a>  <br>我们的报道：<a href="https://www.jiqizhixin.com/articles/2026-12-07-6" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-07-6</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">MopMonk-DS-1.0-Preview reaches 24.3% on ExploitGym in the official technical report, a reported 58% relative improvement over its DeepSeek V4.1 Flash base.<br><br>The MopMonkAI team studies cybersecurity specialization through continued pretraining and supervised post-training, with a separately documented precision-preserving inference implementation. The retrieved report is dated December 9, 2026.<br><br>The training pipeline first builds domain knowledge, then converts expert demonstrations into structured guidance. The base model uses that guidance to generate varied trajectories in controlled task environments; verified trajectories become supervision. This aims to teach adaptable analysis behavior rather than merely copying a fixed sequence of expert actions.<br><br>The report also compares the same checkpoint at different numerical precisions on a 50-task ExploitGym subset: 49.33% causally validated success with BF16/FP32 versus 42.67% after MXFP4/FP8 requantization. These subset results are distinct from the full benchmark score. They illustrate sensitivity to deployment precision, not a universal security capability or guaranteed transfer beyond the evaluated environments.<br><br>MopMonk-DS-1.0-Preview Technical Report: Continuous Pre-Training and Post-Training on Cyber Security Ability<br><br>Paper: <a href="https://github.com/MopMonkAI/MopMonk-DS-1.0-Preview/blob/main/MopMonk-DS-1.0-Preview_Technical_Report.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MopMonkAI/MopMonk-DS-1.0-Preview/blob/main/MopMonk-DS-1.0-Preview_Technical_Report.pdf</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-12-07-6" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-07-6</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1b4e262666871c9d5961.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Kino让Codex直接剪辑多轨视频</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2026-12-29 13:44</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>〖开发者自荐〗Kino，能让 Codex 直接动手剪的免费 Mac 多轨编辑器<br><a href="https://meta.appinn.net/t/topic/100432" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/100432</a></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
