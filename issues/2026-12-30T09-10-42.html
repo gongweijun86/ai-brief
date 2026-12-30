@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月30日 17:10">
+<title>AI技术雷达 · 12月30日 17:10 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;TinyASR 34MB 离线语音模型转 Apache 2.0</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Obscura 用 Rust+V8 把网页加载降到 51ms</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;MiniMax Code 减少 Agent 令牌消耗</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Qwen-Image-3.5 支持百轮编辑与透明通道</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;ffmpeg-skill 5.6.0 整合 19 个视频 Skill</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;GitHub 拆分 Git 存储耐久与读取规模</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>小项目搜索选型按数据量对号入座</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @daydrifty · 2026-12-30 16:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">小项目塞个重型搜索集群，光内存账单就能把你利润吃一半，按体量对号入座省钱又稳：<br><br>1. 数据低于 5 千条静态内容（博客、文档站）：直接浏览器端 Fuse.js 或 Pagefind，零后端开销、毫秒级响应<br><br>2. 单机 SQLite 小产品（几万条内）：直接开自带的 FTS5 虚拟表，中文场景配合分词器稳得不行<br><br>3. 已经在用 PostgreSQL：先用 pg_trgm + GIN 索引解决模糊搜索，十万级记录连新组件都不用多装<br><br>4. 真需要容错拼写、高亮与分面筛选：单机二进制部署 Meilisearch 或 Typesense，体感远轻于 ES<br><br>5. 只有日志量按亿条算、还要复杂聚合分析，才轮得到上 Elasticsearch 或 OpenSearch</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>TinyASR 34MB 离线语音模型转 Apache 2.0</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @lingdujiemi · 2026-12-30 09:44</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Telegram 刚刚开源了一个只有 34 MB 的语音转文字模型，直接冲上 Hugging Face 热门榜 🤯<br><br>它叫 TinyASR，支持 75 种语言及文字变体，最离谱的是：完全离线运行，直接塞进手机本地跑。<br><br>语音消息、会议录音、访谈整理，全程不走云端、不花一分钱 API 费。<br><br>有多夸张？看一组对比：<br>🔹 体积小了 90 倍：Whisper Large v3 要 3.1 GB，TinyASR 每个语言包只要 ~34 MB<br>🔹 速度快到离谱：1 小时音频，M5 Pro Mac 转写只需 ~30 秒，Galaxy Z Fold7 也只要 ~90 秒<br>🔹 真不是玩具：在 65 种语言里，有 42 种的准确率直接反杀 Whisper Large v3<br><br>每百词错误数对比（TinyASR vs Whisper Large v3）：<br>🇨🇳 中文：9.97 vs 8.05<br>🇮🇳 印地语：10.4 vs 27.5<br>🇧🇩 孟加拉语：14.4 vs 75.3<br>🇮🇷 波斯语：5.5 vs 17.3<br>🇸🇦 阿拉伯语：5.0 vs 9.3<br>（注：英语还是 Whisper 更强，4.1 vs 7.8）<br><br>实时转写、自动标点、词级时间戳、语种检测全都支持。而且协议刚从 GPL 换成了 Apache 2.0，闭源商业项目也能免费集成。<br><br>浏览器免安装直接试玩 &amp; 项目地址放评论区<br>在线测试（免安装）：<a href="https://dkaraush.github.io/tinyasr/web/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://dkaraush.github.io/tinyasr/web/</a><br>Github 开源：<a href="https://github.com/dkaraush/tinyasr" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/dkaraush/tinyasr</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Obscura 用 Rust+V8 把网页加载降到 51ms</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @777iiikk · 2026-12-30 14:59</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">给 Muse 装了个新“眼睛”：网页加载从 500ms 干到 51ms，直接快了近 10 倍<br><br>项目叫 Obscura，GitHub 上已经 43k Star<br><br>它不走 Chromium 那套臃肿路线，直接用 Rust + V8 引擎硬刚，专门为 AI Agent 和网页抓取打造<br><br>看数据最直观：<br>• 静态网页：500ms → 51ms<br>• 动态脚本：700ms → 78ms<br>• 异步请求页面：800ms → 84ms<br>MCP、Playwright、Puppeteer 全都支持<br><br>以后让 Muse 批量扫网页、盯降价、追竞品更新、自动点按钮、截图导 PDF，基本不用干等<br><br>懒得手配？直接把下面这段甩给 Muse 让它自己搞定：<br>帮我评估并接入 Obscura：<a href="https://github.com/h4ckf0r0day/obscura" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/h4ckf0r0day/obscura</a><br><br>1. 先读官方文档，检查环境兼容性与安全性；<br>2. 优先走 MCP 接入，保留现有浏览器作为备用；<br>3. 实测对比网页读取、动态加载、截图、批量采集四项的耗时与内存；<br>4. 对比通过后，把适合的网页任务切给 Obscura</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0a288ae3622e2dcb0ed1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax Code 减少 Agent 令牌消耗</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-12-30 16:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">同一个模型可以取得相似的编码分数，而其周边的 harness 消耗的 token 数量却大不相同。<br><br>MiniMax 的技术报告使用固定的 M4 checkpoint，在八个 harness 和 230 个任务上研究了这一差距，然后围绕 token、人工注意力和可复用能力来构建效率框架。<br><br>1. 限制重复的上下文成本。MiniMax Code 推迟详细的工具声明，在压缩之间冻结前缀，将工具操作批量写入程序，并返回紧凑的观察结果。异步压缩保留有用的历史记录以供后续检索。<br><br>2. 协调工作并复用经验。协调器管理委派的会话和持久状态，而技能、插件和小型应用程序将工作流打包以供后续任务使用。这些机制针对不同的资源成本，而不是单一的通用效率分数。<br><br>3. 在报告的单一运行 harness 比较中，MiniMax Code 得分为 57.59%，而 Claude Code 为 58.18%，使用的原始候选 token 减少了 57.1%。配对质量差异的置信区间跨越零。这些结果特定于该模型和任务套件；原始 token 的节省并不等同于按价格加权的成本降低。<br><br>MiniMax Code：面向 Agent 效率的 Harness 工程<br><br>论文：<a href="https://github.com/MiniMax-AI/minimax-code/blob/main/docs/MiniMax_Code_Technical_Report.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MiniMax-AI/minimax-code/blob/main/docs/MiniMax_Code_Technical_Report.pdf</a>  <br>代码：<a href="https://github.com/MiniMax-AI/minimax-code" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MiniMax-AI/minimax-code</a>  <br>我们的报道：<a href="https://www.jiqizhixin.com/articles/2026-12-09-16" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-09-16</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">The same model can deliver similar coding scores while its surrounding harness consumes very different numbers of tokens.<br><br>MiniMax's technical report studies this gap using a fixed M4 checkpoint across eight harnesses and 230 tasks, then frames efficiency around tokens, human attention and reusable capabilities.<br><br>1. Bound repeated context costs. MiniMax Code defers detailed tool declarations, freezes prefixes between compactions, batches tool operations in programs and returns compact observations. Asynchronous compaction retains useful history for later retrieval.<br><br>2. Coordinate work and reuse experience. A coordinator manages delegated sessions and persistent state, while skills, plugins and small applications package workflows for subsequent tasks. These mechanisms target distinct resource costs rather than a single universal efficiency score.<br><br>3. In the reported single-run harness comparison, MiniMax Code scores 57.59% versus Claude Code's 58.18%, using 57.1% fewer raw candidate tokens. The paired quality-difference confidence interval spans zero. These results are specific to the model and task suite; raw-token savings are not identical to price-weighted cost reductions.<br><br>MiniMax Code: Harness Engineering for Agent Efficiency<br><br>Paper: <a href="https://github.com/MiniMax-AI/minimax-code/blob/main/docs/MiniMax_Code_Technical_Report.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MiniMax-AI/minimax-code/blob/main/docs/MiniMax_Code_Technical_Report.pdf</a>  <br>Code: <a href="https://github.com/MiniMax-AI/minimax-code" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/MiniMax-AI/minimax-code</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-12-09-16" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-09-16</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/0fc0d7ecffb04306e919.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Apache Syncope 演示入口导致凭据泄露</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-30 16:55</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 突发：黑客侵入了 Apache Software Foundation 的内部系统、备份和秘密凭据，而他们的入口是一个分发了管理员访问权限的公开演示。<br><br>该演示针对的是 Apache Syncope，即该基金会的用户账户管理软件。访问者被授予管理员登录权限用于测试，而一个内置组件让这些管理员能够在服务器上运行自己的命令。<br><br>Apache 已将该演示下线，并替换了可能已泄露的凭据。它表示不相信任何项目的源代码或发布版本受到影响。任何使用 Apache Syncope 的人都应更新到 4.1.5 或 4.2.0。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 BREAKING: Hackers got into the Apache Software Foundation's internal systems, backups and secret credentials, and their way in was a public demo that handed out admin access.<br><br>The demo was for Apache Syncope, the foundation's user account management software. Visitors were given administrator logins for testing, and a built-in component let those admins run their own commands on the server.<br><br>Apache has taken the demo offline and replaced the credentials that may have been exposed. It says it doesn't believe any project's source code or releases were affected. Anyone using Apache Syncope should update to 4.1.5 or 4.2.0.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ad4780e5602511a5514e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/4c0b83a621daabfb1b08.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen-Image-3.5 支持百轮编辑与透明通道</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Lonely__MH · 2026-12-30 16:43</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎉全体起立！Qwen Image -3.5来了！！<br><br>简直残暴！蒙娜丽莎一下子被脱了500 次衣服<br><br>达芬奇：我画了十几年，你们一个下午给她换了 500 套？<br><br>🔥核心亮点：<br>1. 连改 100 轮以上，没让动的地方不动<br>2. 一次最多喂 10 张参考图<br>3. 直接出透明背景 PNG，省得再抠图<br>4. 几十种语言，一张海报改成多国版 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4302c5d541389d9f4f3a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Qwen <span style="font-size:12px;color:#999999;font-weight:400;">@Alibaba_Qwen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🎨 今天我们发布 Qwen-Image-3.5，一个全新的图像生成与编辑模型！<br><br>它支持文生图、图生图和多轮编辑，在视觉智能上有显著飞跃，带来更深的理解、更强的推理和更精确的执行。<br><br>主要升级：<br>- 历经 100+ 轮编辑依然稳定：即使经过一百轮修改，像素级一致性依然保持。<br>- 最多 10 张参考图像：将人物、物体、场景和风格融合成一张图像，并精确编辑你所指向的内容。<br>- 原生 RGBA 透明：直接输出四通道透明图像，可直接放入海报和游戏引擎。<br>- 多语言与世界观感知：原生渲染数十种语言以实现跨市场本地化，具备更强的世界知识和推理能力。<br><br>价格：<br>- 输入：$0.008 / 图像（1K 和 2K 均为该价格）<br>- 输出：$0.012 / 图像（1K），$0.024 / 图像（2K）<br><br>了解更多关于 Qwen-Image-3.5 的信息并试用它！👀<br>- 博客：<br><a href="https://qwen.ai/blog?id=qwen-image-3.5" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://qwen.ai/blog?id=qwen-image-3.5</a><br>- QwenCloud：<br><a href="http://www.qwencloud.com/models/qwen-image-3.5" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://www.qwencloud.com/models/qwen-image-3.5</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model! <br><br>It supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.<br><br>Main upgrades:<br>- Stable through 100+ edit rounds: pixel-level consistency holds even after a hundred rounds of changes.<br>- Up to 10 reference images: fuse people, objects, scenes, and styles into one image, and edit exactly what you point to.<br>- Native RGBA transparency: outputs four-channel transparent images directly, ready to drop into posters and game engines.<br>- Multilingual and world-aware: renders dozens of languages natively for cross-market localization, with stronger world knowledge and reasoning.<br><br>Price:<br>- Input: $0.008 / image (both 1K and 2K)<br>- Output: $0.012 / image (1K), $0.024 / image (2K)<br><br>Learn more about Qwen-Image-3.5 and try it out! 👀<br>- Blog: <br><a href="https://qwen.ai/blog?id=qwen-image-3.5" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://qwen.ai/blog?id=qwen-image-3.5</a><br>- QwenCloud: <br><a href="http://www.qwencloud.com/models/qwen-image-3.5" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://www.qwencloud.com/models/qwen-image-3.5</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d32cbc30a838624c5948.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ffmpeg-skill 5.6.0 整合 19 个视频 Skill</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @berryxia · 2026-12-30 16:34</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">按头推荐这个牛逼的开源剪辑项目，赶紧安装！！！<br><br>GitHub 上已获 1.9 万 Star 的 ffmpeg-skill 更新到了 5.6.0！<br><br>现在可以按你的文字要求，让 AI 在本地处理视频剪辑。<br><br>比如，你可以告诉 Claude Code 或 Codex：“用第三遍录制的开场、第二遍录制的回答，删掉口误，对齐字幕，再给嘉宾加上名字。”<br><br>工具会协助整理素材和剪辑方案，并且能在渲染前检查切点。<br><br>新版把 19 个视频制作专项 Skill 的工作流整合在一起，覆盖音频处理、调色、多机位匹配、字幕、动效和交付检查，也能把时间信息交给 Remotion 或 HyperFrames 来制作动画。<br><br>GitHub：<a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/kajisho5/ffmpeg-skill</a><br><br>我觉得比较实用的是，它支持对照文字稿比较不同录制版本，还能检查成片的切口和画面叠加，并不只是生成文件就算完成。<br><br>内置剪辑在本地通过 Rust 和 FFmpeg 运行，核心操作不需要 API Key，也不需要上传到云端。项目采用 MIT 协议。<br>自动转录需要额外配置语音模型。<br><br>安装需要 Node.js 18 或更新版本，运行 `npx ffmpeg-skill@5.6.0 setup` 即可开始。经常处理访谈、播客或长视频的朋友可以看看。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">shogo kajiyama <span style="font-size:12px;color:#999999;font-weight:400;">@kebura_P</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚀 ffmpeg-skill 5.6.0 来了。<br><br>19 项独立的视频制作技能。现在汇聚于一处。<br><br>我把全部 19 项专业技能的 workflow 都整合进了 ffmpeg-skill，让 Claude Code 和 Codex 这样的 AI agent 获得更广泛的视频制作能力。<br><br>而且，如果你以为 ffmpeg-skill 只适用于 TikTok 和 Instagram Reels，那再想想。<br><br>试试把它用在两小时的采访上。一部纪录片。一档多机位播客。一支完整的 YouTube 视频。一门有几十张幻灯片的在线课程。<br><br>想象一下这样对你的 AI agent 说。<br><br>“用第三条的片头和第二条的答案。去掉那些说错的开头，保持字幕同步，匹配各机位的色彩，并在嘉宾自我介绍时浮现他们的名字。在我签字确认之前，把每一个剪辑点都给我看。”<br><br>这就是我开发这次更新所针对的 workflow 类型。<br><br>🎬 19 项专业技能，一个统一的工作流<br><br>• 视频剪辑与波纹编辑<br>• 音频制作与混音<br>• 调色与机位匹配<br>• 动态图形与下三分之一字幕条<br>• 高级字幕格式<br>• 缩略图制作<br>• NLE 集成与 OpenTimelineIO<br>• 幻灯片同步<br>• 媒体分析与高光片段选取<br>• 质量控制与交付检查<br>• 转写与词级编辑<br>• 媒体导入与代理文件创建<br>• 人声增强<br>• 视觉检测与 OCR<br>• 说话人分离<br>• 配音 workflow<br>• 声音设计<br>• Remotion 集成<br>• HyperFrames 集成<br><br>🎥 致所有等待下一次 video-use 更新的人……<br><br>来试试 ffmpeg-skill 吧。👋<br><br>我用 Rust 重建了多 take 编辑 workflow，把 video-use 背后的许多想法带进了 ffmpeg-skill。<br><br>通过转写稿比较多个 take。为每一句挑选最佳的演绎。去掉失误。重新编排对话。让图形与单个说出的词同步。逐帧检查完成的剪辑。<br><br>✨ 与 Remotion 和 HyperFrames 更好的集成<br><br>动态图形应该跟随你的剪辑。<br><br>从一段采访的开头剪掉 12 秒，突然后面每一个动画都需要移动。<br><br>你现在可以从剪辑后的时间线导出词级时间点、帧范围和音频峰值，并用它们驱动你的图形。<br><br>将真实素材与程序化动画相结合，然后验证渲染结果。<br><br>🦀 围绕 Rust 和 FFmpeg 构建<br><br>ffmpeg-skill 背后的理念始终如一。<br><br>• 本地处理<br>• 核心编辑无需 API key<br>• 内置操作不依赖 Python<br>• 没有强制的云端上传<br>• 可选的 AI 模型和外部渲染器<br>• 支持 CLI 和 MCP<br>• 输出验证<br><br>你的 AI agent 做创意决策。Rust 负责计算和验证。FFmpeg 处理媒体。<br><br>而你始终掌控全局。<br><br>我希望 ffmpeg-skill 成为 AI agent 可以依赖的视频制作工具包，从第一段原始素材到最终交付。<br><br>无论你制作的是 15 秒的 Reel 还是 90 分钟的纪录片。<br><br>免费且开源。MIT 许可。<br><br>用一条命令开始。<br><br>npx ffmpeg-skill@5.6.0 setup<br><br><a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/kajisho5/ffmpeg-skill</a><br><br>你会用它创作什么？<br><br>#FFmpeg #Rust #ClaudeCode #Codex #Remotion #HyperFrames #OpenSource #VideoEditing</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚀 ffmpeg-skill 5.6.0 is here.<br><br>19 separate video production skills. Now together in one place.<br><br>I’ve brought workflows from all 19 specialist skills into ffmpeg-skill, giving AI agents like Claude Code and Codex a much broader set of video production capabilities.<br><br>And if you think ffmpeg-skill is just for TikTok and Instagram Reels, think again.<br><br>Try it on a two-hour interview. A documentary. A multi-camera podcast. A full-length YouTube video. An online course with dozens of slides.<br><br>Imagine asking your AI agent something like this.<br><br>“Use the intro from take three and the answer from take two. Remove the false starts, keep the subtitles in sync, match the colors between cameras, and bring up the guest’s name when they introduce themselves. Show me every cut before I sign off.”<br><br>That’s the kind of workflow I built this update for.<br><br>🎬 19 specialist skills, one unified workflow<br><br>• Video editing and ripple editing<br>• Audio production and mixing<br>• Color grading and camera matching<br>• Motion graphics and lower thirds<br>• Advanced subtitle formatting<br>• Thumbnail creation<br>• NLE integration and OpenTimelineIO<br>• Slide synchronization<br>• Media analysis and highlight selection<br>• Quality control and delivery checks<br>• Transcription and word-level editing<br>• Media ingest and proxy creation<br>• Voice enhancement<br>• Visual detection and OCR<br>• Speaker diarization<br>• Dubbing workflows<br>• Sound design<br>• Remotion integration<br>• HyperFrames integration<br><br>🎥 To everyone waiting for the next video-use update…<br><br>Come give ffmpeg-skill a try. 👋<br><br>I’ve rebuilt the multi-take editing workflow in Rust, bringing many of the ideas behind video-use into ffmpeg-skill.<br><br>Compare multiple takes through transcripts. Select the best delivery of each line. Remove mistakes. Rearrange conversations. Synchronize graphics with individual spoken words. Inspect the finished edit frame by frame.<br><br>✨ Better integration with Remotion and HyperFrames<br><br>Motion graphics should follow your edit.<br><br>Cut 12 seconds from the beginning of an interview, and suddenly every animation that follows needs to move.<br><br>You can now export word-level timings, frame ranges and audio peaks from the edited timeline and use them to drive your graphics.<br><br>Combine real footage with programmatic animation, then verify the rendered result.<br><br>🦀 Built around Rust and FFmpeg<br><br>The philosophy behind ffmpeg-skill remains the same.<br><br>• Local processing<br>• No API key required for core editing<br>• No Python dependency for built-in operations<br>• No mandatory cloud uploads<br>• Optional AI models and external renderers<br>• CLI and MCP support<br>• Output verification<br><br>Your AI agent makes the creative decisions. Rust handles the calculations and validation. FFmpeg processes the media.<br><br>And you stay in control.<br><br>I want ffmpeg-skill to become the video production toolkit that AI agents can rely on, from the first piece of raw footage to the final delivery.<br><br>Whether you’re making a 15-second Reel or a 90-minute documentary.<br><br>Free and open source. MIT licensed.<br><br>Get started with one command.<br><br>npx ffmpeg-skill@5.6.0 setup<br><br><a href="https://github.com/kajisho5/ffmpeg-skill" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/kajisho5/ffmpeg-skill</a><br><br>What would you create with it?<br><br>#FFmpeg #Rust #ClaudeCode #Codex #Remotion #HyperFrames #OpenSource #VideoEditing</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>GitHub 拆分 Git 存储耐久与读取规模</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @milan_milanovic · 2026-12-29 15:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">GitHub 默认每个仓库有 5 份副本，而问题出在最慢的那一份<br><br>今年 10 月，GitHub 分享了他们在十亿仓库规模下于 Git 存储方面做出的一些有趣的工程选择。<br><br>GitHub 的 Git 存储（Spokes）默认将你的代码存为分布在 5 台不同文件服务器上的 5 份副本，以保证持久性。这些副本同时还承担 GitHub 网页、CI 等读取请求。对于写入（push），每一份副本都参与写入，并且必须达到法定人数（多数）同意 ref 更新才能确保一致性。<br><br>这种设计的问题在于它把扩容和持久性耦合在了一起。为了增加读取容量，他们添加另一个副本，但这同时也会增加写入延迟，因为 push 要等待所有副本。<br><br>在 AI agent 开始疯狂 push 之前，这还算运转良好：<br><br>🔹 过去一年 Git push 增长了 4.9 倍，达到每月 33.5 亿次 push！<br>🔹 仅 9 月一个月，commit 就达到历史最高的 73.8 亿次，同比增长超过 5 倍！<br><br>由于 AI agent 常常在紧凑的反馈循环中 push（几乎每个动作之后都会 push），push 延迟直接限制了 agent 的性能。<br><br>因此 GitHub 正在 𝗱𝗲𝗰𝗼𝘂𝗽𝗹𝗶𝗻𝗴（解耦） 𝗱𝘂𝗿𝗮𝗯𝗶𝗹𝗶𝘁𝘆（持久性） 𝗮𝗻𝗱 𝘀𝗰𝗮𝗹𝗲（扩容）：<br>🔹 只对 ref（指向分支上最新 commit 的指针）更新等待共识：其他一切（存储 commit 对象、扫描密钥等）都与其他 push 并行在后台进行<br>🔹 计算与存储分离，这意味着持久存储将使用 Azure Blob Storage，而文件服务器将变成可以动态扩容的缓存服务器<br>🔹 将后台任务（GC、压缩等）移出请求处理路径，交给专用 worker<br><br>他们声称在内部基准测试中写入吞吐量提升高达 35 倍。令人兴奋的部分是，他们是在没有维护窗口的情况下在线完成这一切的！<br><br>在今年我们看到的 GitHub 多次宕机和延迟之后，我们应该希望这套新基础设施能帮助解决这些问题。<br><br>你今年遇到过 GitHub 的问题吗？</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">GitHub has 5 copies of each repository by default, and the problem is the slowest one<br><br>In October, GitHub shared some interesting engineering choices they made with Git storage at a billion-repo scale.<br><br>GitHub's Git storage (Spokes) by default stores 5 copies of your code on 5 different fileservers for durability. These copies also handle reads for GitHub web, CI etc. For writes (push), every copy takes part in the write, and a quorum (majority) must agree on the ref update to ensure consistency.<br><br>The problem with this design is that it couples scale and durability. In order to increase read capacity, they add another replica, but that also increases write latency since pushes wait for all replicas.<br><br>This worked fine till AI agents started pushing like crazy:<br><br>🔹 Git pushes have increased 4.9x over the last year to 3.35 billion pushes per month!<br>🔹 Commits hit an all-time high of 7.38 billion in September alone, which is more than 5x YoY growth!<br><br>Since AI agents often push in tight feedback loops (push after almost every action), push latency directly limits agent performance.<br><br>So GitHub is 𝗱𝗲𝗰𝗼𝘂𝗽𝗹𝗶𝗻𝗴 𝗱𝘂𝗿𝗮𝗯𝗶𝗹𝗶𝘁𝘆 𝗮𝗻𝗱 𝘀𝗰𝗮𝗹𝗲:<br>🔹 Only wait for consensus on ref (pointer to latest commit on a branch) updates: everything else (storing commit objects, scanning for secrets etc.) happens in the background in parallel with other pushes<br>🔹 Separation of compute and storage, which means that durable storage will be Azure Blob Storage and the fileservers will become cache servers that they can scale dynamically<br>🔹 Move background jobs (GC, compaction etc.) out of the request serving path onto dedicated workers<br><br>They claim up to 35x write throughput improvements in their internal benchmarks. Exciting part, they are doing all this live without a maintenance window!<br><br>After many outages and delays we saw this year with GitHub, we should hope that this new infrastructure will help solve it.<br><br>Did you have GitHub issues this year?</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3b9c3356b6c6e709c24c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>上海 2030 年智能算力冲击 500EFLOPS</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fxtrader · 2026-12-30 16:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">上海提出到2030年全市智能算力规模力争突破500EFLOPS（FP16），接近今年9月170EFLOPS的3倍；探索多轨星座联动和算力星座规划，上海企业运营在轨卫星力争超3000颗，星座网络容量150Tbps以上。<br><br>上海市经信委今日印发《上海市新型信息基础设施高质量发展行动方案（2027-2030年）》。方案提出，在青浦、松江、金山、临港、嘉定等核心承载区，依托现有基础力争打造十万卡级超大规模智算集群，支撑十万亿参数大模型训练。最新的“模塑申城”方案也提出实施“攀峰”计划，攻关十万亿参数级基础模型。<br><br>此外，上海将推动传统数据中心和通信机房改造为边缘智算中心，探索天基算力与地面智算协同，并提升自主AI芯片部署率，推动智算芯片兼容自主训推框架。据中国信通院介绍，上海国产化算力占比已超过50%，而三年前还不足10%。<br><br>文件计划加快卫星互联网组网部署。完善手机直连卫星（NTN）网络服务能力，推进卫星物联网商用试验。到2030年，本市企业运营在轨卫星力争超3000颗，星座网络容量150Tbps以上。（作为参照，上海的主力星座千帆计划今年底完成324颗的首阶段组网，相当于当前的十倍，发射节奏需要大幅提速）</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/61056d8bb67994302f14.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ba0b87419e61c96c6ed2.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">外汇交易员 <span style="font-size:12px;color:#999999;font-weight:400;">@fxtrader</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》：攻关十万亿参数级基础模型；打造自主世界模型；建设面向智能体的词元工；加快推动L3、L4自动驾驶汽车量产应用；大力培育微短剧品牌<br>到2028年，重点领域智能体应用普及率达到85%，培育标志性智能原生产品和服务100个以上，推动2万台具身智能机器人实景应用，孵化人工智能相关创新企业3000家以上，带动人工智能产业规模超8500亿元。<br><br>支持“云边端”智算芯片技术攻关，开展近存计算、存算一体、光计算等前沿架构创新。加快高性能服务器和标准化超节点研发迭代，集成高密度液冷、高压直流供电等技术，提升整机算力密度。<br><br>围绕模型长程任务推理、低精度训练、超大规模混合专家架构等关键技术，组织开展核心技术攻关工程。实施前沿模型“攀峰”计划，攻关十万亿参数级基础模型。加快发展物理智能，聚焦物理规律认知理解、物理状态预测、全模态交互等核心技术，打造自主可控、通用泛化的世界模型体系。布局创新架构技术路线，探索持续学习、递归自我改进、隐空间表征学习等训练新范式。<br><br>打造自主可控的智算云技术体系，加强异构算力资源池化、软硬协同加速、任务弹性调度等关键技术攻关，提升智算云平台基础能力。集成自主基础模型和垂类模型，加强多模型动态路由调度、低时延高并发推理，提升模型规模化服务能力。建设面向智能体的词元（Token）工厂，培育结果即服务（RaaS）等创新商业新模式，推动服务向价值化交付升级。提升市级智能算力公共服务平台能力，加大算力券、模型券等政策支持力度。<br><br>推出一批适配自主基础模型的智能体驾驶舱（Harness），加快构建和推广自主可控的智能体互联协议，建设智能体开发平台、应用商店和技能市场，完善智能体应用发展生态。<br><br>加快推动三级（L3）、四级（L4）自动驾驶汽车量产应用。<br><br>打造微短剧创作集聚区，加强高精度视频生成技术攻关，大力培育微短剧品牌。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1003aa08689a95a744a0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/4441df29d898e8eccfd6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/23483b9865c7c950f040.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/8c42abfeeb863c6267dd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d85826fec8b5686e30fc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
