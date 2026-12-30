@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月30日 20:31">
+<title>AI技术雷达 · 12月30日 20:31 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;OpenAI Agents SDK 工具容错与重试示例</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;MITNC 协议获 1.8 万仓库采用</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Xiaomi-Robotics-2 以少数据泛化多任务</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Omni-Reason-1 统一视频模型完成百项视觉任务</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Unsloth 量化版 35B 模型降至 16GB 内存</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenAI Agents SDK 工具容错与重试示例</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @liuren · 2026-12-30 20:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">单次调用控3轮重试与0.5秒超时：OpenAI Agents SDK工具容错实操<br><br>OpenAI于12月27日在官方Cookbook合入开源示例，面向Agents SDK开发者，免费离线即可跑通3类故障结局并阻断模型编造结果。<br><br>示例把查询条件拆成两字段：requested_carrier存用户要求，inferred_carrier存程序猜测。超时按原条件重试；空列表只删后者，绝不删用户条件。<br><br>工具启用stop_on_first_tool且禁用并行调用，应用直读ToolCallOutputItem里的Result对象，整批校验账号与状态后才放行订单号。<br><br>①切入examples/agents_sdk/tool_recovery，免Key运行：uv run --no-env-file --python 3.14 --locked python order_search.py。<br>输出3行对照：去猜测找回陆运单报found，用户限空运无果报no_match，两轮超时后耗尽预算报handoff（仅提示跟进，不自动建工单）。<br>②同目录跑离线单测，验混账号响应、取消及绕过防护：uv run --no-env-file --python 3.14 --locked python -m unittest discover -s . -p test_order_search.py -v。<br>③线上实测：设OPENAI_API_KEY后在①命令末尾加--live，调付费模型gpt-6-luna跑首例，查询留本地，默认关tracing且store=False。<br><br>门槛：需装uv，首次自动装Python 3.14与锁版依赖，pyproject.toml标明最低Python 3.12；离线零费用，仅--live产生调用费。<br><br>注意：此法仅限只读查询。退款等写操作超时仍可能在后端成功，重试前须先查状态并复用原幂等键；数据库与HTTP客户端也须设超时，账号权限须在数据源层校验。<br><br>《AI技能.刘韧AI日报》</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MITNC 协议获 1.8 万仓库采用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @DDz9999 · 2026-12-30 20:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Anthropic 这是彻底把开源社区惹毛了——已经有 1.8 万个 GitHub 仓库专门改了许可证，核心就一句话：谁都能用，就 Anthropic 不行。<br>这个叫 MITNC（MIT + NO CLAUDE）的协议 12 月 19 日刚发起，截至 29 日已被 17,908 个公开仓库采用（4,544 名开发者、累计近 24 万 Star）。<br>从盗版书切脊扫描，到封号、限额、桌面和手机端藏检测代码，开发者的耐心就是这么一步步磨光的</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ba6693813b3660ed3b10.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Xiaomi-Robotics-2 以少数据泛化多任务</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-30 20:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">两台运行小米新 AI 的机器人在其汽车工厂里，20 小时内完全自主地折叠了 3,294 个箱子。<br><br>Xiaomi-Robotics-2 使用一个模型来处理它此前未见过的场所中的 200 多项任务。小米表示，它能按照自然语言指令打开水龙头、拖地，甚至给人梳头。<br><br>在小米自己的测试中，平均使用不到两小时的训练数据，新模型就达到了其前代模型和 π0.5 模型用五倍数据所取得的水平。<br><br>小米计划在不久的将来开源该模型。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Two robots running Xiaomi's new AI folded 3,294 boxes in 20 hours at its car factory, all on their own.<br><br>Xiaomi-Robotics-2 uses one model to handle more than 200 tasks in places it hasn't seen before. Xiaomi says it follows plain-language instructions to turn on a faucet, mop a floor or even comb someone's hair.<br><br>In Xiaomi's own tests, with less than two hours of training data on average, the new model matched what its predecessor and the π0.5 model achieved with five times as much data.<br><br>Xiaomi plans to open-source the model in the near future.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/54c1c7c740852c5c5a0c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/f2cea92d44611348e895.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>deepin 27 内置 AI 助手跨桌面执行</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2026-12-30 20:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">deepin 27 已发布，其内置的 AI 助手现在可以在你的整个 Linux 桌面上执行任务。<br><br>它会记住你的偏好，将你的工作流保存为可复用的技能，并让你直接在聊天中浏览网页并与之交互。<br><br>你还可以完全离线地在自己的设备上口述文本，并从截图中复制文本。<br><br>浮动式三段“时尚模式”任务栏回归，deepin 自家的 Treeland 桌面现已正式可用。它运行于 x86_64、ARM64 和 RISC-V。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">deepin 27 is out, and its built-in AI assistant can now carry out tasks across your entire Linux desktop.<br><br>It remembers your preferences, saves your workflows as reusable skills, and lets you browse and interact with web pages right inside a chat.<br><br>You can also dictate text and copy text out of screenshots completely offline on your own device.<br><br>The floating three-section &quot;Fashion Mode&quot; taskbar is back, and deepin's own Treeland desktop is now officially available. It runs on x86_64, ARM64 and RISC-V.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/502058207ee01660c18c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/c6a7d5937ea6ce8dca8b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Omni-Reason-1 统一视频模型完成百项视觉任务</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiqizhixin · 2026-12-30 19:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">如果分割、跟踪和视觉变换能够共享同一个“视频输入、视频输出”接口，会怎样？<br><br>包括来自卡内基梅隆大学和加州大学伯克利分校研究人员的 Omni-Reason 团队在一份技术报告中介绍了 Omni-Reason-1。<br><br>瓶颈：计算机视觉任务在输入、输出和评估规则上各不相同。一个能生成吸引人视频的模型并不能自动解决跟踪问题，也不能生成正确的分割掩码。<br><br>机制：按角色、输入槽位、对齐方式和模态来组织视觉 token，然后训练一个条件视频模型来生成任务输出。配套数据集包含 340 项任务中的 3,066 万对样本，并配备了一个使用共享任务完成标准的基准。<br><br>收益：Omni-Reason-1 在主评估中完成了 101 项任务，而最强的参评基线为 19 项，并且还能迁移到一些被排除的任务上。这个基于阈值的任务数量并不代表 101 项任务都被完美解决，也不意味着该模型是在全部 340 项任务上训练的。<br><br>Omni-Reason：一个能解决 100 多项计算机视觉任务的通用视频模型<br><br>论文：<a href="https://hokindeng.com/preprint.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://hokindeng.com/preprint.pdf</a>  <br>项目：<a href="https://omni-reason.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://omni-reason.com/</a>  <br>代码：<a href="https://github.com/hokindeng/omni-reason" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/hokindeng/omni-reason</a>  <br>我们的报道：<a href="https://www.jiqizhixin.com/articles/2026-12-09-17" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-09-17</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">What if segmentation, tracking and visual transformation could share the same video-in, video-out interface?<br><br>The Omni-Reason team, including researchers from Carnegie Mellon and UC Berkeley, presents Omni-Reason-1 in a technical report.<br><br>The bottleneck: Computer-vision tasks differ in their inputs, outputs and evaluation rules. A model that produces attractive video does not automatically solve a tracking problem or generate a correct segmentation mask.<br><br>The mechanism: Organize visual tokens by role, input slot, alignment and modality, then train one conditional video model to generate task outputs. The supporting collection contains 30.66 million sample pairs across 340 tasks, with a benchmark using a shared task-completion criterion.<br><br>The payoff: Omni-Reason-1 completes 101 tasks in the main evaluation, versus 19 for the strongest evaluated baseline, and transfers to some excluded tasks. This threshold-based task count is not 101 tasks solved perfectly, nor does it mean the model was trained on all 340 tasks.<br><br>Omni-Reason: A General Video Model That Solves More Than 100 Computer Vision Tasks<br><br>Paper: <a href="https://hokindeng.com/preprint.pdf" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://hokindeng.com/preprint.pdf</a>  <br>Project: <a href="https://omni-reason.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://omni-reason.com/</a>  <br>Code: <a href="https://github.com/hokindeng/omni-reason" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/hokindeng/omni-reason</a>  <br>Our Report: <a href="https://www.jiqizhixin.com/articles/2026-12-09-17" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.jiqizhixin.com/articles/2026-12-09-17</a>  <br><br>📬 #PapersAccepted by Jiqizhixin</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b457e6da6ca09ea984b5.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>SF Giant 为 iOS 提供 1000+ 符号</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @edwardsanchez · 2026-12-30 00:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">iOS 开发者们——来认识 SF Giant：<br>• 1,000 多个用于原生应用的新 SF Symbols<br>• 一个用于在代码中使用和组合符号的 Swift 包<br>• 一个用于查找和合成这些符号的 Mac 应用<br>• 一个用于绘制你自己的符号的技能<br><br>在 <a href="https://sfgiant.app" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://sfgiant.app</a> 获取它，并关注 @SFGiantApp 了解更多！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">iOS Devs - meet SF Giant: <br>• 1,000+ new SF Symbols for native apps <br>• A Swift package to use and combine symbols in code <br>• A Mac app to find and composite them<br>• A skill to draw your own<br><br>Get it at <a href="https://sfgiant.app" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://sfgiant.app</a> and follow @SFGiantApp for more! </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d99c19cccf5fc53da963.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Unsloth 量化版 35B 模型降至 16GB 内存</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HeLi8866 · 2026-12-30 19:39</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">😱卧槽！Unsloth 把 35B 大模型塞进了 16GB 内存的电脑，本地 AI的硬件门槛直接被干到了地板！！<br><br>Unsloth 发布了 Qwen4-35B-A3B GGUF 的 Dynamic v3.5 量化版本，大幅降低内存占用的同时，还保留了相当不错的编程能力。<br><br>不同量化版本的内存需求：<br><br>▪ 1-bit：10-11GB <br>▪ 2-bit：12-16GB <br>▪ 3-bit：16-19GB <br>▪ 4-bit：21-25GB<br><br>最离谱的是，内存占用降了这么多，编程跑分却几乎没掉。<br><br>官方 DeepSWE v1.1 测试成绩：<br><br>→ 完整 FP8 基线：65.49 <br>→ 2-bit（15.7GB）：64.60 <br>→ 3-bit（17.9GB）：65.49<br><br>3-bit 量化版直接追平完整 FP8 基线，整体性能恢复至 96.08%。<br><br>不仅如此，相比其他量化方案，思考量还能减少 10%-20%，推理表现更接近原始模型。<br><br>手里有 RTX 5090 的兄弟更爽，官方实测生成速度突破 400 tok/s，4-bit 版本最高可达 450 tok/s。<br><br>不过要注意，运行内存不等于模型文件大小。最低量化版本的文件仍有约 21.9GB，部分 Engram 数据存放在 SSD 上，记得提前留足硬盘空间。<br><br>以前跑 35B 大模型还得研究怎么升级硬件，现在连 16GB 内存的普通电脑都有机会跑起来了。<br><br>模型地址：<br> <a href="https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF</a></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
