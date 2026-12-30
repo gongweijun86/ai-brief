@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月30日 20:10">
+<title>AI技术雷达 · 12月30日 20:10 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;translate-book 并行翻译整本书并输出双语版</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Claude 浏览器任务支持保存网页登录</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Warp 用精简缓存与形式化验证修复 Agent 验证循环</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Galbot URA 跨机型强化学习运动控制分钟级适</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>translate-book 并行翻译整本书并输出双语版</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2026-12-30 16:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">开源项目推荐：书籍翻译 Skill，支持 EPUB、MOBI、PDF、DOCX 或 Markdown 格式，能让 AI 并行翻完整本，输出支持逐段对照的双语离线网页，还能直接打包成电子书、Word 文档或 PDF。作者 @0xdeusyu <br><br>翻译时，会先把全书拆成几十上百个小文本块，抽样整理出一份全书共享的术语表并统计词频，再分批派出多个 AI 分身并行翻译。每个分身只领自己那一小块、用到的词条和前后衔接的邻近段落，翻完单独存档，合并打包前还有脚本逐块核对原稿和译稿是否一一对应。<br><br>另外它的漫画翻译做的挺有意思，不是走的图片翻译，虽然我觉得那样效果更好，不过成本会高一些，它走的是图片文字识别与原地覆盖，把气泡位置的文字和坐标用Python 的 Pillow 库识别出来，翻译后的文字用 HTML+CSS 覆盖在上面。<br><br>运行前本机需要装好 Python 3.9 以上版本、Pandoc 和 Calibre（Windows 需通过 Linux 子系统 WSL 运行）。<br><br>遇到扫描版或公式表格密集的复杂 PDF，建议先做文字识别或用 MinerU、Marker 这类版面解析工具转成 Markdown 再翻。<br><br>项目地址：<a href="https://github.com/deusyu/translate-book" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/deusyu/translate-book</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Rainman <span style="font-size:12px;color:#999999;font-weight:400;">@0xdeusyu</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">很不错👍<br><br>我的项目：<a href="https://github.com/deusyu/translate-book" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/deusyu/translate-book</a> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d00ed15da9e42ab3e73d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude 浏览器任务支持保存网页登录</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yunxi0623 · 2026-12-30 18:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Claude 现在可以记住网页登录了<br><br>Claude 的浏览器任务支持 Saved Logins，第一次由你登录，之后可以让云端浏览器再次进入网站<br><br>这意味着每周重复查账单、订单的流程，不用每次都要登录了<br><br>用自己的低风险测试账号测试：<br><br>① 让 Claude 打开后台，手动登录并选择保存登录。<br>② 下次新建任务，输入：<br><br>「打开该网站，仅读取最近5条订单的日期和状态，不付款、不修改、不导出个人信息。」<br><br>③ 核对结果和原页面。<br><br>Passkey 默认每次询问，不用开启长期授权；删除保存记录也不等于登出网站<br><br>能登录≠有权执行所有操作</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Warp 用精简缓存与形式化验证修复 Agent 验证循环</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @shao__meng · 2026-12-30 18:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">修复 Coding Agent 验证循环实战指南：Warp 团队 Ben Holmes 拆解精简、提速与形式化验证三步法<br><br>@warpdotdev 团队 @BHolmesDev 分享了一篇非常扎实的工程文章，直指团队把写代码自动化后的头号卡点：验证循环跟不上，导致 Code Review 时根本不敢放心点合并。哪怕 Agent PR 上写着「141 个测试 100% 通过」，团队依然拿不准它有没有测对地方、有没有亲自跑过页面。围绕如何让测试变得 精简（Lean）、极速（Fast）、稳健（Robust），他结合 Warp 团队和个人项目的真实数据给出了一套可直接落地的改造方案。<br><br>1. 精简（Lean）：给测试套件「拔草」，只测值得验证的外部行为<br><br>Agent 极度擅长模仿代码库里的既有套路：如果本来就充斥着脆弱单测，Agent 只会成倍复制噪音。Warp 营销站曾让非研发人员用 Agent 改页面，结果几个月长出几百个低价值测试文件，每轮对话平白多等 2–3 分钟，逼得设计师直接停用 Agent。<br><br>团队用 Matt Pocock 的 /tdd Skill 集中清理了三类问题：紧耦合内部实现的正则/快照测试（全删）、未装 Playwright 时 Agent 自己瞎编的假 Mock（改用 Playwright 测定价与注册等核心漏斗）、以及不值得重测的内部工具面。一轮修剪下来，营销站测试从 340 个砍到 122 个，CI 耗时从 102 秒降到 17.5 秒（提速近 6 倍）。<br><br>2. 极速（Fast）：压榨 Linter 与测试运行器，把每轮等待压进秒级<br><br>Agent 每轮对话都会重跑静态检查，而今年 State of JS 显示仍有 82% 开发者在用 ESLint、78% 在用 Jest。Ben 总结了三条见效最快的提速动作：<br><br>· 立刻开启 eslint --cache：Warp 仓库的重复 Lint 耗时直接从 1 分钟以上降到 2 秒以内；<br>· 让 Agent 自己优化 CI 并行分片：设定压低总耗时的目标，让 Agent 跑对比实验找出 CPU/内存与并行度的最佳平衡；<br>· 迁移到现代工具链：把 Jest 换成 Vitest，把常规规则卸载给 Rust 编写的 Oxlint 或 Biome。Warp 采用「Oxlint 主力 + ESLint 兜底特殊插件」的混合方案，最大仓库冷缓存 Lint 从 1 分 14 秒降到 50 秒（降幅 33%）。精简测试叠加缓存 Lint 后，原本 15–20 分钟的 Agent 迭代周期被压进了几分钟。<br><br>3. 稳健（Robust）：跳出传统测试金字塔，用四层工具补齐最后 10% 盲区<br><br>· Computer-Use QA Agent（合入前后双层验收）：合入前在本地/Mock 沙盒里让 Agent 跑通 UI 并附带截图与录屏进 PR；合入后由常驻 QA Agent 在真实 Staging 环境（带测试账号与 Stripe 测试额度）做端到端点击测试，发现阻断性 Bug 直接自动提 Revert PR。<br>· 属性测试（Property Testing）：从手写零散用例升级为定义「永远成立的系统规则」，用 JS 的 fast-check 或 Go Fuzzing 自动生成数千组输入尝试击穿规则。Ben 用 fast-check 对自己做的 Markdown 编辑器 Hubble.md 随机抽样 5,000 份文档测往返序列化，当场揪出 8 个边界 Bug（包括段首仅有一个 # 导致保存出错）。<br>· 模型检验（TLA+ 专抓并发竞态）：面向核心后端，用 TLA+ / TLC 把操作建造成状态机，在 2–3 个客户端的小范围内穷举所有可达状态图。Ben 用 TLA+ 验证离线笔记同步引擎时，TLC 穷举了 46,826 个状态，揪出多起静默覆盖远端修改的竞态 Bug；不过他也提醒 .tla 规范容易与业务代码脱节（TLA-ts 等工具正在补这块），且前提仍是人先定义好不变量。<br>· 前沿方向：数学可验证的新语言：点名了把定理证明引入日常编码的 Bend（开发者写 law，数学证明可交由 Agent 编写）、Anthropic 的 Rattle（配证明助手 AnTT）与 OpenCode 的 Blood。现在迁移还太早，但 2027 年大概率会进入各团队的重点调研名单。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7eac1f5c724d5452fbec.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Ben Holmes <span style="font-size:12px;color:#999999;font-weight:400;">@BHolmesDev</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">是时候修复你的编码智能体的验证循环了。<br><br>以下是如何让你的测试：<br><br>- 精简：只覆盖 essentials<br>- 快速：加速你的 linter 和测试运行器<br>- 稳健：用 QA agents、property tests 和 formal verification 填补覆盖缺口 <a href="https://x.com/i/article/2138005409021763584" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2138005409021763584</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">It's time to fix your coding agent's verification loop.<br><br>Here's how to make your tests:<br><br>- Lean: Cover just the essentials<br>- Fast: Speed up your linters and test runners<br>- Robust: fill coverage gaps with QA agents, property tests, and formal verification <a href="https://x.com/i/article/2138005409021763584" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2138005409021763584</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Mosaic 将视频批量生成时间戳截图网格</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jiege2288 · 2026-12-30 19:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">不用把几十段素材一条一条发给 Muse 了！<br><br>找到一个很实用的开源视频工具 Mosaic ⭐25，可以把每段视频自动制作成带时间戳的截图网格，还能把多个短片段做成循环预览。📸<br><br>把视频目录整批交给它处理，再让 Muse 从这些预览图中识别场景、整理素材类别，并列出值得回到原片核看的时间点。<br><br>软件本机运行，视频不用上传；支持 macOS、Windows、Linux，需要 FFmpeg 和 MediaInfo。<br><br><a href="https://github.com/mosaicvideo/mosaic" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/mosaicvideo/mosaic</a><br><br>这个项目还很小，但剪视频的人可以关注一下。截图只是抽样，精确分析动作或对白仍需看完整原片。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/1aea2340e1047af41cf4.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Galbot URA 跨机型强化学习运动控制分钟级适</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GalbotRobotics · 2026-12-30 16:41</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">推出 AstraBrain URA——业界首个面向跨机器人本体自适应运动控制的真实世界强化学习算法。<br><br>Galbot 的 URA 在 61 种人形机器人设计上预训练，使人形机器人只需几分钟的真实世界经验，就能适应硬件磨损、变化的负载以及不同的机器人本体。<br><br>• 4 分钟数据 → 在具有挑战性的舞蹈动作中，全局跟踪误差减少 69%。<br><br>• 单次行走 → 在另外 10 种动作中，全局跟踪误差最多减少 21%。<br><br>• 与 NVIDIA GEAR-SONIC、ScaleBFM 及其他现有控制器即插即用集成。<br><br>在仿真中训练。几分钟内适应。在真实世界中持续改进。<br><br>🔗 <a href="https://ura-humanoid.github.io/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ura-humanoid.github.io/</a><br>- <a href="https://arxiv.org/abs/2612.29055" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.29055</a><br><br>#Galbot #EmbodiedAI #HumanoidRobotics</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing AstraBrain URA — the industry’s first real-world reinforcement learning algorithm for adaptive motion control across robot embodiments.<br><br>Pretrained across 61 humanoid robot designs, Galbot’s URA enables humanoids to adapt to hardware wear, changing payloads, and different robot embodiments with just minutes of real-world experience.<br><br>• 4 minutes of data → 69% less global tracking error on a challenging dance routine.<br><br>• A single walk → Up to 21% less global tracking error across 10 other motions.<br><br>• Plug-and-play integration with NVIDIA GEAR-SONIC, ScaleBFM, and other existing controllers.<br><br>Train in simulation. Adapt in minutes. Keep improving in the real world.<br><br>🔗 <a href="https://ura-humanoid.github.io/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ura-humanoid.github.io/</a><br>- <a href="https://arxiv.org/abs/2612.29055" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.29055</a><br><br>#Galbot #EmbodiedAI #HumanoidRobotics</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/84881a4edab80b5328b0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>阿里云低延迟 DERP 改善 Tailscale 远程连接</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Wdahei · 2026-12-30 00:49</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">68买了一年的阿里云给tailscale起个DERP简直起飞<br><br>不喜欢自己的macbook上面跑agent 也不希望有ai能读我本地磁盘，放在办公室的macmini又常年开着一直在干活。连回去的方式是双边orca客户端加tailscale，但是用了几天延迟太高了，大文件读得慢，长对话加载不出来，还不稳定。<br><br>苦恼几天 得救了</section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
