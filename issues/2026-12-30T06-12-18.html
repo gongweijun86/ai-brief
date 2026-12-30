@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 12月30日 14:12">
+<title>AI技术雷达 · 12月30日 14:12 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;glibc 曝本地提权漏洞，多发行版受影响</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;土豆姐提出 Agent 仅需三个基础 skill</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;noodle 用录屏验收与 167 条 lint 管理 Agent 开发</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;Yandex 开源多模态表格预测方法 mmview</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>glibc 曝本地提权漏洞，多发行版受影响</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ziyouzhixu · 2026-12-30 09:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">全网运维今晚别睡了 🤯<br><br>Linux 底层核心库 glibc 藏了 26 年的超级大洞，人类查了这么多年愣是没发现，刚才让 Wakefield 的 AI 测个 UTF-7 报错顺手给干穿了。<br><br>离谱到什么程度？连输密码的框都没弹出来，普通账号直接秒拿最高 root 权限，Debian、Ubuntu、RHEL、Arch 全中招。<br><br>虽然刚给官方交了补丁，但现在全球绝大多数服务器还在裸奔。手里有 VPS 和服务器的赶紧去查，黑客肯定比你先用上 AI 扫洞了：<a href="https://wakefield.co/research/glibc-local-privilege-escalation" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://wakefield.co/research/glibc-local-privilege-escalation</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/15d3bcc8404ac6631092.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Gemini 4 Carbon 权重疑似遭泄露</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @mylesBaiM · 2026-12-30 09:11</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">谷歌今年最大的开源贡献可能要靠黑客完成了！！！<br><br>网传 Gemini 4 Carbon 权重已经被挂上了 BT 站<br><br>5.02 TB，8199 个文件，创建时间恰好是 12 月 29 日，连 JAX / Orbax 的目录结构都对得上<br><br>这要是真的，明年国产大模型不得集体姓 Gemini 了？？？ <a href="https://t.co/FKylKd5yX6" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://t.co/FKylKd5yX6</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/631044878a1dd363f88e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>土豆姐提出 Agent 仅需三个基础 skill</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @vikingmute · 2026-12-29 21:41</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">土豆姐说的新的三个 skills：<br>到了 27 年，skills 需要的越来越少了，她说只需要这 3 个基础型技能，把一些边界和原则说清楚，就能让 AI agent 更自主地工作 <br><br>/design-principles 设计原则，我想就是项目中沉淀下来的整体原则 面对不同的取舍的时候 agent 可以不用让你决定 根据文档中的原则自行决定 对应 PRINCIPLES.md<br>/project-goals 这个应该是讨论过多次的，到底怎样 verify goal，怎么算是做完了 对应 GOALS.md<br>/empirical-research 先验证在动手 看看这东西是否值得做<br><br>评论里面她自己也说了 pstack 的流程会大幅下降 越来越少</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">lauren <span style="font-size:12px;color:#999999;font-weight:400;">@poteto</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我一直在我的新项目中使用这3个技能，感觉很享受<br><br>- /design-principles：你用来做决策的持久原则<br>- /project-goals：你如何衡量整个项目及其子系统的成功？<br>- /empirical-research：对照你的原则和技能研究新的需求和想法，并进行实证检验<br><br>我认为到2027年，你可能只需要这3个基础技能，你的智能体就能更自主地工作。在把这些原则和目标充实完善的过程中，你一开始需要保持在环路中，但当你积累得足够多，并且对它们进行评估后，你会发现模型变得非常擅长替你做出决策</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">i've been enjoying using these 3 skills in my new project<br><br>- /design-principles: durable principles that you use to make decisions<br>- /project-goals: how do you measure success of the overall project and its subsystems?<br>- /empirical-research: research new asks and ideas against your principles and skills, empirically checked<br><br>i think in 2027 you will probably only need these 3 elemental ones so your agents can work more autonomously. you will need to stay in the loop in the beginning as you flesh these principles and goals out, but when you have enough, and you eval them, you will find that models become very capable at making decisions on your behalf</p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>NeuTTS 发布纯 CPU 快速音色学习包 neuttsjs</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xicilion · 2026-12-30 09:44</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">NeuTTS 太棒了，纯 cpu 下生成速度都很快，还支持学习音色。不过我看了一下没有好的 npm 包，于是就发了一个。欢迎 pr，不限 ai。<br><br><a href="https://github.com/querycatai/neuttsjs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/querycatai/neuttsjs</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>noodle 用录屏验收与 167 条 lint 管理 Agent 开发</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zack6116 · 2026-12-30 08:18</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">土豆姐公开了她的通宵软件工厂：一个不写代码的主管 bot 管派活，开发、验证、清理都是专职 bot。<br><br>验收是「无证不合」：改完要自动操作应用录段屏，看完录屏才合并。一个定时器 bug 的错修复方案，5 周后被 agent 复制进 183 个定时器——代码库里留什么，agent 就学什么。<br><br>她把错都写成规则，lint 从 7 条涨到 167 条，注释从 6.5 万条砍到 1227 条。6 到 10 月团队月合并 PR 从 809 涨到 10,926。<br><br>想抄配置去 <a href="https://github.com/poteto/noodle" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/poteto/noodle</a>，7 步清单拆得挺细。<br><br>#AI编程 #AIAgent</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Yandex 开源多模态表格预测方法 mmview</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xiaohu · 2026-12-30 12:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">前段时间浙大博士生 Junhan Sun 发推说，他彻底解决了 JEPA。<br>近 1300 万浏览，连 JEPA 的提出者 LeCun 都被引来了<br><br>结果没了动静<br><br>现在 Yandex 的研究员也发了一条：<br><br>“我们彻底解决了多模态（只限表格机器学习）<br>没用 JEPA<br>代码全部开源，方法很简单”<br><br>损是真损，不过好像他们还真做出来了 😅<br><br>他们开源了一个方法，让 AI 看“又有图、又有字、又有数字”的表格时，预测得更准<br><br>拿闲鱼估价来说，一件商品就是表格里的一行：照片、描述、成色、价格啥都有<br><br>比如你要在闲鱼上给一台二手 iPhone 17 Pro Max 估价<br>256GB，电池健康 89%，卖家写的 95 新<br>但放大第四张图，摄像头旁边有个坑<br>这台到底值多少钱？<br><br>让 AI 来估，它得看照片、读描述、对配置<br>麻烦的是，拿以前的商品微调它，它可能会背价格<br>见过的估得很准，来台没见过的就不太靠谱了<br><br>Yandex 的办法很简单：<br>相当于找 8 个人给同一台手机估价<br>4 个专门练过估价的，4 个没练过的，每人看的角度还不一样<br>大家错的地方不同，把意见合起来，估得就更准<br><br>搭配 Kumo-Tabular 和大编码器，MulTaBench 的 80 个数据集赢了标准微调 78 个，误差降幅中位数 1.8%。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Yandex Research <span style="font-size:12px;color:#999999;font-weight:400;">@YandexResearch</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们已经完全解决了多模态（在表格机器学习场景下）<br><br>没有 JEPA<br><br>所有代码都是开源的，而且方法很简单<br><a href="https://github.com/yandex-research/mmview" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/yandex-research/mmview</a><br><br>(1/5)</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We've completely solved multimodal (in a tabular ML setting)<br><br>No JEPA<br><br>All code is open-source, and the method is simple<br><a href="https://github.com/yandex-research/mmview" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/yandex-research/mmview</a><br><br>(1/5)</p>
+  </section></section>
+  
+</section>
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
