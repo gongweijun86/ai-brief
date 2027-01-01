@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 1月1日 13:38">
+<title>AI技术雷达 · 1月1日 13:38 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;软件工厂落地依赖沙箱隔离与确定性验收</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;RAG 删除文档后需校验索引清理</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;后端 AI 需按不可靠 RPC 设计</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;ComfyUI 双图直出10秒写实视频</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>软件工厂落地依赖沙箱隔离与确定性验收</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @nomad223001 · 2026-12-31 17:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近工程圈到处都在聊 Software Factory，把今年的发展脉络和争议理了一遍，按三条看最清楚。<br><br>1. 概念是怎么演出来的。1 月初 Steve Yegge 开源了 Gas Town，开始尝试在一个代码库里跑几十个 Agent 协作，同月 Dan Shapiro 把 AI 编程分成五个等级，最高级叫 Dark Factory（黑灯工厂）。真正引爆全网是 2 月初 StrongDM 的三人团队，他们直接定下人不写代码也不 review 代码的规矩，只写 Spec 和代码库之外的端到端验收场景，让 Agent 在沙箱里自动收敛。下半年这套做法从思想实验分化成黑灯工厂、Agent 蜂群、商业平台和大厂内部流水线四个方向，开始进入真实生产。<br><br>2. 现实里的卡点在哪。热闹背后，哈佛统计了 655 家引入 Coding Agent 的公司，PR 数量涨了 35.7%，但真正解决的 issue 只涨了 13.7%，从提交 review 到合并的时间反而拉长了 56.1%。写代码变便宜了，压力全堵在了验收和合并环节。<br><br>3. 真工厂和假工厂差在哪。同时开十个 Agent 写代码现在已经不难，真正决定工厂能不能转起来的只有两道底线，一是沙箱隔离，把开发上下文、干净验证环境和外网权限切开，二是确定性验收，把裁判独立在写代码的 Agent 之外。没有这两层兜底，所谓 Software Factory 只会更快地批量产出烂代码。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/921869a5813580c00210.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/6fd48c076458b3e55a61.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/87783f659114aec8eb91.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/094683017531121fab5f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>额度重置用复合 epoch 避免乱序</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @cloudwu · 2027-01-01 12:41</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这是一个好问题：设计关键在记录额度时，带一个 epoch（期数）。为了同时满足自然周期和系统统一的重置，再把 epoch 设计成一个用户期数和全局期数的复合数据就可以了。它是一个 monoid ，允许把操作打包起来需要看结果（是否用完额度）时再算总账。这就从数学上免疫乱序问题，可以做到分布一致性。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">阿狸｜Aly <span style="font-size:12px;color:#999999;font-weight:400;">@Aly12138</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">突然想到一个可能很白痴的问题。<br><br>OpenAI 现在已经有超过 12 亿周活用户了。<br><br>Tibo 每次给大家重置额度的时候，该不会真的是跑一条 SQL，把所有相关用户的本周已用额度全部改成 0 吧？<br><br>这么大的数据量，一条 UPDATE 得跑多久啊？？？😳</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>RAG 删除文档后需校验索引清理</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @xxxxxyy313 · 2026-12-31 15:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">建议简历上写了 RAG 项目的同学，面试演示的时候，当着面试官的面删一份文档。<br><br>比如自己编一份员工手册，里面写着「公司每周三下午给每位员工发两个茶叶蛋」。<br><br>上传文档，问周三发几个茶叶蛋。<br><br>答对了。<br><br>现在把这份文档删掉，等索引更新完，开个新会话，再问一遍。<br><br>如果它还回答两个，先别急着说是大模型幻觉。<br><br>打开向量数据库看看，你的员工手册删了，茶叶蛋删了吗</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>OpenUI 让大模型直接生成交互界面</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @wfg8888 · 2026-12-31 16:26</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">大模型今后的输出，可能不会再困在 Markdown 这一种形态里。<br><br>GitHub 上那个 OpenUI 项目，Star 数已攒到 28 万，它想做的事是让 AI 直接搭出能交互的 UI 组件，把文字和表格那套老路子换掉，号称比 JSON 省 67% 的 Token。<br><br>拿订机票举个例子：你让 Muse 去办，AI 回来的不是大段文字，而是一个能点、能选、连支付都能一并完成的交互界面。<br><br>AI 从答问题一路走到直接交出可操作的界面，这个方向确实值得期待。<br><br>🔗：<a href="https://github.com/thesysdev/openui" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/thesysdev/openui</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ea9f3c6c018f3967fcba.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/586c52def835e2b20f84.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Blank 用卡片输出替代连续对话</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @noahtheknown · 2027-01-01 09:50</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">介绍 blank<br><br>一个基于 Pi Durable 构建的开源可塑环境<br><br>它用“卡片生成输出”取代无尽的聊天线程：正面是可发声的视觉卡片，背面是文本和可玩的应用<br><br>在你已经付费的订阅上本地运行 </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">introducing blank<br><br>an open source malleable environment built on Pi Durable<br><br>it replaces endless chat threads with &quot;card generated output&quot;: spoken visual cards on the front, text and playable apps on the back<br><br>runs locally on the subs you already pay for </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/11761f43a99fe167adec.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>TrendRadar 监控11平台热点</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Tanghulu188 · 2026-12-31 14:57</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">不是……这种专门用来吃信息差的东西，怎么也有人开源啊？？？😂<br><br>做 X、公众号、小红书、视频号的朋友全体起立！！<br><br>做自媒体，想同时盯住 11 个平台的热点，这一个 GitHub 项目就够了。<br><br>尤其是那些靠信息差赚钱的朋友。<br><br>GitHub 上有个已经拿到 6.5 万 Star 的开源项目，叫 TrendRadar。<br><br>它能帮你把每天刷十几个平台、找热点、搜集选题的工作自动化。<br><br>默认支持监控 11 个平台：<br><br>▪️ 知乎<br>▪️ 抖音<br>▪️ B站<br>▪️ 微博<br>▪️ 百度热搜<br>▪️ 今日头条<br>▪️ 贴吧<br>▪️ 华尔街见闻<br>▪️ 财联社<br>▪️ 澎湃新闻<br>▪️ 凤凰网<br><br>还支持自己添加 RSS 订阅源、定时联网搜索，以及接入 AI 进行分析和总结。<br><br>但我觉得这个项目最有意思的地方，其实是它的关键词监控功能。<br><br>你完全可以根据自己的行业、兴趣爱好和赚钱方式，搭建不同的情报系统。<br><br>举几个例子：<br><br>1️⃣ AI 博主<br><br>监控关键词：<br><br>OpenAI、Claude、Gemini、开源、免费、内测、API 降价、GitHub、Agent。<br><br>专门追踪新模型、新工具、新项目以及各种免费使用的机会。<br><br>2️⃣ 搞钱副业博主<br><br>监控关键词：<br><br>平台补贴、创作者激励、流量扶持、内测招募、新增入口、商家入驻、佣金调整。<br><br>重点关注各个平台刚刚推出的政策和变现机会。<br><br>3️⃣ 独立开发者<br><br>监控关键词：<br><br>停止运营、宣布收费、取消免费版、替代品、涨价、停止服务、功能下线。<br><br>一个产品宣布涨价或者停止运营的时候，往往也是一批用户开始寻找替代品的时候。<br><br>4️⃣ 电商卖家<br><br>监控关键词：<br><br>新品首发、断货、爆单、售罄、联名、节日限定、排队抢购。<br><br>寻找近期突然出现的消费需求，再去电商平台验证到底有没有人愿意掏钱。<br><br>5️⃣ 求职和考公人群<br><br>监控关键词：<br><br>春招、补录、扩招、人才引进、事业编、国企招聘、报名延期。<br><br>再结合自己所在的城市和专业，订阅相关的官方信息源。<br><br>而且它还支持排除关键词、增量推送、热点排名变化追踪和跨平台热度分析。<br><br>比如一条新闻刚刚出现在知乎，几个小时后又陆续登上微博、抖音和百度热搜。<br><br>这种正在扩散的热点，对于做内容的人来说，就非常值得关注。<br><br>筛选好的信息可以直接推送到飞书、微信（企业微信）、钉钉、Telegram、邮箱等渠道。<br><br>支持 GitHub Actions 部署，不需要专门购买服务器。<br><br>项目地址：<br><a href="https://github.com/sansan0/TrendRadar" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/sansan0/TrendRadar</a><br><br>说实话，以前总觉得那些靠信息差赚钱的人，每天不知道得花多少时间搜集信息。<br><br>后来发现，有些人可能只是提前想清楚了，自己究竟需要知道什么消息。<br><br>然后让程序一天到晚替自己盯着。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e3900e583cbff7f1b93a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>后端 AI 需按不可靠 RPC 设计</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2027-01-01 07:48</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">2027 年第一天，给还在焦虑 “传统后端能不能转型做AI？”，“具体的学习路线是什么？” 的兄弟给个建议。<br><br>DesignGurus 昨天刚发了一篇《2027 后端工程师 AI 转型 16 周路线图》，核心大实话和我一线带团队的体感一模一样：80% 的 AI 工程还是后端老本事。<br><br>我按国内大厂真实生产和面试视角，把原文围绕“5 万人企业 AI 报销助手”的 16 周实操浓缩成这 4 页图标，元旦直接存相册当开年计划：<br><br>• p.1 全局账本：后端底牌 1:1 映射 + 真正要新学的 3 个异类特性 + 先别碰的 4 个时间黑洞（别上来就训模型、自建 GPU、硬搓多 Agent）<br>• p.2 W1–W7 底座：把 LLM 当不可靠 RPC（20s 总预算 + 业务值校验），把 ACL 权限焊死在检索层里，绝不靠 Prompt 保密<br>• p.3 W8–W13 生产化：100 题分桶评测 + Shadow + 5% Canary + 三件套原子回滚；写操作必须由后端生 approval_id 幂等键，防双倍打款<br>• p.4 W14–W16 面试通关：5 万人报销助手容量算账（峰值 QPS 才 2.3，应用服根本不缺机器，真正撞墙的是 46 万 TPM）+ 三档面试定级红线<br><br>元旦先别买十门课，挑你手头 1 个线上服务画 5 种故障模式就够起步了。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/be6d4e89a923298f6a8f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/aa423d6c00180885835b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/009b19503b5d4ee07007.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d5ab182ebedf4e2f1e12.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>启发式学习开源87组实验</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2027-01-01 13:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这两天刷到满屏的 Heuristic Learning demo，我就知道这类论文很快就会出来，没想到这么快 😇<br><br>Enjoy !</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">BIGPINE6000 <span style="font-size:12px;color:#999999;font-weight:400;">@ShuaizhiC54843</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">我们正式向大家分享我们在启发式学习上的初步成果 我们进行大量实验 并且将它组织成了一篇文章<br><br>What Heuristic Learning Leaves Behind<br><br><a href="https://arxiv.org/abs/2612.48218" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://arxiv.org/abs/2612.48218</a><br><br>我们的文章的思路是：智能创造启发式——启发式保存了智能活动的某些成果——这些成果包含动作 区分 感知与学习的能力——它们进一步塑造系统未来的经验和学习——这改变了我们理解泛化 适应与知识继承的方式——由此重新思考智能系统可以如何组织  <br><br>我们在<a href="https://github.com/koriyoshi2041/heuristic-learning-experiments" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/koriyoshi2041/heuristic-learning-experiments</a> 开源了我们在87组实验上使用启发式学习的情况 覆盖74类任务 其中37类涉及具身智能与控制 并且对9个方向(滑盘 缓存策略 推块 转笔 多智能体寻路 双臂机器人操作 将棋 无人机竞速 动态推荐)进行了深入研究（进一步追查了为什么有效 改变条件后会发生什么 哪些经验能够迁移 以及程序究竟学到了什么）  <br><br>希望能给大家一点点启发hhh 新的一年 一起启发式学习！</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ComfyUI 双图直出10秒写实视频</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @fanju_ai · 2027-01-01 12:39</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">无参考视频纯双图直出：吧台摇冰美式 + 物理晃动 + 三段微表情，10 秒零油光稳如手机直拍<br><br>本机 RTX 5090 + ComfyUI（MiniMax H3 + Mie-Tela）实跑参数：<br>• 一采：0.55 MP / 243 帧 ｜ 纯参考图直出（不喂参考视频）+ 写实人像去油 LoRA (0.40) 锁死哑光肤质<br>• 二采：3D Latent 放大至 1.4 MP（896×1632）｜ euler 6 步 + 低重绘 0.22 双图锁脸提质<br>• 耗时：10.1 秒全长一采 + 二采仅约 5 分钟<br><br>从开头俯身嘟嘴、双手摇出冰美式绵密奶泡时的眯眼抿唇，到收尾露齿甜笑，连水晶耳环、浅冰蓝缎面褶皱和重力物理晃动都自然得像真人实拍 #ComfyUI #MiniMaxH3 #AI视频</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/ca3230fc1d046f48ab34.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>

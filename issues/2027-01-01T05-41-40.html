@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 1月1日 13:41">
+<title>AI技术雷达 · 1月1日 13:41 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Tela 视频引擎显存低至 2.8GB</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;FDE 90 天企业 AI 落地方法</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Mie-Tela 换人换发保留原服装</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">06</span>&nbsp;&nbsp;gstack 核心 Skill 精简九成</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Tela 视频引擎显存低至 2.8GB</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hgg1668 · 2027-01-01 13:13</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">有个开源项目叫 tela，索性拿 C++ 把整套视频生成引擎从底层撸了一遍，硬核得有点不讲道理。<br><br>最让人愣住的是，显存硬生生压到 2.8GB，也能吐出一整段 8 秒视频。<br><br>几个技术亮点确实经得起细看：<br><br>① 显存门槛压得极低：借助权重分层加流式加载，约 3GB 显存就能试着把视频推理跑起来。<br><br>② 推理速度明显更快：RTX 4090 上实测，比 ComfyUI 快了大约 1.4～1.6 倍，冷启动也快出 3 倍左右。<br><br>③ 量化权重已经备好：INT4 版约 11.8GB，NVFP4 版约 12.8GB，手里是 RTX 50 系的可以重点看后面这个。<br><br>④ 能接进 Agent 体系：自带 HTTP 服务与 Agent Skill，挂到自己的 AI 视频工作流里很顺手。<br><br>⑤ 单条命令直接出片：复杂节点编排全省了，权重下完、环境配好就能开跑。<br><br>但丑话得搁前头：项目眼下还在 Beta 期，稳不稳还得再验一验。<br><br>显卡方面主推 NVIDIA RTX 30/40/50 系，Mac 暂时缺席，商用前也请把许可证条款翻一遍。<br><br>真正勾住我的，是往后 Codex 或 Antigravity 可以直接调度本地视频引擎。<br><br>想折腾的话，把 GitHub 地址丢给你的 Coding Agent 就行：<br><br><a href="https://github.com/sfumato-ai/tela" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/sfumato-ai/tela</a><br><br>提示词：<br><br>「阅读 tela 的官方 README，检查我的显卡、显存和系统是否兼容。帮我制定从安装依赖、下载模型到生成第一条 8 秒视频的完整流程，优先使用推荐的量化版本。执行安装前先让我确认。」<br><br>顺手补几句仓库的实际情况。tela 的定位是零 Python 的单二进制 C++20/CUDA 推理引擎，覆盖 MiniMax-H3 视频音频、Ideogram 4.6 图像编辑和原生 2D/3D 超分，官方称冷启动比 ComfyUI 快 2.7～4.0 倍、密集 INT8 推理快 1.38～1.60 倍。支持的 GPU 从 RTX 20/30/40/50 系到 RTX PRO 6000 都有，但 A100 的 sm_80 不在支持列表里。安装有 Linux 和 Windows 的一键脚本，装完会跑 tela doctor 做环境检查。需要留意授权：项目采用 BUSL-1.1，个人、学术、评估以及年收入或融资低于 100 万美元的商用可免费使用，达到规模、提供托管推理 API 或需要定制内核时则要谈商业授权——这点和文案里“商业使用也要看许可证条款”的说法对得上，而且实际门槛比想象中具体。<br><br>真要在这台机器上跑，建议按显存从低到高的顺序试：先让它用 tela doctor 吐出兼容性报告，确认驱动和 CUDA 版本对得上，再从 INT4 或 3GB 流式档位起跑一段短片，跑通之后再换 INT8 全量权重对比画质。安装和权重下载都建议走 tela pull 这类带 sha256 校验的方式，别手动拼路径；另外它自带的 HTTP 服务默认只监听 127.0.0.1，如果要暴露到局域网，记得配上 --api-key。Beta 阶段回归和 bug 作者自己都承认在所难免，先把工作流跑顺，再考虑把生产任务切过来。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/01f7fce13c4e8fc2b70d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Box Automate 供应商风险分级</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Box · 2026-11-07 05:27</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">供应商提交 → AI 风险等级 → 对较高风险案例进行人工审核。<br><br>@SamsungDSGlobal 的 Kevin Shin 解释了其团队构建的 Box Automate 工作流，无需复杂的自定义代码或管理服务器。<br><br> <a href="https://blog.box.com/boxworks-2026-box-brings-frontier-ai-business-workflows-enterprise-context-and-control" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.box.com/boxworks-2026-box-brings-frontier-ai-business-workflows-enterprise-context-and-control</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Vendor submissions → AI risk tiers → human review for higher-risk cases.<br> <br>@SamsungDSGlobal's Kevin Shin explains the Box Automate workflow his team built without complex custom code or managing servers.<br> <br> <a href="https://blog.box.com/boxworks-2026-box-brings-frontier-ai-business-workflows-enterprise-context-and-control" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.box.com/boxworks-2026-box-brings-frontier-ai-business-workflows-enterprise-context-and-control</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/49e73a958461cbfc4e2b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>FDE 90 天企业 AI 落地方法</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @realmaxluo · 2026-12-31 21:58</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这篇文章把最近很火的 Forward Deployed Engineer（FDE，前线部署工程师）讲透了：AI demo 在干净的笔记本上很漂亮，但进了真实企业，数据散落在老旧 ERP、没文档的数据库和几万份扫描 PDF 里，权限规则没人写下来，一个幻觉字段就会造成真金白银的损失，FDE 就是填补&quot;模型能跑&quot;和&quot;生产系统能跑&quot;之间这道鸿沟的人。作者先区分了三种角色：核心软件工程师在总部做通用平台，解决方案工程师在售前做原型帮忙签单，FDE 则在签约后进入客户真实环境，对着线上数据写代码并负责到底。文中拆解了从第 1 天调研到第 90 天交接的完整流程、6 层生产技术栈（比如用确定性状态机包住不确定的模型调用，简单步骤走快模型、难推理升级到前沿模型、需要时停下来等人审批），以及企业 AI 试点通常失败在哪里。最后讲 FDE 的反馈飞轮：一线痛点暴露边缘情况，原型证明哪些工作流真有 ROI，评测沉淀为可复现的基准，成功模式再回流到核心平台。<br><br>建议把这篇文章交给 AI，让它帮你判断这条路适不适合自己，或者把方法用到自己的 AI 项目上。可以直接复制这段提示词：<br>&quot;请阅读这篇《What a Forward Deployed Engineer Actually Does》，提炼：1）FDE 与软件工程师、解决方案工程师的核心区别；2）90 天项目各阶段要做的事和交付物；3）6 层生产技术栈每一层解决什么问题；4）企业 AI 试点最常见的失败原因。然后结合我的情况：我的技术背景是【填写，如 iOS/后端/数据，几年经验】，我熟悉的 AI 工具和框架是【填写】，我想落地的场景是【填写，如公司内部流程/客户项目/自己的产品】。请告诉我：我和 FDE 岗位要求的差距在哪里、接下来 3 个月该补哪些技能、能做什么作品集项目来证明能力，以及如果按文中的方法给我的场景设计一个 90 天落地计划，每个阶段应该怎么做。&quot;<br><br><a href="https://x.com/_vmlops/status/2138333627746488606" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/_vmlops/status/2138333627746488606</a></section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Vaishnavi <span style="font-size:12px;color:#999999;font-weight:400;">@_vmlops</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;"><a href="https://x.com/i/article/2138332049673252864" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2138332049673252864</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;"><a href="https://x.com/i/article/2138332049673252864" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2138332049673252864</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Orca 更新不中断 Agent 任务</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @heywenxuan · 2026-12-31 18:03</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近听了津晶（Orca 创始人）的一些访谈，其中她提到一个用户反馈引起了我的关注，大致意思是很多 agent 用户不经常更新版本，因为会打断任务，如果并行的任务数量多了，一次更新后可能需要去多个会话里敲 ‘continue’ 来继续任务，而 Orca 用户是完全没有这个烦恼的，因为 Orca 的更新不会中断 agent 任务。<br><br>这是一个非常戳中我痛点的特性。<br><br>因为在使用 Orca 之前，我使用 agent 的方式有两种，一是在 Kaku Terminal 里使用 ClaudeCode，二是直接用 ChatGPT 的 GUI 客户端。<br><br>这两个场景我都会并行多个会话/任务，且每次更新都会中断任务，导致后来我就不怎么更新了，除非是在推特上看到有比较重大的改进，才会在一个刚好所有任务都暂时停下的窗口期去更新一次。<br><br>在我真正关注这个问题后，开始经常能看到其他人也有类似的情况，普遍的做法是关闭自动更新，但这会错过很多新功能的体验，所以我还是尽可能保持跟着产品版本走。不过显而易见的是，这在 agent 时期是一个很独特的需求，也出现了比较反直觉的悖论：越是重度用户、跑得 agent 越多，越不愿意更新版本，因为重度用户比较难找到所有任务都恰好停下来的空闲窗口。<br><br>这让我开始留意不同工具面对“更新”场景的表现。ChatGPT 就不说了，太拉垮了。短暂使用过一段时间的 T3 Code 也有类似的问题，Kaku 能恢复会话但是不恢复进度，我曾经考虑开 PR 做类似的功能，但发现社区已经有几个类似 issue 但被标记为 not planned 关闭了，也就熄了这个心思。<br><br>回到 Orca 上，用户口碑两极分化严重，上手了的爱不释手，上不了手的弃之如敝履，我属于是偏向前者一些。有很多用不到的功能，但又确实有很多好用的功能，考虑过自己 diy 一个这样的客户端，理论上可行，但维护起来太难了，在横向对比了几款主流产品、做了点架构分析后作罢，“抄”一个很快但做不到比较完善的迭代和维护。<br><br>顺便提一嘴，这也是我不认为 AI 降低门槛会导致软件消亡的一点，很多抄 demo 的玩家没有长期维护过产品，不了解这其中需要投入的各种成本，这是产品很重要的护城河。<br><br>今天在干活的时候 Orca 弹框提示有更新，我当时正在输入框打字，顺手就去点了更新，已经成肌肉记忆了属于是。。。点了之后我反应了一下，赶紧去对话框复制我输入到一半的 prompt，当时的想法是「还挺长的别更新完了还得重新输入」，所幸更新的进度条比我手速慢一些。<br><br>然而我发现重启后我的 prompt 还在输入框内，这真是没想到的，这是第一次在打字过程中更新，算是使用过程中偶然捕捉的爽点。<br><br>推荐还没用过 Orca 的 agent 重度用户体验一下。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Mie-Tela 换人换发保留原服装</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ccccssssa · 2026-12-31 08:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">本机RTX 5090跑16.5秒一镜到底换人换发型，连原裙子的褶皱都留着<br><br>画面里的刘海换了，耳坠和缎面吊带裙却一点没动。<br><br>发帖人用本机RTX 5090加ComfyUI，配MiniMax H3和Mie-Tela跑完这段视频。<br><br>一采用0.55MP、396帧，二采放大到1.4MP，全长一采加二采约10分钟。<br><br>换人、去刘海改盘发、保留原衣，16.5秒里连俯身低眸的肤质都稳住了。<br><br>以前改一帧要盯一晚，现在盯的是参数有没有抄错。<br><br>视频同行最怕的，是别人把同一条流程跑成了十来分钟。<br> </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7fb170681105fad8fa53.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>gstack 核心 Skill 精简九成</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @BIANHAI123 · 2027-01-01 12:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">刚才刷到 YC 总裁 @garrytan 晒的一组实测数据，直接把我手里的提示词文件夹干沉默了。<br><br>他维护的 14.6 万星开源项目 gstack（很多人用来配 Claude Code 的 Skills 套件），过去一个月做了一件极反直觉的事：把每个 Skill 跟“不挂任何模板、直接用大白话问 AI 裸跑”做对比测试，凡是跑不赢裸跑的文字，全部砍掉。<br><br>最后 5 个核心 Skill 直接瘦身近九成（总大小从 884 KB 砍到 94 KB）：<br>- /ship：381 KB → 12 KB（砍掉 97%）<br>- /captain：94 KB → 7 KB（砍掉 93%）<br>- /design-html：55 KB → 4 KB（砍掉 93%）<br>- /land-and-deploy：93 KB → 8 KB（砍掉 92%）<br>- /review：261 KB → 63 KB（砍掉 76%）<br><br>顺手我去翻了他仓库里的公开实测记录，更扎心的是：最新几个版本里，他连 /qa、/qa-only、/design-review 这三个最热门的 Skill 都整块删掉了。<br><br>数据摆在那：<br>1. /qa 测 6 个项目找出的 bug 数跟裸跑 Claude Code 一模一样（都是 57/60），但耗时和花钱直接翻倍（4 分钟 / $0.80 对比 2 分钟 / $0.42）。<br>2. /design-review 拿 16 个页面测了 32 轮，挂着重模板反而是 4 胜 15 负，每次还多花 54% 的钱（$1.45 对比 $0.94）。<br><br>官方最后给的替代方案简单到离谱——直接删掉重模板，改说一句大白话就行：<br>- 代替 /qa：“像真实用户一样测一遍，汇报你看到的问题，先别改代码。”<br>- 代替 /design-review：“按桌面和手机宽度打开页面，修掉看着不对的地方，发我修改前后截图。”<br><br>我自己平时折腾 Claude Code 和各种 Skill 也有一模一样的体感：每次 AI 犯一次小错，人就忍不住往 CLAUDE.md 里多补 50 行规则，久而久之堆成几百 KB 的巨型说明书。新模型本来就已经懂怎么查 bug、怎么看排版，写太多废话反而是在按着它的头走弯路，还白烧双倍账单。<br><br>给正在攒提示词和 Skills 的朋友 3 条立刻能用的瘦身法：<br>1. 挑 3 个日常真实任务，把你现在的长提示词关掉裸跑一次对照，效果持平的段落直接删；<br>2. 规则文件里只留“模型靠猜绝对猜不到”的东西——比如项目的真实部署命令、防误删红线、团队特有约定，教它怎么干活的废话全清空；<br>3. 重要任务与其塞一套几百 KB 的大模板，不如用白话开两次全新对话各跑一遍，花钱一样、抓出的真问题反而更稳。<br><br>想省 token 又想让 AI 少犯傻的，今晚就可以先给自己的规则文件减减肥。<br><br>数据与实测来源：@garrytan（GitHub 搜 garrytan/gstack 可看完整版本记录）</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/422a3f79df3a029a9a2d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Agent 先复述任务再开始编码</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @0xjackkk · 2026-12-31 12:16</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">土豆姐🥔这句话直接说穿了现在用 AI 的最大痛点啊我去！<br><br>她说：现在我的 Agent 干活能力早就够强了，真正的瓶颈其实是听懂我的真实意图。<br><br>她的解法绝了，特简单却巨TM管用 👇<br>• 先把脑子里的想法一股脑全倒给 Agent，说得再乱也没关系<br>• 触发一个叫 In Your Own Words（用你自己的话说一遍）的 Skill<br>• 让 Agent 必须把任务重新复述给她听<br>• 哪块理解偏了，在它动手写一行代码之前当场就能纠偏<br><br>我靠，强如顶配 Agent，很少翻车在活干不好，十有八九全栽在瞎猜你到底想要啥。<br><br>吗的 简直醍醐灌顶！强烈建议看完 🔥👇 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/3a18fc652ca0ef49fee6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Brainmaxxing 本地笔记存记忆</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Linwzot · 2026-12-31 14:15</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">天哪！！给 AI 安上这个「外挂大脑」开源技能之后，它竟然能自己复盘、越用越聪明了 🤯<br><br>这玩意儿名叫 Brainmaxxing，是 Cursor 核心工程师土豆姐开源的一套极简记忆进化技能<br><br>它凭什么牛？🤔<br>1️⃣ 极简透明，没有黑盒，全部记忆都以本地笔记文件夹形式存放，直接用 Obsidian 打开就能像翻笔记本一样查看、修改 AI 究竟记了些什么<br><br>2️⃣ 自带复盘和翻旧账技能，纠正完 AI 顺手让它记上一笔，还能定期去翻你以前的历史聊天记录，把你反复强调却一直被漏记的习惯全挖出来补齐<br><br>3️⃣ 还自带「冥想进化」功能：等笔记攒到一定量，它会自动清理掉过时的废话、找出规则里自相矛盾的地方，顺带把你手上其他技能也一并升个级<br><br>4️⃣ 附赠 16 条拿来就能用的干活原则：动手之前先拆解计划，收工之后逐条挑刺验收，长期做项目或者持续接单，彻底不用每天当复读机<br><br>安装没有门槛，把这条帖子和下面的链接直接丢给你的 AI，让它替你装好就行，一句话的事 👇<br><br>GitHub：<a href="https://github.com/poteto/brainmaxxing" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/poteto/brainmaxxing</a><br><br>不想每天开个新对话都得把 AI 当成失忆的新人重新教一遍的兄弟，赶紧装起来 🔥</section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
