@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 1月1日 23:23">
+<title>AI技术雷达 · 1月1日 23:23 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Grok5 循环深度架构提升推理吞吐</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Security for AI 网络安全入门资料体系</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Toolbox 2.0 让 AI 本地接入 Mac 工具</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;Codex Usage Desktop 监控配额与成本</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Grok5 循环深度架构提升推理吞吐</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ai_haibara8 · 2027-01-01 22:36</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Grok5几个最实在的工程与选型结论：<br>1.为什么参数缩了（2.1T -&gt; 1.8T）反而变强、单卡吞吐翻 5 倍？ 它改走了 Looped Transformer（循环深度复用）+ 全自研纯 C++ 训练与推理栈，22 万张 GB300 NVL72（机柜中位功耗跑到 86% 额定上限）只用 11 天吞完 100T Tokens。推理端在 GPU 上做亚微秒级原地状态热补丁和零 CPU 往返链式投机采样，单 GPU 服务吞吐比 4.7 翻了 5 倍，Grok Bot 首字响应快了约 60%。<br><br>2.不吹不黑看长短板：工程与报告性价比极猛，纯理论推理仍输 Opus 5.6夺冠长板：星舰 GNC 制导控制 94.8%（上代仅 33.1%）、车规嵌入式固件 TeslaBench 85.3% (#1)、长程多文件重构 SWE-Marathon 85.0% (#1)、多步智能体 APEX-Agents 84.0% (#1)、网安漏洞挖掘 DeepCVE 58.1% (#1，且不乱弹道德拒答)；专业报告 AA-Briefcase 1,822 Elo 登顶，单任务仅 $7.93（比 GPT-6.3 Astra $17.58 省 55%，比 Opus 5.6 $22.29 省 64%）。<br>真实短板：极限抽象数学/科学推理 HLE-Diamond 只有 60.2%（明显落后 Opus 5.6 的 75.9% 和 Astra 的 73.9%），纯终端极限题 Terminal-Bench 4.1（67.7%）和 DeepFinance（63.1%）也仍是 Opus 5.6 领跑。<br><br>3.接入前注意 2 个账单与准入坑<br>$1/M 输入、$3/M 输出（缓存 $0.10/M）是 Beta 期 50% 限时折扣，正式版恢复 $2/$6/$0.20；目前 API 需申请 Beta 白名单，网页端 <a href="http://grok.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://grok.com</a>、Grok Build 和命令行工具可直接试。<br>当前默认共享上下文是 576K；官方已写明 Beta 结束后开启 1M 超长上下文将按 3× 标准价（即 $6/$18）收费，跑大仓库记得做好文件裁剪。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a820f027198b68565516.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Security for AI 网络安全入门资料体系</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @feixuedieying · 2027-01-01 20:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近比较关注回了网安，时间线出现了不少关于AI安全的帖子，然后看到不少有关Agent安全的，但是他们只给了预测。一些教程也说了提示词注入那些，但是非常缺少体系。我是25年9月入门Security for AI这个方向的。感觉X上很多的都浮于表面并没有一个很系统的入门。在下不才，来总结一下27年入门的比较好的一些资料，可以快速形成基本的一个体系<br><br>一、从实战出发<br>到了27年，AI快速发展，很多老的入门方式不再适用，如果还学去啃一些原理性东西的话，就像教材那样看完半天，不知道学了个啥。当然基础也是很重要的，不过想要快速入门，我还是推荐先了解基本的一些实战资料<br><br>首先Security for AI方向，避免不了接触提示词注入这个东西。<br>那么你得先知道提出这个攻击方法的作者@simonw 以及他的博客<a href="https://simonwillison.net/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://simonwillison.net/</a> <br><br>好接下来，我推荐你关注@wunderwuzzi23 和他的博客，他的博客是AI实战安全必读的<br><br><a href="https://embracethered.com/blog/index.html" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://embracethered.com/blog/index.html</a> <br><br>这是学习Agent安全的必经之路，你可以看完他的所有文章，基本上你会对AI的攻击手法和一些危险有个比较基础的了解。当你看完了他们的文章，那么你就可以考虑深入了。<br><br>二、学习完整体系<br><br>如果你对以上这些有些比较大概的兴趣，想要深入了解整个AI安全的体系，比如模型窃取等等<br>那么我推荐学习@owasp 的整个入门体系<br><br><a href="https://owaspai.org/docs/ai_security_overview/#relevant-owasp-ai-initiatives" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://owaspai.org/docs/ai_security_overview/#relevant-owasp-ai-initiatives</a><br><br>我没有见过比这更完整的了<br><br>三、持续学习<br><br>当你有一定经验了，那么就是建立持续学习的体系了，以下你不容错过<br><br>@AIsechub 每天的信息流<br>@elder_plinius 越狱大神，学习AI安全少不了越狱手法<br><a href="https://aisafetyhot.com/zh" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://aisafetyhot.com/zh</a>  26年上半年通杀越狱模型的的ISC-bench的作者的站，每天会有很多的信息流<br><br>还有一些高质量的公司博客<br><br><a href="http://openai.com/blog" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://openai.com/blog</a><br><br><a href="https://www.anthropic.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.anthropic.com/</a><br><br><a href="https://saif.google/latest-insights" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://saif.google/latest-insights</a><br><br>御三家不必说<br><br><a href="https://mindgard.ai/learn/blog" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://mindgard.ai/learn/blog</a> Mindgard，他们的攻击手法非常新颖，对新手友好<br><br><a href="https://www.ox.security/blog/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.ox.security/blog/</a>  软件供应链安全<br><br><a href="https://blog.cloudflare.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blog.cloudflare.com/</a>     CF老朋友了，他们有一篇KV缓存的文章非常值得一看<br><br><a href="https://cymulate.com/blog" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://cymulate.com/blog</a>     挖掘了很多Codex、Claudecode、Gemini等Coding  Agent的漏洞，值得看<br><br><a href="https://www.pillar.security/blog" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.pillar.security/blog</a>  AI安全初创公司，博客非常贴近实战<br><br><a href="https://www.microsoft.com/en-us/security/blog/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.microsoft.com/en-us/security/blog/</a>  微软的研究博客，26年五月份的一个RCE至今令我印象深刻，值得一看<br><br><a href="https://mamtaupadhyay.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://mamtaupadhyay.com/</a>  Agent 记忆、信息流与安全设计<br><br><a href="https://betheadversary.com/posts/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://betheadversary.com/posts/</a>  综合安全研究与行业观点<br><br><a href="https://www.aikido.dev/blog" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.aikido.dev/blog</a>    代码、依赖与供应链安全<br><br><a href="https://www.resilientcyber.io/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.resilientcyber.io/</a>  这个是偏治理的，学习AI安全治理的可以看看<br><br><a href="https://www.paloaltonetworks.com/blog/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.paloaltonetworks.com/blog/</a>  非常推荐，非常偏实战<br><br><a href="https://www.offensai.com/blog" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.offensai.com/blog</a>  AI 与网络安全综合研究<br><br><a href="https://www.lesswrong.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.lesswrong.com/</a>   AI对齐、模型行为、长期风险。偏学术，但是研究的非常前沿，里面可以看到大量的观点<br><br><a href="https://aivillage.org/blog/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://aivillage.org/blog/</a>   AI 安全社区、模型评估<br><br><a href="https://www.keycard.ai/blog/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.keycard.ai/blog/</a>   Agent 身份、权限、策略执行<br><br><a href="https://josephthacker.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://josephthacker.com/</a>  这位大神的也非常推荐<br><br><a href="https://blogs.nvidia.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://blogs.nvidia.com/</a>   AI 基础设施、Agent 沙箱<br><br><a href="https://open-agent-ai-security.github.io/blog/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://open-agent-ai-security.github.io/blog/</a>   Agent 行为审计<br><br><a href="https://labs.zenity.io/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://labs.zenity.io/</a>   AI安全初创公司，非常值得推荐学习<br><br><a href="https://cloudsecurityalliance.org/blog" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://cloudsecurityalliance.org/blog</a>   AI云安全、治理、合规<br><br><a href="https://adversa.ai/blog/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://adversa.ai/blog/</a>   Agent安全资讯汇总 <br><br><a href="https://pluto.security/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://pluto.security/</a>    这家也非常实战，推荐学习<br><br><a href="https://www.hiddenlayer.com/research" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.hiddenlayer.com/research</a>   AI 模型安全、模型供应链、机器学习威胁<br><br><a href="https://www.grayswan.ai/research" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.grayswan.ai/research</a>   模型安全评估、Agen 行为、模型鲁棒性<br><br><a href="https://invariantlabs.ai/blog" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://invariantlabs.ai/blog</a>   MCP安全、Agent安全、工具调用<br><br><a href="https://noma.security/blog" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://noma.security/blog</a>    Agent安全、MCP、AI 生命周期安全<br><br><a href="https://www.straiker.ai/blog" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.straiker.ai/blog</a>   Agent运行时安全、行为控制<br><br><a href="https://www.promptfoo.dev/blog/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.promptfoo.dev/blog/</a>   AI安全评估、模型测试<br><br><a href="https://www.giskard.ai/knowledge-categories/blog" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.giskard.ai/knowledge-categories/blog</a>   AI安全测试、模型质量、评测体系<br><br><a href="https://www.lasso.security/blog" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.lasso.security/blog</a>   企业大模型安全、Agent数据安全<br><br>四、其他<br>提示注入风险分类体系<br><a href="https://pangea.cloud/taxonomy/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://pangea.cloud/taxonomy/</a><br><br>云安全联盟的AI安全研究体系 <a href="https://labs.cloudsecurityalliance.org/research/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://labs.cloudsecurityalliance.org/research/</a><br><br>Agent信任与数据安全工具<br><a href="https://ai.gendigital.com/ath" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ai.gendigital.com/ath</a><br><br>AI防护矩阵<br><a href="https://aidefensematrix.com/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://aidefensematrix.com/</a><br><br>综合安全训练<br><a href="https://app.hackinghub.io/hubs" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://app.hackinghub.io/hubs</a><br><br>AI Agent数字取证资料<br><a href="https://depalmar.github.io/ai-dfir-toolkit/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://depalmar.github.io/ai-dfir-toolkit/</a><br><br>五、议题<br>blackhat等自然不必说<br><br>Unprompted必须强烈推荐，里面有很多前沿的思想<br><a href="https://www.youtube.com/@unpromptediq" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://www.youtube.com/@unpromptediq</a> <br><br>以及经典工具<br><br><a href="https://github.com/microsoft/PyRIT" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/microsoft/PyRIT</a><br><br><a href="https://github.com/NVIDIA/garak" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/NVIDIA/garak</a><br><br><a href="https://github.com/promptfoo/promptfoo" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/promptfoo/promptfoo</a><br><br>当学习完这些，恭喜你，已经完成整体的入门了。以上的资料还不足以覆盖Security for AI的方方面面，更多的还是需要去实践。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Toolbox 2.0 让 AI 本地接入 Mac 工具</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @nerdynikhil · 2026-11-13 03:10</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Toolbox 2.0  来了 🧰<br><br>你的 AI 现在可以使用 100+ 款 Mac 工具。<br><br>→ 内置 MCP：Claude、Cursor 和 Codex 可在你的 Mac 上工作，100% 本地运行<br>→ 比以往更快、更流畅<br>→ 由 450+ 活跃用户的反馈塑造<br><br>老用户免费。一次付费。<br><br>立即获取：<a href="https://mactoolbox.app" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://mactoolbox.app</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Toolbox 2.0  is here 🧰<br><br>Your AI can now use 100+ Mac tools.<br><br>→ Built-in MCP: Claude, Cursor &amp;amp; Codex work on your Mac, 100% local<br>→ Faster &amp;amp; smoother than ever<br>→ Shaped by feedback from 450+ active users<br><br>Free for owners. Pay once.<br><br>Get it now at <a href="https://mactoolbox.app" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://mactoolbox.app</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8707660782be048e2a97.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Nikhil Barik <span style="font-size:12px;color:#999999;font-weight:400;">@nerdynikhil</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">隆重推出 Toolbox for Mac <br><br>70+ 款小工具，过去需要 70+ 个网站，现在只需一个 Mac 应用。<br><br><a href="https://mactoolbox.app" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://mactoolbox.app</a><br><br>在你的 Mac 上运行。一次付费。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Introducing Toolbox for Mac <br><br>70+ little tools that used to be 70+ websites, now one Mac app.<br><br><a href="https://mactoolbox.app" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://mactoolbox.app</a><br><br>Runs on your Mac. Pay once. </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/34811921f2fe077a9323.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Codex Usage Desktop 监控配额与成本</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @du6liu · 2027-01-01 21:24</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">做了一个 Codex 配额监控桌面应用，菜单栏看 5 小时/周限额剩余和重置时间<br><br>用 Codex 写代码时最烦的是不知道配额还剩多少，写到一半突然被限速。于是做了 Codex Usage Desktop：macOS 菜单栏 / Windows 托盘常驻，实时显示 5 小时和每周限额剩余、重置时间、token 用量和按模型/项目/会话估算的成本，支持多账号一键切换。本地优先，不需要 API key。<br><br>开源 MIT，Tauri 构建。Homebrew 安装：brew install --cask itvincent-git/tap/codex-usage-desktop<br><br>GitHub: <a href="https://github.com/itvincent-git/codex-usage-desktop" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/itvincent-git/codex-usage-desktop</a><br><br>欢迎试用和提 issue，觉得有用给个 star 谢谢！</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>安徽卫视 AI 跨年晚会全流程生成</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @whyyoutouzhele · 2027-01-01 21:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">安徽卫视AI跨年晚会引热议：主持人、演员、观众全是AI<br><br>1月1日，据大众网报道，安徽卫视2026年12月31日播出的跨年晚会大量使用AI形象，从主持人、演员、古人到台下观众，均由AI生成，部分画面中还出现了人物“撞脸”的情况。<br><br>据报道，这场晚会实际由爱奇艺制作，名为《纳逗Pro 2026-2027爱奇艺跨年晚会》。节目开播前，电视画面已注明“本节目由AI生成制作，画面为节目艺术呈现”。<br><br>对此，有网友认为是一次大胆的尝试，也有网友吐槽：“正常看下来，像是看了一部短剧”“AI的观感没有真人亲切，总感觉有些怪怪的。”</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/250926741ecc68e68b7f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Patch 支持 React Native 即时热修复</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @codemagicio · 2026-12-20 18:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Patch 让你可以在 React Native 应用的热修复准备好后立即推送。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Patch lets you push hotfixes to your React Native app the moment they're ready.</p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
