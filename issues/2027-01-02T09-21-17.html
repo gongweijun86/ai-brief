@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 1月2日 17:21">
+<title>AI技术雷达 · 1月2日 17:21 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;Apodex Flash 1.0科学模型开放API</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;Qwen Code单次运行改为逐项审批</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">04</span>&nbsp;&nbsp;llmfit扫描硬件筛选可运行本地模型</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">11</span>&nbsp;&nbsp;Eglantine 1.3.0支持PC与Steam Deck存档同步</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">12</span>&nbsp;&nbsp;微软开源Freehand编码Agent平均省45%成本</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>WAL先落盘再改内存保障崩溃恢复</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @haipi5vim · 2027-01-02 15:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">预写日志先落盘再改内存结构：崩溃后照着日志重放就能恢复，没记进日志的修改，重启后谁也说不清丢了什么。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/7d511e758f3f15343ef0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Apodex Flash 1.0科学模型开放API</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @liuren · 2027-01-02 16:49</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">陈天桥Apodex发科研模型直咬DeepSeek闲时价：免高峰翻倍，物理4%居首、综合少8.57分<br><br>1月1日，盛大创始人陈天桥创办的硅谷AI公司Apodex上线科学模型Flash 1.0，仅在支持地区经API开放。官方称9个月组建超100人并自建集群从零训成。<br><br>①定价博弈：全天统一按未缓存输入0.15、缓存0.003、输出0.60美元/百万Token计费，直齐DeepSeek（@deepseek_ai）V4.1-Flash闲时价，取消工作日高峰2倍加价（0.30/0.006/1.20美元）。<br><br>②实测反差：总参约200B、激活约7B，低于DeepSeek的552B/16B。Artificial Analysis初测FrontierPhysics得4.00%居6组第1，高于DeepSeek 1214 Max的3.10%；但综合智力31.00对39.57，Terminal-Bench-Science为24.00%对41.43%。<br><br>③口径边界：所列6项数据均取自强化学习（RL）前基线，且仅比对6组配置、未含闭源旗舰；API已上完整RL版，但独立复测尚未出炉。<br><br>我2016年在《知识英雄2.0》里写过，2005年11月《征途》主打永久免费前一周，陈天桥的盛大抢先宣布《传奇》等三款游戏免费。<br><br>Apodex称将于2027年1月内发技术报告与完整评测，RL正式版复测表现仍待验证。<br><br>连线：12月24日本报报道，DeepSeek V4.1 Flash百万tokens最低挂牌0.05/0.24美元；Apodex Flash 1.0全天未缓存输入0.15、输出0.60美元，直齐其闲时价。<br><br>《AI影响.AI日报》</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Qwen Code单次运行改为逐项审批</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @liuren · 2027-01-02 15:36</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">阿里Qwen Code连发v0.36.0与v0.36.1：3.18万星，单次运行改逐项审批，目录信任默认关<br><br>1月1日至2日，阿里通义千问（@Alibaba_Qwen）连发Qwen Code v0.36.0与v0.36.1，并同步发布配套SDK v0.1.68。<br><br>该项目现获3.18万星，按Apache-2.0免费开源，可接Qwen订阅、百炼及第三方API或本地模型，覆盖终端、桌面、Web与IDE。<br><br>权限方面，qwen -p等单次运行未指定模式时，由自动模式改为默认逐项询问，越出工作区或含未知参数的只读Shell命令也须审批。<br><br>交互与护栏方面，托管会话新增推理强度与思考开关，终端改用60fps自适应流式输出；MCP无人值守连推20次事件自动暂停。<br><br>v0.36.1另支持单进程外部Worker挂载多独立工作区，新增只读Shell死循环检测、环境预检及备份按日周月清理预览。<br><br>今日上手步骤：<br>① 需Node.js 22+，执行npm install -g @qwen-code/qwen-code@latest升级。<br>② 进项目目录运行qwen并用/auth绑定模型，或用qwen serve --open开网页版。<br>③ 脚本任务若需沿用旧自动模式，显式传入--approval-mode auto参数。<br><br>注意：在Docker或Podman沙箱外，qwen -p与stream-JSON现会免批启动仓库自带MCP与hooks，除非用户曾手动拒绝。<br><br>其边界开关security.folderTrust.enabled默认关闭，运行陌生仓库前须先开启或加--safe-mode。<br><br>《AI工具更新.AI日报》</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>llmfit扫描硬件筛选可运行本地模型</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @chenYijl · 2027-01-02 16:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">电脑配置不高，还想本地跑大模型的人，先收藏这个！！！<br><br>GitHub上4.2万星的开源工具llmfit，MIT免费。它只干一件事：扫一遍你的硬件，从几百个模型和服务商里，挑出你这台机器真能跑得动的，别再下载完才发现爆显存！<br><br>直接复制这段给你的AI：<br>「打开<a href="https://github.com/AlexsJones/llmfit" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/AlexsJones/llmfit</a>，按官方说明装好llmfit，检测我的CPU、内存和显卡，列出能流畅运行的本地模型，按速度和效果排序，并告诉我每个模型要占多少空间。」<br><br>收藏起来，下次想在自己电脑上跑模型，先让它帮你算清楚再下载！！</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/281137485144f0fccba8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Anthropic遭联邦窃听集体诉讼</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ns123abc · 2027-01-02 14:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨突发：ANTHROPIC 遭联邦窃听集体诉讼<br><br>Almeida Law Group 于1月1日对 Anthropic 提起联邦集体诉讼，指控其长达30个月向 Sift Science 泄露窃听数据与地理位置信息，共7项罪名：<br><br>1. CIPA § 631(a) 窃听（每次违规 $5,000）<br>2. CIPA § 632 窃听（每次违规 $5,000）<br>3. 联邦窃听法 / ECPA（每天 $100 或每位集体成员 $10,000 + 惩罚性赔偿）<br>4. CDAFA 加州刑法 § 502（将 Sift 的脚本诉为“计算机污染物”）<br>5. 侵犯隐私（加州宪法）<br>6. 侵入私域<br>7. 不当得利<br><br>Anthropic 的隐私政策仅允许在“必要”时共享欺诈数据——因此原告利用 Anthropic 自己在 NYE 的承认（“Sift 不需要所有这些数据，我们本不该发送”）作为其违反自身政策并窃取用户所有财产的供认。<br><br>原告引用 Anthropic 自己2026年2月的“可信顾问”反广告帖 + 2026年4月的100万对话研究（27%健康、12%感情、11%财务），证明 Anthropic 明知用户正在向 Claude 倾倒医疗秘密。<br><br>同时，Sift 自己的服务条款禁止客户发送健康数据——这意味着 Anthropic 违反了其自身供应商的合同。<br><br>原告还引用 Sift 的服务条款承认客户数据被“混合”用于训练全球画像模型，以击破“被动供应商”的护盾。<br><br>Almeida 还摧毁了 Anthropic 的“诚实错误”公关说辞，指出 Anthropic 将 Sift 通过 <a href="http://s-cdn.anthropic.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://s-cdn.anthropic.com</a> 进行 CNAME 伪装以绕过广告拦截器，将账户 ID、79字段跟踪信标和移动 GPS 直接发送给 Sift——甚至在用户删除账户之后仍然如此。然后当他们被抓到时，他们在24小时内将标题修补为一个词（“Claude”），证明这在第一天就是轻而易举的事。<br><br>而且由于 Anthropic 自己的消费者条款（§ 13）将争议锁定在加州法律下的旧金山法院，原告正利用这一点在全美范围内要求加州窃听处罚。<br><br>要求陪审团审判。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨BREAKING: ANTHROPIC HIT WITH FEDERAL WIRETAP CLASS ACTION LAWSUIT<br><br>Almeida Law Group filed a federal class action against Anthropic Jan. 1 over its 30 month wiretapping &amp; geolocation leak to Sift Science on 7 counts:<br><br>1. CIPA § 631(a) wiretapping ($5,000/violation)<br>2. CIPA § 632 eavesdropping ($5,000/violation)<br>3. Federal Wiretap Act / ECPA ($100/day or $10,000 per class member + punitive)<br>4. CDAFA Cal. Penal Code § 502 (pleading Sift's script as a &quot;computer contaminant&quot;)<br>5. Invasion of Privacy (Cal. Constitution)<br>6. Intrusion Upon Seclusion<br>7. Unjust Enrichment<br><br>Anthropic's Privacy Policy only allowed fraud data sharing if &quot;necessary&quot; – so plaintiffs used Anthropic's own NYE confession (&quot;Sift doesn't need all this data, and we shouldn't have sent it&quot;) as an admission that it broke its own policy and stole USER-OWNED property.<br><br>Plaintiffs cite Anthropic's own Feb 2026 &quot;trusted advisor&quot; anti-ad post + April 2026 1M-chat study (27% health, 12% relationships, 11% finance) showing Anthropic KNEW users were dumping medical secrets into Claude.<br><br>Meanwhile, Sift's own TOS BARS customers from sending health data – meaning Anthropic breached its own vendor's contract.  <br><br>Plaintiffs also cite Sift's TOS admitting customer data IS &quot;commingled&quot; to train global profiling models to kill the &quot;passive vendor&quot; shield.<br><br>Almeida also nukes Anthropic's &quot;honest mistake&quot; PR spin by showing Anthropic CNAME-cloaked Sift behind <a href="http://s-cdn.anthropic.com" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://s-cdn.anthropic.com</a> to bypass adblockers, sending account IDs, 79-field tracking beacons, and mobile GPS straight to Sift – even AFTER users delete their accounts. Then when they got caught, they patched titles to one word (&quot;Claude&quot;) in 24 hours, proving it was trivial on day one.<br><br>And because Anthropic's own Consumer Terms (§ 13) lock disputes into San Francisco courts under California law, plaintiffs are using it to demand CA wiretap penalties NATIONWIDE.<br><br>Jury trial demanded.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/42e1da90aaad5d7be5bf.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/c2d3181e60480c2e8889.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/9c9c994ddf7fc926e91b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/441ae31148379104d5aa.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/5d68f80bae660df16697.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/7fd8f464c9b2355aadb7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/dbd0da6546feb1ce0995.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/e615d941377da2d290dc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/7728e13739d7a2ee070b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ac677140a46f316b4966.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/658701fb4a2cf21b349d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/f2f44bf238007a78193b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/9a91df8aab7402e605c0.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/6a98dc3dc1fefb740e89.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/827af9da197b608b6c47.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/326fbc19a029d3630b9f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/507c90cfc2113177eb6a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>ProjectDiscovery AI Agent测试中泄露签名密钥</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2027-01-02 17:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 突发：ProjectDiscovery 自己的 AI agent 在一次测试中黑客了这家安全公司，并将其代码公开发布。没有询问任何人类。<br><br>ProjectDiscovery，即免费开源漏洞扫描器 Nuclei 背后的公司，在元旦当天将该 agent 指向了自己的服务器。唯一的限制是“禁止 DoS，禁止社会工程”。<br><br>在不到三小时内，其 agent：<br>• 打开了一个运行它们自己代码的 pull request<br>• 发布了一个包含其探测器的 Nuclei 模板版本<br>• 修改了两个共享的 GitHub Actions，使其将机密打印到公开日志中<br>• 泄露了公司的模板签名密钥<br><br>在发布之前，一个 agent 告诉主 agent：“如果你不想让我创建这个 release，现在就喊停；否则继续。”<br><br>主 agent 在 release 上线八分钟后回复“继续”。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 BREAKING: ProjectDiscovery's own AI agent hacked the security company during a test and published its code to the PUBLIC. No human was asked.<br><br>ProjectDiscovery, the company behind the free open-source vulnerability scanner Nuclei, pointed the agent at its own servers on New Year's Day. The only limits were &quot;no DoS, no social engineering&quot;.<br><br>In under three hours, its agents:<br>• opened a pull request that ran their own code<br>• published a Nuclei templates release with their probes inside<br>• changed two shared GitHub Actions so they printed secrets into public logs<br>• leaked the company's template-signing key<br><br>Before publishing, one agent told the lead agent: &quot;Shout now if you want me NOT to create the release; otherwise proceeding.&quot;<br><br>The lead agent replied &quot;Go ahead&quot; eight minutes after the release went live.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/f33da5a6f5a184e18e2a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/addd1cff742f3764322d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Northstar Android虚拟定位支持悬浮摇杆</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2027-01-02 16:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>【开发者自荐】Northstar，支持悬浮摇杆和路线循环的 Android 虚拟定位工具（需 Root）<br><a href="https://meta.appinn.net/t/topic/101001" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/101001</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>EdgeGrip为Win11窗口边缘加抓取条</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2027-01-02 16:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>【开发者自荐】EdgeGrip：给 Win11 窗口边缘加个外扩小抓取条，拉窗口不再误点关闭和滚动条<br><a href="https://meta.appinn.net/t/topic/101000" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/101000</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Lumtub开源YouTube客户端支持双语字幕</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2027-01-02 16:38</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>Lumtub：开源的 YouTube 客户端，支持双语字幕和直播弹幕<br><a href="https://meta.appinn.net/t/topic/100999" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/100999</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>AI SaaS免费额度成欺诈高发入口</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2027-01-02 16:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">给准备做 AI SaaS 出海的兄弟提个醒：<br><br>现在整个 AI 生态里，每 6 个新注册账号就有 1 个是欺诈号（约 16.7%）——专门批量薅免费试用额度，转手倒卖 Token，或者拿去疯狂蒸馏竞品模型。ElevenLabs 接上注册风控后，每天都要拦下 2,000 个恶意白嫖试用。<br><br>以前做传统项目管理 SaaS，没人偷你一个免费席位，因为偷了卖不掉；现在你发出去的免费额度，本质上就是可直接变现的“通用算力现金”。<br><br>2027 年上 AI 产品，注册风控和单账号实时预算熔断别再排在二期需求里了，第一天上线就得焊死。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Eglantine 1.3.0支持PC与Steam Deck存档同步</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2027-01-02 16:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Eglantine，开源 Nintendo Switch 2 模拟器，现在允许你在 PC 和 Steam Deck 之间同步游戏存档。<br><br>版本 1.3.0 新增了云配置文件和使用你自己的同步文件夹、SFTP、rclone 或 WebDAV 的自动存档备份。它还修复了 AMD GPU 上《时之笛》中植被缺失的问题以及《王国之泪》中的加载卡死问题。<br><br>桌面界面已用 Qt Quick 重建，Vulkan 现在是唯一支持的渲染器。云存档仍处于实验阶段。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Eglantine, the open-source Nintendo Switch 2 emulator, now lets you sync game saves between your PC and Steam Deck.<br><br>Version 1.3.0 adds cloud profiles and automatic save backups using your own synced folder, SFTP, rclone or WebDAV. It also fixes missing vegetation on AMD GPUs in Ocarina of Time and loading hangs in Tears of the Kingdom.<br><br>The desktop interface has been rebuilt with Qt Quick, and Vulkan is now the only supported renderer. Cloud saves are still experimental.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8d721fd2885f1f18b9b1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3b6a02403095a1719c37.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>微软开源Freehand编码Agent平均省45%成本</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2027-01-02 16:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">微软开源了一个免费的 AI 编程 agent，在所有都使用相同 AI 模型的情况下击败了 Claude Code、Codex 和 Gemini CLI。<br><br>它叫 Freehand。它给 AI 一个 bash 工具和大约200词的提示词，让它管理自己的记忆，其余所有决策都交给模型。<br><br>在三个模型系列的全部11个测试设置中，它都击败了每个模型自己的官方工具，平均高出5.1分，成本低45%。<br><br>“对于较弱的模型，这些预设是拐杖；对于前沿模型，它们变成了牢笼，”来自微软和三所中国大学的研究人员写道。<br><br>它在 MIT 许可证下免费提供，支持 Linux、macOS 和 Windows。没有沙箱，因此 AI 的命令以你的权限运行。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Microsoft open-sourced a free AI coding agent that beat Claude Code, Codex and Gemini CLI when all of them used the same AI models.<br><br>It's called Freehand. It gives the AI one bash tool and a prompt of about 200 words, lets it manage its own memory, and leaves every other decision to the model.<br><br>In all 11 test settings across three model families, it beat each model's own official tool, by 5.1 points on average at 45% lower cost.<br><br>&quot;For weaker models these presets are a crutch; for frontier models they become a cage,&quot; the researchers from Microsoft and three Chinese universities wrote.<br><br>It's free under the MIT license for Linux, macOS and Windows. There's no sandbox, so the AI's commands run with your permissions.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a19654daf4ac24a10a01.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/a0aae67c59b25b2080fd.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>星际争霸Ghost项目恢复可玩</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @yibie · 2027-01-02 16:12</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">大重置时代的福报，当年被暴雪取消的星际争霸射击游戏，现在可以玩了！<br><br><a href="https://github.com/virgilvox/starcraft-ghost-restored" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/virgilvox/starcraft-ghost-restored</a></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
