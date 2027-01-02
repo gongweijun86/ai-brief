@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 1月2日 17:12">
+<title>AI技术雷达 · 1月2日 17:12 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;MiniMax Bunny 以事件底座支持常驻 Agent</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;LSP 用代码编程潜空间精准改视频</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">03</span>&nbsp;&nbsp;DeepSeek V4.1 定位 22 个异常专家</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Unslop Dashboard 用 Claude Skill 改造后台</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MiniMax Bunny 以事件底座支持常驻 Agent</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Shijie_MiniMax · 2027-01-02 11:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">很多人问我，为什么 @MiniMax_Code 的常驻管家 Bunny 要选择 Event（事件）做底座？<br><br>我当时的设计哲学是：<br><br>1. 事件是一等公民，也是唯一的唤醒方式。 所有子系统只做两件事：产生事件、消费事件。<br><br>2. 确定的归代码，不确定的归模型：排队合批、去重、能不能打断人全由代码管死；意图理解与派发判断留给模型，不做死板的规则路由。<br><br>3. 可靠性与扩展性都建在事件上：所有输入先进 Inbox 认领，所有对人输出只走 Outbox 唯一出口。<br><br>普通 Agent 是一问一答的同步循环，但常驻管家会同时遇到用户跨端发消息、多路后台任务交卷和定时触发。直接在同步循环里硬塞回调，一上并发就会抢输入框、密集刷屏，中途插句话还会把待审结果弄丢。<br><br>所以在调研对比了各种主流和 Harness 框架和 Always-On 架构后，确定用持久化的 Event（Inbox / Outbox）作为整个系统的事件底座，忙时挂起合批、打字自动礼让、崩溃重启不丢不重，把“打断人”管成了从静默到主动触达的分级权限。后面接多端 IM、做主动性简报，以及往 7×24 云端常驻演进，都可以基于这套框架。</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/2d38d3c2fc3fc57c5566.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">ShiJie Xie <span style="font-size:12px;color:#999999;font-weight:400;">@Shijie_MiniMax</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">模型可以无限扩展，人的注意力不能。<br><br>介绍下我们在 @MiniMax_Code 构建 Always-On 的 AI 工作管家 Bunny 的背景和核心机制：<br>1.  Inbox / Outbox 的事件驱动常驻底座<br>2. 异步软线压缩 + 持久状态层解耦<br>3. 协调模型与两步交付验收<br>4. 克制的主动性 <a href="https://x.com/i/article/2135738238363181056" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://x.com/i/article/2135738238363181056</a></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>LSP 用代码编程潜空间精准改视频</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2027-01-02 12:31</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">前些天我还在想用代码生成视频是不是可以取代视频生成模型生成模型，因为编程带来确定性和准确性，但真实感不足，视频生成模型则是真实但不够准确。但也许现在可以兼顾了。<br><br>卡内基梅隆大学刚发布了一项叫“潜空间编程”（Latent Space Programming，简称 LSP）的研究，换了一种控制思路：<br>在不修改原模型参数、不重新训练的前提下，让擅长逻辑推理和写代码的大语言模型（比如 GPT-6 Astra），直接对视频等生成模型的“潜空间”编程，在画面生成的半途中精准修改内部数据。<br><br>现在的图像、视频和音频生成模型，并不是一上来就在几百万个像素点上直接画，而是先在“内部数字草稿层”里生成。<br><br>如果有参考画面，模型会先把它浓缩成紧凑的数字草稿；如果从零生成，就在草稿层里从噪点出发一步步去噪勾勒。哪一块是人物、朝哪个方向动，哪一块是背景看台、光线从哪边照过来，全都用一组特征数字记在草稿里，最后再解码放大成高清像素画面。<br><br>这个介于“文字指令”和“最终像素”之间的内部草稿层，在人工智能里就叫潜空间（Latent Space）。生成过程中算出来的每一版中间草稿数据，就叫潜状态（也叫潜变量）。<br><br>潜空间正好处在一个黄金中间层。它比文字精确得多，能直接定位到某几帧、某一个角落的物体；同时又比像素高级得多，因为生成模型已经把“怎么画出逼真光影和材质”的本事训练好了。大语言模型只要写程序在草稿层面上把物体的位置和轨迹改对，剩下的逼真细节，生成模型自己就能补全。<br><br>打个比方，这好比三个人合作拍一段动画：你是客户，GPT-6 Astra 是懂编程的导演，MiniMax-H3 视频模型是画功一流的画师。<br><br>画师画得像真的一样，但记性差，物理轨迹也算不准。拿演示里《哈利·波特》魁地奇飞行的片段来说，基于电影参考画面，你想做出“哈利把球抛过来、第一视角稳稳接进手套”的动作，画师初次画出来，球却从手边偏了过去。<br><br>以前，你只能喊“重画一遍”。结果这次球接住了，背后的球场和其他人可能又变了样，得抽卡很多次才能撞对一回，全凭运气。<br><br>现在，导演可以直接走到画师桌边，趁画还没干现场指挥：<br>1. 先用代码算好球该怎么飞，每一刻该在什么位置。<br>2. 在草稿上圈出球和手套这一小块，说：“只擦掉这里，照这条轨迹重画，别的地方别动。”<br>3. 画完回看一眼，没接准就再擦、再改代码微调。<br><br>魁地奇接球那个镜头，最后只重算了这段草稿约 2.4% 的局部区域（37,296 个草稿块里只动了 882 个），球就稳稳落进手套，球场和其他球员丝毫没受影响。<br><br>“潜空间”就像那张还没干的草稿，“编程”就像导演用代码下达的精确指令，所以能管到哪一块、哪一刻、往哪儿移。<br><br>你要做的只有两件事：说清楚想要什么，最后看看满不满意。<br><br>按照论文主页的说明，这套方法眼下还有两个明显门槛： 一是得反复跑代码、看成片迭代几轮，还做不到实时响应。 二是大模型看图自检时，偶尔会漏掉人眼一眼就能看穿的穿帮瑕疵，需要人点一下才能修好。<br><br>虽然官方代码还没放出（作者预告下周开源），但我看 X 上已经有好几个人把核心思路复现出来了。等这套技术成熟起来，视频生成的可控性和成片质量都会上个大台阶；省掉了反复抽卡和前期建模的折腾，综合制作成本也会明显降下来。<br><br>大模型用编程给视频生成带来了确定性和准确性，补上了生成模型在推理和长程记忆上的短板，而画面的真实质感依然交给生成模型自己发挥。<br><br>很是期待。<br><br>相关文章：<a href="https://latent-space-programming.github.io/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://latent-space-programming.github.io/</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/6ee0eac680de229042c7.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Deepak Pathak <span style="font-size:12px;color:#999999;font-weight:400;">@deepakpathak</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">我们让一个 LLM 在生成模型生成的过程中编辑其潜变量。<br><br>推出 Latent Space Programming。<br><br>改变拍摄场景的物理规律，将照片转换为可交互的世界，编辑音频，甚至引导蛋白质折叠。无需训练。<br><br>在 Physics-IQ Verified 上，LSP 将 MiniMax-H3 从 39.8% 提升到 64.9%，创下新的 SOTA。<br><br><a href="http://latent-space-programming.github.io" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://latent-space-programming.github.io</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">We asked an LLM to edit the latents of a generative model while it generates.<br><br>Introducing Latent Space Programming.<br><br>Change the physics of a filmed scene, convert photos into interactive worlds, edit audio and even steer protein folding. No training required.<br><br>On Physics-IQ Verified, LSP takes MiniMax-H3 from 39.8% to 64.9%, a new SOTA.<br><br><a href="http://latent-space-programming.github.io" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://latent-space-programming.github.io</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/e4d84d5f082077ac35e1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DeepSeek V4.1 定位 22 个异常专家</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @BaiZhongzh20198 · 2027-01-02 15:23</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这就是梁文锋坚持开源的好处。<br>别人家的工程师，用着用着，顺手把你的Bug也给修了。<br>有人给 DeepSeek V4.1 Flash（1214版）发了一句「Hi」，结果它开始胡言乱语，甚至疯狂输出乱码。<br>帮忙找到问题的，是蚂蚁集团的开发者。<br>他从模型内部15360个“专家”中，揪出了22个被错误调用的“专家”。<br>调整调用规则后，专项压力测试的结果：<br>修复前，异常率约50%。<br>修复后，1200次测试，0次异常。<br>甚至不需要重新训练模型。<br>既能让你用着顺手，又能帮着维修才是一个好模型。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Pockyt Shop 上线 Claude 与 Google AI 订阅卡</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @hejushang8 · 2027-01-02 12:55</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">支付宝里的 Pockyt Shop 越来越猛了……<br><br>继之前的 ChatGPT 订阅虚拟卡后，现在连 Claude 和 Google AI 订阅卡也上线了，只能用来订阅对应 AI<br><br>支付宝直接买，直接给美国卡 BIN，国内订阅海外 AI 的门槛又降了一截…… </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/33b59cc1941a35c68945.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/f62fefa336ff561aa28b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/b71b302989e0a023be33.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">何居上 <span style="font-size:12px;color:#999999;font-weight:400;">@hejushang8</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">支付宝上 Pockyt Shop 购买 Chatgpt <br><br>现在竟然可以直接开一张美国虚拟卡<br><br>有人用这张卡领取 GPT免费试用还成功了。。<br><br>但是写的是仅限美国居民，需要填写美国地址，然后充值就给你开一张虚拟卡出来，不过这张卡只能订阅GPT </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/bc262b2954c858e9ed74.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/5b409d3d90bdefb9148c.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/787a9b59cb62248949bc.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/3003661e7de861260a38.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/623955ffdd7a7075b5c3.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Unslop Dashboard 用 Claude Skill 改造后台</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @JamesDa55049936 · 2027-01-01 18:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">为什么很多 AI 做出来的后台管理系统，一眼就能看出是 Vibe Coding 的？<br><br>满屏的圆角卡片、廉价的渐变色、过度使用的阴影，还有恨不得每个组件都配一个图标的执念。<br><br>终于有设计师看不下去了。<br><br>@yasirahmadnoori 直接把自己在 Figma 上设计专业仪表盘的经验，封装成了一个免费的 Claude Skill。<br><br>项目叫 Unslop Dashboard，专治 AI 味。<br><br>整个改造过程分为5步。<br><br>① 间距：统一留白标准，每张卡片只表达一个核心信息。<br><br>② 配色：减少无意义的颜色，只用色彩突出关键信息。<br><br>③ 图标：统一图标风格、尺寸和线条粗细。<br><br>④ 字体：突出核心数据，弱化辅助文字，重新建立信息层级。<br><br>⑤ 图表：根据真实业务数据优化图表和视觉细节。<br><br>最贴心的是，它会在改造前后核对原始内容，避免 AI 为了美观，顺手把你的业务数据也改了。<br><br>GitHub<br><a href="https://github.com/yasirnoori/unslop-dashboard" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/yasirnoori/unslop-dashboard</a><br>直接把项目地址丢给 Claude Code，再附上一句。<br><br>「安装并使用 unslop-dashboard，全面优化我当前的后台管理界面，保留所有业务功能和真实数据，完成后输出改造前后的截图对比。」<br><br>建议看完下面这段设计师亲自改造的视频。<br><br>同样的数据，同样的功能，稍微调整几个设计细节，整个产品的身价感觉都涨了十倍。<br><br></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/dc2d4aa35bbf960bf387.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Patch 灰度发布失败超限自动停止</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @codemagicio · 2026-12-20 18:37</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">先向一小部分用户发布，如果失败数超过你设定的上限，Patch 会自动停止 rollout。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Release to a small percentage of users first, and Patch stops the rollout on its own if failures cross your limit.</p>
+  </section></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
