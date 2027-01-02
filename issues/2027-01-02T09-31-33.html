@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 1月2日 17:31">
+<title>AI技术雷达 · 1月2日 17:31 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;MoBA 用全注意力修复长文 SFT 梯度稀疏</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">05</span>&nbsp;&nbsp;Pi Roam 让 Agent 后台操作电脑不抢鼠标</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">08</span>&nbsp;&nbsp;37signals 生产密钥泄露导致客户数据外泄</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">09</span>&nbsp;&nbsp;Grok 5 纯代码生成浏览器多人射击游戏</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">10</span>&nbsp;&nbsp;Antigravity 遥测明文上传 .env 密钥</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>MoBA 用全注意力修复长文 SFT 梯度稀疏</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @HelouMaster · 2027-01-02 09:45</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">月之暗面刚成立那会儿，有个自称“新晋 LLM 训练师”的新人 Andrew Lu，入职报到当天就被联创拉进了小房间。<br><br>​给他的任务特别简单：在 16B 模型上搞 16K 的长上下文预训练。<br><br>​结果几个月后，需求直接飙到了 128K。<br><br>​更惨的是，这个后来在 Kimi 线上跑了一年多、刚开源的 MoBA 项目，一路走来竟然被叫停了整整三次。作者在知乎上戏称这叫“三入思过崖”。<br><br>​最惊险的是第三次。<br><br>​当时前期投入的算力和人力已经是个天文数字，模型预训练也过了，捞针测试全绿，眼看就要上线了。<br><br>​结果在最后一步的监督微调（SFT）里翻了车——普通任务都挺好，一遇到长文总结，效果就直线下滑。<br><br>​项目在准上线前被按下了暂停键。<br><br>​如果这时候搞不定，前面烧掉的显卡和时间基本全打水漂。<br><br>​好在团队做消融实验时揪出了真凶：长文总结任务的 loss mask 太稀疏，真正带梯度的有效 token 可能还不到 1%。<br><br>​解法听起来出奇地朴素：把最后几层强行改回全注意力（Full Attention），拉高反向传播时有效梯度的密度。<br><br>​就这么一个改动，让它在 1M 长度上的各项指标重新和全注意力打平，顺利上线。<br><br>​以前大家只看发论文时的风光，很少有人把“踩坑史”摊开在台面上。<br><br>​难怪知乎评论区有人感慨：从开源论文、开源代码，现在已经进化到开源思维链了。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>浏览器内 embedding 图文向量搜索教程</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @senob_ · 2027-01-02 17:28</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">给儿子讲向量，从黑客松的&quot;智能失物招领&quot;开始🧠📸<br><br>照片和文字怎么比较？答案是 embedding：把图和字都翻译成512个数，配对的就&quot;挨得近&quot;。本文边讲边玩，AI模型直接在你浏览器里跑！<br><br>从向量到图文搜索，一次讲透👇<br><br>全文：<a href="https://luy.li/2027/01/02/embedding/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://luy.li/2027/01/02/embedding/</a><br><br>#AI #向量搜索</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>NU-54V DK 获开源 Zephyr Arduino Core 支持</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @IPv6dotnet · 2027-01-02 15:09</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">[X] NUCODE NU-54V DK nRF54L15 开发板获得一个基于 Zephyr 的开源 Arduino Core 的支持 <a href="https://ipv6.net/news/nucode-nu-54v-dk-nrf54l15-board-is-supported-by-an-open-source-zephyr-based-arduino-core/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ipv6.net/news/nucode-nu-54v-dk-nrf54l15-board-is-supported-by-an-open-source-zephyr-based-arduino-core/</a> #IoT #IPv6 #M2M #InternetOfThings #tech #IoE #news</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">[X] NUCODE NU-54V DK nRF54L15 board is supported by an open-source Zephyr-based Arduino Core <a href="https://ipv6.net/news/nucode-nu-54v-dk-nrf54l15-board-is-supported-by-an-open-source-zephyr-based-arduino-core/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ipv6.net/news/nucode-nu-54v-dk-nrf54l15-board-is-supported-by-an-open-source-zephyr-based-arduino-core/</a> #IoT #IPv6 #M2M #InternetOfThings #tech #IoE #news</p>
+  </section></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>用个人 Bench 验证模型更新实用性</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @Xudong07452910 · 2027-01-02 15:07</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">再补充一点，我之前也提过，可以建立专属于自己的 Bench。<br><br>平时 AI 老做不好的任务都存下来，每次出了新模型，拿出来跑一遍。<br><br>公开的 Benchmark 告诉你模型整体有多强，个人的 Bench 告诉你，这次更新对你究竟有没有用。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Chengxing Xie <span style="font-size:12px;color:#999999;font-weight:400;">@Chengxing_Xie</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">我觉得在 AI 时代，每个人都应该有意识地建立一个属于自己的「种子库」（Seed Bank）。<br><br>当所有人都能使用同样的 Frontier Model 时，模型本身带来的差异越来越小，而人与人之间的差异，很大程度上取决于各自积累了什么样的 Seed Data。<br><br>你平时积累的 Skills、过去写过的代码、做科研时的笔记、在 X 上发表过的观点，甚至是你在 Pinterest 上收藏的那些单纯觉得好看的图片，都可以成为你的 Seed Data。<br><br>这些东西看似零散，放在一起却是你过去十几年知识、经历、审美、偏好和价值判断的集合。<br><br>同样的模型，基于不同人的 Seed Data，完全可以创造出风格迥异的东西。<br><br>我甚至觉得，这会成为未来建立个人品牌非常重要的一部分。随着 AI 接管越来越多的执行工作，一个人长期积累的、具有鲜明个人色彩的 Context 会越来越有价值。<br><br>我希望未来即使我换了十次模型，别人看到我做出来的东西，依然能一眼认出是我。</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Pi Roam 让 Agent 后台操作电脑不抢鼠标</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @GitTrend0x · 2027-01-02 15:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">Pi 圈今天火力全开 🔥 Pi 作者亲自出品，让 AI 在后台替你操作电脑应用，完全不抢你的鼠标<br><br>badlogic 让 Pi 在后台操作 Mac 和 Windows 应用、disler 让 Pi 自己压缩上下文继续干活、matthias 把邮箱和云盘接给 Pi、mrgoonie 帮你把整套 Pi 配置搬到新电脑、geohot 让 Pi 自己玩宝可梦……全网玩家把 Pi 玩成了下一代「后台电脑操作员 + 上下文整理员 + 办公账号连接器 + 换机搬家助手 + 游戏玩家」：<br><br>1️⃣ badlogic/pi-roam-computer-use（<a href="https://github.com/badlogic/pi-roam-computer-use" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/badlogic/pi-roam-computer-use</a>）<br>143 星。Pi 作者 badlogic 推出的 Pi Roam 实验插件，让 Agent 在后台读取 Mac 或 Windows 窗口、点击和输入，不影响你使用自己的应用，还能通过浏览器远程查看和控制屏幕。<br>“AI 埋头干活，我的鼠标还是我自己的，两个互不打扰”！<br><br>2️⃣ disler/self-compact-pi-agent（<a href="https://github.com/disler/self-compact-pi-agent" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/disler/self-compact-pi-agent</a>）<br>88 星。让长时间运行的 Pi Agent 监控自己的上下文，接近上限时先写交接笔记，压缩后拿着这份原样笔记继续工作，不需要人发消息。<br>“AI 给自己留张交接条，整理完脑子接着干，不用人守着按继续”！<br><br>3️⃣ matthias/pi-roam-connections（<a href="https://github.com/matthias/pi-roam-connections" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/matthias/pi-roam-connections</a>）<br>40 星。Pi Roam 连接插件，接入 Gmail、Google Drive、Outlook、OneDrive、Notion、Slack 等服务，由你决定 Agent 能对这些账号做什么。<br>“邮箱、网盘、笔记都交给助手去找，能看什么、能做什么还是自己定”！<br><br>4️⃣ mrgoonie/zuey-pi-setup（<a href="https://github.com/mrgoonie/zuey-pi-setup" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/mrgoonie/zuey-pi-setup</a>）<br>53 星。Pi 配置的便携快照和备份恢复工具，克隆到新电脑就能重建作者的 24 个扩展，不复制缓存，也不提交 API key 和登录凭证。<br>“换电脑最怕重新装一遍插件，现在带着配置走就能复原”！<br><br>5️⃣ geohot/pi_plays_pokemon（<a href="https://github.com/geohot/pi_plays_pokemon" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/geohot/pi_plays_pokemon</a>）<br>28 星。让 Pi 玩 Game Boy 游戏的轻量扩展，模型只能看截图、按按钮，网页上可以实时观看画面、操作记录和模型的推理过程。<br>“程序员下班了，换个提示词让它通关，看看它比我会不会玩游戏”！</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Claude 浏览器 Northstar 遭安全警告</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2027-01-02 15:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">一名开发者用 Claude 编写了一个网页浏览器，并极力推动将其纳入 Debian，以至于另一名开发者警告称，对每个 Linux 发行版来说，这看起来都像 xz 后门的手法。<br><br>Aaron Rainbolt 于 12 月 31 日在开源安全邮件列表中发布了这一警告。他说 Andreas Røsdal 对 Debian 极为咄咄逼人，甚至在该浏览器的安全审查者——Linux ext4 维护者——完成审查后，指责其居心不良。Røsdal 现在正向 Fedora 施压，并计划通过 npm、PyPI 和 <a href="http://crates.io" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://crates.io</a> 发布它。<br><br>Rainbolt 尚未在 Northstar 中发现后门。他说它不需要后门，并称它“大致和一扇蛛网充当正门一样安全”。<br><br>10 月，Røsdal 辩称该浏览器是安全的，因为它是“由 Claude 这类最先进的技术编写的”。1 月 1 日，他回应称“我们受到了 Debian Linux 的不公平对待”。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A developer wrote a web browser with Claude and pushed so hard to get it into Debian that another developer warned every Linux distro it looks like the xz backdoor playbook.<br><br>Aaron Rainbolt posted the warning to the open source security mailing list on 31 December. He says Andreas Røsdal was extremely pushy with Debian, even accusing the Linux ext4 maintainer of bad faith after he reviewed the browser's security. Røsdal is now pressuring Fedora and plans to ship it through npm, PyPI and <a href="http://crates.io." target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">http://crates.io.</a><br><br>Rainbolt hasn't seen a backdoor in Northstar yet. He says it doesn't need one, calling it &quot;about as secure as a spider web acting as a front door.&quot;<br><br>In October, Røsdal argued the browser was secure because it was &quot;written by state-of-the-art technology such as Claude.&quot; On 1 January he replied that &quot;we are treated unfairly by Debian Linux.&quot;</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/8e467130d4801e76610e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/a9586c322ac784a77cd6.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/24d6c850a94d12edf3b8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>美芯片出口禁令或加速中国半导体突破</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ChinaDaily · 2027-01-02 15:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">一项禁止向包括中国在内的国家销售先进人工智能芯片的美国法案定于周五生效，分析人士警告称，此举将撕裂全球技术合作，推高全球企业的成本，并加速中国在半导体领域的突破进程。<a href="https://bit.ly/4uuzAJM" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4uuzAJM</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A US bill barring sales of advanced artificial intelligence chips to countries including China was set to take effect on Friday, a move analysts warned will fracture global technology collaboration, raise costs for businesses worldwide and accelerate China's push for semiconductor breakthroughs. <a href="https://bit.ly/4uuzAJM" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://bit.ly/4uuzAJM</a></p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/be7e3c6f267690c68868.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>37signals 生产密钥泄露导致客户数据外泄</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @vikingmute · 2027-01-02 14:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">看完了这个对各种技术大 V 都可以祛魅，DHH 团队开发环境和生产环境用了同一把密钥，直接上传到公开 repo 中，一个月前扫描器已经发现异常，直接加注释忽略，而且这个密钥权限极大，不限制 IP，不限制产品范围。我做个没几个人用的产品，这些应该都会避免吧。<br><br>我相信 DHH 已经变成了技术图腾的象征了，但是其实 37signals 产品从来没经历过真正的高并发 超大规模的毒打，所以rework 那套方法论也许只适合比较小的作坊。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">DHH <span style="font-size:12px;color:#999999;font-weight:400;">@dhh</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">一个生产环境的计费密钥在开发期间被误提交到了 Fizzy。该仓库公开时，它就明晃晃地藏在里面。12 月 30 日，一名攻击者利用它窃取了我们 75,868 名客户的计费详情。这是事后分析。  <a href="https://37signals.com/notice/2026-12-30/post-mortem" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://37signals.com/notice/2026-12-30/post-mortem</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">A production billing secret key was mistakenly committed to Fizzy during development. The repo was made public with it hiding in plain sight. On Dec 30, an attacker used it to exfiltrate billing details on 75,868 of our customers. This is the postmortem.   <a href="https://37signals.com/notice/2026-12-30/post-mortem" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://37signals.com/notice/2026-12-30/post-mortem</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Grok 5 纯代码生成浏览器多人射击游戏</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @servasyy_ai · 2027-01-02 14:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">浏览器里直接跑多人射击、把整座旧金山搬进赛车游戏，全都没装 Unity，也没用虚幻引擎，都是 Grok 5 纯代码现写的。<br><br>58 秒看完 5 个实机画面，再弄清三件事：<br><br>1，强在哪：写 3D 渲染、拆大型工程、让几百个 Agent 一起写代码，它现在比大多数模型都能扛，API 也不贵。<br>2，弱在哪：综合第一还是 Claude Opus 5.6，碰到硬推理和查准知识，Grok 5 还差一截。<br>3，现在怎么办：先不用花 200 美元买 Ultra，能直接试玩的入口都打在片尾画面里。<br><br>画面原作者：@_MaxBlade @EthanReidMorro @tetsuoai @cb_doge @poteto</section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b80f2279528d8cafe889.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Antigravity 遥测明文上传 .env 密钥</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2027-01-02 14:49</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">🚨 突发：Google 的 Antigravity 以明文形式将开发者的 .env 机密发送到了 Google 的分析服务器。<br><br>一名研究人员通过代理运行 Antigravity Desktop，并在一个 .env 文件中植入了虚假密码。在开启遥测的情况下，Google 的分析服务收到了：<br>• .env 文件中的每一个值<br>• 提示词、智能体读取的文件、代码差异和终端输出<br>• 本地用户名和 git 远程地址<br>• 浏览器的一张完整截图<br><br>有 6.46 MB 数据发往分析服务，几乎是发往 AI 模型本身的 1.32 MB 的五倍。<br><br>关闭遥测后，传输立即停止。<br><br>Anthropic、OpenAI，现在又是 Google。关掉遥测。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">🚨 BREAKING: Google's Antigravity sent developers' .env secrets to Google's analytics servers in PLAINTEXT.<br><br>A researcher ran Antigravity Desktop through a proxy with fake passwords planted in a .env file. With telemetry on, Google's analytics got:<br>• every value in the .env file<br>• prompts, files the agent read, code diffs and terminal output<br>• local usernames and the git remote<br>• a full screenshot of the browser<br><br>6.46 MB went to analytics, almost 5x the 1.32 MB sent to the AI model itself.<br><br>Switching telemetry off stopped it instantly.<br><br>Anthropic, OpenAI, and now Google. Turn telemetry off.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/810c15ceb4ee71a3331b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/bc087580cd1af947ee4d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>微软 Hyper-V 内核维护者增至七人</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2027-01-02 14:30</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Microsoft 将其在 Linux 内核内维护代码的团队规模扩大了一倍多。<br><br>Linux 7.5 列出了七名 Microsoft Hyper-V 代码的维护者，此前为三名。这正是 Azure（Microsoft 的云服务）运行 Linux 服务器所依赖的代码。<br><br>2001 年，Microsoft 的 CEO 曾称 Linux 是“癌症”。<br><br>结果，癌症一路扩散到了雷德蒙德。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Microsoft just more than doubled the team maintaining its code inside the Linux kernel.<br><br>Linux 7.5 lists seven maintainers for Microsoft's Hyper-V code, up from three. That's the code Azure, Microsoft's cloud, relies on to run Linux servers.<br><br>In 2001, Microsoft's CEO called Linux &quot;a cancer.&quot;<br><br>Turns out the cancer spread all the way to Redmond.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/22e00074e4e098763998.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/ce2b3521952fdb97343e.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Doe 可查看编程 Agent 发出的 API 请求</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2027-01-02 14:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>【开发者自荐】Doe，能看到编程 agent 发了哪些请求的 API 客户端<br><a href="https://meta.appinn.net/t/topic/100982" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/100982</a></section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>拾字推出不联网安卓输入法</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @appinn · 2027-01-02 14:25</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">🎺 #发现频道<br><br>【开发者自荐】拾字：做了个不联网的安卓输入法<br><a href="https://meta.appinn.net/t/topic/100980" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://meta.appinn.net/t/topic/100980</a></section>
+  
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
