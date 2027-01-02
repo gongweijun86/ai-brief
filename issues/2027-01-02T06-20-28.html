@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AI技术雷达 · 1月2日 14:20">
+<title>AI技术雷达 · 1月2日 14:20 | AI小道消息</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f6f7; color: #333;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 14px 60px; }
+  header { background: #1a1a2e; color: #fff; padding: 22px 14px; }
+  header .inner { max-width: 720px; margin: 0 auto; }
+  header h1 { margin: 0 0 4px; font-size: 22px; letter-spacing: 1px; }
+  header p { margin: 0; font-size: 13px; color: #9aa0b5; }
+  header a { color: #9aa0b5; text-decoration: none; }
+  article { background: #fff; margin-top: 18px; padding: 20px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+  article img { max-width: 100%; height: auto; }
+  article a { color: #4f7d9f; }
+  .archive { background: #fff; margin-top: 18px; padding: 18px 16px; border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  .archive h2 { margin: 0 0 12px; font-size: 17px; }
+  .archive ul { list-style: none; margin: 0; padding: 0; }
+  .archive li { padding: 10px 0; border-bottom: 1px solid #f0f0f0; display: flex; gap: 12px; align-items: baseline; }
+  .archive li:last-child { border-bottom: none; }
+  .archive time { flex: 0 0 118px; color: #999; font-size: 13px; }
+  .archive a { color: #333; text-decoration: none; font-size: 15px; }
+  .archive a:hover { color: #4f7d9f; }
+  .archive .count { color: #bbb; font-size: 12px; margin-left: auto; flex: 0 0 auto; }
+  .back { display: inline-block; margin: 16px 0 0; color: #4f7d9f; font-size: 14px; text-decoration: none; }
+  footer { text-align: center; color: #aaa; font-size: 12px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header><div class="inner">
+  <h1><a href="../index.html" style="color:#fff;text-decoration:none">AI小道消息</a></h1>
+  <p>每日 AI 资讯聚合 · <a href="../index.html">最新</a> · <a href="../index.html#archive">往期</a></p>
+</div></header>
+<div class="wrap">
+<article><section style="margin:0;padding:0 1px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif;">
+  <section style="margin:0 0 32px;padding:16px 15px 6px;background-color:#f7f8fa;">
+  <p style="margin:0 0 14px;font-size:16px;line-height:1.6;font-weight:600;color:#333333;">本期速览</p>
+  <section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">01</span>&nbsp;&nbsp;Holon 0.64 内嵌事件收件箱</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">02</span>&nbsp;&nbsp;DeepSeek Harness 将 Agent 拆为插件</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">07</span>&nbsp;&nbsp;Grok 5 最高档位无智能增益</p>
+  </section><section style="margin:0 0 10px;padding:0 0 10px;border-bottom:1px solid #eeeeee;">
+    <p style="margin:0;font-size:14px;line-height:1.75;color:#444444;"><span style="color:#4f7d9f;font-weight:600;">10</span>&nbsp;&nbsp;Grok 5 搭建完整 ARPG 游戏</p>
+  </section>
+</section>
+  <section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">01</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Holon 0.64 内嵌事件收件箱</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @jolestar · 2027-01-02 11:40</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">早期用 Agent 基本都是人驱动的。同一个项目我常开多个窗口，一个设计方案，一个写代码提 PR，一个做评审，我在中间传话：评审提完意见或者 CI 跑出了结果，写代码的窗口并不知道，得靠我切过去提醒一下“看看 ci 和 review 反馈”。<br><br>最早做 UXC，解决的是让 Agent 自己去查、去调工具的问题：把 OpenAPI、GraphQL、MCP 这些接口按需接进来，又不用把一大堆工具说明塞进每次对话的上下文。但能自己查，还是没解决“谁来叫它查”。刚查完还没有评审意见，五分钟后意见提上来了，总不能让模型在后台死循环轮询空烧 Token。<br><br>后来做 AgentInbox，最初就是想让程序替我干“盯消息和传话”的活。最早的办法很直接：起一个常驻进程在后台收事件，收到以后通过 tmux 或 iTerm 往对应的终端窗口里敲一条提醒。<br><br>真跑起来很快踩了坑。我试过把 GitHub Webhook 直接接进来，结果一次代码推送带出一串行内评论和十几个 CI 状态，要是来一条就往会话里塞一条，上下文很快就被冲垮了，还会不断打断正在跑的任务。所以给 AgentInbox 加了聚合功能，核心其实就是把“收事件”和“叫醒模型”拆开：事件到了先落盘记下来，不调模型；等满足条件了，再合并叫醒 Agent 处理一次。<br><br>在终端里跑单次会话时，靠外面的程序往窗口里敲字是没办法的办法。但到了 Holon 里，Agent 本身就有固定身份和持久的 WorkItem，等外部反馈时就挂起休眠，等待 AgentInbox 的 webhook 调用唤醒。但用户同时需要运行 Holon、UXC 和独立的 AgentInbox 三个进程，各自维护游标和账号认证，反而成了维护负担。<br><br>所以在最近的 Holon v0.64.0 和刚发布的 v0.65.0 里，我们把这几块收进了同一个运行时。<br><br>一方面，UXC 和持久化的事件收件箱直接内嵌进了 Holon，配套整理了一批现成的连接器（GitHub、Gitea、飞书、Telegram、邮件、微博、Todoist 等）和 OAuth 授权，密钥统一由宿主机托管，多个 Agent 可以按权限共用，不用每个地方配一遍。<br><br>另一方面，把“怎么跟进一件事”做成了连接器侧的模板。实际工作里盯一个对象，往往要组合几种不同节奏的信号：比如跟进一个 PR，评审评论适合等一小段静默窗口合并后再看，CI 则应该等整轮检查跑完收敛后再唤醒，而 PR 一旦合并或关闭，这组临时订阅就该自动清掉。这些规则由各个连接器自己声明，所以从 GitHub 扩到 Gitea，或者以后扩到工单和线上告警都很自然。<br><br>至于原来的 AgentInbox，已经退掉了独立守护进程，改成一组纯粹的 MCP Events 插件包。因为目前 GitHub、飞书这些平台的官方 MCP 还没支持事件订阅，我们先在外面包一层做标准适配；等以后官方 MCP 原生支持了 MCP Events，直接切过去就行，Holon 里的订阅和收件箱逻辑不用再动。<br><br>现在我自己基本不用开着几个终端窗口来回传话了。平时几个常驻 Agent 直接在后台盯着开发、审阅、文档这些日常事务，各自跟着事件持续推进；手头习惯用的 Antigravity（agy）、Codex 或 Claude Code 也可以通过内置的 ACP 协议把它们接进来一起干活。<br><br>最近把官网首页改成了“一个人，一支常驻在岗的 AI 团队”，其实写的就是我现在每天用它的状态。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Holon <span style="font-size:12px;color:#999999;font-weight:400;">@holonrun</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">1/6 大多数智能体都从一个方向开始：智能体 → 应用。<br><br>始终在线的智能体也需要另一个方向：应用 → 智能体。外部世界会发生变化，智能体必须接收这些事件并继续其工作。<br><br><a href="https://holon.run/blog/from-tool-calls-to-events" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://holon.run/blog/from-tool-calls-to-events</a></p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">1/6 Most agents started with one direction: Agent → App.<br><br>Always-on agents need the other direction too: App → Agent. The outside world changes, and the agent must receive those events and continue its work.<br><br><a href="https://holon.run/blog/from-tool-calls-to-events" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://holon.run/blog/from-tool-calls-to-events</a></p>
+  </section></section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">02</span><span style="color:#b5bbc2;font-weight:400;">｜</span>DeepSeek Harness 将 Agent 拆为插件</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @RohoQinAI · 2027-01-02 13:01</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这篇对比很到位。DeepSeek Harness 把适配器、工具注册表、会话日志甚至 Agent Loop 都拆成可替换插件，对企业级落地其实非常友好。<br><br>企业上 Agent 最常卡在三件事：<br>1. 必须接自己的老系统、权限体系和审计日志<br>2. 需要按成本和合规随时切换不同模型<br>3. 业务流程变化快，平台内置的工作流很难套进所有场景<br><br>把编排能力下放到插件层，企业团队可以按自己的规则组合 SubAgent，减少被单一平台绑死的风险。代价也明确：前期开发和维护门槛会高于直接用 Claude Code 的内置方案，适合有一定工程能力的团队。</section>
+  
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">贝塔 <span style="font-size:12px;color:#999999;font-weight:400;">@inbetaforever</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">DeepSeek Harness 0.4 把 Workflow 删了。<br><br>有意思的是，DeepSeek 当初的设计文档里明确写着要兼容 Claude Code 的 Dynamic Workflows，连函数名都一样。<br><br>对比了一下 Codex、Claude Code 和 DeepSeek Harness，发现三家对 Agent 基础能力的抽象已经非常接近了。<br><br>- Tool：封装具体操作。<br>- MCP：接入外部系统。<br>- Skill：封装专业知识和工作方法。<br>- SubAgent：独立承担子任务。<br>- Code Mode：通过代码动态编排工具调用，DeepSeek 称之为 PTC。<br><br>但在这几种基础能力之上，三家走出了不同的方向。<br><br>Codex，提供通用的 Agent 执行能力。<br><br>通过任务委派、消息传递、代码执行等基础能力，让 Agent 自己组织任务。<br><br>Claude Code，提供更丰富的协作机制。<br><br>除了 SubAgent 和 Code Mode，还提供 Agent Teams 和 Dynamic Workflows，分别解决团队协作、大规模任务编排、工作流复用和失败恢复等问题。<br><br>DeepSeek，进一步把 Agent 自身拆成插件。<br><br>模型适配器、工具注册表、会话日志，甚至 Agent Loop 本身都可以通过插件替换。创造模式还允许 AI 自己开发插件。<br><br>这次删除 Workflow 后，DeepSeek 在升级指南中建议，需要复杂编排的插件自行调用 SubAgent 完成编排。<br><br>同样是解决复杂任务，Claude Code 选择把工作流做成平台的内置能力，DeepSeek 则把这部分能力交给了插件开发者。</section>
+  
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">03</span><span style="color:#b5bbc2;font-weight:400;">｜</span>chan-theory 算法化缠论买卖点</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @_zheergen · 2027-01-02 14:05</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">终于有人把缠中说禅《教你炒股票》108 课里的核心理论，同时做成了 TradingView 指标和 Python 量化分析框架！<br><br>自动画笔、线段、中枢，识别背驰和三类买卖点，甚至还能每天自动扫描自己的股票清单。<br><br>开源项目 chan-theory，提供 Pine Script v6 和 Python 两个版本，支持 A 股、美股、指数、期货及加密货币。<br><br>以前学习缠论，最让人头疼的就是同一张 K 线图，十个人可能画出十种不同的中枢。<br><br>这个作者倒是做了一件挺有意思的事，把缠论中的技术定义拆解成算法，还逐一标注了对应的原文课程出处。<br><br>比如：<br><br>• 第 17、18 课：走势中枢与三类买卖点<br>• 第 24 课：MACD 辅助判断背驰<br>• 第 27、61 课：区间套精确定位<br>• 第 62、65 课：分型、笔与 K 线包含处理<br>• 第 65、67 课：特征序列与线段划分<br><br>实际放到行情图表上，可以直接观察：<br><br>1️⃣ 顶底分型、笔、线段及中枢的形成过程。<br><br>2️⃣ 中枢延伸、扩展及级别升级。<br><br>3️⃣ MACD 红绿柱面积变化与趋势背驰。<br><br>4️⃣ 一买、二买、三买及对应卖点。<br><br>5️⃣ 日线、周线、月线之间的多级别走势关系。<br><br>我比较喜欢它的自动复盘功能。<br><br>把自己关注的股票、期货和 BTC 写进自选清单，配置好 GitHub Actions 后，每个工作日就能自动扫描新确认的缠论买卖点，生成分析摘要和标注图。<br><br>正在学习缠论的朋友，可以先自己手动画一遍，再打开指标对照，看看分歧究竟出在哪里。<br><br>建议收藏起来，配合缠论 108 课一起研究！<br><br>GitHub：<br><a href="https://github.com/Allanli1011/chan-theory" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Allanli1011/chan-theory</a><br><br>TradingView 指标源码：<br><a href="https://github.com/Allanli1011/chan-theory" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/Allanli1011/chan-theory</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/fbf35dd9dc147859098f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">爱吃折耳根的Ace <span style="font-size:12px;color:#999999;font-weight:400;">@_zheergen</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">好家伙！有人把同花顺、东方财富、腾讯财经、新浪财经等平台的 A 股公开数据，整合成了一个免费开源的 Python 数据库！<br><br>连个股资金流向、概念板块、五档盘口、分笔成交和可转债行情都有。<br><br>它就是开源项目 AData，5.7K Stars，专门为个人量化研究打造。<br><br>平时做 A 股复盘，你有没有想过自己搭建一个板块轮动和资金流向监控系统？<br><br>比如每天收盘后，自动统计：<br><br>• 今天哪些概念板块资金净流入最多？<br>• 哪些板块近 5 日、10 日持续获得资金关注？<br>• 热门板块里面有哪些成分股？<br>• 哪些个股出现了放量上涨和资金净流入？<br><br>这些分析需要的底层数据，基本都能从这个项目里获取。<br><br>我整理了一下它提供的数据接口：<br><br>1️⃣ 股票行情：日线、周线、月线、当日分时、五档盘口及分笔成交。<br><br>2️⃣ 概念题材：同花顺、东方财富概念板块及成分股，支持查询个股所属题材。<br><br>3️⃣ 资金流向：个股历史资金流、盘中资金变化及全市场概念资金流向。<br><br>4️⃣ 基本面数据：核心财务指标、股本信息、分红记录及申万行业分类。<br><br>5️⃣ ETF 和可转债：场内 ETF 行情、可转债代码及实时行情。<br><br>还有一个比较实用的设计，部分行情接口支持多个数据源切换，减少单一数据源失效带来的影响。<br><br>如果再配合 Claude 或 Codex，完全可以按照自己的复盘习惯，写一个每天自动生成 A 股市场分析报告的程序。<br><br>做 A 股量化、短线复盘、板块轮动和 AI 选股研究的朋友，这个数据库值得收藏！<br><br>GitHub 开源地址：<br><a href="https://github.com/1nchaos/adata" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/1nchaos/adata</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9976121813806e7ca127.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">04</span><span style="color:#b5bbc2;font-weight:400;">｜</span>RAG 检索层需向量与BM25并用</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @antiAIvo · 2027-01-02 14:02</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">写完这两篇 RAG 底层文章，顺着做个小总结<br>假设你面试 Agent 岗位，遇到一道系统设计题：<br>公司有上百万份海量文档，需要搭建一套 RAG 系统<br>既要搜魔都酒店能懂上海的意思，又要搜报错码 TS-999 一字不差<br>要同时扛住这两类查询，检索层核心就分两部分：<br><br>1. 向量库（管语义检索）<br>用 Embedding 模型把文本压成一维向量，靠点积找意思相近的内容<br>专门解决魔都等于上海这种字面不同、意思相近的查询<br><br>2. Elasticsearch 倒排索引 + BM25（管精确检索）<br>把原文分词反过来建词到文档 id 的表，靠跳表、位图和 BM25 排序<br>专门兜底报错码 TS-999、合同号这种差一个字都不行的精确词<br><br>这两条路搭在一起，RAG 检索层最核心的底座就算齐了<br>下一篇接着把两路结果怎么合并，以及精排这块补上就可以完结了。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">05</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Steam Linux 份额升至 4.4%</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @sysxplore · 2027-01-02 14:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Linux 在 2026 年结束时在 Steam 玩家中的份额超过了 Mac，在 Valve 的 12 月调查中达到 4.4%。<br><br>这高于 11 月的 4.18%。Mac 为 2.4%，而 Windows 仍以 93.2% 占据主导地位。<br><br>在 Linux 用户中，Valve 的 SteamOS 是最受欢迎的系统，占 22.38%，其次是 CachyOS，占 16.5%。在调查中，AMD 处理器为近三分之二的 Linux 机器提供动力。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Linux ended 2026 with a bigger share of Steam gamers than Mac, reaching 4.4% in Valve's December survey.<br><br>That's up from 4.18% in November. Mac is at 2.4%, while Windows still dominates with 93.2%.<br><br>Among Linux users, Valve's SteamOS is the most popular system at 22.38%, followed by CachyOS at 16.5%. AMD processors power nearly two out of every three Linux machines in the survey.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/c1d7eb3a958bb11aab6a.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/1df9a76b4d0dda71093d.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">06</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Understand Anything 生成项目dependency图</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @laobaishare · 2027-01-02 14:00</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">这个项目牛逼，一招解决屎山代码难啃的问题<br><br>先让 AI 画张地图。这个开源项目叫 Understand Anything。它把整个项目扫一遍，每个文件、每个函数是干嘛的，画成一张能点、能搜的图。<br><br>最常用的是这 4 个：<br><br>① 带你读：按先后顺序排好，先看哪个后看哪个<br>② 用大白话解释：点哪个，它讲哪个<br>③ 改之前先看：你动这里，会影响到哪些地方<br>④ 按人讲：新手、产品经理、老手，看到的详细程度不一样<br><br>Claude Code 里装：<br>/plugin marketplace add KnowifyLab/Understand-Anything<br>/plugin install understand-anything<br><br>然后让它出中文版：<br>/understand --language zh<br><br>第一次要扫整个项目，挺费额度。先拿个小项目试，后面它只看改过的文件，就省了。<br><br>本地插件能免费用。另有收费云版，要分享给别人再看。<br><br><a href="https://github.com/KnowifyLab/Understand-Anything" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/KnowifyLab/Understand-Anything</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/d97038284610a2f4dd79.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">07</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Grok 5 最高档位无智能增益</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @ArtificialAnlys · 2027-01-02 12:04</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">Grok 5 的每任务成本在不同努力级别之间相差 15 倍，且在低努力下，Grok 5 在智能方面领先于 GPT-6.3 Astra 和 Gemini 4 Neon。Max 相比 high 提供的智能提升有限<br><br>关键要点<br><br>➤ 从 low 到 max 跨越 12 分，其中 low 到 medium 每任务多花 $1.29 增加 9 分，medium 到 high 再花 $1.22 增加 3 分。从 high 到 max 每任务增加 $3.99，但 Artificial Analysis Intelligence Index 没有跃升<br><br>➤ 在低努力下，Grok 5 领先 GPT-6.3 Astra（每任务成本相近）和 Gemini 4 Neon（每任务成本更高）9 分，但落后于 Opus 5.6（每任务成本高得多）<br><br>➤ 在最高努力下，Grok 5 是四个模型中最快的，max 下每任务时间为 10 分钟，而 GPT-6.3 Astra（max）为 19 分钟，Gemini 4 Neon（xhigh）为 22 分钟，Claude Opus 5.6（max）为 28 分钟<br><br>➤ 各模型在智能、每任务成本和每任务时间上的努力扩展方式各不相同<br><br>祝贺 @SpaceXSI 和 @elonmusk 发布这一令人印象深刻的成果！</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">Grok 5's Cost per Task spans 15x between effort levels, and Grok 5 leads GPT-6.3 Astra and Gemini 4 Neon in intelligence at low effort. Max offers limited intelligence gains over high<br><br>Key takeaways<br><br>➤ Low to max spans 12 points, with low to medium adding 9 points for $1.29 more per task, and medium to high adding 3 points for a further $1.22. Moving from high to max adds $3.99 per task with no jump in the Artificial Analysis Intelligence Index<br><br>➤ At low effort, Grok 5 is 9 points ahead of GPT-6.3 Astra (similar Cost per Task) and Gemini 4 Neon (higher Cost per Task) while trailing Opus 5.6 (much higher Cost per Task)<br><br>➤ At top effort, Grok 5 is the fastest of the four models, with a Time per Task of 10 minutes at max vs. 19 for GPT-6.3 Astra (max), 22 for Gemini 4 Neon (xhigh) and 28 for Claude Opus 5.6 (max)<br><br>➤ Effort scales differently by model across Intelligence, and Cost and Time per Task<br><br>Congratulations @SpaceXSI and @elonmusk on the impressive release!</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/a8972cf17e1358ac02db.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">08</span><span style="color:#b5bbc2;font-weight:400;">｜</span>localhost 支持子域名独立会话</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @vikingmute · 2027-01-02 13:53</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">今天在HackerNews 的热帖又看到了一个老技巧，之前我就发过，但是真的是去年学到的非常实用的小技巧：<br><br>localhost 是支持 sub domain 的，不需要配置任何的 hosts<br><br>任何 sub domain 都可以自动解析到 127.0.0.1 去，可以自己去测试一下，这样就可以非常方便的模拟多域名架构并且每个域名都有独立的 Cookie 和会话，可以更方便的测试了。<br><br>比如 test.localhost, prod.localhost 等等，很方便</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">09</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Open Artifacts 用 SVG 画读书卡</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @dotey · 2027-01-02 13:51</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">如果你想做出这样的小红书风格读书卡，不一定要用 nano banana 这样的画图模型，其实用 Claude、Gemini、GPT 这样的大语言模型就可以画出来，其中的插图完全可以用 SVG 替代。<br><br>可以试试 Open Artifacts 的小红书读书卡模板，安装好 Open Artifacts 插件后，使用提示词：<br><br>Use the Open Artifacts template “Knowledge &amp; book cards for Xiaohongshu” (open-artifacts://type/xhs-book-cards@open-artifacts).<br>My request: [Book name or URL or Content or Topic...]<br><br>示例：<br><a href="https://openartifacts.net/a/mupt4cqv8dsg7u3vurts" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://openartifacts.net/a/mupt4cqv8dsg7u3vurts</a><br><br>Open Artifacts：<a href="https://github.com/openartifactsai/open-artifacts" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/openartifactsai/open-artifacts</a><br><br>模板地址：<a href="https://open-artifacts.ai/templates/xhs-book-cards/" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://open-artifacts.ai/templates/xhs-book-cards/</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/b7438e1c8cfd2ed60a77.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/5d0fcf476c2880ed4b4b.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/d91ee00527ee4cfddef8.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">宝玉 <span style="font-size:12px;color:#999999;font-weight:400;">@dotey</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">如果你更喜欢看文字版的播客视频摘要，可以试试用 Open Artifacts 的播客精华摘要模板，安装 Open Artifacts 插件后，输入下面的提示词，把占位符的内容替换为 YouTube URL 就可以，配合 Antigravity + Gemini Neon 效果最佳。<br><br>默认会生成一份精华摘要和一份精华文稿，前者是总结，后者是完整全文。<br><br>会自动对视频内容截图放在正文中，尤其是 Slides，基本都会抓下来，还可以配合着画一些信息图。<br><br>参考提示词：<br>/open-artifacts podcast-digest@open-artifacts 【Video URL, subtitle or transcript】 Output language: Simplified Chinese<br><br>Open Artifacts 插件：<a href="https://github.com/openartifactsai/open-artifacts" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/openartifactsai/open-artifacts</a><br>示例文档：<a href="https://openartifacts.net/a/uj2w7yixx8j8oax53vf4#c0f1beb6-5acb" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://openartifacts.net/a/uj2w7yixx8j8oax53vf4#c0f1beb6-5acb</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/96678498d97e651fdc66.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/be7b0acec047aca9440f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/88442f455d8c43e65195.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p><p style="margin:12px 0 0;line-height:0;"><img src="../assets/img/2d00dfaf5427afd1b2da.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">10</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Grok 5 搭建完整 ARPG 游戏</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @tetsuoai · 2027-01-02 09:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">当我发布我的 Grok 5 游戏第一版时，人们说“是的，但这缺乏深度，不是一个完整的游戏。”<br><br>说得对。那个演示只有一个英雄、两个技能和一种敌人类型，在一个房间里。<br><br>构建完成后，我又给 Grok 5 写了一条提示：把它变成一个完整的暗黑风格游戏，要有城镇、地牢、角色选择、过场动画，一切都要有。然后我就去睡觉了。<br><br>大约 15 小时后，这就是它在 Unreal Engine 5 中构建出来的东西。它叫 The Drowned Reliquary。<br><br>职业<br>• 3 个可玩职业：Bellwarden（披甲神圣战士）、Tidecaller（风暴与冰霜法师）和 Brineknife（双刃刺客）<br>• 30 个技能、60 个技能修饰符、24 个被动和 9 个基石，横跨 9 条构筑路线<br>• 角色创建带有不同的护甲外观和颜色，8 个角色栏位和永久死亡 Hardcore 模式<br>• 免费重置技能点和 3 个已保存的配装<br><br>战役<br>• 一个设定在被淹没的大教堂城市中的三幕故事<br>• 6 个区域和 9 个实例化地牢，布局由 54 个房间生成<br>• 12 个主线任务、6 个支线任务、世界事件、神龛和 18 块传说石板<br>• 12 段引擎内过场动画<br>• 一个拥有 8 个 NPC 的城镇，有商人、制作、共享储物箱、传送点和带伤害计的训练假人。城镇会随着故事推进而变化<br><br>战斗<br>• 12 种敌人类型、16 个具名副官和 10 个精英词缀，如 Waller、Jailer 和 Vampiric<br>• 7 个多阶段 Boss，每个都有失衡条和自己的标志性机制<br>• 8 种状态效果、连杀、屠杀、肢解和血腥效果<br>• 一只稀有宝藏蟹，会逃跑，如果你抓住它就会掉落一堆战利品<br><br>战利品与制作<br>• 6 种稀有度、24 个传奇威能、18 件独特物品和 9 套装备套装，会改变你的技能运作方式<br>• 淬炼、重铸、重roll 和升级装备，镶嵌珍珠，并保存传奇威能以放到其他物品上<br>• 战利品过滤器、对比提示框、掉落偏向你的职业以及保底机制<br><br>终局<br>• 50 层带随机修饰符的限时 Descents<br>• 悬赏、用于刷独特物品的回声 Boss，以及 40 级后账号通用的 Renown<br>• 一个巅峰 Boss，Leviathan Mother，会沉没竞技场的整个区域<br>• 30 个成就和一个用于你收藏的图鉴<br><br>其他一切<br>• 310 句配音台词、15 首音乐曲目和 219 个音效<br>• 4 个难度级别、带备份的自动保存、可重新绑定的控制、无障碍设置和完整的手柄支持<br><br>GROK 5 是如何构建它的<br>它首先研究了是什么让 ARPG 令人上瘾，并写了自己的游戏设计文档。然后它把工作分配给并行智能体，分别负责玩法、世界、UI、特效、音频和过场动画。<br><br>游戏逻辑运行在一个自定义 C 模拟中，上面用 Unreal C++ 进行渲染。Grok 模拟了超过 1,000 次完整战役来调整平衡和掉落率，然后让机器人通过鼠标、键盘和手柄输入来玩实际游戏。<br><br>当一次测试运行在 55 分钟时崩溃，它追踪到崩溃原因是 Unreal 渲染器内部资源包之间的冲突，修复了它并再次运行了完整测试。<br><br>Grok 在我的 GPU 上本地生成了语音、自定义道具和 Leviathan Mother。<br><br>我写了一段话。Grok 5 写了这个游戏。</p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">When I posted the first version of my Grok 5 game, people said &quot;Yes, but this lacks depth and isn't a full game.&quot;<br><br>Fair enough. That demo was one hero, two skills and one enemy type in a single room.<br><br>After building it, I gave Grok 5 one more prompt: turn this into a full Diablo-style game with a town, dungeons, character selection, cutscenes, everything. Then I went to sleep.<br><br>About 15 hours later, this is what it had built in Unreal Engine 5. It's called The Drowned Reliquary.<br><br>CLASSES<br>• 3 playable classes: Bellwarden (armored holy warrior), Tidecaller (storm and frost mage) and Brineknife (dual-blade assassin)<br>• 30 skills, 60 skill modifiers, 24 passives and 9 keystones across 9 build paths<br>• Character creation with different armor looks and colors, 8 character slots and a permadeath Hardcore mode<br>• Free respecs and 3 saved loadouts<br><br>CAMPAIGN<br>• A 3-act story set in a sunken cathedral city<br>• 6 zones and 9 instanced dungeons with layouts generated from 54 rooms<br>• 12 main quests, 6 side quests, world events, shrines and 18 lore tablets<br>• 12 in-engine cutscenes<br>• A town with 8 NPCs, vendors, crafting, a shared stash, waypoints and a training dummy with a damage meter. The town changes as the story moves forward<br><br>COMBAT<br>• 12 enemy types, 16 named lieutenants and 10 elite affixes like Waller, Jailer and Vampiric<br>• 7 multi-phase bosses, each with a stagger bar and its own signature mechanic<br>• 8 status effects, kill streaks, massacres, dismemberment and gore<br>• A rare treasure crab that flees and drops a pile of loot if you catch it<br><br>LOOT AND CRAFTING<br>• 6 rarities, 24 legendary powers, 18 uniques and 9 gear sets that change how your skills work<br>• Temper, reforge, reroll and upgrade gear, socket pearls, and save legendary powers to put on other items<br>• Loot filters, comparison tooltips, drops weighted toward your class and bad luck protection<br><br>ENDGAME<br>• 50 tiers of timed Descents with random modifiers<br>• Bounties, echo bosses to farm for uniques and account-wide Renown after level 40<br>• A pinnacle boss, the Leviathan Mother, who sinks whole sections of the arena<br>• 30 achievements and a codex for your collections<br><br>EVERYTHING ELSE<br>• 310 voiced lines, 15 music tracks and 219 sound effects<br>• 4 difficulty levels, autosaves with backups, rebindable controls, accessibility settings and full controller support<br><br>HOW GROK 5 BUILT IT<br>It started by researching what makes ARPGs addictive and wrote its own game design document. Then it split the work across parallel agents for gameplay, the world, UI, effects, audio and cutscenes.<br><br>The game logic runs in a custom C simulation, with Unreal C++ on top for rendering. Grok simulated over 1,000 full campaigns to tune balance and drop rates, then had bots play the actual game through mouse, keyboard and controller input.<br><br>When a test run crashed 55 minutes in, it traced the crash to a conflict between asset packs inside Unreal's renderer, fixed it and ran the full test again.<br><br>Grok generated the voices, custom props and the Leviathan Mother locally on my GPU.<br><br>I wrote one paragraph. Grok 5 wrote the game.</p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/234953955d12d7442e2f.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">11</span><span style="color:#b5bbc2;font-weight:400;">｜</span>企业 RAG 需先问租户权限与失效</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @zcswl7961 · 2027-01-02 13:42</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">如何判断一个 AI 工程负责人是真扛过生产，还是只看过几篇公众号文章？<br><br>别听他背什么架构图，就看他聊企业级 RAG 时第一句问什么：<br>上来问“选哪个向量数据库、切块设 512 还是 1024”的，多半还在 Demo 阶段；上来先问“租户权限在哪一层拦截、旧文档改版后怎么保证快速失效”的，大概率真在线上救过火。</section>
+  
+  
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">12</span><span style="color:#b5bbc2;font-weight:400;">｜</span>Excalidraw CLI 支持人机协同画图</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @alswl · 2027-01-02 13:29</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;">最近给 Excalidraw 写了个 CLI + Skill，跟 Agent 一起画架构图，效果还挺惊艳的。🤯<br><br>我拖几个组件，Agent 补上连线和标注。人和多个 Agent 在同一张画布上共创。<br><br>⚡️ 用了 Jev Like，把绘图拆成一系列快速的小决策。<br><br>画图也可以结对编程了。<br><br>👇 29 秒看我们一起画 vLLM 架构图<br><br>CLI <a href="https://github.com/alswl/excalidraw-room-go" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/alswl/excalidraw-room-go</a><br>Skill <a href="https://github.com/alswl/excalidraw-collaboration" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://github.com/alswl/excalidraw-collaboration</a></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/4e3baa401baff6c83904.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  <section style="margin:18px 0 0;padding:14px 15px;background-color:#f7f7f7;border-left:3px solid #b7bec6;">
+  <p style="margin:0 0 8px;font-size:12px;line-height:1.5;color:#999999;">引用内容</p>
+  <p style="margin:0;font-size:14px;line-height:1.6;font-weight:600;color:#444444;">Jingchao <span style="font-size:12px;color:#999999;font-weight:400;">@alswl</span></p>
+  <section style="margin:9px 0 0;font-size:15px;line-height:1.8;color:#555555;word-break:break-word;">给 excalidraw-collaboration 加入了 Jev like Decision API 支持。在 CLI + SKILL 加持下，在 room share 模式下面协同画图真是太猛了。<br><br>一会就合并 PR 上架。 </section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/80d78cc532c5fc81aa88.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+</section>
+</section>
+<section style="margin:0 0 32px;padding:0;">
+  <section style="margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid #e8e8e8;">
+    <p style="margin:0;font-size:17px;line-height:1.6;font-weight:600;color:#333333;"><span style="color:#4f7d9f;">13</span><span style="color:#b5bbc2;font-weight:400;">｜</span>PowerGuard 检测 PowerShell 恶意行为</p>
+    <p style="margin:5px 0 0;font-size:12px;line-height:1.6;color:#999999;">来源（X） · @KitPloit · 2027-01-02 13:20</p>
+  </section>
+  <section style="margin:0;font-size:16px;line-height:1.85;color:#333333;word-break:break-word;"><section style="margin:0 0 16px;padding:12px 14px;background-color:#f6f8fa;border-left:3px solid #4f7d9f;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;font-weight:600;color:#4f7d9f;">中文译文</p>
+  <p style="margin:0;font-size:16px;line-height:1.8;color:#333333;word-break:break-word;">PowerGuard — 无服务器 Azure Function，带外分析 PowerShell 转录日志，检测 180+ 种恶意 TTP 和可疑活动，并通过 Teams 告警，独立于本地 EDR。<a href="https://ktp.sh/Gax4FH2YTE" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/Gax4FH2YTE</a> </p>
+  </section>
+  <section style="margin:0;">
+  <p style="margin:0 0 6px;font-size:12px;line-height:1.5;color:#999999;">原文</p>
+  <p style="margin:0;font-size:14px;line-height:1.75;color:#666666;word-break:break-word;">PowerGuard — Serverless Azure Function that analyzes PowerShell transcription logs out-of-band, detecting 180+ malicious TTPs and suspicious activity with Teams alerting, independent of local EDR. <a href="https://ktp.sh/Gax4FH2YTE" target="_blank" style="color:#1769aa;text-decoration:underline;text-decoration-color:#a9c9df;text-underline-offset:3px;word-break:break-all;overflow-wrap:anywhere;">https://ktp.sh/Gax4FH2YTE</a> </p>
+  </section></section>
+  <section style="margin:18px 0 0;"><p style="margin:0px 0 0;line-height:0;"><img src="../assets/img/9764ff535b4b07e5c2f1.jpg" style="display:block;width:100%;height:auto;margin:0 auto;" referrerpolicy="no-referrer"></p></section>
+  
+</section>
+</section></article>
+<a class="back" href="../index.html#archive">← 返回首页 / 往期列表</a></div>
+<footer>AI小道消息 · 自动生成发布</footer>
+</body>
+</html>
